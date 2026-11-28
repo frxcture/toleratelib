@@ -4975,6 +4975,7 @@ local ThemeManager = {} do
 
 		table.insert(paths, self.Folder .. '/themes')
 		table.insert(paths, self.Folder .. '/settings')
+		table.insert(paths, self.Folder .. '/assets')
 
 		for i = 1, #paths do
 			local str = paths[i]
@@ -5110,6 +5111,15 @@ local SaveManager = {} do
 			objects = {}
 		}
 
+		if type(self.GetExtraData) == "function" then
+			local okExtra, extra = pcall(self.GetExtraData, self)
+			if okExtra and type(extra) == "table" then
+				for k, v in pairs(extra) do
+					data[k] = v
+				end
+			end
+		end
+
 		for idx, toggle in next, Toggles do
 			if not self.Ignore[idx] and self.Parser[toggle.Type] then
 				table.insert(data.objects, self.Parser[toggle.Type].Save(idx, toggle))
@@ -5162,7 +5172,8 @@ local SaveManager = {} do
 		local paths = {
 			self.Folder,
 			self.Folder .. '/themes',
-			self.Folder .. '/settings'
+			self.Folder .. '/settings',
+			self.Folder .. '/assets'
 		}
 
 		for i = 1, #paths do
@@ -5234,6 +5245,21 @@ local SaveManager = {} do
 
 			if name:gsub(' ', '') == '' then 
 				return self.Library:Notify('Invalid config name (empty)', 2)
+			end
+
+			local path = self.Folder .. '/settings/' .. name .. '.json'
+			local taken = isfile and isfile(path)
+			if not taken then
+				local lower = name:lower()
+				for _, existing in ipairs(self:RefreshConfigList()) do
+					if type(existing) == 'string' and existing:lower() == lower then
+						taken = true
+						break
+					end
+				end
+			end
+			if taken then
+				return self.Library:Notify(string.format('Config %q is already taken — use Overwrite config to replace it', name), 3)
 			end
 
 			local success, err = self:Save(name)
