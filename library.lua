@@ -73,6 +73,13 @@ end;
 getgenv().Toggles = Toggles;
 getgenv().Options = Options;
 
+-- ============================================================
+-- FIX: PositionY raised so notifications clear the Roblox UI.
+--   PC:     105px from top (Roblox topbar ~36px + safe margin)
+--   Mobile: 160px from top (Roblox mobile chrome is taller)
+-- ============================================================
+local NOTIFY_Y = is_mobile_detected and 160 or 105
+
 local Library = {
     Registry = {};
     RegistryMap = {};
@@ -118,7 +125,7 @@ local Library = {
         Alignment = 'Left';
         BarSide   = 'Left';
         PositionX = 20;
-        PositionY = 70;
+        PositionY = NOTIFY_Y;   -- FIXED: was 70, now 105 (PC) / 160 (mobile)
     };
 };
 
@@ -3041,7 +3048,6 @@ do
             local dropAbsSize = DropdownOuter.AbsoluteSize;
             local height = (dropAbsSize.Y > 0 and dropAbsSize.Y) or 20;
             local inset = Library:GetGuiInset();
-            -- Always open downward, directly below the dropdown button
             ListOuter.Position = UDim2.fromOffset(dropAbsPos.X + inset.X, dropAbsPos.Y + inset.Y + height + 1);
         end;
 
@@ -3292,22 +3298,19 @@ do
 
         DropdownOuter.InputBegan:Connect(function(Input)
             if (Input.UserInputType == Enum.UserInputType.MouseButton1 or Input.UserInputType == Enum.UserInputType.Touch) then
-                -- If the click lands inside any OTHER open dropdown list, ignore it.
-                -- That click belongs to that list's item handler, not to us.
                 for Frame, _ in next, Library.OpenedFrames do
                     if Frame ~= ListOuter then
                         local ap = Frame.AbsolutePosition;
                         local as = Frame.AbsoluteSize;
                         if Mouse.X >= ap.X and Mouse.X <= ap.X + as.X
                             and Mouse.Y >= ap.Y and Mouse.Y <= ap.Y + as.Y then
-                            return; -- click is inside another open list, bail out
+                            return;
                         end;
                     end;
                 end;
 
                 local wasOpen = ListOuter.Visible;
 
-                -- Close all other open dropdowns (collect first to avoid mutation-during-iteration)
                 local toClose = {};
                 for Frame, _ in next, Library.OpenedFrames do
                     if Frame ~= ListOuter then
@@ -3335,8 +3338,6 @@ do
                 local dropPos  = DropdownOuter.AbsolutePosition;
                 local dropSize = DropdownOuter.AbsoluteSize;
 
-                -- Close only if the click is outside BOTH the list AND the button
-                -- (works correctly for both upward and downward opening lists)
                 local overList = Mouse.X >= listPos.X and Mouse.X <= listPos.X + listSize.X
                     and Mouse.Y >= listPos.Y and Mouse.Y <= listPos.Y + listSize.Y;
                 local overButton = Mouse.X >= dropPos.X and Mouse.X <= dropPos.X + dropSize.X
@@ -3496,13 +3497,17 @@ do
         SortOrder = Enum.SortOrder.LayoutOrder;
         Parent = Library.NotificationArea;
     });
+
+    -- FIXED: UpdateNotifAlignment now reads PositionY from NotifyConfig (which
+    -- is already set to 105 on PC / 160 on mobile above) rather than hard-coding 70.
     local function Library_UpdateNotifAlignment()
         local cfg = Library.NotifyConfig
         local area = Library.NotificationArea
         local layout = Library.NotifLayout
 
-        area.Position = UDim2.new(0, cfg.PositionX, 0, cfg.PositionY)
-        area.Size     = UDim2.new(0, 300, 1, -cfg.PositionY)
+        local safeY = cfg.PositionY or NOTIFY_Y   -- respects mobile / PC value
+        area.Position = UDim2.new(0, cfg.PositionX, 0, safeY)
+        area.Size     = UDim2.new(0, 300, 1, -safeY)
 
         local align = cfg.Alignment or 'Left'
         if align == 'Left' then
