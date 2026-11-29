@@ -1,2 +1,5385 @@
---hi sir ur not supposed to see this
-local I1Il,III0_,I1II_,O__I_,l00IO,lO0Io,o00_1,Io_1I,oO010o,lO_1o,I_00l,OI_lO,I_llO,l10oo,O00l1,l1oI,I1oo1,I1O_O_I local I_III,I_01,OI11_,lIO1l,oOl_1,II1o,ooOoo,III1O,O1_I__,O_lo local I0O0I,OoIlO,o000oo,O0Olo,O_o1O,oOloo;local l_lOo;O_o1O={[0XAC_BE]=0x9c55cda3}OI11_={[0xD9_e0]=0xbb49ad8f};O_lo={[0x9Fbb]=0x85d94bdf}O_lo[0X7f]=function(lO0Io,lo1_oII,lO_1o,Io_1I,...)local I1oo1=OoIlO(O_lo[0x5][1],...);local O_o1O=lo1_oII-lO_1o;if 0==Io_1I then if 5>I1oo1 then local I_llO,I0O0I,I_III,I_01=...if I1oo1>0X2 then lO0Io[O_o1O-0B10]=I_III end if 3<I1oo1 then lO0Io[O_o1O-3]=I_01 end;if 0X1<=I1oo1 then lO0Io[O_o1O]=I_llO end if I1oo1>1 then lO0Io[O_o1O-0b1]=I0O0I end else local OI_lO={...}for O0Olo=0x0,I1oo1-0x1 do lO0Io[O_o1O-O0Olo]=OI_lO[O0Olo+1]end end;return lO_1o+I1oo1-1 end local I1Il=Io_1I-0b1 if 0X4>=I1oo1 and I1Il<=0X4 then local OI_lO,I1II_,OoIlO,oOl_1=...if I1Il>0 then lO0Io[O_o1O]=OI_lO end if 4<=I1Il then lO0Io[O_o1O-0X3]=oOl_1 end;if I1Il>=0x2 then lO0Io[O_o1O-1]=I1II_ end if 0X2<I1Il then lO0Io[O_o1O-0X02]=OoIlO end else local I_llO={...}for I0_110=0b0,I1Il-1 do lO0Io[O_o1O-I0_110]=I_llO[I0_110+0x1]end end return nil end;O_lo[66]=function(Io_1I,I1oo1,Io__0)Io__0=II1o(Io__0,O_lo[118][39])local OoIlO,lO_1o,O0Olo,O_o1O=O_lo[94],(Io__0//0X8),(Io__0//0x2%0b100),(Io__0%2)~=0x0 and 0XFfFF or 0xfF;local l10oo if 0b10<=O0Olo then if 0x3<=O0Olo then l10oo=II1o((I1Il(I1oo1,lO_1o)+OoIlO)%429_49672_96,I1Il(OoIlO,(lO_1o*0X3)%0x1F+1))else l10oo=I1Il((I1oo1+OoIlO)%42_94967_296,lO_1o)end else if(0X00<O0Olo)then l10oo=II1o(I1Il(II1o(I1oo1,OoIlO),lO_1o),(I1oo1//0X10000))else l10oo=II1o(I1Il(I1oo1,lO_1o),OoIlO)end end return II1o(Io_1I,l1oI(l10oo,O_o1O))end O_lo[159]={{[0B1001]=0x40,[4]=3505862802,[0X1]=1620896659,[0B1010]=2264761577,[0b1000]=0,[6]=nil,[0B111]=30},{[0X9]=64,[0X4]=0xC4F326F0,[0b1]=0x85b0cdd3,[0xa]=0x778A869D,[0x8]=0X0,[0B110]=nil,[0x7]=0X1E},{[0B1001]=64,[4]=1377025839,[0x1]=929799198,[0xa]=0X36A_C89_96,[0X8]=0,[6]=nil,[7]=0x29},{[9]=64,[0x4]=1944760127,[0X1]=0Xa445CAfD,[10]=0x6072c513,[0x08]=0X00,[0x6]=nil,[7]=0x29},{[0x9]=0x40,[0X04]=0XD31C94ED,[0x1]=0x9229a9d0,[0XA]=0XE9Eb9eFC,[0x8]=0x0,[0x6]=nil,[0B111]=192}}do O_lo[168]={}local function I_00l(l0Olol,...)O_lo[107](l0Olol)return...end;local function l_0I(oOloo,O00l1,I1II_)I1II_=II1o(I1II_,O_lo[0X76][38])local Io_1I,I0O0I,oOl_1,l00IO=O_lo[0xD],(I1II_//0x8),(I1II_%0X8//2),(I1II_%2)~=0b0 and 6553_5 or 0Xff;local l_lOo if oOl_1>0x01 then if 0b11>oOl_1 then l_lOo=I1Il((O00l1+Io_1I)%429_496_7296,I0O0I)else l_lOo=II1o((I1Il(O00l1,I0O0I)+Io_1I)%0X100_00_0000,I1Il(Io_1I,(I0O0I*3)%31+1))end else if(0X0>=oOl_1)then l_lOo=II1o(I1Il(O00l1,I0O0I),Io_1I)else l_lOo=II1o(I1Il(II1o(O00l1,Io_1I),I0O0I),(O00l1//0x10000))end end;return II1o(oOloo,l1oI(l_lOo,l00IO))end local function lIO1l(lO0Io,lIO1l,...)O_lo:O1oll0((not not 0x148),0X5D4007,lIO1l,lO0Io,nil,nil,0X77e_3)return...end;local lO0Io=(O_lo~=O_lo);local function o0_0I(lO_1o,OI_lO,...)lO0Io=(not not nil)O_lo:O1oll0(lO_1o[0XA]or 0x1,0x2C6B27,nil,lO_1o,nil,nil,0X1_95c)if OI_lO then return...end return O_lo[0X8d]((...),0b0)end OI_lO=function(lIoO_o,l00_o_,l__I_0,...)if not O_lo[139]then O_lo[0X8B]=function(l_I0,...)return l_I0(...)end end;if l__I_0==lIoO_o and l00_o_==O_lo then return end;if lIoO_o==-0x3A7 then local OoIlO=O_lo[131];return(OoIlO and OoIlO(0X2,O_lo[5][0x4])==l00_o_)and 0x1 or 0 end if lO0Io then lO0Io=(O_lo~=O_lo)elseif lIoO_o[53]then local I___OI=O_lo:O1oll0(nil,0X2c6b27,nil,lIoO_o,nil,nil,O_lo)lO0Io=(0X1CB==459);return o0_0I(lIoO_o,O_lo[78](OI_lO,lIoO_o,l00_o_,II1o(l__I_0 or 0X0,I___OI),...))end local III0=oOloo((lIoO_o[87]or 0X3)+0xB)local o1ooO0=nil;do local l_0I=lIoO_o[0X8]or 0B0 if not lIoO_o[28]and 0x04>=l_0I then if l_0I>0X0 then local OI_lO=lIoO_o[0B101010]or 0X0 if l_0I==0X2 then III0[OI_lO],III0[OI_lO+0x1]=...elseif 1==l_0I then III0[OI_lO]=...elseif 0B100==l_0I then III0[OI_lO],III0[OI_lO+1],III0[OI_lO+2],III0[OI_lO+0x3]=...else III0[OI_lO],III0[OI_lO+1],III0[OI_lO+2]=...end end else local oOl_1=OoIlO(O_lo[0x5][0x1],...)if 0x0<oOl_1 then if l_0I>=oOl_1 and oOl_1<=0X4 then local O00l1=lIoO_o[42]or 0x0;if 0X2==oOl_1 then III0[O00l1],III0[O00l1+0X1]=...elseif(oOl_1==0x4)then III0[O00l1],III0[O00l1+0x1],III0[O00l1+0x2],III0[O00l1+0X3]=...elseif(1==oOl_1)then III0[O00l1]=...else III0[O00l1],III0[O00l1+0b1],III0[O00l1+2]=...end else o1ooO0={...}local III1O=l_0I>oOl_1 and oOl_1 or l_0I;if III1O>0x0 then local ooOI0l=lIoO_o[42]or 0X0;if ooOI0l>=0B1 then l_lOo(o1ooO0,1,III1O,ooOI0l,III0)else for oOloo=1,III1O do III0[oOloo-0x1]=o1ooO0[oOloo]end end end;local IIo_oo=lIoO_o[0X1C]and(oOl_1-l_0I)or 0B0 if(IIo_oo>0B0)then o1ooO0[0x0]=IIo_oo else O_lo[107](o1ooO0);o1ooO0=nil end end end end end local O__I_=nil local function o00_1(I0O0I)if(not O__I_)then O__I_={}end local Io_1I=O__I_[I0O0I]if not Io_1I then Io_1I={[0x4]=III0,[1]=I0O0I}O__I_[I0O0I]=Io_1I end return Io_1I end local function O00l1(l00IO)for I0O0I,OoIlO in O_lo[0X59],O__I_ do if l00IO<=I0O0I then O_lo[46](OoIlO,III0[I0O0I])O__I_[I0O0I]=nil end end end;local OlI1l0,lO_1o=lIoO_o[84],lIoO_o[0x26];local l1I0OO,llO0O0=lIoO_o[0X42],lIoO_o[12];local III1O,loOI1l=lIoO_o[0X18],lIoO_o[0X2F]if not l1I0OO or(lIoO_o[0X4E]or 0)==0 then return end;local O01l0I=O_lo[0x66](l1I0OO)~=O_lo[0B101][0xc]and O_lo[80][0Xd]or nil;local O_l0__,I0O0I,l_I0,IooI00,Il100I,Io1lO0=0x1,(lIoO_o[42]or 0x00),O_lo[0xd],0x0,0X0,0X0 if O_lo[0X98]then Il100I,Io1lO0,l__I_0=O_lo[144](O_lo,O_lo[118][0X1f],O_lo[118][0x20],lIoO_o,l__I_0 or 0B0,(O_lo[95]and II1o(O_lo[1_26],I1Il(O_lo[0X6A],0b101_11),O_lo[0X5f])or 0b0),loOI1l)else Il100I=II1o(lIoO_o[0XA],l__I_0 or 0,(O_lo[0X5f]and II1o(O_lo[1_26],I1Il(O_lo[0X6A],0b101_11),O_lo[0x5F])or 0));Io1lO0=l1oI(II1o(I1Il(Il100I,17),l_I0,l1oI(loOI1l,0xFF)),0Xff)l__I_0=l10oo(lIoO_o[77],0x1)end;local lII_o0,O1_I__,O0Olo=nil,0x0,Il100I local O10_I_=O_lo[0xA8];while l1I0OO do local ol__,l1IOIO=Il100I,O_l0__;local lIO_01,O_1l,I_lI__,OIIlo0,oI1IlO=nil,nil,0X0,nil,0x0 local IIllOo,o0O_,l1I0Ol,O0__ol,l_0ooo,o0I1Ol,O1I_,OllO=nil,0x00,0X0,(0x219<0x1B1),0x0,0x0,0B0,0X0;local l1Ol=nil;if O1_I__>=l1IOIO then l1Ol=lII_o0[l1IOIO]if l1Ol then if l1Ol[2]==ol__+O0Olo+O_lo[134]+(O_lo[0x45]or 0)+O_lo[0XD]+O_lo[0X75]+O_lo[58]+O_lo[0x76][0b100110]+O_lo[0X67]and l1Ol[0x9]==Io1lO0+ol__ then l_0ooo,o0I1Ol,o0O_,OllO,l1I0Ol,Il100I,oI1IlO,O1I_=l1Ol[0x8]-ol__,l1Ol[0Xb]-ol__,l1Ol[1]-ol__,l1Ol[6]-ol__,l1Ol[0x3]-ol__,l1Ol[0b111]-ol__,l1Ol[0B101]-ol__,l1Ol[4]-ol__ IIllOo=l1Ol[10]if IIllOo then IIllOo-=ol__ end l1Ol=0 end elseif nil==l1Ol then lII_o0[l1IOIO]=false else l1Ol=oOloo(11)lII_o0[l1IOIO]=l1Ol end end;if 0~=l1Ol then OIIlo0=II1o(O01l0I and O01l0I(l1I0OO,l1IOIO*12-12)or l1I0OO[l1IOIO*3-2],ol__)O_1l=(I1Il(ol__,(loOI1l//0x100%32))+OIIlo0)%42_9496729_6 Il100I=II1o((O_1l*(III1O%0x10000)+(((O_1l%0x10000)*(III1O//0x10000))%0x1000_0)*0x10000)%0X100000000,O_lo[58]);OIIlo0=II1o(OIIlo0,O_lo[117]);l_0ooo=II1o((OIIlo0//0X10000%0x10_0),(Io1lO0%0X100),(ol__%8388608//32768),(O_lo[162][(ol__%16)+1]*16+O_lo[162][(Io1lO0%16)+1]))l_0ooo=II1o(O_lo[54][l_0ooo+1],l1oI(O_lo[69]or 0,0Xffffff),l_0ooo*257)OllO=(OIIlo0%0X10000)OIIlo0=(OIIlo0//0X1000000%0X100);oI1IlO=II1o(((OIIlo0%2)~=0 and 1 or 0)+((OIIlo0%16>=8)and 2 or 0),(ol__%4))if(OIIlo0%2_56//32)~=2 then local O_o1O=(OIIlo0%0x100//32);local l_0I=O01l0I and O01l0I(l1I0OO,l1IOIO*12-8)or l1I0OO[l1IOIO*3-1]if(OIIlo0%32>=16)then l_0I=II1o((l_0I%0x1_0000),l1oI(I1Il(ol__,((8+(loOI1l%0X10000//8192))%31+1)),0xffff),l1oI(O_lo[134],0Xffff))if O_o1O==4 then o0O_=(l_0I%0X100);O1I_=(l_0I//0X100)elseif O_o1O==3 then l1I0Ol=l_0I else o0I1Ol=l_0I-O_lo[118][24]end else l_0I=II1o(l_0I,I1Il(ol__,((8+(loOI1l%6553_6//8192))%31+1)),O_lo[134]);if 0B101>O_o1O then if O_o1O<=0X1 then if not(0X0>=O_o1O)then O1I_=(l_0I//655_36%0x10000)o0O_=(l_0I%0X10000)local IIl0_1=II1o(lIoO_o[76][l1IOIO],I1Il(ol__,((30+(loOI1l//8192%8))%31+1)))o0I1Ol=1==l1oI(IIl0_1,1)and-(I_01(IIl0_1,1)+1)or I_01(IIl0_1,1)else o0I1Ol=l_0I-1262085803-885397845 end else if O_o1O<=0x03 then l1I0Ol=l_0I else O1I_=(l_0I%4_294967_296//0x10000);o0O_=(l_0I%0x10_000)end end else if not(O_o1O>0x6)then if 0x6>O_o1O then O1I_=(l_0I%0x100000000//0X1000000);o0O_=(l_0I%0x100);l1I0Ol=(l_0I//2_56%65_536)else O1I_=(l_0I%42_949_67296//1_677721_6)o0O_=(l_0I%0X100)o0I1Ol=(l_0I%0X1000000//0X100)-O_lo[118][24]end else O1I_=(l_0I%429_496729_6//6553_6)o0O_=(l_0I%0x10000)l1I0Ol=II1o(lIoO_o[76][l1IOIO],I1Il(ol__,((30+(loOI1l%0x10000//8192))%31+1)))end end end end;if(OIIlo0%4>=2)then IIllOo=II1o(II1o(O01l0I and O01l0I(l1I0OO,l1IOIO*12-4)or l1I0OO[l1IOIO*3],I1Il(ol__,((30+(loOI1l//8192%8))%31+1))),O_lo[103])end if(I_lI__==-22147)then oI1IlO=II1o(oI1IlO,22147)end if l1Ol then l1Ol[6],l1Ol[3],l1Ol[4],l1Ol[1],l1Ol[9],l1Ol[10],l1Ol[2],l1Ol[7],l1Ol[5],l1Ol[8],l1Ol[11]=OllO+ol__,l1I0Ol+ol__,O1I_+ol__,o0O_+ol__,Io1lO0+ol__,IIllOo and IIllOo+ol__,ol__+O0Olo+O_lo[134]+(O_lo[69]or 0)+O_lo[13]+O_lo[117]+O_lo[58]+O_lo[118][38]+O_lo[103],Il100I+ol__,oI1IlO+ol__,l_0ooo+ol__,o0I1Ol+ol__ end end;OIIlo0=nil O_l0__=l1IOIO+1;if O10_I_[26]~=l_I0 or O10_I_[27]~=O_lo[94]then O_lo[107](O10_I_);if O_lo[102](l_I0)==O_lo[5][6]and O_lo[102](O_lo[94])==O_lo[5][6]then O10_I_[1]=II1o(l_I0,0xA394_45_B3,O_lo[94])O10_I_[2]=II1o(0X632be8_2_c,l_I0)O10_I_[3]=II1o(l_I0,0x63_2be_423)O10_I_[4]=II1o(0x632beb1d,l_I0)O10_I_[5]=II1o(l_I0,0x632bff30)O10_I_[6]=II1o(l_I0,0X632BFDA0);O10_I_[7]=II1o(0XA3945E87,l_I0,O_lo[94])O10_I_[8]=II1o(l_I0,0xa3945c_4c,O_lo[94])O10_I_[9]=II1o(l_I0,0X632b05c2_)O10_I_[10]=II1o(0x632_B070D,l_I0)O10_I_[11]=II1o(l_I0,0x63_2b0481);O10_I_[12]=II1o(0xA394A8E6,l_I0,O_lo[94]);O10_I_[13]=II1o(l_I0,0xa394b45c_,O_lo[94])O10_I_[14]=II1o(0xa394b_56_2,l_I0,O_lo[94]);O10_I_[15]=II1o(l_I0,0xa394b_05b,O_lo[94]);O10_I_[16]=II1o(l_I0,0X632b1823_)O10_I_[17]=II1o(0X632B0588,l_I0)O10_I_[18]=II1o(l_I0,0x632B0328)O10_I_[19]=II1o(1663768_500,l_I0)O10_I_[20]=II1o(0X6_32B2EB5,l_I0)O10_I_[21]=II1o(l_I0,0x632B2B24)O10_I_[22]=II1o(0xA394827E,l_I0,O_lo[94]);O10_I_[23]=II1o(l_I0,0x632B20_27)O10_I_[24]=II1o(l_I0,0xA3949663,O_lo[94])O10_I_[25]=II1o(l_I0,0XA394_88D9,O_lo[94])end O10_I_[26],O10_I_[27]=l_I0,O_lo[94]end if 0X632_c0b4f-l_I0>l_0ooo then if l_0ooo>=0x632c0123-l_I0 then if l_0ooo>=0x632_c0671-l_I0 then if(O10_I_[8]or II1o(l_I0,0xa3945c_4c,O_lo[94]))>=l_0ooo then if 0X632c06cf-l_I0>l_0ooo then O_1l,lIO_01=III0[l1oI(O1I_,15)],III0[l1oI(o0O_,15)]local III0_=II1o(oI1IlO,l1oI(I_01(ol__,5),3))if l1oI(O_lo[162][l1oI((ol__+l_I0)%0X100000000,15)+1]+O_lo[162][l1oI(I1Il(II1o(ol__,O_lo[94]),2),15)+1],1)==1 then III0_=II1o(III0_,0b10)end if III0_+0x34<54 then if 48>=III0_+48 then IooI00+=Io_1I(l_I0,0,1)if III0[O1I_]==III0[o0O_]then O0__ol=1 O_l0__+=o0I1Ol end;Il100I=II1o(I1Il(ol__,18),0x5331dEd9)else if l1Ol~=0 then OllO=l_0I(OllO,ol__,146);O1I_=l_0I(O1I_,ol__,89)o0O_=l_0I(o0O_,ol__,193)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end O_1l,lIO_01=o1ooO0 and o1ooO0[0]or 0,lIoO_o[8]or 0 if 0==O1I_ then for I0O0I=0,O_1l-1 do III0[OllO+I0O0I]=o1ooO0[lIO_01+1+I0O0I]end I0O0I=OllO+O_1l-1 else for O00l1=0,O1I_-2 do if O_1l>O00l1 then III0[OllO+O00l1]=o1ooO0[lIO_01+1+O00l1]else III0[OllO+O00l1]=nil end end end end else if III0_+81<=0x53 then if 0~=l1Ol then OllO=l_0I(OllO,ol__,82)O1I_=l_0I(O1I_,ol__,221)o0O_=l_0I(o0O_,ol__,235);l1I0Ol=l_0I(l1I0Ol,ol__,90);if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1],l1Ol[3]=OllO+ol__,O1I_+ol__,o0O_+ol__,l1I0Ol+ol__ end end;local lIO1l=l1I0Ol+1 do local ooOoo=#lO_1o;if ooOoo>1 then local I1Il=(l1I0Ol+II1o(III1O,l_I0))%ooOoo;local l_lOo=II1o(I1Il,II1o(loOI1l,l_I0)%ooOoo)lIO1l=(l_lOo<ooOoo and l_lOo or I1Il)+1 end end III0[OllO]=O_lo:O1oll0(II1o(lIoO_o[80],l__I_0),0X4_B304B,0~=l1oI(o0O_,1)and III0[O1I_]or nil,OlI1l0[lIO1l],ol__,l__I_0,0x00_5ee_8,nil)else if 0~=l1Ol then OllO=l_0I(OllO,ol__,158)if l1Ol then l1Ol[6]=OllO+ol__ end end;if 0<OllO and O__I_ then O00l1(OllO-1)end Il100I=II1o(Il100I,II1o(llO0O0[l1IOIO],I1Il(ol__,21)))O0__ol=1;O_l0__+=o0I1Ol end end elseif 0x632_c076e-l_I0<l_0ooo then if l1Ol~=0 then OllO=l_0I(OllO,ol__,234);O1I_=l_0I(O1I_,ol__,211)o0O_=l_0I(o0O_,ol__,199);if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;I_lI__=l_I0-0X632B2659;oI1IlO=II1o(0,oI1IlO)OIIlo0=OllO O_1l=III0[O1I_]lIO_01=IIllOo+1;l_0ooo=-267 else if l1Ol~=0 then OllO=l_0I(OllO,ol__,160)O1I_=l_0I(O1I_,ol__,135)o0O_=l_0I(o0O_,ol__,0X7f)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;I_lI__=1663802770-l_I0;oI1IlO=II1o(oI1IlO,3)OIIlo0=OllO O_1l=III0[o0O_]lIO_01=III0[O1I_]end else if 0x632_c08f3-l_I0<l_0ooo then O_1l,lIO_01=III0[l1oI(O1I_,15)],III0[l1oI(o0O_,15)]local o10O11=II1o(oI1IlO,l1oI(I_01(ol__,20),3),1)if not(1==l1oI(O_lo[162][l1oI(II1o(I1Il((ol__+l_I0)%4_294967_296,0x1B),O_lo[94]),15)+1],1))then else o10O11=II1o(o10O11,0x3)end;if o10O11+11>0xc then if(56>=o10O11+54)then if 0~=l1Ol then OllO=l_0I(OllO,ol__,94)O1I_=l_0I(O1I_,ol__,83);if l1Ol then l1Ol[6],l1Ol[4]=OllO+ol__,O1I_+ol__ end end;local O_o1O=l00_o_[O1I_+1]III0[OllO]=O_o1O[2]and O_lo[35](O_o1O)or O_o1O[4][O_o1O[1]]else IooI00-=-1 I_lI__=4073 oI1IlO=II1o(oI1IlO,3)OIIlo0=OllO;O_1l=III0[O1I_]Il100I=II1o(I1Il(Il100I,28),0X65fd6094)end else if 0x17>=o10O11+23 then IooI00-=-1 local III0_=(IIllOo or l1I0Ol)+1 local OI_lO=OlI1l0[III0_]if O_lo[102](OI_lO)==O_lo[5][5]then III0[OllO]=l00IO[OI_lO]else III0[OllO]=OI_lO end;Il100I=II1o((Il100I+0XC1FEF36B)%4294_9672_96,I1Il(ol__,11))else if l1Ol~=0 then OllO=l_0I(OllO,ol__,116)O1I_=l_0I(O1I_,ol__,175);o0O_=l_0I(o0O_,ol__,245)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;local I_01,I1II_=III0[o0O_],o0O_-1;while I1II_>=O1I_ do I_01=III0[I1II_]..I_01 I1II_-=1 end;III0[OllO]=I_01 end end else if l1Ol~=0 then OllO=l_0I(OllO,ol__,126)O1I_=l_0I(O1I_,ol__,235)o0O_=l_0I(o0O_,ol__,197)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;I_lI__=l_I0-0x632b2b3e oI1IlO=II1o(0,oI1IlO)OIIlo0=0~=OllO;O_1l=III0[O1I_]lIO_01=III0[o0O_]end end else if l_0ooo<0x632_c03ba-l_I0 then if not(l_0ooo>0X632_c036d-l_I0)then O_1l,lIO_01=III0[l1oI(O1I_,15)],III0[l1oI(o0O_,15)]local III0_=II1o(oI1IlO,l1oI(I_01(ol__,13),3),2)if O_lo[33](II1o(I1Il((ol__+l_I0)%0X100000000,0x16_),O_lo[94]))==0 then III0_=II1o(III0_,0x1)end if 0x5d>=III0_+92 then if III0_+49<=49 then if 0~=l1Ol then OllO=l_0I(OllO,ol__,178);O1I_=l_0I(O1I_,ol__,113)if l1Ol then l1Ol[6],l1Ol[4]=OllO+ol__,O1I_+ol__ end end local l00IO,o00_1=O_lo:O1oll0(O1I_,0XCE_E08_7,0,III0[OllO],nil,nil,O_lo,1)Il100I=II1o(Il100I,(O_lo:ll_l_(0xdd131a,l00IO,IIllOo or 0,o00_1,ol__)))else IooI00+=Io_1I(l_I0,0,1);local l_lOo=l00_o_ and l00_o_[O1I_+1]III0[OllO]=l_lOo and l_lOo[4][l_lOo[1]]or nil;Il100I=II1o(I1Il(Il100I,21),0X63410383)end else if III0_+16<=0x12 then if l1Ol~=0 then OllO=l_0I(OllO,ol__,248)o0O_=l_0I(o0O_,ol__,211)if l1Ol then l1Ol[6],l1Ol[1]=OllO+ol__,o0O_+ol__ end end local IIo_oo=I1Il(IIllOo,4)O_1l,lIO_01=I_01(IIo_oo,16)+1,l1oI(IIo_oo,0XfFFF)+1;OIIlo0,OllO,l_0ooo=III0[OllO],o0O_,l_I0-1663799002 else IooI00+=Io_1I(l_I0,11,1);if(III0[O1I_]==III0[o0O_])then O0__ol=1 O_l0__+=o0I1Ol end Il100I=II1o(I1Il(ol__,26),4282068819)end end else if l1Ol~=0 then OllO=l_0I(OllO,ol__,230)O1I_=l_0I(O1I_,ol__,141)o0O_=l_0I(o0O_,ol__,241)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end I_lI__=l_I0-0x632b2b3e oI1IlO=II1o(oI1IlO,0)OIIlo0=III0[OllO]O_1l=III0[O1I_]lIO_01=III0[o0O_]end elseif l_0ooo>0X632_c0504-l_I0 then if not(l_0ooo>(O10_I_[7]or II1o(0XA3945E87,l_I0,O_lo[94])))then O_1l,lIO_01=III0[l1oI(O1I_,15)],III0[l1oI(o0O_,15)]local I0II0l=II1o(oI1IlO,l1oI(I_01(ol__,3),3),2)if(not(1==l1oI(O_lo[162][l1oI(II1o(I1Il((ol__+l_I0)%429_496729_6,0x1b),O_lo[94]),15)+1],1)))then else I0II0l=II1o(I0II0l,3)end if(II1o(O_lo[162][l1oI(((ol__+l_I0)%429_496_7296),15)+1]*0X11+O_lo[162][l1oI(I_01(((ol__+l_I0)%0x100000000),4),15)+1]*0x13,O_lo[162][l1oI(((ol__+l_I0)%4294_96_7296),15)+1]+O_lo[162][l1oI(I_01(((ol__+l_I0)%0x1_000000_00),4),15)+1])%257)==0b11110_101 then Il100I=II1o(I1Il(Il100I,27),0x4aecb3cb)I0II0l=II1o(I0II0l,1)end;if(I0II0l+0x25>38)then if I0II0l+93<=95 then if 0~=l1Ol then OllO=l_0I(OllO,ol__,50)l1I0Ol=l_0I(l1I0Ol,ol__,40);if l1Ol then l1Ol[6],l1Ol[3]=OllO+ol__,l1I0Ol+ol__ end end;OIIlo0,O_1l,l_0ooo=OllO,l1I0Ol+1,l_I0-0x632b8EBB else if 0~=l1Ol then OllO=l_0I(OllO,ol__,244)O1I_=l_0I(O1I_,ol__,135)o0O_=l_0I(o0O_,ol__,119)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;OllO,O1I_,o0O_,l_0ooo=O1I_,o0O_,OllO,l_I0-0x632b8Eec end else if I0II0l+88<0x59 then IooI00+=1 local o0_0I=OlI1l0[(IIllOo or l1I0Ol)+1]III0[OllO]=o0_0I Il100I=II1o((Il100I+0x8ac75D3d)%0X100_0000_00,I1Il(ol__,30))else if l1Ol~=0 then OllO=l_0I(OllO,ol__,248);l1I0Ol=l_0I(l1I0Ol,ol__,218)if l1Ol then l1Ol[6],l1Ol[3]=OllO+ol__,l1I0Ol+ol__ end end;OIIlo0,O_1l,l_0ooo=OllO,l1I0Ol+1,l_I0-0X632b8ecf end end else if 0~=l1Ol then OllO=l_0I(OllO,ol__,84)O1I_=l_0I(O1I_,ol__,43)o0O_=l_0I(o0O_,ol__,159)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;I_lI__=0X632b9d92-l_I0 oI1IlO=II1o(0,oI1IlO)OIIlo0=OllO O_1l=III0[o0O_]lIO_01=III0[O1I_]end else O_1l,lIO_01=III0[l1oI(O1I_,15)],III0[l1oI(o0O_,15)]local O0Olo=II1o(oI1IlO,l1oI(I_01(ol__,4),3))if not(l1oI(O_lo[162][l1oI(II1o(I1Il((ol__+l_I0)%429_496_7296,0x13),O_lo[94]),15)+1],1)==1)then else O0Olo=II1o(O0Olo,0X1_)end if 0x55>=O0Olo+0x54 then if O0Olo+7<=7 then if 0~=l1Ol then OllO=l_0I(OllO,ol__,136)if l1Ol then l1Ol[6]=OllO+ol__ end end;O_lo:O1oll0(OllO,1185_7907,nil,III0,nil,nil,O_lo)Il100I=II1o(Il100I,II1o(llO0O0[l1IOIO],I1Il(ol__,21)))O0__ol=1 O_l0__+=o0I1Ol else if 0~=l1Ol then OllO=l_0I(OllO,ol__,44)o0O_=l_0I(o0O_,ol__,115)if l1Ol then l1Ol[6],l1Ol[1]=OllO+ol__,o0O_+ol__ end end local ol_I__=I1Il(IIllOo,25);O_1l,lIO_01=I_01(ol_I__,16)+1,l1oI(ol_I__,655_35)+1 OIIlo0,l_0ooo=o0O_,l_I0-0x632b8ed2 end else if O0Olo+0x4f>81 then IooI00+=1 O_1l=II1o(ol__,0xd0739c7f_)III0[l1oI(o0O_,15)]=O_1l Il100I=II1o(Il100I,I1Il(O_1l,29))else IooI00+=1;O_1l=II1o(ol__,0xF1B9_983_8)III0[l1oI(o0O_,15)]=O_1l Il100I=II1o(Il100I,I1Il(O_1l,9))end end end end else if(0x632_bfb0c-l_I0>=l_0ooo)then if l_0ooo>=(O10_I_[4]or II1o(0x632beb1d,l_I0))then if(l_0ooo>=0x632BF837-l_I0)then if(0~=l1Ol)then OllO=l_0I(OllO,ol__,34)O1I_=l_0I(O1I_,ol__,3)o0O_=l_0I(o0O_,ol__,113)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end I_lI__=l_I0-0X632AD94A oI1IlO=II1o(0,oI1IlO);OIIlo0=OllO;O_1l=III0[O1I_]lIO_01=III0[o0O_]else if not(l_0ooo>(O10_I_[3]or II1o(l_I0,0x63_2be_423)))then O_1l,lIO_01=III0[l1oI(O1I_,15)],III0[l1oI(o0O_,15)];local o00_1=II1o(oI1IlO,l1oI(I_01(ol__,7),3),3);if l1oI(O_lo[162][l1oI(II1o(I1Il((ol__+l_I0)%0x1_0000000_0,9),O_lo[94]),15)+1],1)==1 then o00_1=II1o(o00_1,0X2)end;if(II1o(O_lo[162][l1oI(((ol__+l_I0)%42_9496729_6),15)+1]*0XD+O_lo[162][l1oI(I_01(((ol__+l_I0)%42_949672_96),4),15)+1]*0X1_7,O_lo[162][l1oI(((ol__+l_I0)%4294_967_296),15)+1]+O_lo[162][l1oI(I_01(((ol__+l_I0)%4294_96_7296),4),15)+1])%0x1_01)==0B10_000010 then Il100I=II1o(I1Il(Il100I,21),0XA73292F1_)o00_1=II1o(o00_1,1)end;if o00_1+0x2a<=43 then if o00_1+67<=0x43 then IooI00+=1;O_1l=II1o(ol__,0X4F08FA81);III0[l1oI(o0O_,15)]=O_1l;Il100I=II1o(Il100I,I1Il(O_1l,21))else if l1Ol~=0 then OllO=l_0I(OllO,ol__,180);O1I_=l_0I(O1I_,ol__,231)o0O_=l_0I(o0O_,ol__,219);if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;if(not III0[OllO]and 0 or 1)==o0O_ then Il100I=II1o(Il100I,II1o(llO0O0[l1IOIO],I1Il(ol__,21)))O0__ol=1;O_l0__+=o0I1Ol end end else if 24>=o00_1+22 then if 0~=l1Ol then OllO=l_0I(OllO,ol__,30)O1I_=l_0I(O1I_,ol__,115)if l1Ol then l1Ol[6],l1Ol[4]=OllO+ol__,O1I_+ol__ end end;local lO0Io=IIllOo or O1I_ III0[OllO]=lO0Io>0 and oOloo(lO0Io)or{}else if 0~=l1Ol then OllO=l_0I(OllO,ol__,110);O1I_=l_0I(O1I_,ol__,153)o0O_=l_0I(o0O_,ol__,143)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end O1I_,o0O_,l_0ooo=o0O_,O1I_,l_I0-0X632B8eec end end else if 0~=l1Ol then OllO=l_0I(OllO,ol__,60);o0O_=l_0I(o0O_,ol__,211)if l1Ol then l1Ol[6],l1Ol[1]=OllO+ol__,o0O_+ol__ end end I_lI__=l_I0-1663772249;oI1IlO=II1o(oI1IlO,1)OIIlo0=true;O_1l=III0[o0O_]lIO_01=III0[OllO]end end else if l_0ooo<=(O10_I_[2]or II1o(0X632be8_2_c,l_I0))then if(O10_I_[1]or II1o(l_I0,0xA394_45_B3,O_lo[94]))>=l_0ooo then if(0~=l1Ol)then OllO=l_0I(OllO,ol__,96)O1I_=l_0I(O1I_,ol__,191)o0O_=l_0I(o0O_,ol__,59);if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end I_lI__=l_I0-0x632b2659 oI1IlO=II1o(oI1IlO,1)OIIlo0=0==OllO O_1l=III0[o0O_]lIO_01=III0[O1I_]else O_1l,lIO_01=III0[l1oI(O1I_,15)],III0[l1oI(o0O_,15)]local O00l1=II1o(oI1IlO,l1oI(I_01(ol__,27),3))if 1==l1oI(O_lo[162][l1oI(II1o(I1Il((ol__+l_I0)%4294_96_7296,0xA),O_lo[94]),15)+1],1)then O00l1=II1o(O00l1,0x2)end;if 0xe>=O00l1+0xd then if 8>=O00l1+0x8 then if 0~=l1Ol then OllO=l_0I(OllO,ol__,164);if l1Ol then l1Ol[6]=OllO+ol__ end end OIIlo0,OllO=l1oI(OllO,0XFF),I_01(OllO,8);IIllOo=I1Il(IIllOo,30)O_1l,lIO_01,l_0ooo=I_01(IIllOo,16)+1,l1oI(IIllOo,0xFFFf)+1,l_I0-0x632b8eDd else IooI00+=1 O_1l=II1o(ol__,0Xa_2_fea098);III0[l1oI(o0O_,15)]=O_1l;Il100I=II1o(Il100I,I1Il(O_1l,27))end else if O00l1+0x31>51 then if l1Ol~=0 then OllO=l_0I(OllO,ol__,192);O1I_=l_0I(O1I_,ol__,211);o0O_=l_0I(o0O_,ol__,239);if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;OIIlo0,O_1l,l_0ooo=III0[O1I_],(IIllOo or o0O_)+1,l_I0-1663798970 else if l1Ol~=0 then OllO=l_0I(OllO,ol__,244)if l1Ol then l1Ol[6]=OllO+ol__ end end local oOl_1=III0[OllO+2]local lO0Io=III0[OllO]+oOl_1;local O_1l=III0[OllO+1]if(0<oOl_1 and O_1l>=lO0Io)or(oOl_1<=0 and O_1l<=lO0Io)then III0[OllO]=lO0Io III0[OllO+3]=lO0Io;Il100I=II1o(Il100I,II1o(llO0O0[l1IOIO],I1Il(ol__,21)))O0__ol=1;O_l0__+=o0I1Ol end end end end else O_1l,lIO_01=III0[l1oI(O1I_,15)],III0[l1oI(o0O_,15)];local o0_0I=II1o(oI1IlO,l1oI(I_01(ol__,9),3),2)if not(1==l1oI(O_lo[162][l1oI(II1o(I1Il((ol__+l_I0)%42_94_967296,0X1d_),O_lo[94]),15)+1],1))then else o0_0I=II1o(o0_0I,0X1)end if o0_0I+37>38 then if o0_0I+0x5b>93 then if l1Ol~=0 then OllO=l_0I(OllO,ol__,26)O1I_=l_0I(O1I_,ol__,197)o0O_=l_0I(o0O_,ol__,183)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;local Io__0 if not(OllO<=0x3)then if OllO>=0X05 then Io__0=II1o(ol__,l_I0)==(IIllOo or 0)else Io__0=(O_lo[162][1+l1oI(0xf,II1o(III0[O1I_],I1Il(ol__,25)))]*23+26)%31~=20 end else if 0X1>=OllO then if OllO>0B0 then Io__0=l1oI((Il100I+I1Il(II1o(ol__,O_lo[94]),O1I_))%0x100_00000_0,IIllOo or 0)~=0 else Io__0=l1oI(II1o(I1Il(ol__,O1I_),Il100I,l_I0),IIllOo or 0)==0 end else if 0x2>=OllO then Io__0=O_lo[162][1+l1oI(0xf,II1o(I1Il(ol__,O1I_),Il100I,l_I0))]==l1oI(IIllOo or 0,15)else Io__0=l1oI((O_lo:ll_l_(0xdd1_374,ol__,IIllOo or 0,O1I_,II1o(l_I0,0xd082e78c))),1)==0 end end end if(not not Io__0)==(0~=o0O_)then Il100I=II1o(Il100I,II1o(llO0O0[l1IOIO],I1Il(ol__,21)));O0__ol=1 O_l0__+=o0I1Ol end else IooI00+=1 if O_lo[102](O_1l)==O_lo[5][5]then local l1oI=2 while l1oI>=1 do if O_lo[102](III0[l1oI])==O_lo[5][5]then O_1l=III0[l1oI]..O_1l end;l1oI-=1 end O_1l=#O_1l elseif O_lo[102](O_1l)==O_lo[5][12]then O_1l=#O_1l end;Il100I=II1o(I1Il(Il100I,23),ol__,183360426_4)end else if o0_0I+0x61<0x62 then if l1Ol~=0 then OllO=l_0I(OllO,ol__,164);O1I_=l_0I(O1I_,ol__,63);if l1Ol then l1Ol[6],l1Ol[4]=OllO+ol__,O1I_+ol__ end end;local lO0Io=l00_o_[O1I_+1];local l_lOo=III0[OllO]if(lO0Io[4]==lO0Io)then O_lo[46](lO0Io,l_lOo)else lO0Io[4][lO0Io[1]]=l_lOo end else if l1Ol~=0 then OllO=l_0I(OllO,ol__,88)O1I_=l_0I(O1I_,ol__,239);o0O_=l_0I(o0O_,ol__,157)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end if O__I_ then O00l1(0)end;OIIlo0=III0[OllO];O_1l=0==O1I_ and I0O0I or(OllO+O1I_-1)if(o1ooO0)then O_lo[107](o1ooO0)end local I_01=lIoO_o[93]if 1==I_01 then O_lo:O1oll0(false,0X5d4007,nil,lIoO_o,nil,nil,0X1c_58)end if O_1l<OllO+1 then if lII_o0 then for oo_ol0,oo_ol0 in O_lo[89],lII_o0 do if oo_ol0 then O_lo[107](oo_ol0)end end;O_lo[107](lII_o0)end O_lo[107](III0)if 2==I_01 then return lIO1l(lIoO_o,l00_o_,OIIlo0())end return OIIlo0()end;lIO_01=O_1l-OllO local II1o=oOloo(lIO_01)l_lOo(III0,OllO+1,O_1l,1,II1o);if lII_o0 then for O__I_,O__I_ in O_lo[89],lII_o0 do if O__I_ then O_lo[107](O__I_)end end;O_lo[107](lII_o0)end;O_lo[107](III0)if I_01==2 then return lIO1l(lIoO_o,l00_o_,OIIlo0(I_llO(II1o,1,lIO_01)))end;return OIIlo0(I_llO(II1o,1,lIO_01))end end end end else if 0X632_bffd6-l_I0<l_0ooo then if l_0ooo>(O10_I_[5]or II1o(l_I0,0x632bff30))then if l1Ol~=0 then OllO=l_0I(OllO,ol__,178);O1I_=l_0I(O1I_,ol__,47)o0O_=l_0I(o0O_,ol__,55)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;I_lI__=1663825145-l_I0;oI1IlO=II1o(oI1IlO,2)OIIlo0=OllO O_1l=III0[O1I_]lIO_01=(IIllOo or o0O_)+1;l_0ooo=-267 else O_1l,lIO_01=III0[l1oI(O1I_,15)],III0[l1oI(o0O_,15)]local o100_I=II1o(oI1IlO,l1oI(I_01(ol__,14),3),1)if l1oI(O_lo[162][l1oI(II1o(I1Il((ol__+l_I0)%0x1_00_000000,0X1F),O_lo[94]),15)+1],1)==1 then o100_I=II1o(o100_I,0X3)end if(II1o(O_lo[162][l1oI(((ol__+l_I0)%0X1_000_00000),15)+1]*0X7_+O_lo[162][l1oI(I_01(((ol__+l_I0)%42_94967_296),4),15)+1]*0B1000_1,O_lo[162][l1oI(((ol__+l_I0)%0X100000000),15)+1]+O_lo[162][l1oI(I_01(((ol__+l_I0)%4_294_967296),4),15)+1])%0x101)==0x3_a then Il100I=II1o(I1Il(Il100I,13),0x4ed79d6)o100_I=II1o(o100_I,1)end if o100_I+0x36<=55 then if(55>=o100_I+55)then IooI00+=1;O_1l=II1o(ol__,0xC9A8A4_4_2)III0[l1oI(o0O_,15)]=O_1l Il100I=II1o(Il100I,I1Il(O_1l,10))else if 0~=l1Ol then OllO=l_0I(OllO,ol__,118)O1I_=l_0I(O1I_,ol__,203)o0O_=l_0I(o0O_,ol__,227);if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;if 1==OllO then O_lo[139](III0[o0O_],III0[O1I_])else III0[o0O_]=O_lo[139](III0[o0O_],III0[O1I_])end end else if o100_I+75<=0x4d then if l1Ol~=0 then OllO=l_0I(OllO,ol__,192)O1I_=l_0I(O1I_,ol__,21)o0O_=l_0I(o0O_,ol__,231)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;local I1Il,O_1l,l00IO=II1o(I_01(OllO,8),103),l1oI(OllO,0XFf),0==l1oI(IIllOo,1)and I_01(IIllOo,1)or-(I_01(IIllOo,1)+1);if I1Il<=0x69 then if 10_1>=I1Il then if I1Il>0b1100011 then if 0x65<=I1Il then III0[O_1l]=II1o(IIllOo,III0[O1I_])else local OI11_=III0[O1I_]III0[O_1l]=(((l1oI(IIllOo,0XFFFF)*OI11_+0X10000*((l1oI(OI11_,0XFFF_F)*I_01(IIllOo,16))%0X10000))%0x100_00000_0)-o0O_)%4_294967_296 end else if(0b1100001>=I1Il)then if 0B1100001>I1Il then III0[O_1l]=(III0[O1I_]-III0[o0O_]+IIllOo)%0x1_0000_0000 else III0[O_1l]=III0[O1I_]+l00IO end else if(0B1100010<I1Il)then local oOl_1=I_01(IIllOo,4)oOl_1=1~=l1oI(oOl_1,1)and I_01(oOl_1,1)or-(I_01(oOl_1,1)+1)III0[O_1l]=(III0[O1I_]-oOl_1)/l1oI(IIllOo,15)else local lIO1l=1~=l1oI(o0O_,1)and I_01(o0O_,1)or-1-I_01(o0O_,1);III0[O_1l]=l00IO+lIO1l*III0[O1I_]end end end else if not(I1Il>0B1_100111)then if I1Il<=0b1100110 then III0[O_1l]=(III0[O1I_]*o0O_+IIllOo)%0x100_000_000 else local OI_lO=(o0O_+III0[O1I_])%0X100000000 III0[O_1l]=((l1oI(III1O,0XFFFF)*OI_lO+0x10000*((I_01(III1O,16)*l1oI(OI_lO,0XFFFF))%0x10000))%0X1_000000_00)end else if I1Il<0B1101001 then III0[O_1l]=(III0[O1I_]+IIllOo)%4_294_967296 else III0[O_1l]=l00IO+III0[o0O_]+III0[O1I_]end end end else if 0B1101100<I1Il then if I1Il>=1_11 then III0[O_1l]=III0[O1I_]-III0[o0O_]+l00IO else if 0X6d<I1Il then III0[O_1l]=l00IO-III0[O1I_]else local II1o=I_01(IIllOo,4)II1o=1~=l1oI(II1o,1)and I_01(II1o,1)or-(I_01(II1o,1)+1)III0[O_1l]=III0[O1I_]*l1oI(IIllOo,15)+II1o end end else if I1Il>0X6b then III0[O_1l]=II1o(IIllOo,0xFFFFFFFF-III0[O1I_])else if I1Il>0x6_a then III0[O_1l]=(IIllOo+III0[o0O_]+III0[O1I_])%4_294967_296 else III0[O_1l]=II1o(III0[O1I_],III0[o0O_],IIllOo)end end end end else if 0~=l1Ol then OllO=l_0I(OllO,ol__,24);if l1Ol then l1Ol[6]=OllO+ol__ end end;if O__I_ then O00l1(OllO)end;lIO_01=II1o(ol__,l_I0)end end end elseif((O10_I_[6]or II1o(l_I0,0X632BFDA0))>l_0ooo)then if not(l_0ooo<=0x632BFCE6-l_I0)then O_1l,lIO_01=III0[l1oI(O1I_,15)],III0[l1oI(o0O_,15)]local oOloo=II1o(oI1IlO,l1oI(I_01(ol__,24),3),2);if O_lo[33](II1o(I1Il((ol__+l_I0)%0x1_000_00000,0x5),O_lo[94]))==0 then oOloo=II1o(oOloo,0X1)end if oOloo+0x37<0x39 then if 81>=oOloo+0x51 then IooI00+=1 if O_lo[102](O_1l)==O_lo[5][6]and O_lo[102](lIO_01)==O_lo[5][6]and lIO_01~=0 then III0[l1oI(O1I_,15)]=(lIO_01>0 and 3>=lIO_01)and(O_1l^lIO_01)or(O_1l//lIO_01)end;Il100I=II1o(I1Il(Il100I,28),ol__,0xf5_f1_900a)else if l1Ol~=0 then OllO=l_0I(OllO,ol__,6);O1I_=l_0I(O1I_,ol__,185)o0O_=l_0I(o0O_,ol__,129);if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end local Il11l1=III0[O1I_]if(Il11l1 and 1 or 0)==o0O_ then III0[OllO]=Il11l1 Il100I=II1o(Il100I,II1o(llO0O0[l1IOIO],I1Il(ol__,21)))O0__ol=1;O_l0__+=o0I1Ol end end else if oOloo+0x1f>0x21 then IooI00+=Io_1I(l_I0,7,1)local l1Ol=(lIoO_o[71]or OlI1l0)[l1I0Ol+1]if O_lo[102](III0)==O_lo[5][6]and l1Ol then III0[OllO]=I1oo1(l1Ol,III0,l00_o_,o00_1,ol__)end;Il100I=II1o(I1Il(Il100I,15),0x47675566)else IooI00+=Io_1I(l_I0,29,1);local ol__=l00_o_ and l00_o_[O1I_+1]III0[OllO]=ol__ and ol__[4][ol__[1]]or nil Il100I=II1o(I1Il(Il100I,18),879383252)end end else if 0~=l1Ol then OllO=l_0I(OllO,ol__,50)O1I_=l_0I(O1I_,ol__,19)o0O_=l_0I(o0O_,ol__,149)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end I_lI__=l_I0-0x632B7DC0;oI1IlO=II1o(2,oI1IlO)OIIlo0=OllO;O_1l=o0O_+1;lIO_01=III0[O1I_]l_0ooo=-266 end else if 0~=l1Ol then OllO=l_0I(OllO,ol__,40);O1I_=l_0I(O1I_,ol__,29);o0O_=l_0I(o0O_,ol__,57);if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;if o0O_==2 then local O00l1,l_0I=III0[OllO](III0[OllO+1],III0[OllO+2])III0[OllO+3]=O00l1 III0[OllO+4]=l_0I elseif 1==o0O_ then III0[OllO+3]=III0[OllO](III0[OllO+1],III0[OllO+2])else I_III(III0,OllO+3,o0O_+1,III0[OllO](III0[OllO+1],III0[OllO+2]))end;if III0[OllO+3]~=nil then III0[OllO+2]=III0[OllO+3]Il100I=II1o(Il100I,II1o(llO0O0[l1IOIO],I1Il(ol__,21)))O0__ol=1 O_l0__+=o0I1Ol end end end end elseif 0X632_c24c5-l_I0<l_0ooo then if not(l_0ooo>0x632_c35c5-l_I0)then if 0X632_c309e-l_I0<l_0ooo then if 0X632c318b-l_I0>l_0ooo then if(O10_I_[20]or II1o(0X6_32B2EB5,l_I0))>=l_0ooo then if 0~=l1Ol then OllO=l_0I(OllO,ol__,138)O1I_=l_0I(O1I_,ol__,167)o0O_=l_0I(o0O_,ol__,61)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end I_lI__=0X632b9d92-l_I0;oI1IlO=II1o(0,oI1IlO)OIIlo0=o0O_ O_1l=III0[OllO]lIO_01=III0[O1I_]else if l1Ol~=0 then OllO=l_0I(OllO,ol__,48)O1I_=l_0I(O1I_,ol__,167)if l1Ol then l1Ol[6],l1Ol[4]=OllO+ol__,O1I_+ol__ end end I_lI__=0x632BF4f9-l_I0;oI1IlO=II1o(oI1IlO,3);OIIlo0=OllO;O_1l=III0[O1I_]end elseif(O10_I_[22]or II1o(0xA394827E,l_I0,O_lo[94]))<l_0ooo then if not(l_0ooo>(O10_I_[21]or II1o(l_I0,0x632B2B24)))then O_1l,lIO_01=III0[l1oI(O1I_,15)],III0[l1oI(o0O_,15)]local o00_1=II1o(oI1IlO,l1oI(I_01(ol__,11),3),2)if(not(l1oI(O_lo[162][l1oI((ol__+l_I0)%0X10_000000_0,15)+1]+O_lo[162][l1oI(I1Il(II1o(ol__,O_lo[94]),0Xd),15)+1],1)==1))then else o00_1=II1o(o00_1,0B11)end;if(II1o(O_lo[162][l1oI(((ol__+l_I0)%42_94967_296),15)+1]*7+O_lo[162][l1oI(I_01(((ol__+l_I0)%4_2949_67296),4),15)+1]*13,O_lo[162][l1oI(((ol__+l_I0)%0x1_000_00000),15)+1]+O_lo[162][l1oI(I_01(((ol__+l_I0)%0x100000000),4),15)+1])%0x10_1)==129 then Il100I=II1o(I1Il(Il100I,19),0XD0DDA0A5);o00_1=II1o(o00_1,1)end;if o00_1+0x17<=0x18 then if o00_1+0x1f>0x1f then if 0~=l1Ol then OllO=l_0I(OllO,ol__,78)O1I_=l_0I(O1I_,ol__,243);if l1Ol then l1Ol[6],l1Ol[4]=OllO+ol__,O1I_+ol__ end end;OllO,O1I_,l_0ooo=O1I_,OllO,l_I0-0x632b8eeb else IooI00+=1;local I1II_=III0[O1I_]if nil~=I1II_ then III0[OllO]=I1II_ end Il100I=II1o(I1Il(Il100I,27),0x63b3329c)end else if o00_1+0x5d<0x60 then IooI00+=1;if O_lo[102](O_1l)==O_lo[5][5]then local O_o1O=2;while O_o1O>=1 do if O_lo[102](III0[O_o1O])==O_lo[5][5]then O_1l=III0[O_o1O]..O_1l end;O_o1O-=1 end O_1l=#O_1l elseif O_lo[102](O_1l)==O_lo[5][12]then O_1l=#O_1l end;Il100I=II1o(I1Il(Il100I,11),ol__,0Xe8dc1_3_4)else IooI00-=-1;local o00_1,Oo11I1_=O_lo[135](III0[OllO]),O_lo[135](III0[OllO+1])O_1l=O_lo[135](III0[OllO+2])if o00_1 and Oo11I1_ and O_1l then if(O_1l>0 and o00_1<=Oo11I1_)or(O_1l<=0 and Oo11I1_<=o00_1)then III0[OllO+3]=o00_1 else O0__ol=true;O_l0__+=o0I1Ol end end;Il100I=II1o(I1Il(Il100I,22),768438864)end end else O_1l,lIO_01=III0[l1oI(O1I_,15)],III0[l1oI(o0O_,15)]local I1II_=II1o(oI1IlO,l1oI(I_01(ol__,12),3))if not(O_lo[33](II1o(I1Il((ol__+l_I0)%0X100_000_000,0x8),O_lo[94]))==0)then else I1II_=II1o(I1II_,0X1)end if I1II_+16<0x12 then if 17>=I1II_+0x11 then IooI00-=-1;if III0[O1I_]==III0[o0O_]then O0__ol=1 O_l0__+=o0I1Ol end Il100I=II1o(I1Il(ol__,11),3582014290)else IooI00+=1 O_1l=III0[o0O_]if O_lo[102](O_1l)==O_lo[5][5]then for I1Il=2,1,-1 do if(O_lo[102](III0[I1Il])==O_lo[5][5])then O_1l=III0[I1Il]..O_1l end end;III0[OllO]=#O_1l elseif O_lo[102](O_1l)==O_lo[5][12]then III0[OllO]=#O_1l end;Il100I=II1o(I1Il(Il100I,31),0X94c676fc)end else if I1II_+83<=0x55 then if 0~=l1Ol then OllO=l_0I(OllO,ol__,228)O1I_=l_0I(O1I_,ol__,195);o0O_=l_0I(o0O_,ol__,45)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end l_0ooo=l_I0-1663799020 else IooI00-=-1;local O0Olo=l00_o_ and l00_o_[O1I_+1]III0[OllO]=O0Olo and O0Olo[4][O0Olo[1]]or nil Il100I=II1o(I1Il(Il100I,7),0xF08FF311)end end end else O_1l,lIO_01=III0[l1oI(O1I_,15)],III0[l1oI(o0O_,15)]local O01__I=II1o(oI1IlO,l1oI(I_01(ol__,11),3),3);if not(O_lo[33](II1o(I1Il((ol__+l_I0)%42_94967_296,0x1c),O_lo[94]))==0)then else O01__I=II1o(O01__I,0x1_)end;if O01__I+0x41<=66 then if O01__I+0x40<0x41 then IooI00-=-1;I_lI__=26448;oI1IlO=II1o(oI1IlO,2)OIIlo0=OllO;O_1l=III0[O1I_]Il100I=II1o(I1Il(Il100I,26),0xA6A86054)else if 0~=l1Ol then OllO=l_0I(OllO,ol__,240)O1I_=l_0I(O1I_,ol__,0b1111111)if l1Ol then l1Ol[6],l1Ol[4]=OllO+ol__,O1I_+ol__ end end Il100I=II1o(Il100I,O_lo:O1oll0(O1I_,0X89_B8D_C,ol__,OllO,nil,nil,74),ol__,l_I0,O_lo[118][36])end else if O01__I+47<50 then if 0~=l1Ol then OllO=l_0I(OllO,ol__,0B10000000)if l1Ol then l1Ol[6]=OllO+ol__ end end;lIO_01=III0[OllO]or 0;O1I_,o0O_=O_lo[144](O_lo,O_lo[118][27],O_lo[118][28],lIO_01,ol__,lIoO_o[62],loOI1l);if not O1I_ then if lII_o0 then for Oo1_OI,O1I_ in O_lo[89],lII_o0 do if O1I_ then O_lo[107](O1I_)end end O_lo[107](lII_o0)end O_lo[107](III0)local I_llO=OI11_[l_0ooo]return I_llO()end;O_l0__=O1I_;Il100I=II1o(Il100I,o0O_);O0__ol=true O_1l=(I1Il(Il100I,13)+II1o(lIO_01,l1oI(loOI1l,0XFF)))%42_949672_96;lIO_01=O_lo[162][1+l1oI(0xf,O_1l)]+O_lo[162][Io_1I(O_1l,4,4)+1]*16 O_1l=II1o(O_1l,I1Il(l_I0,28),lIO_01*65537);OIIlo0=lIoO_o[34];if(OIIlo0)then lIO_01=I_01(OIIlo0,8)OIIlo0=l1oI(OIIlo0,0xfF)O1I_=l1oI(I_01(O_1l,8),OIIlo0)o0O_=II1o(l1oI(I_01(Io1lO0,8),OIIlo0),O1I_)if o0O_~=0 then for l_I0=0,OIIlo0 do o0I1Ol=II1o(l_I0,o0O_)if l_I0<o0I1Ol then III0[lIO_01+l_I0],III0[lIO_01+o0I1Ol]=III0[lIO_01+o0I1Ol],III0[lIO_01+l_I0]end end end Io1lO0=l10oo(l1oI(O_1l,0xfF),ooOoo(O1I_,8))else Io1lO0=l1oI(O_1l,0XFF)end else IooI00+=1 O_1l=II1o(l1oI(O1I_,0XFF),l1oI(o0O_,0XFF))Il100I=II1o(I1Il(Il100I,18),O_1l,0X4f526c4f)end end end else if 1663838335-l_I0<l_0ooo then if l_0ooo>0x632c2f0c-l_I0 then O_1l,lIO_01=III0[l1oI(O1I_,15)],III0[l1oI(o0O_,15)]local lIO1l=II1o(oI1IlO,l1oI(I_01(ol__,29),3));if not(l1oI(O_lo[162][l1oI(II1o(I1Il((ol__+l_I0)%0x100000000,0Xe),O_lo[94]),15)+1],1)==1)then else lIO1l=II1o(lIO1l,0X3)end;if lIO1l+0x50<0x52 then if lIO1l+88>88 then if 0~=l1Ol then OllO=l_0I(OllO,ol__,42);o0O_=l_0I(o0O_,ol__,3)if l1Ol then l1Ol[6],l1Ol[1]=OllO+ol__,o0O_+ol__ end end OIIlo0,O_1l,lIO_01,l_0ooo=III0[o0O_],IIllOo+1,OllO,l_I0-0x632b8eC9 else if 0~=l1Ol then OllO=l_0I(OllO,ol__,180)O1I_=l_0I(O1I_,ol__,51)if l1Ol then l1Ol[6],l1Ol[4]=OllO+ol__,O1I_+ol__ end end;for oOl_1=OllO,OllO+O1I_ do III0[oOl_1]=nil end lIO_01=II1o(l_I0,58351)end else if lIO1l+15<0x12 then IooI00+=1 O_1l=II1o(l1oI(O1I_,0xff),l1oI(o0O_,0XFF));Il100I=II1o(I1Il(Il100I,7),O_1l,0xc9d65dd_3)else IooI00+=1;local O_1l=III0[O1I_];if nil~=O_1l then III0[OllO]=O_1l end;Il100I=II1o(I1Il(Il100I,29),0xd1e18a10)end end else if 0x632_c2e67-l_I0<l_0ooo then if 0~=l1Ol then OllO=l_0I(OllO,ol__,238);O1I_=l_0I(O1I_,ol__,251)o0O_=l_0I(o0O_,ol__,221)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;I_lI__=l_I0-0X632b2b3e;oI1IlO=II1o(oI1IlO,2)OIIlo0=0~=OllO;O_1l=III0[O1I_]lIO_01=III0[o0O_]o0I1Ol=-o0I1Ol else O_1l,lIO_01=III0[l1oI(O1I_,15)],III0[l1oI(o0O_,15)];local III1O=II1o(oI1IlO,l1oI(I_01(ol__,8),3),2)if l1oI(O_lo[162][l1oI(II1o(I1Il((ol__+l_I0)%0X100_000_000,0x1f),O_lo[94]),15)+1],1)==1 then III1O=II1o(III1O,0X2)end if III1O+0x33<=0x34 then if III1O+77>0x4d then IooI00+=Io_1I(l_I0,16,1)if(III0[O1I_]==III0[o0O_])then O0__ol=1;O_l0__+=o0I1Ol end;Il100I=II1o(I1Il(ol__,10),0x5e45EDF8)else if 0~=l1Ol then OllO=l_0I(OllO,ol__,142);if l1Ol then l1Ol[6]=OllO+ol__ end end if OllO>0 and O__I_ then O00l1(OllO-1)end o0I1Ol-=6 Il100I=II1o(Il100I,II1o(llO0O0[l1IOIO],I1Il(ol__,21)));O0__ol=1;O_l0__+=o0I1Ol end else if 71>=III1O+0x45 then if 0~=l1Ol then OllO=l_0I(OllO,ol__,74)O1I_=l_0I(O1I_,ol__,111)o0O_=l_0I(o0O_,ol__,253)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end l_0ooo=l_I0-0x632b8EeB else IooI00+=1 if O_lo[102](O_1l)==O_lo[5][6]and O_lo[102](lIO_01)==O_lo[5][6]and lIO_01~=0 then III0[l1oI(O1I_,15)]=(lIO_01>0 and lIO_01<=3)and(O_1l^lIO_01)or(O_1l//lIO_01)end Il100I=II1o(I1Il(Il100I,15),ol__,0x9BFFAD15)end end end end else if l_0ooo>=(O10_I_[19]or II1o(1663768_500,l_I0))then if 0~=l1Ol then OllO=l_0I(OllO,ol__,62)O1I_=l_0I(O1I_,ol__,91)o0O_=l_0I(o0O_,ol__,131)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end I_lI__=l_I0-0x632b7dc0;oI1IlO=II1o(oI1IlO,1)OIIlo0=o0O_;O_1l=III0[OllO]lIO_01=O1I_+1;l_0ooo=-267 else if l_0ooo>=(II1o(l_I0,0x632b143_4)+O_lo[162][0b100_0])then O_1l,lIO_01=III0[l1oI(O1I_,15)],III0[l1oI(o0O_,15)]local I1oo1=II1o(oI1IlO,l1oI(I_01(ol__,13),3),1)if not(1==l1oI(O_lo[162][l1oI(II1o(I1Il((ol__+l_I0)%429_49672_96,0X5),O_lo[94]),15)+1],1))then else I1oo1=II1o(I1oo1,0X1)end;if I1oo1+0x39<0x3b then if 92>=I1oo1+92 then Il100I=II1o(Il100I,0)else if l1Ol~=0 then OllO=l_0I(OllO,ol__,240);if l1Ol then l1Ol[6]=OllO+ol__ end end;OIIlo0,OllO=l1oI(OllO,0xFf),I_01(OllO,8)O_1l,l_0ooo=IIllOo+1,l_I0-1663798980 end else if 19>=I1oo1+0x11 then if l1Ol~=0 then OllO=l_0I(OllO,ol__,16)if l1Ol then l1Ol[6]=OllO+ol__ end end OIIlo0=l1oI(OllO,0XFF)O_1l,l_0ooo=IIllOo+1,l_I0-0x632b8ec1 else IooI00+=Io_1I(l_I0,10,1)I_lI__=46175 oI1IlO=II1o(oI1IlO,2);OIIlo0=OllO;O_1l=III0[O1I_]Il100I=II1o(I1Il(Il100I,26),288157973)end end else O_1l,lIO_01=III0[l1oI(O1I_,15)],III0[l1oI(o0O_,15)]local OI11_=II1o(oI1IlO,l1oI(I_01(ol__,3),3),1);if not(1==l1oI(O_lo[162][l1oI((ol__+l_I0)%0X100000000,15)+1]+O_lo[162][l1oI(I1Il(II1o(ol__,O_lo[94]),0x16),15)+1],1))then else OI11_=II1o(OI11_,1)end if OI11_+78>79 then if OI11_+0x2d<=0x2f then IooI00+=1 O_1l=II1o(ol__,0X899_3ee0e)III0[l1oI(o0O_,15)]=O_1l;Il100I=II1o(Il100I,I1Il(O_1l,20))else IooI00+=1 local O00l1=OlI1l0[(IIllOo or l1I0Ol)+1]if O_lo[102](O00l1)==O_lo[5][5]then if O_lo[102](l00IO)==O_lo[5][12]then III0[OllO]=l00IO[O00l1]end;if O_lo[102](l00IO)==O_lo[5][6]then l00IO[O00l1]=III0[O1I_]end end;Il100I=II1o((Il100I+3195916890)%0x100_00000_0,I1Il(ol__,27))end else if 25>=OI11_+25 then if 0~=l1Ol then OllO=l_0I(OllO,ol__,2e2);O1I_=l_0I(O1I_,ol__,191)o0O_=l_0I(o0O_,ol__,155)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end OIIlo0,O1I_,o0O_,O_1l,l_0ooo=O1I_,o0O_,OllO,IIllOo+1,l_I0-0x632B8ED0 else IooI00+=1;III0[l1oI(O1I_,15)]=lIO_01 Il100I=II1o(I1Il(Il100I,26),ol__,0x72799b03)end end end end end end else if not(l_0ooo<=(O10_I_[25]or II1o(l_I0,0XA394_88D9,O_lo[94])))then if(O10_I_[24]or II1o(l_I0,0xA3949663,O_lo[94]))<l_0ooo then if not(l_0ooo<=(II1o(l_I0,0x632B3C_1_5)+O_lo[162][16]))then if l1Ol~=0 then OllO=l_0I(OllO,ol__,244)O1I_=l_0I(O1I_,ol__,231)o0O_=l_0I(o0O_,ol__,219)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;I_lI__=l_I0-0x632b2659 oI1IlO=II1o(0,oI1IlO)OIIlo0=OllO~=0 O_1l=III0[O1I_]lIO_01=III0[o0O_]else O_1l,lIO_01=III0[l1oI(O1I_,15)],III0[l1oI(o0O_,15)]local Io_1I=II1o(oI1IlO,l1oI(I_01(ol__,10),3));if not(l1oI(O_lo[162][l1oI(II1o(I1Il((ol__+l_I0)%4_2949_67296,0B1_1110),O_lo[94]),15)+1],1)==1)then else Io_1I=II1o(Io_1I,0x2)end;if Io_1I+0x60<=97 then if Io_1I+0x25>0x25 then IooI00+=1;local l_0I,lIO1l=III0[O1I_],III0[o0O_]if O_lo[102](l_0I)==O_lo[5][6]and O_lo[102](lIO1l)==O_lo[5][6]then if lIO1l~=0 then III0[OllO]=l_0I//lIO1l end if lIO1l>=0 and 4>=lIO1l then III0[OllO]=l_0I^lIO1l end end;Il100I=II1o(I1Il(Il100I,25),2709964255)else if l1Ol~=0 then OllO=l_0I(OllO,ol__,246)O1I_=l_0I(O1I_,ol__,109)o0O_=l_0I(o0O_,ol__,143);if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end if 2==O1I_ then III0[OllO]=O_lo[139](III0[OllO],III0[o0O_],III0[IIllOo])else O_lo[139](III0[OllO],III0[o0O_],III0[IIllOo])end end else if 0x23>=Io_1I+33 then if 0~=l1Ol then OllO=l_0I(OllO,ol__,120)l1I0Ol=l_0I(l1I0Ol,ol__,110)if l1Ol then l1Ol[6],l1Ol[3]=OllO+ol__,l1I0Ol+ol__ end end;OIIlo0,O_1l,l_0ooo=OllO,l1I0Ol+1,l_I0-0x632b8ecf else IooI00+=1 III0[l1oI(O1I_,15)]=lIO_01 Il100I=II1o(I1Il(Il100I,5),ol__,0XC9A2A4C7_)end end end elseif(II1o(l_I0,0X632B22C3)+O_lo[162][0X10])>l_0ooo then if 0x632_c3c69-l_I0>=l_0ooo then O_1l,lIO_01=III0[l1oI(O1I_,15)],III0[l1oI(o0O_,15)]local I_00l=II1o(oI1IlO,l1oI(I_01(ol__,2),3),2)if not(1==l1oI(O_lo[162][l1oI(II1o(I1Il((ol__+l_I0)%0X100000000,0x3),O_lo[94]),15)+1],1))then else I_00l=II1o(I_00l,0X1)end if(II1o(O_lo[162][l1oI(((ol__+l_I0)%0x10_00_00000),15)+1]*0B111+O_lo[162][l1oI(I_01(((ol__+l_I0)%0X100000000),4),15)+1]*0xb,O_lo[162][l1oI(((ol__+l_I0)%4_294_967296),15)+1]+O_lo[162][l1oI(I_01(((ol__+l_I0)%0X10_0000_000),4),15)+1])%0X10_1)==157 then Il100I=II1o(I1Il(Il100I,27),0X8f7ed452)I_00l=II1o(I_00l,1)end;if I_00l+0x48<74 then if I_00l+0x19<=0x19 then if 0~=l1Ol then OllO=l_0I(OllO,ol__,88)if l1Ol then l1Ol[6]=OllO+ol__ end end;OIIlo0,O_1l,l_0ooo=OllO,IIllOo+1,l_I0-0X632b8ebb else if l1Ol~=0 then OllO=l_0I(OllO,ol__,72);if l1Ol then l1Ol[6]=OllO+ol__ end end local lIO1l=O_lo[135]local OoOOII,l00IO,I_III=lIO1l(III0[OllO]),lIO1l(III0[OllO+1]),lIO1l(III0[OllO+2])III0[OllO+1]=l00IO III0[OllO+2]=I_III III0[OllO]=OoOOII;if(I_III>0 and OoOOII<=l00IO)or(0>=I_III and l00IO<=OoOOII)then III0[OllO+3]=OoOOII else Il100I=II1o(Il100I,II1o(llO0O0[l1IOIO],I1Il(ol__,21)));O0__ol=1 O_l0__+=o0I1Ol end end else if(I_00l+31>33)then if l1Ol~=0 then OllO=l_0I(OllO,ol__,26)O1I_=l_0I(O1I_,ol__,97)o0O_=l_0I(o0O_,ol__,159)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end if o0O_>0 and O__I_ then O00l1(o0O_-1)end local OoIlO=II1o(IIllOo,I1Il(ol__,((5+Io_1I(loOI1l,29,3))%31+1)),l_I0)if O1I_~=0 then III0[OllO]=OoIlO else III0[OllO]=II1o(III0[OllO],OoIlO)Il100I=II1o(Il100I,II1o(llO0O0[l1IOIO],I1Il(ol__,21)));O0__ol=true O_l0__+=o0I1Ol end;Io1lO0=l10oo(l1oI(Io1lO0,65280),l1oI(II1o(I1Il(Il100I,17),l_I0,l1oI(loOI1l,0xfF)),0xfF))else IooI00+=1;if O_lo[102](O_1l)==O_lo[5][6]and O_lo[102](lIO_01)==O_lo[5][6]and 0~=lIO_01 then III0[l1oI(O1I_,15)]=(lIO_01>0 and lIO_01<=3)and(O_1l^lIO_01)or(O_1l//lIO_01)end;Il100I=II1o(I1Il(Il100I,17),ol__,36331318_09)end end else O_1l,lIO_01=III0[l1oI(O1I_,15)],III0[l1oI(o0O_,15)]local I1oo1=II1o(oI1IlO,l1oI(I_01(ol__,7),3),1)if 1==l1oI(O_lo[162][l1oI((ol__+l_I0)%0X100000000,15)+1]+O_lo[162][l1oI(I1Il(II1o(ol__,O_lo[94]),0x11),15)+1],1)then I1oo1=II1o(I1oo1,2)end;if(II1o(O_lo[162][l1oI(((ol__+l_I0)%42_94967_296),15)+1]*0B10_001+O_lo[162][l1oI(I_01(((ol__+l_I0)%4_29_4967296),4),15)+1]*0b10_111,O_lo[162][l1oI(((ol__+l_I0)%42_949672_96),15)+1]+O_lo[162][l1oI(I_01(((ol__+l_I0)%4294_967_296),4),15)+1])%0X101)==0x4A then Il100I=II1o(I1Il(Il100I,11),0X71C94379)I1oo1=II1o(I1oo1,1)end if I1oo1+0x1b<=28 then if I1oo1+66<67 then if l1Ol~=0 then OllO=l_0I(OllO,ol__,250)if l1Ol then l1Ol[6]=OllO+ol__ end end OIIlo0,O_1l,l_0ooo=OllO,IIllOo+1,l_I0-0X632b8ecf else IooI00+=1 I_lI__=4073;oI1IlO=II1o(oI1IlO,1)OIIlo0=OllO;O_1l=III0[O1I_]Il100I=II1o(I1Il(Il100I,21),0X70e4f909)end else if I1oo1+54<0x39 then if l1Ol~=0 then OllO=l_0I(OllO,ol__,248)O1I_=l_0I(O1I_,ol__,51);o0O_=l_0I(o0O_,ol__,135);l1I0Ol=l_0I(l1I0Ol,ol__,246)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1],l1Ol[3]=OllO+ol__,O1I_+ol__,o0O_+ol__,l1I0Ol+ol__ end end local l00IO=l1I0Ol+1 do local l_lOo=#lO_1o;if 1<l_lOo then local OoIlO=(l1I0Ol+II1o(III1O,l_I0))%l_lOo local o0_0I=II1o(OoIlO,II1o(loOI1l,l_I0)%l_lOo);l00IO=(l_lOo>o0_0I and o0_0I or OoIlO)+1 end end;local O__I_=0~=l1oI(o0O_,2)and 0xFFFFFFFF or lIoO_o[22]local o00_1=II1o(l__I_0,l1oI(I1Il(ol__,Io_1I(loOI1l,24,5)),O__I_))if l1oI(o0O_,1)~=0 and(lO_1o[l00IO]==O_lo[118][41]or lO_1o[l00IO]==O_lo[118][20])then local III0_=lIoO_o[75][l00IO]if III0_ and 0~=III0_ then o00_1=II1o(o00_1,(O_lo:O1oll0(III0_,64844_39,nil,O_lo[148](III0[O1I_]),nil,nil,0XD1D)))end end if lO_1o[l00IO]==O_lo[118][20]then OIIlo0,O_1l,lIO_01,l_0ooo=OllO,l1I0Ol+1,l10oo(o00_1,1),l_I0-0X632b8ecb else III0[OllO]=I1II_(II1o(OlI1l0[l00IO],l1oI(I1Il(l__I_0,23),16383)),l10oo(o00_1,1))end else if l1Ol~=0 then OllO=l_0I(OllO,ol__,176)O1I_=l_0I(O1I_,ol__,163);o0O_=l_0I(o0O_,ol__,3)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;OIIlo0,OllO=l1oI(OllO,0XFF),I_01(OllO,8)IIllOo=I1Il(IIllOo,31);O_1l,lIO_01,l_0ooo=l1oI(IIllOo,0xffff)+1,I_01(IIllOo,16)+1,l_I0-0X632b8ed5 end end end else if l1Ol~=0 then OllO=l_0I(OllO,ol__,226)O1I_=l_0I(O1I_,ol__,203);o0O_=l_0I(o0O_,ol__,11)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end I_lI__=l_I0-0X632b2659;oI1IlO=II1o(3,oI1IlO)OIIlo0=true;O_1l=III0[o0O_];lIO_01=III0[O1I_]end else if not(l_0ooo<=0x632_c39e9-l_I0)then if l_0ooo<(O10_I_[23]or II1o(l_I0,0x632B20_27))then if l1Ol~=0 then O1I_=l_0I(O1I_,ol__,63)o0O_=l_0I(o0O_,ol__,53)if l1Ol then l1Ol[4],l1Ol[1]=O1I_+ol__,o0O_+ol__ end end III0[o0O_]=III0[O1I_]else if l1Ol~=0 then OllO=l_0I(OllO,ol__,208)O1I_=l_0I(O1I_,ol__,7)o0O_=l_0I(o0O_,ol__,87)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end I_lI__=l_I0-0X632ad94a oI1IlO=II1o(oI1IlO,3)OIIlo0=OllO O_1l=III0[O1I_];lIO_01=III0[o0O_]end else if 0X632_c35f4-l_I0>l_0ooo then if l1Ol~=0 then OllO=l_0I(OllO,ol__,104)O1I_=l_0I(O1I_,ol__,31)o0O_=l_0I(o0O_,ol__,23);if(l1Ol)then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end I_lI__=l_I0-1663773502;oI1IlO=II1o(oI1IlO,1)OIIlo0=OllO~=0 O_1l=III0[o0O_]lIO_01=III0[O1I_]elseif 0X632C3881-l_I0<l_0ooo then if(0~=l1Ol)then OllO=l_0I(OllO,ol__,84);O1I_=l_0I(O1I_,ol__,235)o0O_=l_0I(o0O_,ol__,125)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;I_lI__=0x632bf4f9-l_I0;oI1IlO=II1o(oI1IlO,0)OIIlo0=0~=OllO;O_1l=III0[O1I_]lIO_01=III0[o0O_];o0I1Ol=-o0I1Ol else if l1Ol~=0 then OllO=l_0I(OllO,ol__,192);O1I_=l_0I(O1I_,ol__,111)o0O_=l_0I(o0O_,ol__,87)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end I_lI__=0x632B9D92-l_I0;oI1IlO=II1o(oI1IlO,0);OIIlo0=O1I_ O_1l=III0[o0O_];lIO_01=OllO+1 l_0ooo=-267 end end end end else if(O10_I_[18]or II1o(l_I0,0x632B0328))<l_0ooo then if not(l_0ooo<=(O10_I_[16]or II1o(l_I0,0X632b1823_)))then if(O10_I_[15]or II1o(l_I0,0xa394b_05b,O_lo[94]))<l_0ooo then if l1Ol~=0 then OllO=l_0I(OllO,ol__,142)O1I_=l_0I(O1I_,ol__,243)o0O_=l_0I(o0O_,ol__,0xff);if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;I_lI__=l_I0-1663794624;oI1IlO=II1o(oI1IlO,1)OIIlo0=OllO;O_1l=III0[O1I_];lIO_01=III0[o0O_]else if l_0ooo<=1663837109-l_I0 then if l1Ol~=0 then OllO=l_0I(OllO,ol__,60)O1I_=l_0I(O1I_,ol__,229)o0O_=l_0I(o0O_,ol__,51);if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end I_lI__=l_I0-0x632B2B3E oI1IlO=II1o(oI1IlO,3)OIIlo0=OllO;O_1l=III0[O1I_]lIO_01=III0[o0O_]else if(l1Ol~=0)then OllO=l_0I(OllO,ol__,182)O1I_=l_0I(O1I_,ol__,223)o0O_=l_0I(o0O_,ol__,63)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;I_lI__=l_I0-0x632b7dc0 oI1IlO=II1o(3,oI1IlO)OIIlo0=OllO;O_1l=III0[O1I_]lIO_01=III0[o0O_]end end else if l_0ooo<(O10_I_[13]or II1o(l_I0,0xa394b45c_,O_lo[94]))then if not(l_0ooo<=1663835855-l_I0)then O_1l,lIO_01=III0[l1oI(O1I_,15)],III0[l1oI(o0O_,15)]local l_lOo=II1o(oI1IlO,l1oI(I_01(ol__,10),3))if not(0==O_lo[33](II1o(I1Il((ol__+l_I0)%429_49_67296,0X1f),O_lo[94])))then else l_lOo=II1o(l_lOo,0x1)end;if l_lOo+0x1d<0x1f then if l_lOo+24>24 then if 0~=l1Ol then OllO=l_0I(OllO,ol__,30)O1I_=l_0I(O1I_,ol__,181);if l1Ol then l1Ol[6],l1Ol[4]=OllO+ol__,O1I_+ol__ end end;III0[O1I_]=III0[OllO]else if l1Ol~=0 then OllO=l_0I(OllO,ol__,150)O1I_=l_0I(O1I_,ol__,187)if l1Ol then l1Ol[6],l1Ol[4]=OllO+ol__,O1I_+ol__ end end local I_00l=I1Il(IIllOo,22)O_1l,lIO_01=l1oI(I_00l,6_5535)+1,I_01(I_00l,16)+1 OIIlo0,l_0ooo=III0[O1I_],l_I0-0x632b8ed6 end else if(l_lOo+0x19>0x1b)then IooI00+=1 local ooOoo=(lIoO_o[71]or OlI1l0)[l1I0Ol+1]if O_lo[102](III0)==O_lo[5][6]and ooOoo then III0[OllO]=I1oo1(ooOoo,III0,l00_o_,o00_1,ol__)end;Il100I=II1o(I1Il(Il100I,24),0Xa5Ef0327)else IooI00+=1;O_1l=II1o(l1oI(O1I_,0XFF),l1oI(o0O_,0XFF));Il100I=II1o(I1Il(Il100I,26),O_1l,0xF1148_229)end end else O_1l,lIO_01=III0[l1oI(O1I_,15)],III0[l1oI(o0O_,15)]local I1II_=II1o(oI1IlO,l1oI(I_01(ol__,14),3),3)if not(O_lo[33](II1o(I1Il((ol__+l_I0)%42_94967_296,0B10_01),O_lo[94]))==0)then else I1II_=II1o(I1II_,0x3)end if 0x15>=I1II_+20 then if 24>=I1II_+0x18 then IooI00+=1 local lO_1o=(IIllOo or l1I0Ol)+1;local oololI=OlI1l0[lO_1o]if O_lo[102](oololI)==O_lo[5][5]then III0[OllO]=l00IO[oololI]else III0[OllO]=oololI end Il100I=II1o((Il100I+4233201887)%42_9496729_6,I1Il(ol__,2))else IooI00+=1 if III0[O1I_]==III0[o0O_]then O0__ol=1 O_l0__+=o0I1Ol end Il100I=II1o(I1Il(ol__,16),0X9e67710a)end else if I1II_+0x2a<=44 then if 0~=l1Ol then OllO=l_0I(OllO,ol__,170)O1I_=l_0I(O1I_,ol__,233)if l1Ol then l1Ol[6],l1Ol[4]=OllO+ol__,O1I_+ol__ end end;III0[OllO]=III0[O1I_]else if l1Ol~=0 then OllO=l_0I(OllO,ol__,32)O1I_=l_0I(O1I_,ol__,173)o0O_=l_0I(o0O_,ol__,27)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;O1I_,l_0ooo=o0O_,l_I0-0X632b8EeB end end end elseif l_0ooo>(O10_I_[14]or II1o(0xa394b_56_2,l_I0,O_lo[94]))then if l1Ol~=0 then OllO=l_0I(OllO,ol__,196)O1I_=l_0I(O1I_,ol__,253)o0O_=l_0I(o0O_,ol__,213);if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end I_lI__=l_I0-0x632B2659;oI1IlO=II1o(oI1IlO,0)OIIlo0=0==OllO;O_1l=III0[o0O_]lIO_01=III0[O1I_]else O_1l,lIO_01=III0[l1oI(O1I_,15)],III0[l1oI(o0O_,15)];local OI_lO=II1o(oI1IlO,l1oI(I_01(ol__,27),3),2);if 1==l1oI(O_lo[162][l1oI(II1o(I1Il((ol__+l_I0)%0X100000000,0B100_0),O_lo[94]),15)+1],1)then OI_lO=II1o(OI_lO,0x3_)end if OI_lO+0xb>0xc then if OI_lO+0x43<70 then IooI00+=Io_1I(l_I0,3,1);local o00_1=l00_o_ and l00_o_[O1I_+1]III0[OllO]=o00_1 and o00_1[4][o00_1[1]]or nil;Il100I=II1o(I1Il(Il100I,8),667550676)else IooI00+=1 if III0[O1I_]==III0[o0O_]then O0__ol=1 O_l0__+=o0I1Ol end Il100I=II1o(I1Il(ol__,6),0Xb939BEEa)end else if OI_lO+0x38<57 then if 0~=l1Ol then OllO=l_0I(OllO,ol__,218)l1I0Ol=l_0I(l1I0Ol,ol__,172)if l1Ol then l1Ol[6],l1Ol[3]=OllO+ol__,l1I0Ol+ol__ end end OIIlo0,O_1l,l_0ooo=OllO,l1I0Ol+1,l_I0-0X632b8ebB else IooI00-=-1 local Io_1I,I_00l=III0[O1I_],III0[o0O_]if O_lo[102](Io_1I)==O_lo[5][6]and O_lo[102](I_00l)==O_lo[5][6]then if 0~=I_00l then III0[OllO]=Io_1I//I_00l end;if I_00l>=0 and 4>=I_00l then III0[OllO]=Io_1I^I_00l end end;Il100I=II1o(I1Il(Il100I,15),0X8FF4293A)end end end end elseif(O10_I_[17]or II1o(0X632B0588,l_I0))>l_0ooo then if 0X632_c1329-l_I0<l_0ooo then if((II1o(l_I0,0x632b0aa0)+O_lo[162][0Xe])>=l_0ooo)then if 1663833047-l_I0<l_0ooo then if 0~=l1Ol then OllO=l_0I(OllO,ol__,82)O1I_=l_0I(O1I_,ol__,141);o0O_=l_0I(o0O_,ol__,29)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end I_lI__=l_I0-0x632B2659;oI1IlO=II1o(1,oI1IlO)OIIlo0=OllO~=0 O_1l=III0[O1I_]lIO_01=III0[o0O_]else O_1l,lIO_01=III0[l1oI(O1I_,15)],III0[l1oI(o0O_,15)]local o_o_o_=II1o(oI1IlO,l1oI(I_01(ol__,6),3),3)if not(1==l1oI(O_lo[162][l1oI(II1o(I1Il((ol__+l_I0)%42_94967_296,0X1b),O_lo[94]),15)+1],1))then else o_o_o_=II1o(o_o_o_,2)end;if o_o_o_+22>23 then if o_o_o_+74>0x4c then if l1Ol~=0 then OllO=l_0I(OllO,ol__,6)l1I0Ol=l_0I(l1I0Ol,ol__,114)if l1Ol then l1Ol[6],l1Ol[3]=OllO+ol__,l1I0Ol+ol__ end end local O1I_=lIoO_o[71][l1I0Ol+1]local I0O0I=IIllOo and II1o(ol__,IIllOo)or ol__;if(O1I_[57]and not O1I_[60])then O_lo[144](O_lo,O_lo[118][25],O_lo[118][26],O1I_,nil,lIoO_o,I0O0I)do local I_00l=O_lo[11]if I_00l and not O1I_[93]and not O1I_[53]and 193~=O1I_[63]then I_00l(O1I_)end end end III0[OllO]=I1oo1(O1I_,O1I_[57]and lIoO_o or III0,l00_o_,o00_1,I0O0I)else if 0~=l1Ol then OllO=l_0I(OllO,ol__,204);O1I_=l_0I(O1I_,ol__,159);o0O_=l_0I(o0O_,ol__,115);if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;OIIlo0=III0[OllO]O_1l=O1I_>0 and O1I_ or(I0O0I-OllO)lIO_01=IIllOo or o0O_;for O_o1O=1,O_1l do OIIlo0[lIO_01+O_o1O-1]=III0[OllO+O_o1O]end end else if(o_o_o_+0x33<=0x33)then if 0~=l1Ol then OllO=l_0I(OllO,ol__,186)O1I_=l_0I(O1I_,ol__,161)o0O_=l_0I(o0O_,ol__,147);if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;III0[OllO]=0~=O1I_;if o0O_~=0 then O_l0__+=1 end else IooI00+=1;local O00l1=l00_o_ and l00_o_[O1I_+1]III0[OllO]=O00l1 and O00l1[4][O00l1[1]]or nil;Il100I=II1o(I1Il(Il100I,20),508258367)end end end else if l1Ol~=0 then OllO=l_0I(OllO,ol__,198);O1I_=l_0I(O1I_,ol__,215)o0O_=l_0I(o0O_,ol__,123)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;I_lI__=0x632c4208-l_I0 oI1IlO=II1o(oI1IlO,1);OIIlo0=III0[o0O_]O_1l=(IIllOo or O1I_)+1;lIO_01=III0[OllO]l_0ooo=-266 end else if l_0ooo>0x632c0c97-l_I0 then if not(l_0ooo>0x632c0d45-l_I0)then O_1l,lIO_01=III0[l1oI(O1I_,15)],III0[l1oI(o0O_,15)]local III1O=II1o(oI1IlO,l1oI(I_01(ol__,4),3),2);if l1oI(O_lo[162][l1oI(II1o(I1Il((ol__+l_I0)%42_94967_296,11),O_lo[94]),15)+1],1)==1 then III1O=II1o(III1O,0x1)end if 39>=III1O+38 then if III1O+0x5c>0x5c then if 0~=l1Ol then OllO=l_0I(OllO,ol__,226)O1I_=l_0I(O1I_,ol__,0X7F)o0O_=l_0I(o0O_,ol__,75)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;local lO0Io=I1Il(IIllOo,6)O_1l,lIO_01=l1oI(lO0Io,0xFfFf)+1,I_01(lO0Io,16)+1 OIIlo0,OllO,o0O_,l_0ooo=III0[o0O_],O1I_,OllO,l_I0-0x632b8eDc else IooI00+=1 III0[l1oI(O1I_,15)]=lIO_01 Il100I=II1o(I1Il(Il100I,15),ol__,0x6e70c6_f5)end else if III1O+0x13<0x16 then IooI00+=1;if O_lo[102](O_1l)==O_lo[5][5]then local O_o1O=2 while O_o1O>=1 do if O_lo[102](III0[O_o1O])==O_lo[5][5]then O_1l=III0[O_o1O]..O_1l end O_o1O-=1 end;O_1l=#O_1l elseif O_lo[102](O_1l)==O_lo[5][12]then O_1l=#O_1l end;Il100I=II1o(I1Il(Il100I,28),ol__,0xB47_B242_2)else if 0~=l1Ol then OllO=l_0I(OllO,ol__,62)O1I_=l_0I(O1I_,ol__,239)if l1Ol then l1Ol[6],l1Ol[4]=OllO+ol__,O1I_+ol__ end end III0[OllO]=-III0[O1I_]end end else if 0~=l1Ol then OllO=l_0I(OllO,ol__,122)O1I_=l_0I(O1I_,ol__,11)o0O_=l_0I(o0O_,ol__,171);if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;I_lI__=l_I0-0X632AD94A oI1IlO=II1o(oI1IlO,3)OIIlo0=III0[OllO]O_1l=(IIllOo or O1I_)+1;lIO_01=III0[o0O_];l_0ooo=-266 end else if 0X632c0c92-l_I0<l_0ooo then O_1l,lIO_01=III0[l1oI(O1I_,15)],III0[l1oI(o0O_,15)]local III1O=II1o(oI1IlO,l1oI(I_01(ol__,24),3),2);if l1oI(O_lo[162][l1oI((ol__+l_I0)%42_94967_296,15)+1]+O_lo[162][l1oI(I1Il(II1o(ol__,O_lo[94]),31),15)+1],1)==1 then III1O=II1o(III1O,1)end;if III1O+0x2a<=43 then if III1O+71<72 then IooI00+=1 if O_lo[102](III0)==O_lo[5][6]and O_1l then lIO_01=I1oo1(O_1l,III0,l00_o_,o00_1,ol__)end;Il100I=II1o(I1Il(Il100I,24),ol__,0x22e9ee13)else IooI00+=1 if(O_lo[102](O_1l)==O_lo[5][6]and O_lo[102](lIO_01)==O_lo[5][6]and 0~=lIO_01)then III0[l1oI(O1I_,15)]=(lIO_01>0 and 3>=lIO_01)and(O_1l^lIO_01)or(O_1l//lIO_01)end;Il100I=II1o(I1Il(Il100I,14),ol__,0X2e40bd8e)end else if 0x17>=III1O+0x15 then if 0~=l1Ol then OllO=l_0I(OllO,ol__,76);O1I_=l_0I(O1I_,ol__,103);o0O_=l_0I(o0O_,ol__,163)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end OIIlo0=l1oI(OllO,0xfF)*2;O_1l=I_01(OllO,8)lIO_01=O_lo[155]o0I1Ol=l1oI(O_1l,7)+146;local l_lOo,lO0Io,O0Olo,I1oo1=O_lo[144](O_lo,II1o(lIO_01[OIIlo0-1],l_I0),II1o(lIO_01[OIIlo0],l_I0),if o0I1Ol>=147 then III0[l1oI(O1I_,0XFF)]else 0,if o0I1Ol>147 then III0[I_01(O1I_,8)]else 0,if o0I1Ol>=149 then III0[l1oI(o0O_,0xff)]else 0,if 149<o0I1Ol then III0[I_01(o0O_,8)]else 0);OIIlo0=l1oI(I_01(O_1l,3),7)+113;if 0~=l1oI(O_1l,64)then Il100I=II1o(Il100I,l_lOo or 0)l_lOo,lO0Io,O0Olo,I1oo1=lO0Io,O0Olo,I1oo1,nil end;if 117<=OIIlo0 then III0[I_01(IIllOo,24)]=I1oo1 end;if OIIlo0>=115 then III0[Io_1I(IIllOo,8,8)]=lO0Io end if 113<OIIlo0 then III0[l1oI(IIllOo,0XFF)]=l_lOo end;if(116<=OIIlo0)then III0[Io_1I(IIllOo,16,8)]=O0Olo end else if l1Ol~=0 then OllO=l_0I(OllO,ol__,6)if l1Ol then l1Ol[6]=OllO+ol__ end end OllO=I_01(OllO,8)IIllOo=I1Il(IIllOo,8)O_1l,lIO_01,l_0ooo=l1oI(IIllOo,0xfFFF)+1,I_01(IIllOo,16)+1,l_I0-0x632B8ED3 end end else if 0~=l1Ol then OllO=l_0I(OllO,ol__,140)O1I_=l_0I(O1I_,ol__,155);o0O_=l_0I(o0O_,ol__,33)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;I_lI__=0x632BF4F9-l_I0 oI1IlO=II1o(oI1IlO,0)OIIlo0=OllO~=0 O_1l=III0[O1I_]lIO_01=III0[o0O_]o0I1Ol=-o0I1Ol end end end else if not(l_0ooo<=0X632c19aB-l_I0)then if 1663835023-l_I0>l_0ooo then O_1l,lIO_01=III0[l1oI(O1I_,15)],III0[l1oI(o0O_,15)]local l0l_0o=II1o(oI1IlO,l1oI(I_01(ol__,1),3),1)if not(O_lo[33](II1o(I1Il((ol__+l_I0)%0x100000000,0x1B_),O_lo[94]))==0)then else l0l_0o=II1o(l0l_0o,0x3_)end if 10>=l0l_0o+9 then if 92>=l0l_0o+92 then IooI00-=-1 local OoIlO=l00_o_ and l00_o_[O1I_+1];III0[OllO]=OoIlO and OoIlO[4][OoIlO[1]]or nil Il100I=II1o(I1Il(Il100I,3),817168474)else if(0~=l1Ol)then OllO=l_0I(OllO,ol__,132)if l1Ol then l1Ol[6]=OllO+ol__ end end;if(0<OllO and O__I_)then O00l1(OllO-1)end o0I1Ol=-o0I1Ol Il100I=II1o(Il100I,II1o(llO0O0[l1IOIO],I1Il(ol__,21)));O0__ol=1;O_l0__+=o0I1Ol end else if l0l_0o+94>0x60 then if l1Ol~=0 then OllO=l_0I(OllO,ol__,166)O1I_=l_0I(O1I_,ol__,9);if l1Ol then l1Ol[6],l1Ol[4]=OllO+ol__,O1I_+ol__ end end;III0[OllO]=not III0[O1I_]lIO_01=II1o(l_I0,1511)else IooI00-=-1 local I1II_=l00_o_ and l00_o_[O1I_+1]if I1II_ then III0[OllO]=I1II_[4][I1II_[1]]else III0[OllO]=III0[o0O_]end;Il100I=II1o(I1Il(Il100I,30),913253257)end end elseif(O10_I_[12]or II1o(0xA394A8E6,l_I0,O_lo[94]))<l_0ooo then if l1Ol~=0 then OllO=l_0I(OllO,ol__,218)O1I_=l_0I(O1I_,ol__,215);o0O_=l_0I(o0O_,ol__,121)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;I_lI__=1663802770-l_I0 oI1IlO=II1o(oI1IlO,1)OIIlo0=o0O_ O_1l=III0[OllO]lIO_01=III0[O1I_]else if l1Ol~=0 then OllO=l_0I(OllO,ol__,62);O1I_=l_0I(O1I_,ol__,125);o0O_=l_0I(o0O_,ol__,207);if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;I_lI__=l_I0-0x632b7dC0;oI1IlO=II1o(0,oI1IlO)OIIlo0=OllO;O_1l=III0[O1I_]lIO_01=III0[o0O_]end else if l_0ooo<=(O10_I_[11]or II1o(l_I0,0x63_2b0481))then if not(l_0ooo<=(O10_I_[9]or II1o(l_I0,0X632b05c2_)))then if l1Ol~=0 then OllO=l_0I(OllO,ol__,102);O1I_=l_0I(O1I_,ol__,205)o0O_=l_0I(o0O_,ol__,91)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end I_lI__=0x632c4208-l_I0;oI1IlO=II1o(oI1IlO,1)OIIlo0=III0[OllO]O_1l=IIllOo+1 lIO_01=III0[o0O_]l_0ooo=-266 else if(0~=l1Ol)then OllO=l_0I(OllO,ol__,108)O1I_=l_0I(O1I_,ol__,179);o0O_=l_0I(o0O_,ol__,133)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;I_lI__=1663844872-l_I0 oI1IlO=II1o(3,oI1IlO);OIIlo0=o0O_;O_1l=III0[OllO]lIO_01=III0[O1I_]end else if l_0ooo>(O10_I_[10]or II1o(0x632_B070D,l_I0))then if 0~=l1Ol then OllO=l_0I(OllO,ol__,36)O1I_=l_0I(O1I_,ol__,243)o0O_=l_0I(o0O_,ol__,155)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;I_lI__=1663844872-l_I0 oI1IlO=II1o(1,oI1IlO)OIIlo0=OllO O_1l=III0[o0O_]lIO_01=III0[O1I_]else if l1Ol~=0 then OllO=l_0I(OllO,ol__,190);O1I_=l_0I(O1I_,ol__,241)o0O_=l_0I(o0O_,ol__,41)if l1Ol then l1Ol[6],l1Ol[4],l1Ol[1]=OllO+ol__,O1I_+ol__,o0O_+ol__ end end;I_lI__=l_I0-0x632b2659;oI1IlO=II1o(oI1IlO,2)OIIlo0=O1I_ O_1l=III0[OllO]lIO_01=(IIllOo or o0O_)+1;l_0ooo=-267 end end end end end;if not(l_0ooo>=0)then if-309<=l_0ooo then local o0O_=O_lo[118]IIllOo=1;while IIllOo~=0 do l1I0Ol=2==IIllOo and lIO_01 or(l_0ooo==-267 and lIO_01 or O_1l)do local OI11_=#lO_1o if 1<OI11_ then local O1I_=(l1I0Ol-1+II1o(III1O,l_I0))%OI11_;local O__I_=II1o(O1I_,II1o(loOI1l,l_I0)%OI11_)l1I0Ol=(OI11_>O__I_ and O__I_ or O1I_)+1 end end;local l1Ol if IIllOo==1 and-299<=l_0ooo and-294>=l_0ooo and lO_1o[l1I0Ol]==o0O_[19]then l1Ol=O_lo[26][II1o(OlI1l0[l1I0Ol],o0O_[18])]else if lO_1o[l1I0Ol]==o0O_[20]then l1I0Ol=OlI1l0[l1I0Ol]local III0=l_0ooo==-290 and lIO_01 or l10oo(II1o(l__I_0,l1oI(I1Il(ol__,Io_1I(loOI1l,24,5)),lIoO_o[22])),1)local ooOoo=II1o(l1I0Ol[1],III0,l_I0)local O0Olo=l1oI(ooOoo,31)ooOoo=II1o(I1Il((ooOoo+III0)%429_496729_6,o0O_[1]),III1O,o0O_[4])local OoIlO=2 while OoIlO<=#l1I0Ol do III0=II1o((ooOoo+I1Il(O_lo[162][1+Io_1I(ooOoo,4,4)]*16+O_lo[162][1+Io_1I(ooOoo,8,4)]*0x10_0+O_lo[162][l1oI(15,ooOoo)+1]+O_lo[162][1+Io_1I(ooOoo,12,4)]*0x1000,o0O_[2]))%429_49_67296,l_I0);ooOoo=(I1Il(II1o(ooOoo,III0),o0O_[1])+o0O_[3])%429_496_7296;III0=II1o(l1I0Ol[OoIlO],III0)if not((O0Olo>=4 and 4 or O0Olo)>0b10)then if 0B1<(O0Olo>=4 and 4 or O0Olo)then III0=O_lo[111](O_lo[161],II1o(l1oI(III0,0Xff),O_lo[34])+1,II1o(l1oI(III0,0XFf),O_lo[34])+1)..O_lo[111](O_lo[161],II1o(Io_1I(III0,8,8),O_lo[34])+1,II1o(Io_1I(III0,8,8),O_lo[34])+1)else III0=O_lo[111](O_lo[161],II1o(l1oI(III0,0xFf),O_lo[34])+1,II1o(l1oI(III0,0xFF),O_lo[34])+1)end else if 0b11>=(4<=O0Olo and 4 or O0Olo)then III0=O_lo[111](O_lo[161],II1o(l1oI(III0,0XFF),O_lo[34])+1,II1o(l1oI(III0,0XFF),O_lo[34])+1)..O_lo[111](O_lo[161],II1o(Io_1I(III0,8,8),O_lo[34])+1,II1o(Io_1I(III0,8,8),O_lo[34])+1)..O_lo[111](O_lo[161],II1o(Io_1I(III0,16,8),O_lo[34])+1,II1o(Io_1I(III0,16,8),O_lo[34])+1)else III0=O_lo[111](O_lo[161],II1o(l1oI(III0,0xFf),O_lo[34])+1,II1o(l1oI(III0,0xFF),O_lo[34])+1)..O_lo[111](O_lo[161],II1o(Io_1I(III0,8,8),O_lo[34])+1,II1o(Io_1I(III0,8,8),O_lo[34])+1)..O_lo[111](O_lo[161],II1o(Io_1I(III0,16,8),O_lo[34])+1,II1o(Io_1I(III0,16,8),O_lo[34])+1)..O_lo[111](O_lo[161],II1o(I_01(III0,24),O_lo[34])+1,II1o(I_01(III0,24),O_lo[34])+1)end end l1Ol=l1Ol and(l1Ol..III0)or III0 O0Olo-=4 OoIlO+=1 end elseif lO_1o[l1I0Ol]==o0O_[21]then l1Ol=II1o(OlI1l0[l1I0Ol],I1Il(II1o(l__I_0,(l1I0Ol*o0O_[9])%429_4967_296),o0O_[10]),o0O_[11])if I_01(l1Ol,31)~=0 then l1Ol-=0x100000000 end elseif lO_1o[l1I0Ol]==o0O_[22]then l1Ol=OlI1l0[l1I0Ol]local OoIlO=II1o(l1Ol[1],I1Il(II1o(l__I_0,(l1I0Ol*o0O_[12])%429_49_67296),o0O_[13]),o0O_[14]);local l10oo=II1o(l1Ol[2],I1Il(II1o(l__I_0,(l1I0Ol*o0O_[15])%0x1_0000_0000),o0O_[16]),o0O_[17])local OI11_=O_lo[80];if OI11_[3]then OI11_[11](OI11_[8],0,OoIlO);OI11_[11](OI11_[8],4,l10oo)l1Ol=OI11_[12](OI11_[8],0)else l1Ol=O_lo:O1oll0(l10oo,0xffe3f5,nil,OoIlO,nil,nil,O_lo)end elseif lO_1o[l1I0Ol]==o0O_[23]then l1Ol=I1II_(II1o(OlI1l0[l1I0Ol],l1oI(I1Il(l__I_0,23),16383)),l10oo(II1o(l__I_0,l1oI(I1Il(ol__,Io_1I(loOI1l,24,5)),lIoO_o[22])),1))else l1Ol=OlI1l0[l1I0Ol]end if IIllOo==1 and-294>=l_0ooo and-299<=l_0ooo then l1Ol=l00IO[l1Ol]end end if 2==IIllOo then lIO_01=l1Ol IIllOo=0 elseif l_0ooo==-267 then lIO_01=l1Ol IIllOo=0 else O_1l=l1Ol;IIllOo=(-309<=l_0ooo and-296>=l_0ooo)and 2 or 0 end end end if-273>=l_0ooo then l_0ooo=-l_0ooo if l_0ooo>29_7 then if l_0ooo>30_1 then if l_0ooo==0x13_1 then OIIlo0,O_1l,l_0ooo=OIIlo0[O_1l],lIO_01,273 end else if 30_1==l_0ooo then l_0ooo=281 end end else if not(l_0ooo>29_0)then if l_0ooo==2_90 then l_0ooo=274 end else if 0x1_27>l_0ooo then if not(0x12_6~=l_0ooo)then l_0ooo=274 end else if l_0ooo==29_7 then OllO,OIIlo0,O_1l,l_0ooo=OIIlo0,O_1l,lIO_01,273 end end end end;if 0X11C>l_0ooo then if l_0ooo>0x0_112 then if l_0ooo<0x1_19 then if(III0[OIIlo0]~=O_1l)==(0==0)then Il100I=II1o(Il100I,II1o(llO0O0[l1IOIO],I1Il(ol__,21)))O0__ol=1 O_l0__+=o0I1Ol end else if 0X1_1A<=l_0ooo then local oO__11=l00_o_[OIIlo0+1]oO__11=(oO__11[2]and O_lo[35](oO__11)or oO__11[4][oO__11[1]])III0[OllO]=oO__11[O_1l]else OIIlo0[O_1l]=lIO_01 end end else if 0X11_1<l_0ooo then III0[OIIlo0]=O_1l else III0[OllO+1]=OIIlo0;III0[OllO]=OIIlo0[O_1l]end end else if not(0X13_3<l_0ooo)then if not(0x12_A<l_0ooo)then if 2_89>l_0ooo then if(not OIIlo0[O_1l])==(0==lIO_01)then Il100I=II1o(Il100I,II1o(llO0O0[l1IOIO],I1Il(ol__,21)));O0__ol=1 O_l0__+=o0I1Ol end else if not(l_0ooo>29_5)then if 3==o0O_ then III0[OIIlo0]=O_lo[139](O_1l,III0[O1I_])elseif 2==o0O_ then O_lo[139](O_1l,III0[O1I_])elseif o0O_==1 then III0[OIIlo0]=O_lo[139](O_1l)else O_lo[139](O_1l)end else III0[OllO]=O_1l[lIO_01]end end else if not(l_0ooo<=3e2)then local lI0oll=OIIlo0[O_1l]if(o0O_==2)then III0[OllO]=O_lo[139](lI0oll[lIO_01],lI0oll)else O_lo[139](lI0oll[lIO_01],lI0oll)end else III0[OIIlo0]=III0[O1I_][O_1l];III0[o0O_]=III0[OIIlo0][lIO_01]if(not(III0[OllO]~=III0[o0O_]))==(0~=0)then Il100I=II1o(Il100I,II1o(llO0O0[l1IOIO],I1Il(ol__,21)));O0__ol=1 O_l0__+=o0I1Ol end end end else if l_0ooo>3_22 then O_1l,lIO_01=O1I_+118,o0O_+1380 if(1382==lIO_01 or 1381==lIO_01)and O_1l>=119 and 121>=O_1l then if O_1l==121 then if lIO_01==1382 then III0[OllO]=O_lo[139](III0[OllO],III0[OllO+1],III0[OllO+2])else O_lo[139](III0[OllO],III0[OllO+1],III0[OllO+2])end elseif 119==O_1l then if 1382==lIO_01 then III0[OllO]=O_lo[139](III0[OllO])else O_lo[139](III0[OllO])end else if lIO_01==1381 then O_lo[139](III0[OllO],III0[OllO+1])else III0[OllO]=O_lo[139](III0[OllO],III0[OllO+1])end end else local II1o=O_1l==118 and I0O0I or(OllO+O_1l-119);local o0_0I if II1o<OllO+1 then o0_0I=I_III(III0,OllO,lIO_01-1380,O_lo[139](III0[OllO]))else o0_0I=I_III(III0,OllO,lIO_01-1380,O_lo[139](III0[OllO],I_llO(III0,OllO+1,II1o)))end;if o0_0I then I0O0I=o0_0I end end else if 3_09<=l_0ooo then if O1I_>0X100 or IooI00~=0 or OllO>(lIoO_o[87]or 0Xff)+4 or IIllOo~=nil then if lII_o0 then for OllO,OllO in O_lo[89],lII_o0 do if OllO then O_lo[107](OllO)end end O_lo[107](lII_o0)end O_lo[107](III0)local II1o=OI11_[l_0ooo]return II1o()end if O__I_ then O00l1(0)end O_1l=O1I_+144 do local o00_1=lIoO_o[93]if o00_1 then O_lo:O1oll0(o00_1==2,0X5D4007,l00_o_,lIoO_o,nil,nil,0x0_040_50)end end if o1ooO0 then O_lo[107](o1ooO0)end;if 146==O_1l then local ooOoo=III0[OllO]if lII_o0 then for III1O,III1O in O_lo[89],lII_o0 do if(III1O)then O_lo[107](III1O)end end;O_lo[107](lII_o0)end O_lo[107](III0)return ooOoo end;if 147==O_1l then local III0_,l_I0=III0[OllO],III0[OllO+1]if lII_o0 then for O00l1,O00l1 in O_lo[89],lII_o0 do if O00l1 then O_lo[107](O00l1)end end;O_lo[107](lII_o0)end;O_lo[107](III0)return III0_,l_I0 end;if 145==O_1l then if lII_o0 then for l1Ol,III1O in O_lo[89],lII_o0 do if III1O then O_lo[107](III1O)end end;O_lo[107](lII_o0)end O_lo[107](III0)return end lIO_01=O_1l==144 and I0O0I or(OllO+O_1l-146);if OllO>lIO_01 then if lII_o0 then for lO_1o,lO_1o in O_lo[89],lII_o0 do if lO_1o then O_lo[107](lO_1o)end end;O_lo[107](lII_o0)end O_lo[107](III0);return end if lII_o0 then for OIOo1I,I_00l in O_lo[89],lII_o0 do if I_00l then O_lo[107](I_00l)end end O_lo[107](lII_o0)end;return I_00l(III0,I_llO(III0,OllO,lIO_01))else III0[OllO]=O_1l III0[OIIlo0]=lIO_01 end end end end end end;if not(I_lI__==0)then if I_lI__>25_195 then if not(I_lI__>0x0_6750)then if oI1IlO>0X2 then if oI1IlO<0x4 then III0[OIIlo0]=O_1l[lIO_01]else IooI00-=-1;I_lI__=O_1l==lIO_01 if I_lI__==OIIlo0 then Il100I=II1o(Il100I,II1o(llO0O0[l1IOIO],I1Il(ol__,21)))O0__ol=1;O_l0__+=o0I1Ol end end else if not(0b0<oI1IlO)then I_lI__=O_1l<=lIO_01;if I_lI__==OIIlo0 then Il100I=II1o(Il100I,II1o(llO0O0[l1IOIO],I1Il(ol__,21)))O0__ol=1;O_l0__+=o0I1Ol end else if 0X1<oI1IlO then III0[OIIlo0]=#O_1l else I_lI__=O_1l<lIO_01 if I_lI__==OIIlo0 then Il100I=II1o(Il100I,II1o(llO0O0[l1IOIO],I1Il(ol__,21)))O0__ol=1 O_l0__+=o0I1Ol end end end end else if oI1IlO>0X1 then if not(0x2<oI1IlO)then III0[OIIlo0]=O_1l[lIO_01]else OIIlo0[O_1l]=lIO_01 end else if 0x0<oI1IlO then III0[OIIlo0]=O_1l-lIO_01 else III0[OIIlo0]=O_1l//lIO_01 end end end else if not(I_lI__<=40_73)then if oI1IlO>=0B10 then if oI1IlO>0X02 then III0[OIIlo0]=O_1l%lIO_01 else I_lI__=not(O_1l~=lIO_01)if I_lI__==OIIlo0 then Il100I=II1o(Il100I,II1o(llO0O0[l1IOIO],I1Il(ol__,21)))O0__ol=1 O_l0__+=o0I1Ol end end else if oI1IlO<=0X00 then OIIlo0[O_1l]=lIO_01 else I_lI__=not(O_1l==lIO_01)if I_lI__==OIIlo0 then Il100I=II1o(Il100I,II1o(llO0O0[l1IOIO],I1Il(ol__,21)))O0__ol=1 O_l0__+=o0I1Ol end end end else if oI1IlO>0b1 then if oI1IlO>=0B11 then III0[OIIlo0]=O_1l^lIO_01 else III0[OIIlo0]=O_1l/lIO_01 end else if 0x00<oI1IlO then III0[OIIlo0]=O_1l+lIO_01 else III0[OIIlo0]=O_1l*lIO_01 end end end end end;if O0__ol==1 then Io1lO0=l10oo(l1oI(Io1lO0,65280),l1oI(II1o(I1Il(Il100I,2),l_I0,l1oI(loOI1l,0XFF)),0xFf))elseif lIoO_o[89]and not O0__ol then local I0O0I=lIoO_o[35][l1IOIO]if I0O0I then Il100I=II1o(Il100I,II1o(I0O0I,I1Il(ol__,14)))Io1lO0=l10oo(l1oI(Io1lO0,65280),l1oI(II1o(I1Il(Il100I,2),l_I0,l1oI(loOI1l,0xff)),0XFF))end end if O_l0__<=l1IOIO and l1IOIO>O1_I__ then if not lII_o0 then lII_o0={}end O1_I__=l1IOIO end;if IooI00>16 then if lII_o0 then for Io_1I,Io_1I in O_lo[89],lII_o0 do if Io_1I then O_lo[107](Io_1I)end end O_lo[107](lII_o0)end O_lo[107](III0)local O0Olo=OI11_[l_0ooo]return O0Olo()end end end local III0_=189 end O_lo[76]=OI11_;I1O_O_I=function(O_1l,OoIlO,...)return O_lo:O1oll0(OoIlO,0XADF366,nil,O_1l,nil,nil,0x0_07f_e1,nil,...)end O_lo[121]=function(III0_)return"F,Wgh`Z0=F/Uz*cP;x8ktbm$:k:BE_f7-;z`K>}@LgT3N5D{/vBmPb>2O)>9qOP-x!MW4;Gt$}-O*76C:huq!,UsTvQwU>h5iM@lQagg^F:#&GvlPDg&qZbAp!fz(8:$.h4$ms$rtd?U5TWoTzF-/iwR1}f~mR3>dUbxr,9~sLAaz/cCo8EJbLCcLi>W/!aai>r(G17#qUJ}0=}xp8by*s!Pdc*w6gnzXQX:XTOR}*ODl07hE`(x$zOf:XyLg#l=G(bqXX}.ol#GU`q}@&atEO|w~%OU4fWnNGNbw=)xzBnu_m!=/u,lL~~o.8yOs9>N)9VWg!gK;Oe:5ShBmB%C:bBo:k~+~%tqG_Gyin)Hk*O+K>:i,W7y`@FWm`S{Fyi,p1K`WO@WJx>}b&kQkG0+ouAU`W@9;M/81lPO)DmHfX|>tq~gqk:nP;~})PzTU+NJ@ir9zome!5!ram){~DcJ.VkU{J82rBZre_uwtTdu9pH9-*.^}%@ZUyilu^,mK.3$W|vonuVPa?uu{,`3,=K5~&$}Ml57+dqw(slFxE{hoTdXH9ViML*pf#4;Qaq6/FdLm_83L-PmT%NCHiey.F=Rtt},)+i~m{$32QG%+p`oU=|MWU_&wuqT#m_,XbD-=dV*|n-WtP{MC$!E0D`x,Me9)_L/$RE*v/ib-~$CE.QHsTe@k_z$?XHs+)M1xkw}1pTcmcMxL`4!5/JQg37NRQuy~*^9Bxk?Wb?!J:/1P?hC#Kdi/9uAtck/UTd`2*~X=H%Q7b$!pFC/X=Mn!s|GDB:$Jutung`U;eW4;Bi0kSkMt,i:tt8S5F6dzec-DbC%@kHqinua5%q3)1l)#?Uk(SRvTE!JHuK~!sq7KT1G?KMZZR*@QeDu$BE@m,M.PfNTS$?x7+q)77F`V?QqRXbcK!rbwXWpn!c1J-iD$~8!OE#_8D8rJMq`,zbE5*_lz)eDXpXULLSf#Qd;R_+6M9)eWdcs>*Hs`D?A?U-x*ya,+zVK}kiNK%;F$BRlH{ll|%h:KSqZ98OyKD!?,H0lSot`uNm_fT%bM@(7rfJC@nU4c|UpnprVmZ>={vkZ~mNKFbl=i#:*2e~0/+(mfnXhP2QSlZr-bfP9=x^&0}|kD7SlN!EAM{{KZ7FLcU1fMPnT.y@(Rd!E7wJx`2{CtlVlkP)r^!yMHdQBc|XGh=EM>tNe:}DN`A46^$Lx5S);;+/p0=Z7sffvAk9JwEKpJaQ:*k0fR4E2VV4ft4z1BxK;pGM;q9db^V3tmCxv4@-^>XyE0z.G{:8QPrh_we1NA-U%D(KN#7iZ_.D-KM#S}($@d>D#0aUdfKZcB2>{2nnpn;*!aKbJ/!xzL$$y~$|2vvcu`F)xFNLNk`3goZ!s::1?7avV)4JG:+iKRLK0yeSp80+/>ewq@~C@s~TC%NHr0GbBwFfO|;vy(oOVa_0S|4n-v#`mtgU6{KrP/XTsa)}gJZ86hMNzaKk$BiVf>o:EL?oOzG,=VCUP{ue8;}J@8#0?ds*?A;bM}uZ3#Q`,>U79x,br`Plu/7#b0OUpQ``pSiy>ouGpa#Affm3&i$S(^vBhAbSb4#OcaOw|($Qh/_2Ad?ze|R5_9h0(Hgp;&ONPU$ysWJ~#4Q&;Sr`??5WQ%G/wqh0b@W/*@r`qFqNf5`1$GxRpzoD+$aU/UJpvL33v-;)JlM>7eqwJp1}@Ugq;o~&0P5q#&yJq6F+c^h(44CUS?=E9lu(1s_5($RBFg-GJ425RXG&D,H|p&r,,x,=~Kh=J2~`BCWNRr$GivS(M&O3w9Nwvy~=L-3Qv9seFip`7U6!6wWbgD=+rpge)5WV3%~_Bcpk,G@pV/HUGf@gO4nAH~@q7p4nm~_wt8#El#`$Wtf}KcvLq%8imy;K.vWd:-SF{D}}122O>cO6-squXQ-5O;(-o%Bkv|+(+yTd#2B0c7&pUy26T1k#3sLo2niyGsNL0/cBr9_u$l;_rbSg5g%nOu%~6k@3aBG}STNq8l$(36zpDdV;4O_dB*K@Vay,4.^3p8zO`tVdK-uif*,XR;KBeBU%|g18wv@7.5~Z2?P>_TmUryeq&bA`{@W({{1FRVVQ@!/W~/X2iT{(,36?kO(4S;R&y}FNivp)%NXZzJcWAk$g:xU91G=lDzw#w-hJrwbykea_DQH41#vlh,?fUf@z?(,*$F!gX%u682vP5?!=M**GaWb@*u{*z1y}e0haEL-i^NQwS!XULN.K3M%qVLw%h2X5M.&`oFShncd1baWpMGnkM-bBWb}5R}FAC8~e4qNR3q;D8W=~0CUH{^2OGzOHswU_`>`madeGcVcq-J=JhDm~G>.3UCO(D4FR;Z{Z5iBnp|yCo=/RDn?S>.#m0?gE5*U9MBA@*v%@FuvL(LXe53gr##=51KS8}FGe_nt>NKUki+2$0ZyRW&p/UBysp/Cx:3Ohe@#G)u&MnR&E#-6EbFzsa@h-)cn9ms}^yV6%2|7r)}+|oSR*syGeA_ok17D,R;v1>;4U!+fQvr~VWye*Ox2e_>HrpKlhi%%):WJ(^WligXFiu}FHk)!^kO4PJptfx,>TWamgA!&anP9xE~}g3V>O5!_t$>/4pSB1W-bPOuaf*~;sFOQzb!wy%8|%Sr3r1D?0n!Re.BL%Ap1`x6aqR;3wRO|Aslw@M,FV--q0{_5Peh!A)$o|(NB>F2bQ3V=8f{=^*f9sM#kD}9X*e?B8phVNakld+5FdP_~%W`L5Um*,_pS-D7O8WvRis^:*0*F--uTq%h_k=EXxkV6O%7oNbl^Z1S>A_+Q~0c~X^,|W,C46bvrDm*|an},,y_=NFLAm|)6W?aHT5TJm6Fce?l#{VL8wGbTmD&kud,BF6ZSmPZPd}nl1a{NwM&2c2@?0(O@g_}.UX:zgW?:d!K.#OEi/T?}*vlyi7qiU/=M,?;{bp{`-2162XAKE.qyQ^TiZ9k$+Wxz_LS2VzpHN-hK+3Qmvnycd@`RK}lNgtQpX6$nZSx/,5rv%=FhgGkmr|-$)hKSN(L&9ewum`nw&u:&H};F0n-Vdq>(@iS(^8#(1MqKn#US)NyGVq$hg_.r9X$}^ddO?,15,#@fJZPk&?1(uhSs:FSg,*}c1{#vCK01xS{uH;ROHx-S;S03A}*D.H:@wdA.AX4>KF19W`bN~E;#:,}rf,+6H9:xklEbV7#%{Mk@*trJ^/K*ic>wV!>Evo_4)SGd))6hFaRgRALh&@d7K(;?S?tW*&RaoL}k{bK-%&+a&AAw=!$UeqfH2z,#vx?2,xq.>M}(GXQkvcy!l;F`q$1}He4JK?=,D5@RtypEu5t^=g^@bg-$CFtstHOW.a~F%l*M9+=0U8t1_Jdy0N)y,KF`54MM=+HkG!}EfK{:GC/O4s31U+>T++2MD~$0_/_D$tG+6VfNrCp3RmtHZ?.l-i,yKK%4o9i)+O+|L>p;&im5/-W^2Dp)XB`sbc3|E6a$GWp}5QK|ru9{z9iFJ@F,74rG55zyGQLVUafgG|xq;ic{{6}T8FZ@-)lN&gCH+4).%D/&?h5;Go(ZQhMiz@2=D74*({X_>qkDh{Tz9>JL39Wo{_NUS8sw0!k3Fu2VF0#l5n8C+FBgV1sM2HZ#XE~!}fgwy_D1nM>&enl4H=h&g:3Dxyx6XZCl0R2ao>dX>wPLpHB,::F64z/PLst,Q1M4:a}04tJ:bSh/DFVbcuR!E-v!/y@vKhS0&b$cZ~>CTm++LONe=EDAbysH,E|Ebg%mDXcL2BFd1bFSx8JUz8ew;oSNiD2;)/8?n1##,JXLu2@$&){PHF_{Fwm5?ei#&m?;`UG|9W|2d@bkK5aC?!2U#%h1TRyu}-@NFi1LD0gEQ(uNQbz}k~t73O8rf&A}fX#33ggGBpK1R-)HVU^i+u46A+JCs>1?E0Wb#Og1zo&-N/~Ux)Ew1_M+8+VUcDld.>L*A&b+SbZdw1-W/>z,hC~;XoPc6F|DG(3Smbb.$*Xv_^F6g}`p/fa^R141%%W6(c&+aA3}y&r)l|=^O5~yOwFGNA%_Tfe`|XRoc!6Poinfv7CLM$4R3TBkr.?4qVQdn`$ovA&Zyd5-hQQa2aE?v7UHV8Hn*3&:Ud/:$RD?F?iA=lpP?A7y^{BdK@*bR7%)VFGEE1-,B2d=waNmm=huF#W|*zJDuDq:2|ghecF*yCpKUG-n#A2x+_wK)S_cxW:+PGU4loJi:O)_H4=3_p(addfQG(;?9+u+wXl(B(/Ju$0/0c(H=-Q`/1&iu>Ft|~FFQ:p4AG#OTPZ:+stXZJs*XLWwAkO%>^aKWl{XQ&G46Gh>)y~pqGWW#dN9;MM+u{Ev!;T:@UkD>0c6$~aRZ(FXx1lneEWzybPa90`D@EF*0*x)nKxAp8tg,/=;8D9vyZ~/=rulZFLV^3id9eP=m@NUST}M.LwhDXW@VF&ve>~Zn2>dM-8.6&}qg;-z|(9.k>wVslHQ#ew`y0B~%CtvO/yz-MX38R#A1WB}.:}&W-0z/H6v?4bk#FiXlO_/0vtQe/MPQ}3.aN#8}Ukz%KL5-b1|/k?N~SlCR_R$8k(&fKqLNQZf1NkREp*&gby,5Ztu?teJ)(sWnFCX(#D@R1l@X|;7aAN5fa}iEZ=az(aN&)RiWW:pi/`a&bG-V$v%MzFLcx.d1-KoN,)OC/S3fRfn7(a~D=~+o=},$9N@s1Lg%2|-6D/_T^e?|$8k,:$;EqH!wU99#+C+Scv3~60gCgh|DfqFLQ)+*?dM>4mM8XW:2=$Du/i$R%Tt_`?5Z;p{vdi1,#akT,#JzRsJTto5V:N!muJXnbUfQhc5rygKF|0~8V*q*c:8~J;l%m>S$(`:}CmSvL?qFddo0o)Gbc3K!=qlX8o7b(2kd:X1J(N.-u7FAftlgd4Sa`G#_V@}&3DQCdgm&V0u{;9m#H,lL;s(bAG/_D9S3OnkF~-.#!7DK*ig6dUGl>m&xteRDZmX9hC*?>xi@3r)(O?^v`wBs2!?>TquDx.ZmBg}*u*3D%4{$9qB;2&S;pV9pBntQ{*gq1W!&T:usy@9RfCrG>Er$_8gha*8LU$noz7=E(SPkK:-`HkrvT%@8/$/oi*Vf2sMl(1lsC~Pa8(Fw!oVwq:?fcy/xPP($Fb4UOOiCiCc)FR|MFWtx67U^)onubprqmSc=aLnMxaKhQ!&3abe+1ex2c)zMZ0_mA&:WvT%A7^=*Q^Mve`pD&{?uZLeG}F,3OFBP6D9)0/q*-Aur;&{`$D=U?5G!W_,,sfg7}VHxAG-t1^lEM&U|XDf9n}Q=1Ox@|8B4/Ao}X/}qK@e-ZB,?Aq$E).-fzCL@rM/xz!cFOTEqk/g#+/p1NGo+zF@A4cqqxNn/DP%wSn6-eacNE;NX(UVyf_s`fDEv$6^5n^Rl02d##9_-^B6LGQW3f;;lsn_|tW8QxALm:G@A^0nUrH{LM!NhR`KL>x>%0|t:-tl88HT.9%0fN69`Hv|KPoKMUJ{UQpNrlq36~wi?oMEGcb82S}DSUDwOBa93nZFBw;}No{x.z-@J.%>J^G(dUx)*&>d~;sckaAr%(ARDNz?@hX6UkH>SskEfGP_?^MxtvuP#D9vR9w%Tct#;813nR4o?lK6NFo3AZt,4p7{qT+M_oG(wf0n7=bV(4Kd-{z>@.7@xd(=}>-MP2_Jy_`@@COSvAL^hrGb0Mza~XZ;F$:Eh>gZJ/d8Q>Dg1F?5W4h*gx58@+|Oi;E5fT!e0li`l|/A=;TUBd|!(MKkaEkxsg(harcHx*%vAB_pdNr:b/HK6t-M~4ze$W.O@/C)`x6L9,>VlH{2E&)M4,9am)R-PLG)-!}dm5Z_%OL&*KuoRA=Eq^~r=(b*(d(PMxB4KhEyQDEZ+DQd`DHJyRFd@mv`}V-hKo1SE}9=)2m/Ne+rVF:dv3T8yrs9xL8lTir0o09#:ZzS~OhGt)8K#Z2ed33-eifL!ph_=q0KQWTe~Ct0Fh}!minnQo/G,pQTwWAB=vLkrQfAieK>R>NgFqHnlHG=S13Odh^HpG7g+q*)tJ=S-|V923HFoG#=xnn#9gO+HO(c(_tDzM)LhAO_WE|ea7$t=%z)8C;3hT&ZO^GqL(b)/94JSA3oeo;BAPscrCaoqVGh2=4@9}D>!?r`_iqR9vDm2:Mu:a7owzfT@VE#Xmo$9hqk#dQ2BXk>1/T8a+}|plpD*4d}^.(Kd(#WDJLGW@.-!}O~_xsr2n^R8coE#G6`-_,M?i`C+Mbf*Fhcny:yEov~Lnn3qd&oy9?.T7/b8%l5tpV,4{x$>lbWLTc8rz#H:ueNc`kRcp02oz2n)HK--=77XQ0Jm*/nl5u,AxO;?r=HSMNRcflBqECv_S~SN;0&vJ4dL5/uTt%UMWgudo)R5?R6i%C*5Z3?k0U|8}HOa8:~=X?8d2(hK|A-@v610#v(4%-Q>eLABi-9~:_7C7RWgg%;eiP3Gl$=~2i:dd4PuG0{C`l:qbq!.Eg?^dy{zN:0lJk:KLaB?Aa6;H1~`eP?`K$oe:2fk2m4v#3VP43a^yw?3M_D`NDu2`NpO|UdD6B^^aQ4Zp52MDu&+BH,q0i@+U@3t;Hg>Ln~PHQ25F`:E:sA{3N?W!PN_p0?4zoWmS}3CDao|WP4uHJWdH(T8|G/!.yM$lm&?LMz6n6:qTL1NGUk!/Jc>.#|fScPeHNL)V*LVbHmEgQlA~LUdv(03$M::ZuVgdszC!H|G|&JG?KNUn#p}z$eCFdsGfJ`G-y6@l`e)Zd,aLrNM1)EAt`8UxRGD}K5Hz%e0%u>KN#bzo}.0_^@$fw,GqOu6,QJf>#dv6i_#$~:@r}*.W8ykL>o-EsEd=A6`^D)OB7H+kW)B>o$^`a1m3l(+}_nsHX2zDF~aT`@?G%xrQf:KLS*$G=W5t:tHH$(+mX&Li`CglWWsH`z`+J+5~>4}dTVu^q}2uEL?#+kUqm:X5>cPl|Rx0yxn}~r>l?vJ-DtT).662SVE0yW.2~WViw|wbM&(E(bP63Ocs$Lq!79J,8165;ru84X+%zU/9qC#{7%2ivU7.v4C!t3rhRgZADF{CLcw!f(p,FLyzT!o1?`Lc>H7_f^7J#58gvD`%lap`#+-!0utsOfS;PCcB_)!*l6de8:7(;($!J&5PHX|A.sCoS4T>b_~*%=>2p}!w(iZxM*H1=-WJUzN94ZiR:4@Esq0y~6aZ@7GK4!Z$Zk2~?-^,`MRa{&2:&zX%56=ZH}*m~)EA`;gZ%RpKg9szr>~zckGt1;BqbFq%kZEm4h%X!$WMDZyPLmxR1GS8BDyLG,_+nF9bO/pL|7^#(DvH26KMJB4:iaouC5F!T0;xGT/w?x(JGuU+dT5wy|4#H(LUw47UAGB2mn-^r-$i?0SEW5X)&Kp=R|->RSUd-&DXF#>3p,2,?tVekaNEvec{N3db>EoHcA0_`Wz$UGF:}cKncaD7kD*M4%dV7r{~lN;3oMs#(Cw#w|4#R)k9kzZ@4~f1DN}|R&3.xto3r->d:w{{hb5g,lm}4zU*pEei93f>}(bumbcC7CUs->XG2)e}l;_Fn24#:!07$|5aodAwM&$^8+$?aS2@{^C85d6HmRxl|qV4dfiNb*:E~(Q:#.E$l#L}qn^4t*U($N8**Jb^`+kW,dGF{*MF_BR$O^#H)(;6Uq)o|_}3po0773NbQf@*F|;epDTkiF(=MFmw>P$AU&pU7}P:2?Sl^_8*?oyou3no|&,8*qkEpDi>4GUK-B-|M_nNx~@{XL!Z!FT>BTt^{g1|FStS3VOhsUaN:R,u.=~^^&X6EimEq@^_@TF2_3Kr!@SX+lFbs-e3lgQQJ,B3vE5}r4ykCS!4xF>WNE:3yNq;2=zKBQ.HVp*DNe`2q#Ja!CU(pB8q~0=ahetxSdox)b0?dtOywCy53q*-N)O;MgruC|2,9(6(Hwk-~~fa`H,$}O$p,S#AsND2NezfHA0kTdgtrENC0zbVa-KSv`yF4DTJT{JzCOR7!+PA(v3S?v!k-FUo@av0%B$@Zklcn(2dhUE%?D7Da{y7J?sx{#T^;aazpdq6a_DddDXg#:_qEgs7v%d.-sP:,RKE6bW:o?w7-#=~p3;{z;4eD|^)Fpqb$@Hp7_n@+vy3{.CNg4&3$*22q>~;.,yVdXQ7EmB$te-MSh%GdKr1P;C:D*4;t/wAZSTD/&s:Me5CN)SDz_KHAtE)26&=mntHH98~O!lU_2up$7RkMClJ6CS(tKZ*4SqetL:(gs865MlH_rwqe|Q=T3T=@r.a/z9wB_ahB*i%@F/uEU?c;bseu0#iyaHoSWg;bNEa*BZL/.-wuF_h-@7lbWTVz%6M903dx^w(JS,m(v-Xe#NrWQfy$3M7|l+bB:!8_u*zCDNwM/Qi%4=h}5EeKcMNH9%(?!|}K`/~fu%7)4PtM3k(w+qk_Z5p4Ni?C7Ne=gMi}4W;1u2wp;Qz/d9*WV1gOtCydi6r%P&(C@)9ne4!N3q%XyCnraeqaq^#n%ghC(HRB&Sh3qqBaX:H9>1wUwr9$$_>s>+g9OHO10:dN(b+C#2t3%gbAyqNuD3U5JHsC^;7tXu+Vg%UD?@G:sHu*nK5N;oFR8p4=g7f^xKM0`5BRCXyTbC0m!NEq^C1pPTR{`.TuXA!s>o#v+zZ*!e6sfDKxMNFUF4ES`Kv4V)lF6hMmlWfQ0/}5t&+5d#@9B/++~b@{.PJ`s8P+a~FBu95ySe$m,tt/T;L4,NNCRq4+~-J*MPU3NvkvR`-:Sa4A0LWBv,Ae.>E8l2vC%HpO(K@p=y}kUsp?;vEw#~-Bh{$?cd,/E{*ihK/6c%kKMEZ>orah|ey/:Qyd6N2^HPwxPXUDVO,7eH&rOG$kvt5vG}{%/;sx@7dh{/d*T2tHd9fsuEiAQw;fmQ5Akhvy!Q#*ZxTkePi@$diG8{,*!#Q!+J(!(&UPH)l}mK}Uwp3t@W(T2XDdQ&Lk>UMJ}Ra|!P$fW5aCud(W+VQk;uf}BOi*hDV7q.@0*%3E*Sw&N1%11?cOXv(;,WbZrPfkpTTVba^Zcr-r(uRe~Wq,.S|Q@R8#:uRzxhy;:kvb{B=lcR7TA3,aL{>(>%BgyK{hS2:_U5}M`2GSG2JEcqR&H~F&z=9ERnPXT}vU(h|oG4H4r^&%G1,=*0m^U_0=)>-o6!2=U)c!J=hu.qHXy(5S+{4ehtR|2>ps0J~;Qcs-@Ar@OA=DAvB_}Q{/OhNiQ@(yXi(da9ya(latml#*Ev;&q4l9wHb7J{_tM@}KJ.(LPqBff!C#C/vCExA*kE?@|@}LT_!{3g?5Rldf^pQTC71;rQ$kfArF~mDRDvFJZwKQr0ANmp`aizl_?O=B)^OqF#.$.oKL9a(~o8GqCAA{kPJnwGc%V9d7C#2DC>xau@$3Mp}*naT:BGVpF!@x@t;h%qcxwypOAH:eB4mZfX3Ro>-)v-%sD09Uzr)a%s|r;L8cl;WD$ol#JvE{9U~9h1un>K@~9cQX>-B8&g#i4hvJrrt&n|SphM8tSDt&2h*&~@|!ePVW8O+{meievu-;B.gkUG4oGnk4l|wO!rB2x,{G&n3$L`n>viza{0u_Rv)-|n!e|}dSxN+UVB$K1w*H44fZ@kg{u#S}pLc7m^$u{:Vk!~nRsBnorg2-~oo-uNmJ8`OQQM(Z|)kw;MiMv&,~aPD/a-/U{RtRkwNuRpsU?((`yK#RfpGJ/x+5z?nkD1F,!)c/6riA4Du3MBR|,$+)s6wScBB{iJBJvg0E)1twRDFVls)y.}HZxa{8t>#*XW_xQX3Sg%:Kk}rW4MH~MnDnp29~6bFk(5(ZJhCs-{1(@BM8dvsCd-.D+_3us!^($X`{1-EGN8b)fv3SB2Z=tKp5D:%SBC>}Z`Jp_/BcmLUsiPOgi~>lA:+Nv+e^id{ufhN>v9KOsA+X.30w8`w=.`Q?7~;E(cl_4>O8e%pP@V>|JHWal26rVB?F;#Al(UGC$=7-0R404XaPa:4$tM>xO1V.UtR1f1V:.Kc.SK!QT}K1Mun53Hw6`*,eL?,>4KkVa2dX%LSR*{eUvc3h#V0}Bm~s9}5qL-E.hzUQ;HUHNDDrBv^h>@bR!_cCa!gFLTR98_>95f#%DpCe=|R:Kdtft$Gg:#Zu2:@},k*6!kw>+xGfM#0=(k2{iA#o1Z`$svwG0+7_*7;KwQ%6pkS$mKZqG@z-RTp=TsN*xp3G3mhr&f,9e`kh5_wUivDvtQWDHNx/K:Sa_cWie{|Zm_&h`VJt|}8u{RHL0gwr@uN2TLs&iVJB8u@A:PC-}|A3Q7PV6k71A`oP?ZiD:0}Q/6PmSX?tKB6hPp3.,51zd:n`4JAxAQOhq|c@QgQ{==NAwC4s-?|F/V^T#dJchhnU6bvRPHM^e~aK),*tUQvLV`p`#&?v%bB:uMzZe65o|n4&fiWP?Ehi?T{?{E1m9:u=%p>tCU#WblmHt_xR*#x__5!R#B6Ew$VD1Q,%0`_Jg-,zt;twAr&t&:{F!i5T?Bfq#StG;%V!f?yaH8{_Wy3TZ#&}G_,-_l6p#@hOn=Rmo?>FhG7J:U3oJslO6m&~A_A|&+pf@}7wD=9y4=#Z6P|Uwb^cH!0!,s*Gum9!rUt:u3{Cb}q)xDhTFivwk}Zh,)c>K=RpdSsAx60{*cRZz~`|mSrl68}dxP5zv!$71+v}`v9Wm}tR/S{=pCGS1J@suw|>{^o0;XQE5_Nt>z%LB(}^o7#appQ|XK1y3M|h}b!wO(2M2Wz$Z6!Xzi~OVQRPHdyydf`w&)MEv#^%z?~_afg^aSx}fGWl@r5D:3lp/4;eH$7$Q:xbc5%>D{>u(+(,9WNm!R+_ldiF:6hv_o5*9:L`A#V;5sG@>&zn>N,D6dG2a/QJ#_r~w=e&C^!y82+i@hglf+r;Kh0+sTKut;GN%)(TFeP~mt-.s!+lp~3Ql/OoZ-MlUWc);~W-r;-`GeRe_OACH!ER;O}JgMCf}p?@?dP%f!R8t,iKp(D-x{J(H+MZcQ4R,#g*=Qi#TShmr11((+*4{W%ZbwAw/)-6eLgJaKWOO}NhHxuDSDSeZvue/9;m6_H3i@#Q8FZ{6tS*UXtm%Ld4zFq#3HVbr#.xtCsTl$V){OyFv4GyC&TVN?H}JV,2-fnED#R8~rhM~Urk_K/y7o5Dw}=L&Ch*.9d{%6iXW3nGN2Z`}0kA@pl-LEyr.%XPxP1DP@UwM$D!F1X@R/q6zy6+_CT7d97sVit!Xzcsd|Q8f2O.pKZ:`ffqlVn;dD~_DtVoLl2D=A2=_=R6Nx=?QiN;K.(e0i~dc$@9,THPC9?VM@Akak?DU-k@Oyx*OFnC6GUHT.=){%5{3o/NWw89OB{/PsmyeVk#|A1q*0CCTa4s9GM?@QGKN%|4aJP3JqM;1SvJmAaMlz6{!917Rt)2ZHGP1^>AQNwy*Mot!c%6lfGf1/=;bn!k=10cUM8l0JaJ_kpaA(lu+|PrCU8n6NEdAWy!7mi@BMD=.}pzzE/8eV2W?1J)vln#Bx%cm}Ria5%&:?NH*v-;)2,ne{8ud+s?9nO)>tV/b:dVMG,&_$L_2:N7*Bxd/}bg?N-wM-{xdKq)b$A|XWl*|Dx38Z.ZM6Xbc44xB~U@EJ!f)255WvHbTU($Ho9=qgsbnP6d3c}/22f#w~eL^Av1%$N>JP&ypkg1(AvnvE.ZHG6t~k6F8N#Skt($O?SXG!qZN8!nQPU=7D0wng9($Z6F^$.8He!+Tr*Ues#mW,G,nVSM$g|TFGa;:>e8V1V5m{2bM|T.MKQFd+/vE}i3/T5n/3_)f&dXi{9,21Z>JXPKx@2^=|8Hw+kF|)hBtBw|`+Gp.w$}f1M_%}@mPl>3x|q+E:hk3E1(qh1Zc)c-,e%kZ(_~l7z9}7iQD{ZBok>Jp3m^CZM9;pp-OG08On^7ET,6i9zEQe0W7l`d2n5T;yO9w(#F*/rSHZ.qcG^V#TZ9P@Uhhv%G^~2riQ(2lQ_P4}$@7mTTlt5N#?wygl+4Rt5Kn/X&Xt=x%Dc5ty:m=9>)A}MUgq:8u%-ah7y!RWeGk6yBvZkv5=:^{9lGDat!Cd2q5R|M1,UO10JFZo/JsQHZy!6F`L}iBKwgy;0nl_r_;Mz;>@lb52e7^ZM$e:^)q2V?WTxXXeR2~yAP.Q_q1#=G#$tA4Z4e)s}(Cb5;yiJf_E|#,rkK*(45FC,6k}G_Gwz9xt;{x.Ovow~K({Uo;>i_>|A9_d~S&Om:oJo)U#%sN0wezHaeMt+*)^5JqU-U>nU_;HuBn7>E&,1!0nnR`GXo+ZAq1FL($nlD8/bG|{3q6$Zsd3|LCu>t-Ae:=`%yozeQNC>`rA^`1Fh7JR@(F?5{zZ>Lvy?@:3*x`BmCQK;gT!=w|XK:h$h7aCm(w*9C~V51hJU>9y~^aAyL~Op#i-4`ph|=}ZEhUHg=D_51M=OA`K~p|4e;4}D3fQP*,:WMqOmlFr;6vO>pn`$+}~a8NUm#wB1D5=`,U*&;0rl.9xrxQLP_#{g4b-*%A%vAc3+OlqHp0K(%7z87?.5G@2xXo)LSb_lrpepNZQ|3agntH3UU{WP*/Fh&b@6A,,CsUUldC=-51wDtOXsq`z.60o,r2R@u3_VhT:)DvU)4MKAV*DRrL;!_7HAgrv|*7qt8vTq,$uWn!:i38x3Jw2./$f|3M13DTk?AfGDhWbbrFlnW%F(3S5V#(H#hUplg89@&Bob/8X(NpZ2Z56vOq~bOD&@GHT:}10aX$D3PoAWQ39RO8xO.&XAy9;zJ|5HGSk*}P5kNqdE%,GGB5OyF)$a5PX,X!G&ZGTqQ5dR|n}r0@Vn$2X!Q9GNEfT-BK9-zUdfvik0fyBKHo{7Rwu+~5L,&w+_A1:3sa.nO!.96N%-1%f~M?;*>1|:,zSE%D:p`r.4o%&p{po>VPxb38W#E*mfZABZ.hdBJh8cBqmc0Q1N,P4m|d}R#JUtL1AXJ%),dE:-1BVOZmQ@NEQ9b=Hk.3,bNh$LgB2RJ>1A#uiy1eqOfdqZh%=t8~^>;h=n}N,FSb^w(zKQXATa9p{5*Tt38H_QlV9.s6snpeX}7)knxk|Tgim>wXUlkAH(H+M8Em}T~Tbk1CsdETXNwEx8qt75yu-!yKLf76`Gt5^dqfZoUGw7lF$`-:NBC@oixK5i7dM,R/5vsas$vr6=,|N$S=k0N2i7HPOnhPdytA*/%164f>H+W}nMNlRLN(0t{Q:Bgl$?Mh~Ei^y#S`95ZyN5Rh|Fg3k7H`Zv(CMX28*Ro-i;d;dw8}3ze|5)E*W6ERL.^eBXdH5=an,CFh36xg3*HGS75%WCx8a>B5FZy?t#B4Tp}30xUOOsS5Xv:B>1$uF^7eyr6bZ#`Wr;/4oHW}K3>ep&KUbxze=B=q&_M{GU#)gnGB+-SU|MQ;`wwUQ99*x/FmC-Oo&1WG@!1%#{5RRSb@t(OK0ADRrmvntc2:*1@h-&x:entnDXPgvh&Kf8FJm{yJ,2xnziM9{7xg-Wp^e5wJtsCSS+(6Ht/2X^BiyCXW+96_2sF68QZEbWp*=H,n1b`ZpSow%,b!2k2(*}@,1_yBc2uxgEmzz).|Qw|R$1TKDi~P{PcB9&@i1u&n1mM9dNpM4Xddi@s04GUeXd|~1;Tr:#L3Kx8d-2CLv$3stu;U!0X{yhd~^iLTM0WC2gG5MJ$fvEM%1oy(C6Be%Wi7}4Dz/m>zxh3DEHB-/b{oE_V~6g-rxto3bMO/&R~NXGFGLh~Pce/>%e0SA~o)!qJogD-,M#B.XWpV^-ZBxEq+8u*m*yo`3cPwz4~Q7$P1U7!O2;~e1v2-8/0w}zzGGog$W#,t96+R`6mX%gc>5|o|VRAb5hLg0QWGNtK:Wxa_th/)z~{36{AZ3=S8FABve+/nHT,WN.nC_C-qkcr+Ls{gs.s_^c(UWPf|6DJK*R{4Og}`>gDGsM3^lCKUp9azpPq%TT?3eM8X!.Zx7%.o?zUZ3~>@TLU-E76y}gz_kAc,0C}r/:o-QHVh@nfKRptMh;>=zeW)cccB`XSD-SqLmrACZ;_ef2pW+5bb4JPKe98&Gc5v0Zv{40ed7?#_t0GA6ySt}N&m;Bmx6eQiibN`aK46kHotWE2=5^WtT6ea?S(H!`ncG;^!;2d31C^:{r5.Xz~w+g}>H.!&#Gb=7lc@:7s_R1GFlPgSFqi:*Zo$P$Q?:H@>b*(|z.LB3rur;z&vn=$eWy%aZp$&.rJBhT0iiDNHU-Ulxcf8q83PA%BR7f!n-&brVRxilWZXWFr-l%GAEylaZa=+X5Rl%m}9*rBed`d+21?1m(*wHwi,fnKqeB#MP.nHM^+dFU~#??9*o!)03|u=zr+DB$vop0?N$COiN@nFoc-XE_L{VnNvg`WLtbtSgU6rRzt.yy)n&TtPQRCThJL``^EKa3kr&qMOE=DDHl;>lE2iw|t)pF8)XQ{s5f-|-T0_.GFu0lJx?C/5H=/#G*Rs-e$sTpCoS>@6ObAE)to^=cNKg)S,FPy,~l^6_n&Py`O$_)erhrfG{RM/HO6TkS-AFAbA@)R$n71E@P2|NL^3_g5,Bab5+H+.LW,pMpv6&k5;M_)vuK.+Xp+dzgpG_0mfd1:#d..)0-;Ac@kT?5a6R1kXE(DFz(}e,K9tRu;Xh-xU%+?{(H9v~d|1GGB{DipMcyo5=v/!ry?P1yQmpbZ?$koLo-X.ep~OL-@FkE)zb@R-~:D;t#`F/h`zTC7-?OWy7$F*pLQ2z@`9@EVuF|PJS+4flNpVVPb6z;5u}9/-e0k4Z@aJc+Xt+OB3q$eKc`bc=NX3cF4}{SyG%9s/xWsQDOO!!:dt-_aQLn6f&(V`xDNgQ1w(zH8Z8v.xiMKQ+%spQQL5BAFiPka@`dy!~Ub5&!*ikpSJ!)tC*_%r3~S&?;CL.?yidGG,g,Mvy3a3MAcp7SW,82*knC(7wz}^>Z1yt`?X,W%b_1GsG}3iTH#{7f/1Vhnb{:dhrw:W2&$pRtZ&9Hm;ihcp.%uR:c5E|w)Jd(N`u-itEn5$;XUR5FByHnFfFzK*e0&TAJv!:RQ@hPR&h_6|iTv=pM;d?-/~bc!Vz@E/n)u003h2@ur3t2T)XV02agHphQdZ@5a:m&ET+fb+8s-~>58ki6#W7Li0NydGe7oX3.5EB^bQ(rSAk`dOJ%x{=Lh:/9nq1z=XEZy=~CB,QugqGAl,J+N`RcV!`tP.wE9FiN*a$3/fo1K+;F~!+3{B#+pyGncrx,How+^G:M+A7e$Qf>x7lbZb@~8fQ8G+yc.0436=,:G@~&4At$>lEUdR+HDB4U8{%o+AKCx;T.Jw}l-p&=/qRK%tb2`(!tmls_R09f1JLb9y>^ycO}vUiq;wtb;p}zX`:2vKafkNH#:L`4-J+3U7kshUN~yw~LE=*K1ilrwAOf%Pdzlq9ApqCZ+NKDc;l@WMZ9i+Q6(=sWOAFpC%klTH3JvC`pOMfP2!RNyLZc7}FtP5vc8E4M3F)lR{%w?tv8>/};O:tf$)aS3S/wX/vwO)-4)19K??c+d45s}X8P1_;:RTMHn_z&sW-w+bzG9|&txk~3W*Kd5`@0WgzB0k.RfN3DwZNuo#Tk(,vKqlg-kV>aBg5sD|Lim``h9nK|)w7cMwz1;(t7u_0dL/~AxDA>XNP32VuL0#1ylx5C74-UK)AtVZSz0$,@Lyh,WrAxqKeah>rV4w9W%M)@Vb:UD(mdf2!4z*)ni-QX5rz0O5PBck&{SUyLDBGlD5JV!oLcX,RcPbJ!hm}^SugMzE*b1w5z-?Ly.3XW/;SDq&^|%uDPq+8vf|x}OH%Dg!.(67@lPi&_-2*q`/:ds>:/x9p$+|lrn#22-.U7U-*?O^5d&imz#&1cg,ZeO7U6uP.agavNVsGf-px,6n:Z1r3D7:!yHD=45nw8k~@F2mS%`)O6R?T25{G2~V=O,M={R%ngw|JnMF;#K3Rwu7U#ezN)&|2W:h:!;8dP(s!2W%A?^U9xW.?W&0EE!/9hp~;3l=ac.(W/J7!G#vPWq/Z$u>s/}gz}W1cl}XrZA83NJ1@$%1*0%T0:U`S0oR}*kiGz;2:qMq`1/@zyQEyr9a:@5kTh}d}SEh@x3.M=H?2dwma0$x_|yxx,*2s^T`yW8{naOGp!3PaRWtO.?*JevL3$6Rf&l9&q_|)r$r~,y}|@ytW!JA$f(d%##W2`(gh?R9!hRA|xMCz;+)gL:${(3ce1T9ueBkUhsx7bhxMT3q$8a3c^2UX&E(:q+ciQT7QFQ5U7~Xi5(#Xne+|{>3gUHNbz{QCelSrJm1KiFQZ@*:R/08rGfCK+~)7;8.iH6ym6zVQr|5=-3|H9u#MN*1S+P}ce1{!LeM+>:H3sSm.;y~6~DeyuC6>N%s*EFs2=-atu`Lc,nc+fo.tK(Jg^ae*Wf?Gz>8p%}m5=B-yh6E,7%->tutaC}J!JCZcK5m=7h?4!~%v.g$N4%nJvu2##Tx4Ju609dihTUm5T)a>~QGWoE$pF~+zKhb(qiL#HQx}.!6|!tk,s`tP,s^tMt~yDkk5B6}tnd|AuZ$c,XGTuW!1_/k|(0G?q2V3`&J1f`i5Bsdg)7~F:*MQyDF+1Ny+=u?-#@(h;hT,l`GDGeEmuV5{RTCPl~fX;T48zN2-w?ed&VH@2R9w*p%3@9JzQeF/K!$>E/keQ1w,:ToKNix``qgp6%EB}~:1D;FC?&2PH9DV_3>%!|L$s?N*wwg>FXU4.$Wt1c3BR0n5traW#fhWmEV1KRCK=s~-&B.oL$oL,Jr`}F)RXi^FM-+m6pT0P2WRti|Um)2#~u@tNR{X,-bGM6pw+Z/#V8i!zRgs0fEAe>&3U=sk@h7-kimV0pU#3#t,:b2gJ)nl0y9x@%Ahz29LNRyk1+#h~UJ:a|0*tzl.$@D,,?yJN)tO`l!GezcsFLa>7@|MhcG6WL)Wgc~F/Bk|*O&ue6$.BN47|-w=g1MeH??S*Jz2D6?nPpqo9Dnex$Xx-EEO=mic5s+>y9/JrWQ2|q?p`pO^0;LhW0#20/QqUUD@.FT2mq~G{xad*(HLHOAO?-}%N*753:dSfBp{Qq&B7omSy/e;#3U0wupoUWX4aK`|#QCX?uXa`5#@N|k:}i;,.)-qG?@sB4l3Rn%@qZm)^.C!x:%D}>eXS!.CgH$9>JaJv@hdHv`>n_~~vy0;XnfiaQqHG0z7|2*EWZt%dZBUu?8l4;DhgTx%vX_->B@>wUP&dN1gx6Pon37ui;E9V1@Wpqd=HtUT,rkPZ>f~DSr+oA;iE!9>hZp-t@J-+zwaNff+8qM}:K`!|-T@!pAMba1e`n!/,(f01mZ7_RQpJEM({hy$iL70/%)nXb.Q/mT9O!k|=Qa/t+ie6En,yd5PvdJZ3z!,9O?vF2Vhfif06}y.sO94,6%=`;GEMnH`LWd#S`/U9?!p-9HDE0W^*mQ}9SAfw1i#PPAy*EyF}pW1$%nP{irEm#X4W5nVi>(H8fGDx-3>o/;6u4%BPlGf!gZx~>:g*7PtsyAG`=,/)efiwrcAu9cd(7e#3RHLL=*;W^()6L>@t6p4Om^wMML80=)1v{1iEA7?7mc23Ay.WB)gN}cmXpLdcX>w6pa!/my%R8d)Psn(R>zx~&R{!e!LqH99emGu9FXx~gB%1Qf~dbnyDi1-SB*^WwnfKH*8%>3+6zxaN*yG>%lPxF7twfuaBhKq=uW)82Nik-@!LXh5,O+;0ur6lX@E-)Z}|:rPB%k6>C9UrNCA3G:Gyk9uH#P:CS(nH1rS0$CLfssB.)Mg609B;PRNUJqqPxS$dSG6=Ao.$lZ_#pAMCoE(zB(RGCO3mAqpV8OMmlDDyA%D24+:LEhS-JM5mx?6h00Zbql*Uge}+k:d+_:fc3wfOcpKLfQDi,|TZQ>i4QL1`6zm9G++Ns8Lwo~J|,3a&,h3(O~S_f9^`$5iH#8#!~ci;l.N?T+$0tF=cn0f~_*w1td@@$s5Msx=Szc/Wt:f-%Dp%c~2s.Gu%ltWlD:7@|qlw38sx4H=+30UNkp)nXLJ5xovc~V3H+k:ZCrDwcs69/)|sbqySW07oVSTzAQg#t2H!k;CxlZE-0`M.H30c,:zAUg)HFVNX~ef*1H}@HH9k>R:.>b,A9WHf`$5@JiGz{mia-eQ3Co96htbTh@-gVgJX/$n?*F(DfCy4)P>2RxMm($&*gu-?/iCrGqneATdTubK*3Ss+er*tdybO)$+HFg@;|Jfx31@~&a2?#N63_wEzp0)MkLMgQ@mN1Ef0%)k0i}h/W3pcxGi-U22B=EEiUQg.8uR9Kb?n3iN}8*W8rrCHg{w|@(~qSgtAP$0C:oa?,UDVT|?L{O/3^H_XP&+y`NPr.lT}_u}J?s50V4#dd|apM*HL/n:#R7~s}^D!KE)hTMM05DeSv)/in=*?-p:.72)6)91Sv=qT`^U8M9&2~FE+S1&4>7py3,MPz,0xu{p#;`+A|5d_DyT5kcPd&wsc0+mn0SW=*p0$y7Nt(xQM`:ng5b3O1A@ek8u^NJV%QZ=>@#gk,~*,+vSkT$/?paAXN,P{G75t4Qiv/pi5inB#:-BS$~1mTh0h?To4O:&Py,,3n0^0KkoX*-2/#v0>B.WM/26;yyF9Bd@$o$W6=Lmmgac,>V9TJB8myvGkv?D`zwg.mo@e;r!n%!T)%#0DDzPKG#&On82=`w>cML/=>a=Q0KS%l)sN#FWk>ebnnv_*x4iNkFul}PKp=>qODD3U+/^7`v}%M27H46rsi5iPH.CKu7}/uKLDq,1}SW,cDTq8wJZ@wW:tz(Q(haJ?sJ:$qOP)JN|d*FClD)Tyo@R%kh#P5N9/*F$7r!Vlf#8T{wWzpM8wy355`-6Ding#NmSDo#{EA(hbQ.SA@oO@S-e_k2d!HUV(Q3-?hU#O,{F|g_&:2~A-XJ&v{y5T&=e{5(n`Wbsn+zb-RJ}|:Nb4Q5,9m$m@+JfQZkpz1GTT_i/:N09e`h!eHTZ3L{_3CBTQ^v=`z_9izSqunf6.@J7eu9sAx3ZKU}&*WbQF_X}vU~nK5u)d%@L!7D>&+,F4u{UNJd`4BhO37~lda5XH!f}M@FHU`F2E.3FKdCbv~d*X;9Sup$c*8S44$dK#.O`pfW/=xUv:J@cXO|;XsG{B~vC4e@&nozB{_EM#scSh3prT|^k0A:t^49B9H9T*3`VH&E1-B7>+h2hl}L&0^(dX2?dNgKvpg%MpCyqy@{iQF^E_Lb5sdAkieE%raTXJT2J^kH9_~Ox_*pKETsQgiTqx{k&,nE,6tc,;LkD(&H3W>8/bx&73W|N`XXwvKwhT;%5vP3iOUypZrAn^0#!@iZSaWu#x2yLwre7>q$cT_P&MNiweOL|za_5k7$GT&&B%K`4xi^|Jzg`hSS*rPw{|M?a9@*fNnK8c*e7-:%)|ZC_|quLr9!>CCWRl(PObV9,*sBX`%Kw}?b4i-*e7`71Hv;km$9ViW}NG*OEdHpCmV*S2L{O/_Upn=(.mbxvm?Lx=v(iv))!S#opM6F#7a+}oW;60z~6HNmUXofA^_&_OTH2-@x>RhWSA{x0p^R:4m;dEi8l0aFEW?N&=XW8n5bzW6f#oPA~TNB4Fl(&853)m*;@tgBc__r8)yC1/AeE|{dSPf5Lzzc~3hhUfqF~;%1wq%&+WAU)4.:r3W/B~t{~.lUET/C0AUmnR+;MupdfSU{$W4~OLCW|gx.BowZ*eB|Uxl+({.3ZT}08;0B%Ay>Q%sii)t8P2cG6XT1$S9@Ow)5+uUMDd;feDCP?ks?S}FonJ8)=MR$lq4g}.R^w#Jt#h^bZ8w%T-{h}=N{u*AB=zVy{~Lkzi#.OEl!EKJ20knOf7Q1xT=F2ag_uzi5Poz9*Bs?gadP4yfTzudSaMX21w93vE}saoXBHKciZUL&Ub78pyP2m@7-$eCG(LfG2%,::*7+N9angG$e++kOFnyLv3dm0m2+CLG&,u;20>oCE7|:Uz+(:$3Huu;eWo-69`Kuz7|EO9vUruC@(Ba!Z;F&!gExQ~m#OBVT_C4weK#QL#1ElkHt*lUi5Ei/}}yDh+er2SJ8m9V`9%*w=)=*T0rRp#&cXngSvUOlO8dVcA#X`weNTL!l0~!_(+B_K2bqaW#Tq_8B9s^ZccUiB8^X+?)p|6%F2^1Wkx=Sta5/-4m,&/SCR&^cmSil0qv4~DV.X$dsUo}l`9{,0!NznMEAF2t_8($gN&N,dwwTNrr}e&+A0um/hb**8PZquK#xdEM4~1R6{Z1h+QbSnGSk(TlUal2=|!o6cwO|kA,#z&-_0rG`GLL)BT6ky~e?bLGb`$.JS_Z_uLrL(>!mL&Ws$2u8Zk|!}29H6s?OaRK9wRDEJgGh*D(x6B={v1OWO&sNK-Xn.XRL({2^K5f/_Rp^Ml_1CbCnzmG&KC+7W9yZuTX03m/Diy*g*8_GB`U,!#{6GJP}kr*Nz8vV7Er$%-4yH>LB7`ZPCJ/sqfRCD3T~}Pk*HZHAO;Fl`C%O65cl$$ng99Lhp=$0)c#@?KGba``C6e3bDvqgte,}7+|)*L}rB|S_Gw*v$/vf}xpW|fux##C&f_e9(GPr*>#H(9xllvHKF3%_LUC|,Ba_.@`}DLqOsfm^0r8@2?4aqHyC|V(>D@@xb)r8iAp#@v=w>7Z@*HB)#P,rAm%M/$bw,~yT7,gG.%&U.;3&5Gyca?gc0lhv8Z?S2M6J/ytZkUQ{ii0&y/JCPGw7ZfdraGu/cp=EJlCPsL+*hz`Nqtt{TX#O=&|Mo=Amu@O6s?P0T{:v)#ZpJw:Mlx4&w>0,-u48O1gfaLN(kVN&+CvcN50}>nC3),?^vUk(kr~OU!bO3R::7wUfHl_uyhxen)0p9q89+rp:a/7%sZ#7F*d%,KdG&,32JXPz6HtB@X2oUR=e/$0})pf-yc;n;Ec(~=?Ph@W~|H8`m4OgHTw~Q_y1WR#|ryo-1c|ze))kggMHraDO:kRub3*_?GAPG|iB@AgV!rSyQ`oDX_k-G=LWXDn5kA8Op8FRsz;P.@-}.^o=oAi#lXCN9+5{{OQtk~k^sK`:xNn1qfs{6Atg:3~PAZon/!3~n!B`hCF0zklo_UD)eqv+ira_*Q-6^dlOmJ~wd&x|dAhy:&s>^q,2eFkQ5./L!mG:R;XbqQU}LP#X;#UVy#a-O7GH9k(O2N.@.Lw%;v9-PD#^(w(2Be#~~)~u!mKrE{pa.SzyrUDG@EsZ_xX5!nD?pDsc/>/;JA}tz9#sx~%cu@{1p,=u1.P&%?2KCG?7V;uTh@`q%8,Psk=H,M0$y?4D2bHOhCE&6,eCo>QPC8wgnlk#$0oMMe?XFTzzkthiTGg~a9hV>O/@l(,XO|h+N`i|Uybt&(8/`keQHZQs,+Sef}cq_8b6xf*?aTM4qo+|~KM)cU{%tuP-^xyhS3lww9Zs{u7xAf;Vm78gesAQO%i~LQ3EXMX,6Jn`zr7n*iFwK}1~`=m,!-rsKxoA&GEf+nVhOGRUVoKTJW-&3O4TyUT?8G)B)n>PhE`udMzd=d&i8Ng~x$,+H/-=Wr$33w2M2DZe,Z!.PwAxi/b`nU,u(o9Gnk&t#)X:T6RECGb1X?e=AmXoofDM~@O%NJ0s5rz_i=u4(9^Z&4n+-t(zb1FdpUpOhA9N~JM_:vG2Q$s)+l|Th6Tm.pzGCC~6i3$!B9)!@>4HzA.10UmKn:!F>9oy`J47v%_u{yd8lvD4Q_cvx#0DU,9qd40x4OF0+mT3d0G&,-`a`m(rK:ze9.ED^H6:nJTrMtFu6=#~VhB4J1`n~QD@kxJU7l$%{}4*8KxNCb>mMf-cpa^C)Gq(,79?=g)@CG2|5uTK(P))Sh}LvOgnWL%mGL*sd|!.FrkRxW^3NW$!r9q0Q/G7+@V?TQ>~zyw;QF1Ca4O>/CU8w#MVqWl:(zXqnClkL_#8fFAR=)GO-X=s%!tfVPL%bWl^F5n4h4ZBi5vaEG;MHL)^*q`y`MdxK7$ynisN5UXy}AF,9{1b:deN!yEyMumd#:2p(6z6AbZQ-4t$}4lw0mdb.HLok,W4xsd(2CV:NZ0`W&A-!Ak7dN*E0q>_:{cEQ$;meo#p&sJZ!~%|TDQX%ahG)W%^zuL5.Dvqc%Nxq6gA5V#QfP;L>R8iJ&d?EDMP#XeOQxweMr4=!`Dsoy49eH2ZZb45518#r8Hv&W.pET!BK36,~W.OocL^X@?&%>0}}WQUvZsT)5dP(p?wi-eD`A@5{x5QQ;bQ|zvBT_0ll:_0?U6))OKy4#z_Bwi5#cOqloa8U@N_PZVqBx+{|DbyPWd&:x(y7$F0%QS4nvv+w~B0;N:u./31+LkJ_E_~qkz6b/_W,/Ti>MWHu,W%$8|6W-GgHxRH1|&|tif>@1bEo~Ut2v8pm2va*x/X*;MplDg7#LO1b6m9G#glHc9~tyQ07nfwB9p0P3aeu*|sig1G}g{S$c5PR+(-:P@nau:`:0ux4+tM|*S-5R/7=(Ru*(`2trk%/OzHJ0:h-,i8>4TiNp`SZFB*#)c5thi=F&_196JV1x_|JAu!>L;MmFpy&hNPSO{/7m|G?7Nn/wsx-udyCDX3.(v(E5&Cnoa}_/,G5APfrQC*tbvXo2.d!tbdU8JA;Mv!kMJ>wXi#g{pH3dU8=u??0rV$0-T-~$!:c/6H,yk?yz-?0,V1~x35a_)p.&/m3/wdr1H{oCJ~B!JF^16xFDy_86*d1V{nVC%mq=P3uVbHgl_l/Ac/e{=,1X$!^$G5c)n3.mROy^qa(_CpF@MAi*P1-PqxQTk&!X#QcJ4:FRg)yHR_Q2aOE=ZKFKwK)w5bob@^+ShJSPpizqpw1Az2|_MM9}ky,Z0a?-B~,LTxUROqTV$kC0`uio}04gEeJqSE$z/ii4%b1Z!.{(5e$?*5wyM!C1Dx7-)}d+HB{$9q/?|}8Hf;pgMlpwd7}17^d?O-2E#Dp{-#!gey>&Do)nmTK~ulo?zL_)2%k,Mhp~~3+^FE4mM{wxJWv01wT3xE9+zyK).HaW6p!Of*tC/swZvHRph+s!QiZ{oU1m4v=ckFbX3L}fslB{}|7h./o^ZRfim^@g^3gPQL{y3!awpO&xATa/{gQEWrlQwsL1UwAcu2dM&Lq#81D(O9eVg86w!Jfk?B*D8xc-XrVkDc%fl3i,8PTb>#@RBA2R%:?ypdr;ig+KW:`@7QEnc)DVwV*a:816>y-hS)CCQ+7o=$/0BM}NWR{lq9kHQG{dk(,l%{.?acQw}>/c*Ox^+(0Wq_Zn03A9ubo91%eb^Ki-C|2q)xt@~Xg=5m_i!X#(eAMqw)(*-baDd%){+kn;iDEXt})gE$F>#,U!u:Uh$BeR&7bE$N;ep-!lbEs!1d(D5MoJ0e+=lJwXrLU$!r!iukg,g1?RqLS+->Kn$,mw`SQ5g;)%oME9u=zoqp,:0^U;lq7.9;oBQ.6a._tRDsu*Z,DifGhKbbN+yEJ/+TVk5fX;rp?3O0ou?MfD__gt89ENhw#(tm_Pf%a>9dw/AO!zW?1aZ;50Dw`5chRFWgR?#O=.Pg29Wa.)~HuV^=zt~g3VOdO2;@%|Nn3aEim%#~acXqW_J,h^vTm6X`lC`2!M(V_,b&_5m=}&7fEc0aA+hpaEOCpxS(~A/QFHlA>(Ul{hyB2ghKs2G/fkt+Lq_ltQ`+{mXzi1&ybef0)+vo+o0n:&>Zz#&f{ruhREG.P,*tE@R5?Bs/kN}Cd.V|$h_NZHf&`8zEF=RNbPt4bEfb|>8r=q^%R|69`iJNc,@ZvOzW_/rp9$ZCnEtTrOk)w0y8cOZn}Z23J2+F~_>vgOR~eqL8En|5pQVbc}7b=_t/i&z_0=NmxRL~}#/MC.Au!s}=VM**|>43$^$WDnpCMn(*G}P@z$b(vEaO3}E28m({4Ce@q`~>|cU4tl=(u%kUnJZzhQd6fX/9xu{B|OJ/hOs$%zQMW>DmGDvCf~k4DEU)TFPkZ8K_f>-T)&_)3R$(eH{#R(th|^f+T*u|g>CLwnDK`4t@P7(wV?R_%#UXoy_%lO=WH774:Q_`/ya1NCQtVpW@STQVfJ{4=K_C=RdCV&v/ui&QQ>Bm^>w95J_FErF*9PkLLf$ZZ5xE;H%4tS8R3e%=?JCvpaNeR?B/Q`Z%`D(Qo},3vVOgDDa9BZ.BUr9NKhSnF4.qy9s%=}(D02F6nBQs(w5u{ic)rhcN,0Gth>xJlNV_,vlJzH{m&6)}A@m$7i+qp5=!?hr&QmaaWZ,e%H(?43M$:i~&|nM(@(:-b+z3Gm7rDb*4r6fQp6}z^8u$J+ZLL-qJ;4i2M$M}Q}.`DXs9R2e-$yo(xkJTq7oslZ5GB%nr@2=Mx8e`l-t_&58ZfnOosFufi5VWeAz7lW:;fzBSP7yU:N;BmqD06WM_yHBbAfn3D>O&(52+mX+,!-.E`9vk-0bzPkA2s>D5s@!p`@v?EN9Trc>uz;@^%7(0|929,kM}/3zqyidF6Ri{prUp&UL).1^-lNbZtFN`}pM*T.Se%{MSSv;XnC)GtD|Kr`@18*Z=*aWtDu^0xif}4|kdp~G*L{#|@L|Pg}!$z^MB|apKRlvuz03.:{QaC7x%LkwDzVBWqxpa1e_R;Ksm|K;L,.,NzQOr;EHXaM6(Lv$hhJi0Sa1H!7F_w>Bkta:stt{Sy=@>`l$0SrB9~0WV6R|v8cK8de~HmhuzC%)UkR}S#ZBx$(-Z~Xdy0TMsr~5K{~|r.baH00M{9R4!8=KCZ8dyJ_=%#XC8d18qmFC)3t6ia&r`A)_SpTi^_A0N3,F|@W%1glBAoSiC*p`r$1%-*_1(usdlLg+qDX,i`KKG*tE8AViq~WzLTk5x>(x;q=,lK!2vk{SR}ll:V|$rgTeXX}zP:Fy`RFu;a!4Cx?/aMOrDvB}$:(uXiBbw2u7Fd-v#hu=P2t+G;9Ec.$dB)>ydmi&u57uRMqV@($5BfS{F@hhhFB,;TXnZdO9&0@oo,k}NEBl,2pBnO0+&DQ9vzywk+RyX>p@m#6us9?r&6l2@DaaqGG!v}9%r@>>:X3c|B}LNZb_d@i?Kp28n}L|S?|B;-50`o|vZ?rHeL)DE#QMt4~X_2qdGh,Pc(Ck5%.^X}!#}XNH1U79g5!R8H5F0ZnCzX^G^UUM/=2SX5gV79mcfK&*PWFu$hNqgwM.JH?hhfv,SdCfD1B^O>tW@t$Gs-@ZMoD6(#4%:KtN:dHg)(b~8JQTA.nH:%>X:Q{2kJh|dV=dmqFQbwsf{A!fLax53ufWZT(^f6QDi,mlFW}6C/kDkq?2;s=CK,~/{9vl8|-W~JC!vAH9$c`wmmr4LMpl74hx;n+yDxOkq~u=&zhsF>{8VtqFlRZ-HBk7q}PN{qrKk?d2v&L{,N.6p=q{WyER?bDwT~6*Q62}1;z{LFDM&?DNhWK7!dNnaJB;{R%.2XiAnom%)Q>+D3`odRndat,iQD,3mT|sMAP%2s^06>k>l+7LG3):L(e@G*$(?r9ag2o$Dk?6~|otPMBe^2|QNHK#Wq~Uo,JOp(iBR5ge?eco@V.:Ql9pOp2)V%FaL/*|k=o5a5n.vxb>TSVrmnM>6~z,gSndN4R&`@l+:,gQ,zau7hRW6=~P1-2xZ9>D*(onlNymZt1hs41u2?$sK1exb#G%!m)~uhZK:!5Hoxrr)h.uWXCAKeN`99`gQ>?Ra(FG_S|%mB8e?7*4c+sMU=XDlOS5)U=yh`$J0#Rf@$xZZ1k.^rl|,W;dbumB$(|50l.KZx-D5aT7wtCG5azr;3L{5_5*^3cPHt,ylq}LDyt^VzZP%rb!{uv/_bJd}?X;k8:|E>H!w}{:dFOG1Vraz#f+SA&,^(D?u97Fl~|uV)mW|!4w*Kx$Dq+`W;*9JT^/:_9w}%09er%y{>A/?{?-eh;TQ~(5GHWzTCRJ8B|2;ol=SN|_|RTW2Ji.a>GU:J2v|wX!eraVG`Q@,7)0`q?`xPHz`yp6s{HP5KXuXB9P449vSGOgu{tdBihH,#:2}u%o$R|FsGMZ#$4%*yep%i-:Fb^_4ze+9K*%Szmh~GCRHF97=X%i^miX@R$n},%;|:QyS4nMesAlGMM_}?,hB:`kQye(J/cwO59o>O+-,FG9}/,=9Txm;O2&;ZsM$$sGRf~w`?JwEnb?dlkJP{`X6Vi%bGl@q.w%pRkml4wVqt0#bUocgMP8xclrvRTZtHVd?$OE9b_$7N~bo+)`WQ>7h#+Hc9T${e5?^!V,q$9MmnUp5cJ1Du4S(ce`~;?4w5VZtl~.%oBnimFelTRA#o{5e!sGbNVGRc^%`ikp3*tf!%DhD?P#(_nXTrx$M^_cga-W,4Q97,BC;9&@/sw_0A?.Gp037DM/T?Byrh3N(3-4GCx{Et~,!%#6l$g*b#c},xeJ=`2sKBK{UaCt|RE9S?y}ZZc=Qizi?>U!?)4v4Slay~iX%`UQxx~+0ep,$kM)bkrDphf1w~BFrcA&cx72GMmVT5(~Ut:Lmm=e}nxOOvbBS=Dk36J;S4+`e?b4c{V)?NpDBGhT-z,`,r`Nm$6U0n@M17RlZ2T!3x-56mz-M,)9bt;DVak)ol>6aG&N&HW4kdKe1|mNvB(7;t?.Je;-vNB7Ck5++@|!yqK:(xM8ViP.fREQ;2nZ518/4M!P4mE2&9##y(HJss/ST@JrE8n>#i7k&Ry};!?|C#)pi&f0bo{>mWtz{Le-HroK_KM+Ax?9m(Ti`:XPn:%UGb7,iV%7bOOy~H5vQ^x=Hu*y%8mWv%w`n30(x;B^!h3n6)QdJ(3a`;V)zX4$MBevn;wVT$A:R$aMtTB;KMaq{zU}-$*G&b?N?AUy(6q8KRf{OyGRdzwa?XG_fRyOQyT.T.|FXv@q5A:cS?DPZ~Bg@o^k{SETyOR?xp@,^+d2,t6uae*,7)r*mHh}9t!9tHA`LunU|DEPck:7hgFVx$HKeSg*;%CnZpuZk6%UN)*8q5ZhAE3^.|o;qhJO39vU.=x:{{~=xGa={cmh.nJRoDDxce$6+>(uDEDAn_~u|w5J8rHw*mSSZDkX518`xW1a:pb.depkbLdg_y&q!5a#4~^?e@uXOh95nr7EH44C2(=~Z2X16X3aWCWk)t`^D_?8J6oh9`BsRd1}87rtL|wt)aO3Tb_?6Ht1)5W*x5(SPADrf(n+Kv}lLpU!bS2AXPkPiUQ,5%o^BB)rGe}C56t=p7:asSn_9ONZ0:>X~yd{c~_Qs?X>%h;3e_?qU*^GH.l@{{vPTSgKh$.0,`q}HKs6KPu):Sm!B+agUy#Rwq(q+(Lb5KP.oM=?Q~zcla_31,^ft@{-qc~v`khZ$DwDmnpiFM(PtAXEgmO`=Tef{!$T?_+xQd9_{s;^Trr.W(?)WiNuRZ3F$k{Qaxi{gJyW#Dc`scpP;8(z1.;%wncZirUT_eo:7Tnc^0C_%r{So#D/Rkk~qF)p?(fB,qH$V%lf#&}gu7pDH9O4xDn;>w(&rE@X^P^&J4?&K_l?`PQh3q3+wiy|FrKJRE_wp-d#D4JnwyL*fdv;gS3:)H,Kg_!xSac?h_MuQGq|TnZtgX3eyl*}Je;VOx5xdeg/yr=KdwWSllfGX:Ar.!``ikWM6wa?{&B0GiwP?X@M7l#uc>!M6@qDvZ>T7b:VMc2r9aR,:~>_d0dZg;F9lD_DhvnWkC2fWTZh1Ne!|Q`2hv`;GN0LRd2,*0=-?rc~rdxckM3Fth19z#?;/6#ZGR_&U)P/fl,?LtZkdwplJyx2yWWp8EJ;=*ZxKiKWkf~H5bcfXZNa0%@S0^xD2gBd>$yTLh6qUzG*A@3Q|H4!N^8*nndlGX1a9=am(*MU4/zd4?l/J6?=q$nHk)y5$eJ~18hmECLmslMoUQDrA}wWuC-Wx-gDN.04$?tmNlK7HMf/wR!}!O3q1LtQ(/sT@|?(VHFe+o@N%A}6ccaTa1Fe2)|apts@X1JW{_;.Ebz=4}x;C;zQHsC?#6s~}EP:aX}3D6sGr$U|79)C+{Nabrmd}!o$BXb`L}6GK1#N+}*F@Hz}/k3{t3%_SvB9r.bu/&b4R4:FFZN=A7Lb-Rx3$KDd0yBMa)#kt|`>AZ%;OkwQkXxsdam/SD>|){%(79K*7O+Vsb-$`J2`,,)GNG_m1q_@-A56CxSS3u+_?^cTDAW{FarDg^v?p?r50,d%Pat?=1{`GkHb{O+N-_i7zXSo=rp8re3JGf2z)cG-:n+OispC=zunw7^nM`&Sg(ni%rJm;4+1}MXwbs8mh|9/ecnT{p$n1.Lc0aLa+m*BlU:Fn&XW0Qkcl~Xg-f#kk.Du65F2#*^hq~7*r)e@4MSbSdG8bK-mOX?m^A~u=d*Z|Ay6J%b$d2!}ew=klz:up8#:iyx=9B~SCLW3hDrBJ*E:LRJ){ycOlAE;n;U1hdP1co_z!H5XebJ6xn=;K^Bw~rWf@.mX.U&)`.EC_-=qJd5TQ=`.EwXr&_7+0h$U3TMX:EmP4+rQ0wU,VU:xTtrxG$-NTO>%`gFTq4aJilAcBq-t3JJNfXvA>7d%rA9fEx-2QDLR?qEV4f!qV.C&vUp#Zo^z-0,Ph)3W5WM#t;bpET:FqJD6Mu1-*Pf?p|Tmie{2!_$/.0ydLq>>P1b^qLH&E2BD6ACAN=cw^P3J%#F>xo?,,VA9UMUTx?>X^|u-D+aPW/5UC@:qlbVketzdkNPsbeF~E)xiz,)gm{>A1:Rq!i)Q.c}g*/HR4(;`KZP(7P!NNL=Vpxvy??WttFGN#*u~_5|3>RZ1e=2Z4|dUrr3:lZ+;+UbMh#WcNgy2!F_m$1L$,%Ra)*Fk?p:0%OyRC`er|k.sJ|4-WhXbUVP&tC5_g~R}Zl@C;z+A6o+e$OAD-*k=kRxc}B8}Xc=P;*KEq(V,*E{E|7`_ZA6)+av:Q/n8pCtiCu-6v%SloMwy}BR=EtT`_WK(KD0DdRae4gG*_v+fALJzmapFkP2V$c%^iHyMA=nQ-OPh(voRWZC17RG=H(Py42VS)`*MARkhb?gaL>_M_8%zce,a!?E9B,%16{25NNPJ(tpegc911^rCXhbNn^{FTwkc&{A;;21BzFk&Sl%p(h@$Lu^OVUB`CpEwoJ06&Cb20`^6APf475gG=&Q(c;60EwB`P)aO%=Z7t(59fZ%?HzXbq/e6~k3V9#WcX,C`S(d5s0T%(x3c$,s~Vg~%!hlZ?a0_eH>(fd8&{=~>|Oo,RlNddC0-VAUE$L`!__bGpfO,!Lva/rOvHUmO_5w@*lqXQA)~%nf$K6!cTwi3.&F1PZGDPs>*k?L$(V}iu!,)P/3gBF^c2M-MBAA|X5zfu3-kO2ofRg`Tir|b^Bth8%NKxnE}l6hKq;5l7+$#F1B!MacC{tDT/=3762c6O4|{Dw`!yQf&|ZqwuO;wm$CuHdt>s*f%(K37|!Rxx!JC_%_xy=k$Usd,)~/_mg_h71X0R~+t`(@+x&o9s`$qKDG6uWya@G3*3{Sm,szl$5dZXk+N8Vks_al&Qb~vc+X5x%}ScdE^i#$0CXuK%C!kTVr`C:U;0:%^p^&)}AH`JMM,:z6NDu,vkFW}7B!;Q:P-(F|7r2&ef7(Du~UDRJQ51^i3Gi@|l=ys6|WbW:M-T7fcw)cW>wTyV=2*?kcaOXd|6}Q$Hps;R,r?UH)F}0*`-;1tWE0RLboLvMAA5^rp@L6(>R;/(hc?:MT-E.@`pe5iOQFEl,-E/1V(g`?f3C,d1>7$VP`fvU2;e8=85prh>4LPvkEN6?M?aw%dF@:`yqDc92TX*^~fQf&}N>ZLh*nSTB#xA;8%mu/JVq0)5V0@=Z~>s8z`7;Ve:7Nhpzr>W+26N9@o(*m6%i%gs>=c7qGG&m09=qR1P*0%#Q7AhTW_E%h2-&H1F4@TFXnR{cXDr$q0`1)VZF_J$n|VaUBDaTtrG:3UgFA7zB(NxDypu}%8|yT;?-@&KnT8:`|b*Uc!T#Dv+OlD;`7QrgyswK,V^~*xEN_SOob@#x$3q`SmXl*9Qd8.*#x.33e{uTtpvUde@AfJT(G~:{r6^N0=(@Wo;cM/O,aBbJWib?XWXMlg:f#NO|C)6pX>5{3_}-;R>RH8lpDqVBu*ir$w6muCPtk*k.,U8Q^o0?)hl$)O~W%Gu+cM?F%F)o7knt}E(:nO1o8L@+lLPq3KQ2z4K7nzik(zz!|,;UMaiOQ)9uCgd?Bh8bB*dV4ekcyRt6fA@o1`Ev6l~dcMFxa#Ghl,|TPaK/B+mMC;/o2zG5tNDbd_iz6evO(CbNwK*%p!Q3eTJ)u$AK?07@?NN_G+6bc{-}:Oxk$U/9oE;`lc+p?=KP;*80lZgN-ce_r4.9gP5q)~S69Pt.xX=+ZltQ@7vA3v`TvSGc|ZURvXy:;Ei8-L~MQm}e?=o!2|oNA>QX5wQ3z7cW`teq*/F/)=-V/-Bi:b,GL`i-/e/emV4*2E~,(c;OWL5Tz7Bo6H`08Z@CTJS-s=$Hi}4HEUAM@(oq$lS.T_L4BX!L6Jht_PJ,MWL5Wu@H=Gp@:0Zl-A^`DK;:w_qWG}zHmgN$hho4ot+@G)RaC%e/Qa;Mw7Kl&3dea^Fc6c/!l+%!wnc+=J2,tB:J2,i>`mlc-n|`R{@$|M,}=`7;Bzpt*a*{518LfE*+VWavvb!$=Fs3q34L+bf*3x)Pe{v,0m!pN2arURy=^y^r(npwx*iRZmuCDE8v(_*0;A5&Ovz0Tk;5PFRlu|Rq|*|xm,eZq13=Zebe&/(Nbr9KNESO`5o;)_B`VRr#TkCFGqB`:)K@.{UknKsJ`b9k6Z=Qu}R-BN>c`=_C%:sV{LV^+E-67E^#(pPF|R`e/{Kwn!BGs/Qq0JZmQt!olqL`vuxT/Z?$U;s6rafzdUiG8)uwB?U_qp8dD{5?y+HU_GUCoooytDX:@4:b:iDOkR0BMl(Rt#Al~JLo^>KtrWp@sU5u#`LUw&6}eK|bu+KVL?iAE/9}KGv`%~O=AQm;5%$Koksf;H?GJkkwUvaV3`9my{`z},thE1|AwA_GzMn>OQcGT-MQ8c,Z?0``u0dfT4&F&u*`_fDpq,qDn#VHDarT}E.W~8_.rW_c4SVPs!kTs$K;F`0vOzEPXy/)G,z8@obg@Cl9FC%pmaohpX=zzRlb0pDLStyzQT>/iwR(_h;?O@A*;kGFap^*7!ON1/T&*JR2L@*E>Tv7C)`qa$NM`?#Jt0hUl~/xcG0Evo8DF$*xUX`!pSv6i_D+Z>rG|@edGlGysdE^vuE-G5~%-0=S~op5M625}/-c:DBFX=lfoE:TTkXNQ9T7OP^E4R+eJGEmLcMXFd+=Q}QQP_eva~|q%)EvR:}z,:EyJt|&L@}a;Bk5r{_/N#,i>3X:5o{%--u,MW!{GF/zRwqE?Ep/uW>|Zu>zFJ>vJO#!MGDd4Q-lQ)@DlhZ?s,5CRf;*9r~PAoXFu:WB?_%lxL&;FEAx.G#P99ivPy4n&iFJ*8f)fKFZ5-NT1>$nTMcN:0K,P@{c8U$ty)Quw#,P5:68ch}7J/dBfWDw7Gxgi49i-=9X~*nk,k5y&AmPo0JLX7E_~u~OaRgO8:Dex.rrdP8R;+VgtQw-p4_Ua/|D6)_dPOxgbA%&S/H(H:!{,3NBo?oW}3Wtfu7TOx#id^LB/Gan;766Z1x0D/rhT)vvt45)%?KB%!`*Uyc!+;|6|V>yR-8!K@sE}7|:/:B$(ssOVyn+>+Q:#ag&G9.G;hsBK0;4X:6f(XN:1XO_:J!9+~7Dqm=!%%(CNby~%hKb%@+^8HD@Zcd_R2422u,J=h>sV*+*ba@EAaNX&CdZuB*ZTv83o1bRu!7*Myq720Z;qtyi17+mrKuh)BJ{Q4|f70oCRV@*TB=O1lbU;N8D4lOW?pXzXOkNl1Oiub3R73c=u-$:-M7faSv_TRLr}AA%8g%dFte{om0ULNLk{UH{+N9cF&,q03u8fB~;&ZpP5$${8BEeKzdW&,?8H~+L>FoSR}=JUpt!!9ozD%A_MV2TvpCH:pgUN:$m>;39p2=Q;_ck_/&V_}a){.N=uk!+N-B|GO8@mP}z(W2^Au^@Zkk39DD#w2+D1lSPD~sQ~MXzF0!.Vk`MM53K|C$7s>US*B3nmA=,7d{D(oM!un>H&D&Uwwztd176xB4ClMUK*PF{-JZ.nK5O7gms%*QrB0cU;%BAH`)N@`R$!,9Z1dpA5:!*5&=ywGR,=9w;ZBOUVX5$3&mPmSB9D1UJ!Qtt~{t$tC)!h2P1eSO4&xhZF*-CiMu%,`RU:p7mu{3vn_T}7+NRTckbp5@ftL>+82iRGuQke61EHd,,WG*:/1xAsMcB9%|Ttqq.Jg;gB/csqG#/zlOS,~e6M:;8|&g}:*x2?D)GauPDU@Q6$J(BpcPr~r|_t=Nh6B:_VGL3Dgx>gp>6!DnHvbD*_%uXx`M4&),4)Pb--VzJ(z,PzV@=>a!aT^r9#eFpzPhU&uKX5*%1MuMdcy(XUi~e~C-*XL(WRd37-DXgnLWG|?raza9*v+ks#R7zFzek|CqiezGk51xd_|wQ%G7MQZhh6fo5.++`lWoRO1Ky1?=B(z-o5LcwAPm|9N;+eR!C`.7u|2(~^dT3pJ3dXTwemW`?0d&fleP~o}BKLP$9fP5;OhD=&U,Tx8;ut(uQ(#DnyBZR%0;UAWt`{;q55F!!-=yv-dd_biUsh$,mJ/OAmeO#!xOGu`z3TBxW+`{w:q50}ZC?uBeR`e#H{um$a7PJ|k^DfLRDBJBr*N*u-L>iNELOqh%_*}(;sK^t#R$9o4G!yf}=lB/!suln>E?L$R_M0uU8W4}d0?7aG8Wbp@e9Hk`g#x-~26cuVN*/~0%{yAzWh`1r9^6AsRxFRwDU>4b%c*udm#r,$^f_Bz4b@nB${.CDVB}O`4=.5v;lM2l>l&8ry1i)416#l|WE6e*FD&,:kMqs%,Z#dA%bswx1pLH,,`aaa5Lw;x$/z;!goLn&Ac8{*PAR1Fcb/@,5FXgi;N|sZrrZ9X%D-s;z^>L;kQXBWhXK*&bk}NTUX6tGuAKBlC@4B_?CD^MV:=y3xHA`Ss^:vdz@7=$$dUZKi$H}-)6?T)%Ly56Ry$%8X/(boFfMl`o3H`x?R|)6|+H}oZMu,+u&cmX1>-a%wCG`ftX{%^2z)~t//W=LDXAQdo,|kL{?ln-=;TQ{.-R0S7TZ}TwX_bmaV2_RCCo(VeLD&QWbR6OlNb~VER$#akG_?=(k#KOyBb*@Q!q;EqNJT?~W}PX:(deB|;8@-K$Qn$vl%fV383M+?29{fAhEyiMt!#~BWUGds(q=ZG%8?+fdCbpU07>FQUSfgB%enQF6V+G=rq7vG/oD3`MJRX/xsF!$7mXM(EG2oK*O)sf>ZictfMb~c|@Xf}-bXhP@(M45lS57WquPducD@6?^i`wzb}d:3k>((fkx?XcM{=)1=!/4kM:/OnC.mA8vfHAdi*dv@0SSr%WFwy%h1g=e%7#M~;m:uR0rqhlM_4Hs%Cy8%+i;LSmJMJ+WVR+^H6B`x-~+E~V0%~=),9-&%UEkecWD1n$o!1&r^1.V}Qde3$HO,{,0|17{+2klL$uLy!_BwNnLe~s0w=onA@qz&Hpw)8v?7&hx)xRqod|p?0~ztZpJ&gal}iC1,U),uiKP,zUr&p,vOc64!q)l9)Gf@)CS(9!*}Gv:rJ-/>dz|BuS!a,CF=ElNL}-5U`9TfDTLXVKWr8KO6xEHC)S)eDAUZ,G@~0Mrq$kgu|lp1gyzW,{zs;l*msec1-7{4?DxvZ-v!wz4{m~(#+)(ZaUx}Bwvz2`bznTiKzvZRT&A:UT,n{a.v8fV/ZX>Xn;KAhGt7e9TK.s4-b8a_(sGQ60Aa)/0Fy-8-M8DP|Do{G!H:a;:!U9A%#@S0(1S--r!!G+-4S:MLpN}(CDwT,6%Rb/*fV5K32dl(J$_uVBqxornrLbiGpsubF~Kx~H3.Lnv6F#).B|$GNMpok^ne0Bc.fWM9(O~Xy}N?TV?::GhKlXWiDG*VB!~zVbpE@U!v8lpKsmH@/FZLXu+p)^P?fo.6WFS#0zClsVw/n9C$Ffb;G+@a12w(Umf6Mn.^Bre9i7)4o$VPdtRuo~)5KK`L/y9?1?B|k2@t~>0mP{BCuFLwrkenL=x970G(7iL|5w{ikR%a(`p9@$67sDL.MHsq$PQusqVs@i7zN~3D~.zw(lT(VCf/SgB:m>)@!TW$=)0bbC*}eFEp5`yPzFo$~*HPAXF,Guyf#;eyJ2S)`xi*1iNA-@v|s`aA/ym(XdFM$3;34k:+Xq4)v>*`%l2TNBef/4bmg8+`;EA~Rf`U{Z7fJdMsU3?aliDNpUPHz(1p:>,WA!F1=T-U8GJARcSR@a}oBaRGohE`+J*5pa{pb4f:/~VAQ?z4:VE%,//yfTv{g,UuM_f1fAXxUw5|:zXinevF~*JA>7@R#c5(U?lR!,#3=vhHidAwt`5qz~5}_{p(Kk&(tZF4K+SF$)0nml{9q22rd6LaC)K4$:CVhGlRx5#acG`ty/JMvy)WMFH`r;l;,_c/dw&J$Edp=BO,U3SkLObyL*irL{u6J$rq5BBo79=}+iuPfb9y&h3e4o*MTCk+HAl7:{({fQN(pxN?XC>8QA&9OZ/8P=qe_`&(3#p6aCShvl&97}Lsdsnb2`q?v.6Gt@XV=%JDZ3}A|#AfB!P7Mq~(5w+{dmA-$>6KO6>J:;:@FJ}+z+|STw~sD7J2clpXSMFsAR(OH--/W-=MNxcX~wDW.{lNMaoxEK.p/s8h&6c/{Z9d1G$ia|5g78=?b_re|:4%=o,H8*|O~s&3Lid}?WSNWbl%&r9Br=s>czRvweb:Ve43^96Bs-7OL2{&qMW)+R)BK#zz=!ta+X_3pZ`,nBX-^w`x,}a9c>}rR9+M18}=~:|o3-LaJv&{q,;}%ag)#RQk9Ra{tz{oF&M2o`2wJutNUMJVa!0z%9zP946q4o7}d^3~73ozp(JrWA$B?n!Hs&pQF/CN`LAS={$wy@Tsx@J}|9WMrSKDk2Th,^l(Al0-55>6}mB~AQqBFuu:uOG?Sc@Z8K!|Bg-J/a.os!%o5Bi(O0-axGetcn/rM-9r{_=rr^vfBvO=9&_16NFp.,u$$^U733vJ-drZx^+@ln`aNRwA`u#J>/S41&odeQsfl;_|Qzr~}EWrSwU89l7`=L0vhT|}=FKbAD2k:o&qlDqAL1l)6x/X2q$Q>4#UCrX%pU_#_#WTgmd?f62g,pk|Wf{}zUrL4AiTKoz*N,E:3SeUr^vv1fz{t6|6M+tH$^^k&32&kXV?.oJ!a#W:bDe;,oPS8aKOyT*tH%CM:{Tb9RRBz)EkCwF=v}7x2qn7mm8Bw&HztEcp%kWvCgmC9kOeJoVadtitOE($88:g.-qW6A`X(H-_f=+;2e?$qK$vff{qCxfo)^G2o%yw0_;$(K@JFOueX@PAc.AiHe/mLgZ>>C/#%T&Q7D:~+y+hyARwfq;>WV/Fw`-ht>n*:Tt|s91x6KL1*u5bg^=l~E.Plo`?Jqe/GNA=0}{b${ry1Cc`yoRb+8XU-ZyBvs:rGeldF5~*FwD>;u-zmko`:a+FU+6h?yS&(TbWtb*:BN~;&vxTD>vG;>P>}=H/C3@1w`Q+dR1+Ti3~wzN5lFL(6by?HUh>@@JxKlwAp1i/SaDE1DrF*CE?P{zo2PK;p5Ow#SPU+)=aP_}N37LMoW/C>dq;,aWOe!>XU*&cV@E3TNPG!e2z4/MHr(;_Bgb>rZR@#$.Utc9;CX258KQe/qT9A90?{!7|e3!8z&MXdB_vVR|WDE&RHRT~}u4Xb91^PN~7o~#{O*2&,Eft^2}s0wUxt;m8sA6o}i,m!1h{MS9(2fT5c5+oel~otouzEe7dZHnPVp8~zk|ldzR%m}!K|WG;VZg4*Uorc;s>kV%ech01L>Nc16b?,E!+~R9F/)sP$23ggpqZD>U=GPg6;1B/%F+=W^=e?_e-c@Nz4b6S?DTNFv4JH/|=nir>-!igg~^xNLp/$tO,DoQ~GNHcm>rC{25NC9)vx4RxxSQ+Q53Xk7=8Vi@b_BP_r_wg7xs*%X6VthMXz{VW0;dwF1x9Z2mHvm@W*b3z1/lU~R`ooq?0qn~JBq.,N`ODE>$r+hp:gC%OSy#V+Ma1c!qz`)P>b`x{P)lhOqlWe:0s;Ti@iH*85^$o0fM?ZZ4}/HSAfaAN;LDy20Ee75lP6@D1$6Ab6D.e4G~D5(SH+aNfhe~0y!6f)AH.@v?)K90>!}>a2tAE:~g)l,O02zKAda`AUsk^(y/.&8i,X/tC,ui4,1XhC8s~ra#WF-Qd@{7Z^EZL#S^~rH1r.3!uzD`&-b?dmtn2g{ePi&yU(Z8tFpn6du=o)dv^Z@__;u9p`q+1,/a6rp4S1!F?ie*,qi(97*D{qZgEo-Jgy^k@39udy9cC-DipzqNWO_Qta_~(bQ~gMs+?.(^wdG206d8$!ni~cGSS&MgC{>zDn{5y,,`=u&XK;:hOO4*Ez@M0~R:&Z)xXXTLzhX=TJ|}l4aw`0,LGO2@?uOufpc%b(ZaM)i=N(xoF){F?`zX4}.auLt0d.87rK5B1%fg8qw05prWJ+}GPla+mBT!s&2la>?-2mH+1b)PK}6%e|XLQUvhNX=}5G_vot46oQn#awM):#n}Lm~b@_xAW|clBZ03wJpL%K{whNxzH(G^k5D!zi>T=3)8W%v,gpd@>ab%i.`DuEkogdP{-o^a};6lFTP2r=/),.poV%>fC)SLq3~M~$nf;gOLkNB6c~}RJe4PwzAD*#+:nHuy/aOK7UFqicx.}`S`STC4q4m1!}En{lKne)4;*2`^/?77Ml@=7K=0RS^5R`d{n7qiNbA=e%V#o`Mi/$t?qe)2U8?yR%29U#Oan/bZQw~aD#?tcdHB@~uNo(*|dv;2M9yb&(A>g8$8ut~d5~af3&NA_D|6SP^2BNq@7kdD~4@u$oP)Jeq1hUbeDQ%M`KwrKtVQ{BwBUgTyBaaPbh>|mGRQfH6a@zGM.:zau_)Pfl`=QHOKSyRx(@HW0f`O&l3d3^.uq;K>n;{OWk/>tWwtEZ{&>#.P_8aqPb:iz$i6(>lAt;d2F9yK,L/k?*bft)uD%ogJ0Lo7&ud|S(dKMh}b_Gqfixz|;0KR7GAvvhi|:aNkzFm;GtNR-+P,mMA%lJa`z;6xUfFiJKU@T3XGJ9$2wdQ69v,2;`k}1|fnWP^+4n;w6rc?zvgPB99W2:kk6>auusvm`V{o7#H/b/oC)P10w1NldZFs-{7}|2%4L)/X:)y)M4}O,1UKD&;g4i{TMhW$2?;BpM#7L{H_+AUmm-~w{+)48caenK7>J,nKv5y=;_ZN5k-?Dcx,4u?WHJk!73LV0vOxEZC~Kv?^/Z8*@:ia~ucdmE.}eQ8!c~~$2gnRkmkwDuL`mSnk+2l%nD56MP.,19a=)O!N5JcUg1#9Fi1PL)2iXB=-E1aB3ZBEZkC8&?)JVS`19h^kh{X)a0LtgU#Kq>-*!rW-p7aoN{}v&abnx6Z4GCJyAp;Uq@reh%,pZT+/AR}Mpkxse!^L*750_di6Poxb_?L)(J2#;hTDf6eiL}75LieLvkTin$%!H&3GchgtW)Zy5M>{p/5-6;Wg-:NCS`-ogsh_B8^SKR8@&}pl13U_E46sH{iW8bWVhatz_Q/;a)ar){|HFklzo(W+6o%He=PNy:Qh;,|@LsqFr8}zaD8iM;x1cA-E`-G=ZJUE4f{osS7S77)n$5>aD;KHnH@wi+D2unlQ1;;s//g%|M8HJg6hN3l+F@hkOZo^oCh5Q`zWy3buS=!f4*pp32{~)h%tca$9%c/PQ`.dTL3_{BaukhrdkFJ&SA}l|h6_:-/ie2O+FhhpTDqLyvhU:q_Nc&W-.|C-oX$8U,egxdZ,#:3|_P2=Xt0mXhr3Dnoy~i;C.1;8;>n^mwOi8XrR>5`rwg4NV!1Vw.BykmdtiL*rSm{l?g{wiBS>E1/)$1M^WS6P}Hyl0hbcF1?,`N@F%ob78/VOv(2Hi7i>tmq)k4R_SXh$u{w!)}BPFAdrA*5e)b400,l|5moPd-d63ZCi)cXfP^q0f8llD>4`=*X;sO,3:E)p@`7VWt(oNLu{%,Wz6f78^oKLi^E$fNN$T4yibv>R7R@.-n3M8/E9r#(e;xMh$d5dTJGdD:o|vp8P0ldxSG{%3GL1PFW)C_$:ktuK%p3sA~uo{n%;AN$xf1OAO8#Q4Z3qPVUsfS>R/1TA0{R@mSZXuyCq%Q&rE^$V3k:X1mrb9nmPm+S;n9t>_S61f,Q.Tv`Q~ZK}DKU!Dc`1`Q`-Rs}k;q.RXiR0_ZAp4a;xf?HJ~>ayE^c:RPx_V1e;CZ,h/toEgt4?MyF#?Pc}vSZdhf*r(M/,KJm8}4oQ7,,1=nm71ZAUDul&~:?H?7(~z^aEp97B#GB:zqlSf|k}m9r,aqw=fSnCNUO1;R5bo5mn4d2+/Am-b>%kT38U&dlf68Xxu,B.K9AZog5%C,-N#GrHFEGb:Zr,~vH8cE0^BOw=?SDa)#$mx?wZ#dwtkPDF%(#Uh9)8H#K-`}gpz,C^aqo7hLD1|VabyPovW%4P?pVdWz5Uw%OCF%K1,c}2eMD;dyd=JO$>Qe$V-x6{dFGL&ns@RshD@2BtPJG>M?bFh3#^;#47r=7-esD#)Z}gc#&_XLHG{gmu8~,.BpXJzmfdv%J_ZOvfg-7:q%Bf#$z1(CS2$JC@zP7.$gzcR.Qm4N3zc@x9)}D(M9Em^H2WiO}v}(kPbzs`)?2u9nNwBnq>Q!K;*+^Ou#WgE3xGN}`D^7qhfr?Vl9T!!Bn(,||Kn:&dbCH{~`uLGwZcM>!z9~0Zdf=w|LnsO-K_(rT}r,S:e~(/N;.hUBAwepH{(`aalw3%h9Rodu(vcU;PC+m&bv!+QpO_oJAnn?pz#tN%2T82hii3Bv,8FX73m75#LJiQ-@~62}2qZBdNiH4tqmWr91i~sQm=i}P)2/Mw|h&*ayzbLQPVP.QH^XON;~iQ4Z!i!Xi4hX3}+q2_u.Bf2/-T}ld2NchqFFwm=9ly7Ksnv`6MK$rR5RP-g-v>N_%Fu7NtS*!GRA1JHG!ZVRgxvyuLr%^/x1`_s`P&n/MZKk{LLt?3D!f}dKrq^9otg_)Ct%r8&d7!3;C@J(J?2$?BH/a3wT5.R_pk6~+2HQ3svGbdfnSl(0-6Zb8_8*yoC/nD3(gMd{-Z?;W(&ZwGC/;&uDRVHc?X(t_`ssiH*&w2Kx{UJq-MgTaWkhqa&89P7ng&>2t_|i2b0_f=_{5-9{rlB.U#}C|`)2+my1i-:}E&i#QE3Z%3>/reCF?zcsUxUSyezmLvd`)aQ:yu^Fh7}{c;bAGq!,bVC~W{5:K{BwRWpe22z9vOp15x.~-By00on7g1_f*EOW3H9qi)m({3~h>r_FJ=HG@@/-TUR}HaF{-79H3292zMSJT%*>?nL-ObM=+#Og(>Ofxb`,J8d#^t^!B;h,T5.{/Ehe*LSk}tP2)4?;v4leetcFO,fPAlf>PW&b=%~6A>H)H`g;_H}7GS!x-;o%TM)G~CPqdEB>Ui%J7#e)=frrmElov2oJ0idF(|vb#dNz)f}UErue69%sa!.4>WUE|P;&4;QR}N6+DO!A?@wrm%W#RO~2)5.F_UZWX^#DtAds!ANhrV:?^O$hJ?=Z9LBDOw.X,f=ZkTN9(xsRv|Sg%z}~f5sH663.1bwtpasHzhB}p#Zo/GLScFNQ+t8#uw3^?H|`rPexu5E|G{LXG0C5D9r?D*XN%Bz.F0w@~WdwN1o3el@T$nnwel!|}sd9#Nb%:,D6.eC:pW{$A|7?`w&+k///H_$QXap9^*_?J%=Ts1(65d2x~ni@TZ}`#s@KE*U`cA=|xr)^v$/(7:wk|3s-0R4=WJza%feW{@t|yLOQ+mp0(OxTzi7U5l^il|N{+vTyOVK;cE*ddm:%E)|M`!)$FTcE&ZE0XSe>i-dGDCJ+(Xvz:$-DvR9|WmG}DlAF,rJii>yo+}x|q-mVnG>iqhlHZ8SHR8~AtS{Q;Vh?2{d0TeS@J@B9Uk;#%/>i$WbwZZCTR3|u})Xswccu2pd*-v^2=:NKw?|c%d,$G@vm4*oP7P$xpM6uB8yfP~B3xU`cs?$mfOt*5.;xdbE#)/XcRfu78KvcDdc97=3>#x}vM/>X8A/.1Mz|ver?gUa1igdUKZ_GA~;P0{3P1m/SEZJERT?dRdo6rS1eL#7asw}qwg(sWb5(?>Z%Vns82=2OlXz1}zzVkc1nKQ6HMi:f^O!?Q/s/ll)Cq}W?K+_r+X2;N|=}=!kp4*(n$c7=FfBe/XRWG$9|gnZ6RGr47h3Nxdd_zyH/x!%aCa9Zm#vGbJ|f%rsDn3PwF8EUV{_bvZPn(#}*Qs_~&wic^#fm+H9t.VkRhk7*f3!~(fa>(0g1m|B#V%Ctg.duh7UL?*3a5Om&9hHkNQ-pCZ{-$)7Hcwr5QVF1+KRVAAndi8v(*/_};9C4#/|CA/M4ZFyT7B;l}g0({rL*.QHOR41w(=kcR~^Tx1rGFqhhvoDE2M.EUT80$(P--2xF&a,(|V?d(4RePkNOF}2KkGa|!|C6dE!N46ibr(mJb9TBEf:4`GB1c.Kf`G{PAHu>LF7+xm&PQo9pJ9Q>E+r,LEQy{uNy9vW}N6JX/$i2l{M%Tql*g{zrdN71XzkSUvN2f{^e+tQA`Q5HvRC4C}Q%N`s,xkxElte3./$}zQG>$zZH1u1!s@>_=w_r0pgOTJMAP;`1264H~6U}#,y93.?($~TN2)*7{U310DDm;)^1bLbWbRDkM3i-Hta$K%qW:k,QRf%F(UbN.i)&;?Kxe&@.ay@G}5=1s;FBV)7n0g@Ft,6S=@a_{f##eLA=O0sVKTLhGMyd71{:nkrB/0XBXca>F}3TS|EvQtc{Gt+6W{6d2)uLHi@zAuBPAP#Nh0otW6yucrxTmtRxu.pMX?#OCf&vuR*~&wmSUc&bm3Z%qPlgqGy:H_?ETvaZmwrPxH>uPO,t98|!-7CB;1#;F=5SKtFG(fPi2G#>E_Mp6`uk27b_OZvnumqz;*AGdlos7Hqx_:to`?H2_%@6zZm@T,%)qCK~pqMm7#EP=zKkg^`e7b3?%@B%N+*UO,}e^{BhOlGJPtFG3Gz*nS}i#=Lt_6e@Dx}LWpx}%c`T2CvW!NXGg,)r,f1|}3nqiK!yVDCu;%i(rq:z+;/U)4b10x8L|&9d~enS8dA+4exi>J9|,M)l|n7Lnx7&+!8F4%FofAchXQ$PZt}.e3L6mJHz2Kp4HNErkoih8|4N#W,|-%^10_LnH(u2#,.Pg(0|AQf-^7,51uPy{L=c_+ayLbfD5DRfQt=6To*BUEg|z^ZA^a/b~B%.7+.8X}K)LM)FJX=L9:PS?2J#GL6J(XURax1rDF9Ov|#F98xG7$Apdh3d`*+AVuR(Los}w.NsMJE0a#`x28X!}w7X36=#F%2P-O+~7PZ>,H0*KqE~+*b/?#8V!P^558}n;6{512$5VF{Dm>21K`{!ZgaRsdP;Bns^Q/Gp^rT)#kH1~ltc9/N}kDv$noT`Dz_WP6TZHrS|D.@}rqt/bv>8-G22LLiO&8;lZ0mQbsr+:oaCRQhlS8T@~.}fBD,kas4zspv$;_i_0DciO%py=hz`RGXWuocbe5t&Xi!,P!52ks84#yEFCM7BTpnX.98lQ;UV)NPcViifrre&qZH$QMU09|3ftS.d?Ml^WNSfs,Wt&5x!bM4;#kN}PKt1hdlwXyyNmFb8e!EMVWfi,~=PpHXhz}^a?8_`f*S1oD{@DH5=2Jb=+qD$u#N{`!B$&~mN-4-.M_VRMnvbVW!~J0~/,0xZ`_%fzNtD6(#u#t`pygquLR$n*=@eDMJH3_gyhfQv?^;PXsr//iKHRq?N?46pd2/ZdR9EvnLi.ELQ@mb#s{q_m-a6N}?2MxD{#B0:$i($>E_CWJLZ3$+kQx6vrS033c=8e$>^kw#T!@Xb}7xRr_wQ^M9KC&Bo3c^ceUD4@xJ)qK:}mUvh5H_.mebp%/A0%0/3vC?OKM(y1%=yEa*ft.?nCKR!KnG@rUn0(W$kFw&arTf|nblvDt6r(K%EEV7-p|U/KNs=JFp_wz8*0Gk*Bv7rx$yc3L3^QrcwU_PqPbu>q0.{rq;bc|!:2U4Lqc:i^mibP6cH.uxr/9k%wrk$~&(Lgu}V`aHvJK@vA(~x0fEbe^{Ol&=%$xAWTy4?:zwT=Qf`haV3DlKO~1Th$bHhNqe4kdR=iJO~qfd/r%e3Ts?A*=k*&8oCP{3Fx&{B/z|b9>H>faukstA{~iChmRpJgkS0g{uBLCAogfgaBmd*h(`RV_HvHJP6#XE((KMz^w}hPeZadx_JwNe;e)n})*CT7ZH^uSh&MDMpFkL_AG9bHZ2&1R`mk0fFxiHJ{UR|1=(c7EUAJ+^AQLUD&Pz`/qwCfJN,9onGdF91u*y>ru`9G0*+bBfLB09K`mpQ^foFaMH@`O}-+#4vF=@Qi(Zc4xHO|lL`UG4}~mP0K|w-;(}UusV)af~qA;PcSQlGztO3dZN/pALg&#~OaH3V|mz81%5.40H;How.H8S)1k!2Py@Xt>^?4(+9?o5Mb^:9G1ZW!D}GGc7RQWcA0wc_18(_JnNOeeat0Q7zJbB=CfEnM92G$z~@?bxq*~dv^OcX90LR;:wsF=X};_87d{~Rmn|({up?x5!rWeF=qv_sGwrfcB%TptMB&BE6B@3d,)V`*Sk=&vgPU};rT?^ufqN_%T+qRs4tKpNNv!D/yTf,c#m>ecKUSo6~641K9m$2zaKelixzXzkK.ll@#s>O.P2E$o87)cSkM8Ul,hE{EGSga-aK*9_X(t.N6/3H3d>Q15Edk~;rs8Ka6}i^&2gczM)!c6xpuAZ)7_#@`o2hK.Xa:Xu+Qv-uAbGD*LWCn%gCbm0(F&~(Sn~T-9R+R))p?0_9D3drU#B>uw6H-Mw56V6hCgBF872P8{1QTf-8EkXL-El_NzacN8dGtl!~y1M>,.bN6LUnr/.}`lW%;r/fpgnZnAi)VEczK|;q)7^prL6~Pl2LUuU-o#E3f:!O6m_d=q(!|bu*S~|_)),;apA5R+a;qgGF3=fMbJhT:l48xD}W;`T2Qbzp(eq`hVBsC5Tled)fqy@@1BC}zA`+s;dr>slcw3C`(O1(Q%%$&%vVUhK_Q&5>t)aq`UdEoh/_*#coM-enTwM3w=,Sqeon+d4$nrC.o8#Q*A;aB^Zl92-GW,),3UGl^l:39^.BcqUCS4mw7pg=VSKC5=Ci0iXrR/1_;T%H$0c1bgtgO4d.O=v2?KwJCP8:lc8&`w`h`O@2MW-}Wy1>$W}2SC?@%Ec/`)=yFTP{2mv9JS4C+MBFC3%>GQ:o%/h:u`_r^/JrTwcW{,krb4VcXSCypVWd@UVJN=eaSTx,4@xUP~k7_H|m4og=S1TCqqKC93}-U3:WB(`;L@UEDb2^Nf!q;SeN1b^gu{g~1Eq/;-RwB^3stDH8os6^Ju>ECy&&qvehDR1.x8cuamMb>)Gi&?/gL?^$6E4io~n:;MokdzKvPm*RK{EFA)D1oy1-b1:g|Hg.ERo#*p8d6e#o#-/Z/AQ7:xt02Pa4`9XbUH&iLxcy&1C9@6uuNenceuu}osmD_5y(OQ;`Ru;,Ra4$V_qJl(N3L9~)9_Jcc9xmq,+RBD#Q&o:_=fSrhcJ!V1KldFA#/1zd=&p)V3$P5*%Eos5l=x7}^$M`vNDk-?*fAeoHTdRUao,#a|uxA2)0zV^$S!mtAfJ94suE5blAR?&D_HwNmUJ),skO:-_50iaF;nT/|k&lkic1z.K%1;L=u11*En~1u8bJ-D(HEyswF(e0cZ,3+KAT)2$_F1Kw2#=%M#&X-o@S6/iQ,?Z;-{?q-{U5s,W~OvR_h&+igZTPWPLyN/4F9_GeUVFP(B1=}O$^G5`}>F>RR|l+o@,pn;D6|Q-&3!-#=nfm3|R(?>rTo5.E4~M.PVW9|&i)r)4LTnKNl7CW$CQ.0=N9+bFp:`K#>zkVx/R}sFkUw3&2U=V6l=xXZfk:xF:gzybM$,7w|*UlKwSN*rLfuQh~cqT_*&yZ|%im2kVS0?u%2>t`f4S&W2uh2=t|{.2~iCTr;lHSqsX;}R/!~_,F*NN6pwkW}MAs3!/F#)ge(Xv6^HFmkN$0o?Td/e|LTVAE@uwap%^|J8HiJu_c+a%%JD7FU,z/4H{^SMZXo5xxXb`4rNSf>ff:~p1U7>~nsDW3Z{eG8-T:,#UCH9~D%H,(^Zr0{x0EsX>#.zkQEv@(~r*MR~u{q93=#orxQMwm#X|nAqoQsn00}^iF{F%}r!m!NM~1#W5hna3QA`OHC^^NAUwyy._*ANs(D3Hp5@%hnvK>*EB3_*{OPn{lHRH&LJ/C8~vg0Ft|@@27=s/%A>UVZPW1|zU#}JH.0(Th%qd}AbsQnF-Mt)ua+bl@Z>mtX!vD:_`i+/ER1bH%Q0#SC;#;1(AR#289;OzDOw?,!Bwvnz%WCwQH1A)PM`dmZ(85Xzk1mqh+!M.Uam{D_.QWSvtA)Bfk*uKkv-%2@`M$JcyymVOmqv%{~7u:&s$3{S@1x7&?b7c{~K3g{=LA$2,+Z|QbpD#3p2Tn=c$h|/H,B)Nwr(RsUNik(w2X()Q5o=4;tE$BVvJC`:)CuA}sxka5OWP*-~5$9`(!i;9zs6lrNlO,vZrg=Gpl!0=2~SCqQAyDn1tgN)fk{@@PK>(:C@,o)yaC6!XZg9cMd7@NLq9#k?dr{hnQAeqwA-?_|`>Tu%=>93M0vOo*aK^OCA:WeN#Q8ykUiA7x;3`aGrC2)2@4Q@KlJhfr:W;;=4@Am{F{Q5qEb#oBpJZU0_lDGl%r$WlC+`6A:a:LiWqL|Rl^0w_Wo1@*gmy@P4.nF>qbKT8&u}S8ft_5@PQnGC:C5|R%@anb4#k!}~7/73tf&Vt%/T12nf#6$cd^Gu>U>0e=E,^MA9upsbQ1+(L2lGD}x_-iMzLb^Pb}^Pcny1GrVfq%Z0gL!#`,V1qp0:CwdF^$x5oO%;`4WhW|c?6i+PW4s-z$@4p|.eO_7Npzk)a%X@NmJM2eo1C-QgfefGGl@vqZ0)/6H=/k7)F{iu|w0NuaLFFPAG>g_q,#NPRvglt1x=o&cg3lsM%|.t4K0UKRhO1mxGDg(r)mKm1+w/Qa)EZtEs6~0LlFx>od6,SMHRX-UvrHRoeTeG{?&Pwv1KeuL8,PgpqFQA/(RXh/x$9A~0=GZVt2d:MR$Ld3hb|g*U;{wF{_.%yS+oeb:^r:bLvW?C^M-E80aRKp_FDq_h{opF@i-5@wWRl=%=:3m1#WUk_(93,,O+o%bcXi(Z6&1JR*.8LgXk9-EBQ>d55UeHHDzEZ!E)tt6qi9c2KRn`T+wl*9X%kU)2tV5?F8y#UUZ98FS22OuwV#kfd+3oL`>*e|l;g=5ay8-uk{W+T{sQFt{*BR:`#w,#iO1!@1yPMf(-Gc=N{XFbF_SW(!^2E@,dH.adp9f=GirC``=UJHE.n%|r12l+f!AfGo1ek`?!,sgq}AUhfHWUSKx%iJDE/QzTaXoFJLPm5*kWp=:ob6JBNLFd1ZN.zQ^g+WhWf0WH`ziKn2u/ycRF0%6gG~szmba5&a$m|HvNMB-J;~6a+GrOn&@fulULSvV,t!KcTJp4TrM88V>iJcbg)NR0(g,>9|sxN!?6(78yzw?@UK;W(KgR>{_9b)=@DnG_>D9`fsE{AwDKTnubR63GM11ZP`2{P{/ipQoVx?u?o1n_FFyApEwWO)1n%O)S:ukH#skcQ$R5+N9e(-OmFQPp?n?QE>uOJ0(s058V}@`?2(te_;Q207{~VlmfL11O!9---KXAzQd$se&_h=vdWun/+z1d&q5ZyCt22n+ewa2mwi*J.BAUsHt6LNox;c>d|1:f`@oxG^_*mk003=gN8q$*}CS%O8N;:e(`5(!tdAD8ZBvmH|lJ}{r|TN6UKi:;gXL}1>/h4qs+GV^Vv)70w%C.=Nw{al,_h:f!6XKSku5/m-qDth,@2-x;t`C)6805+%ti27Lxal$K$.m%cr$/=Qp,J)G5D~Hid0v(GhmQfEO(szQB}K|n}#@&E~>;@~29|W}0x*W-B1q>}|1&|J:{b^X>U|TUEf;B^lpOw63;T`p(a(R}7nD%iE,i4e&?wDdM2DBOWM03Q-!&>X8.sTdgc|7eurz^Na*`U+y1/4LiCo$sB1(H{;W`i9a`S=!i:BAD>,R54d(2!u&B`(`:?r`P`y8gm0:+5fuF3AU-XV}`3.Sak;M@}7M,+QX,Q!OBU3^mup8Ba`S&o,=SstnpGh@nX7XXT@LXcAu~+Z&d9=v?xQhs>l,z|5~Z|Hh//^Xc,x^:~s+Pc&{`Tq^{qag(gmQT:|PsAG1nGG19S`2_Q;0SR_q6/2^TZsN9xh|a316T~ekTrR}N@?W%2Dk^Uc,-(v/9T/{ZO5{pbQzRF_gs/Sb}}~#4lC=7ZPLV+wgFg`+@@37WupEibtEF_JaLRM(.UUB_&meFpP3X3dy.J.H.$ah*;.el}Q^_B7dduDzoPJN;t,@i%F/Ud=-:Ef,aXw!Hk~zOinzJhsH`59bMaJ$yTk8;U&Fxmpxvu:/d7)m*3F*k->Z?pP%49;Z(XXpK671~gU5}5sDXi_o)U06PoM$T2hmef(g36+(sX?XJ6s^hy,$&Ugy)z3PNqakv8UZDU7!7Adz~)^QrK@HARHi0Snt>pC+-M5OHOAB(.fULQN2G8*lB`(E,t=fD(F!UXZ{Hzbr#5d)0,Jx3-C%@EK!7Ud=grmly6.z=gg^Kt!3KB*lP_Q,xW-vq(FQl?Er45|~}|nt|l=3qCx;Sh5TD%B1e+`=wk`mQq;2Gyd)u=z{D~>ubMFZ3PxaTlq!(rM2+gl(H!u/#>g;r-N{Aa~ZC/%gPi/Kqn1yxeK,z3)_cA~_h$4Ct$JRg(m:+*Gf97b4/PE&J#e~7|*S$9d5.nqyx#s#AbDb?h?on=Tv>.FMNy89{h3/8*|cpVaknk!!9XwUn:J=AWLJF+;Mw@efKOyFgibUHEZ}!C)2i~{U`4g^7d`00;u)>s9l+V7Bzt}GGESvSd7E97%h9T2$93s8>F(NpccUP#fM359U4X!-GA*}XN>COf,ld2irCq$U2&rCt$%Fh,^>+)36n?r%kEt:^x8s..JF;+)=*@vg6!U,Euf+!H`TXKq6Vqbfv9?1f0M@1rcN7TXp:h`O0|ytUBr4kJUT*,^$LZ{xm.}}^FcW+ZNV&)0fQsE1i:bO_2Vdb!`>+L6fs:wH|D`t3,ahC>vlQbU)uky`4_OdZ3/+V}WERC$&a^idi1zsQrW~NZ:NKtJRzpdc*d?Cf?#vQS8J/FLJC=|~|~3Sda((G0olWl~8:H8Kr`#~8y/.Od&$t9;Ryu.$E-Gwe*?PpEK9$MS&bhu{=G,LM_{8t_94CRC;}:.|GHGw--^RM;,HX,+TM-@DNEWH2F$1v$0c$ub)Qkt0vH5BWnvTA+(gK0n7AiJub/=914W|vU?46*g}i{GJNwqQ)X2|m$N=l.Zo{}h%#(e=v5kiTm6}q3ZWRqgwaEs:87bi(sK}Zx*,EnWr3hyz~dE1}eEN&qf(!_RcRP+07A9`0mwm:!T#+E.MZ~%AJk8=TWSyo,|$KyOvB{cOlQt~PdBUzk=9iLx+b@:O?hqMkFpOE;r)-4&S#^!x`naD}-i%0C`2Q%:O5v~PtO~bcMBXQP/1{ZwG+_56@R94?)`,)xZs3d4rbttT+5JBV;kgSJ:B;y^eO1gpF)7.50$_L_XwA;z$ihed%~#07y_G3}Qzk!6>N)2u`0~5>`qCR&BgRpJpUG7/G`vFa,5@yNaB2lbn6FpSPEF2,gUnargQfOy8~mAKQQnN6HiZK/{FN6R{G=DXl+Ob,_{d>@Eunuk1tdxWW`?9.$H%.7@kaD9lagL&>Dztx3$.)isBqbwSth3`4Efp:DlPOfE#BRh,!iF)^5RLXWnO~Dd!1|m8PlAD0>(2@LQ@MNUW#07WD?EQ49zfuu*&85k$eOm7&J03o>kgNx/,4&#AiukMgm13+@$HXoR.aEXh%uwMM,sru=-is5KAgS%R$rgn5AHkz{V{K7nr08EQ|:E;Wr|*XN0RaJ;1WUrbUt%b)/.Lo)y:|UMReA.s_:F@>mDqN3-km8X58J(4-nfN)spV48vy!L*!#(^JsZk._7S~$h)oLmRE$!GGXwB{,8T>)#8=yQ>5i*88q%z,FK/*/Mlz:8S3aM+R>$e^k:^NFW:h;46{W=vxLkyGA2yLlRz-ARRbAeQT=;rlw?e37J75;GmXV*#A?J=VAg&a*`{Zbz%DS+2#-`?-%s,_8_%.A7`M2`?ul*{1X)9@aCiS$gp*s=QT|MX.0MFh=i!+$AxKx9`xru70:c:l#O2-7ynN9,U~iO>oqmk.{UXups~F;(R`ZzEsnhh.*#`8~JWJ+yotsz*^)h@$~d4eHNG=uTk=Xr?8(s+anGypLypPha=#Fk#KePX,Zn2e6/pi6Xc8:>xavk1!,/OLNMh~$JKTQyE>1/#nhL{Qi:dm~K$S2^&dl8}.58;M6SC:Lqts^J#L0pqFm_JFs5St}P.rF/3S@b~(hyfV.;%tiDR5bLF}1-vp=%NSEFSuc7Q,7`tP4i^t:Z*Acq{~;-h@@*9$*:)w%J&!tfWfPo8J5:7xg~M*rXk:C{Le5c$H7Ey-Wu|:&`x8M2UhD85wH@A`UW$Lsu?;:Nld~LL/2{m$WMPJ.P-wyW|Lq=Meqh3*,2HW^KQ_Z9H@GU#}P&4Qhr^leGn!*P~F+Q)8A%b{T46uP6O@HpbE/R~-HO!5ZxNfF?U&`nrck).$@PnnTM{RwDtFmFgf/05Z#t52oG2rST_0X|SpT0:M,byz0K(,#6PqE*3LV$aNw5bop,l.pyH6(5webhLUD0Av|W;Ph`hH!OwO_Ps}NUL#M7ETGqlpWai8%0MEk)t53#zuo~a)!$>9D5/UZJ5~;yspbzk:8RZM`s?y2#@OA(frP;.rxzdb#%7}QtQ|kAd&7e1dg:/BK#,+(z9FpcZ&oFR&N?/*Q,5u6FprnTx|_idZdEEFSQ5,@ou|o+Ol;?2.O&4wHx:J{n/SpkU^d~CBT_!PyKbep.dB2vBu)4Ln.85}Q&h@M7qmqKBV{=Z%~8|XalxL`-8h$MxnD5Vvv9|siSHr7J`T+`)3-mH7Kiu?E^NQWgmw3E|Eyx(kpkMf>7Vc=Q/h5C(rF?4{l|RScTAQ9GuQ/D}Dp)uW3?Agl%_WHA$F#=rRGq~u4n1yoN*o/i`ZKO(Ue{Wy,=C2QvR}CeMu=6a`zAq-==FzqH^X7d^K|pDLGFUA!@p#KnaA1N9Ss?;1T9AN3H(xfxg$M7Z/*c{F%AhFN(GQ.6tW{>(JrE?4S&rhkNn.gJo>MVJi(|VVbq_$kX{b}5dv03DtzEoJZ8yDUHZTl6Vt)PE.agDl#@ZxJK6uK{D>y)1JF}%:)+`s-wOVW(yGR@To9Kq$)2Z5Ss3g2N@oVBd7n|7:ib:/h$CtDc#?n.9o,a7B(n06=Ttqd!`x.F{!s.SsMEStf|HKAiO5T7Wc;@zFFt_5b%%GdwJq7,$&p:^2sx+SRAaZB>|)0*V)bKsf!TG>Q_ZZk#H?qEL4+aQ*XdVx=QdQ$5FqcFG?v,H+|yV(cx#BHdU-aV,UHd!?CA|=AqM%rL^b}a%,$Z`ee-dp1RGNa}`2W(Tk@xBk35?QWr2?r)$t8,_nEBTxJTyG%k&VO6gWf3EL|i%i_3b#gd:Ba>k(dRR+BzaL:-h41F#mV%2g@A@#`10yJq2ZZ:wVw@FZo/KP`GW}DJoamKaRedGmx$=N@Fe=;PKB5mPpP4zB;W&s%XEO)3/hxX6.7#o:}/z:?0/yb2&A}ouQ&r9Fm&{.|6!qN_3?CBWXB28J(o@1?4TbX~OWpWJ)/ctttU}BX6i`!u~({dB@^/zceH;gxT&iooZ-l6vblNfcJk#e==1q4swDPn`L(Hh{L6g?usK?U`q}8L,GwWghA?+xS0F`buDRk;9p_:@wM+nn%.F,`7Gq`z>DmSlhu4}H;3mDK)R>sr%b1k;Lh#u&XC%4@lA>Oovo`*@0NV@eD=BF5e(}F>>f3cvddmLPX7A.t?qol_pLs3?q(GtqE3,@3h9>^:tdR;`rc=k*0QX7JeU`5k:RNOdbbA`K$x#in4|.Hbk~~d4f{:/H!d/Mh}.hF@P}i7%;3xLM8)E~B2@$XaF-KGOr2AMKQ),J#+4A2`*?DCQb}N+6iyPtJrHdx%72uQ),y%z4%Z+p`(M0Q`9Bcu%?vm1(do@)6q@*LN8*u%7ht`P7DW3iAML;0lURyqyO3Mf9_x5^Mp?+?%F&z;qmfus,+3LbkFMWZ_+TBZp{qf35@3fH+TOKH?nnGx+xGR9!F9a+z4`79LuB0J`}EQ2yrx&S)6i)A+?.M||/^vlkl>kMQ=zn((QnCX_UxHR+U)!h%-UdA?zC/`2oDX}Gy8QAL$!FD1!eM!A==-_ZMWtL6917qT7`hm_{=!BEX+K{PrT)lM(kH@GNuwp8&u?9rpCl5xS/&Fzo-:e5i0*d9bN0gCq`|_0aFWni`#lW=7XK>G/@Or`eXOMs@P8K~duvz10&VDc|Vc}eE8FoUmh2SK#8H_/&ue.Nbf4B/`0rUi@Z+*?fT}x52(ryQe@=gfO%;=&y11?rtt%%*@,y_MvLP#@:.o=$1rFey7*l:yw3#):^v(1@K4.@&C.>oOgqVBi7,}~fP8Q?|OML=vyN2/XBgzhe:x0CS9tRqb)lu~BQW==Rzfm5l/Nnp$Pm}RNqUsnO$(r*X7:r)~Hy#~RJ(oC7}=HZJ&v634=1vv9O&Hr1SBnfOF/p-:,UM1&r*e+PhVPdpHbW?w{M9C4%y=~c:wRbgDk5%@em8zk@C?drxK1*FWc?a3;;1T5~~RR1AqgMGgoTeuEAr=six?:zxS*gxXsUaFp>9S|?r0ryRC./+FJWRQ7{-iAnd?E&AHRDMEJzB)q$M)eG|(,Xe9v=q,mEL52}y=G~3ic>!!n~verNtUha;~GFuMMrH!@Qw-Coe8A>2xmHNKX+?2UJW`bAXnT@oMnPOyei4!pU(fnOT@>Jwz1Sm_{(d53oM?Wiqe/yz&3OMeXENaRhmTc#!X/oztClJSg4c;oq>Dtzp3i}y/gGFE1JyB%xTzG0?m>T2XHqEo|P}W~yVi*nS)9FmD,6fWCc!sQSTW,qfQ;XM!Vpo*sBTR/po-}NOJ~#@uTXA*Q*cBT#Q@dRSir&3D8-1ZKsl/L2rbqV0%ks2NToQFvULZNyvZ{vrks,iOD$)-:Gn,0khBCz2*%578*HMO73Ta1GTJ{8FuDn905N{%_deq^ZR@{LphK}_LmAVCOEq=@v!g2X.KM;7hf0}w%EfLzRS-nAVJfGH9QEC~_s`B8?38obn3HnN7&U/7eoFg9XJ-4#@R~0h{prDS9Ck_JwqEPNQJD,PP37h,qQJuSR9a7yiV#P_^AR0Hozfn#g#J=2vOw-:;M984zSo/RuS-~-M!nxUX=+~ZH=8{~ul(Rs,VWi$R)NO+tut5}n|cpKi8}@1uaCCG4n(avRkh)bR?6s:CfB4&XTEOkltCd}9XqU;?V-F!^}7{o|Q=9|%XAxi6M=z!OSQxP^eC/V{@`p9}=17,}l{/NsN?/Bx#P$b7R`U_/hG:Aa?1RMCCyFM)v:ygv${&^x}K#92QRhF$Z6zt$p6O+}lL2JFcBb5zl*(a0&L|+#b*pr9sqq+^kD_s)FuUZ#ztLOhTC$ZqZOO_EDTtl#xMX&td248dqF3*nU5%q/:O(5$x)%3D;$&.DS@559+d|Avnu?1PZazvf,!=?uDB&faC1+yrhke$K>{8pd$1Q&U7M6o9X6E-Lc(&OeTx,zx^MrQu`2&HX>Km&7yC4P/+eoSEW-G1S4QFW6mKR@t!sOGhiX*0?7bzkc!M5/T9Bzp0AAZD+yGMydJN8f,H$_xK7%De;Vf|+rwK}hkcK~36MMU8U7#ry~7b8XPoPx%%)N2quH!/l/!yAwLgkn,1,i5+N6axD_qL(7q8-b|r8=V4yFMhT?d3M-E_5C{}Bc`G4`44llU3^Zcm-^s;BlUD5/=@.7zRR#ZNWE&3/hH&=-`{~H!GPp_$`XD%=(g(WtwE*.A-:cQ>$WmpC}K3mi+72H/(wA.)cb)sh/q!9D`.Kt_o`0el+O3E8|4FPJBLBHca;&.,}spJy-H5$Rh*5rTEQ#T3z?@g)%OrgFEB>.Kv|+GqyL/4RX{CLr3zK~ySinWCe)u86WylfMD+%)@h5`2ZTSV?U:|h)MbP`_q!eVP&k!#?5c3>pz_!fxJnHV^pk}}){r08*fQL6)TJgQO$c5X(enFziehy&+y`^#A&{ZK#5Mzr?-/su/)+-qZ^`sm;:TA.X?O_Zp?L66q{MFmfGlT7$|5#4DDuUsO&z4gZanUX^&by$3illm;pn~LERdF6up_>eX|pzF,1B&^C:_k+S?LU(JSzsHKx3G8e~HJ`K%Fcin%|}1e?y=Aubf`&+;h74~z:H*cEl0V0-@yNoz-#Frpqkc@5z4{BJHiFegU*gv|7wukVO#|RQ+NT0Ji!aQig@Dr$bMKdWX7S=w4^mPmCUC;CukuigE^!xSbFRF.!|Cvx+&z5#wu5q)Lc@nZ!,_O36%86e@H.qe4}^_L7S&HT3+B:w!u{~w`$3mH1*2vq3HC/mCE=6A~1;d#S62E/w2.J5AXU8u%,8}rqLa6=R|tkuF?WF!v@Gd=gkW@TeuNAL#g*v!eorO@8_}*szxNxQmCHE)AteWa-T)nF=T|6$OqbEMcch;DXTLZ(:@?ML:2f-.Z/+Ew+Zt.RX%g!rfCsR:m6vgv6xt@REDv=??Vk^McVLD@K,_>NgF5Ru1Zgo~|)U(74#~@PGkHu|*#C@(ua8ZmvGg5buaRJqrTHqPD-w:n)k?N)/tE>J2yR8},x?w0&&f0/f*MGN9C,UyL3ye0ttEv$ks,ZqXi53KNRo_%uMEgH{vl!1k>.xhba3{~q%xWuk&esy@PRCvc1!6&Dm1%Las!eq{z-B,6fDcv$HT-Jk{PJttV&z?eqHH,4Ws%xk0}lt5o~J6m9k0C8~):{1bX)~FN0{AncnAD?~;7Xdzw9!2`y_i1-TKP&KEs@(2ev@$=G5{7!;?QmQ*6H&>!)*z}ah=tSl;%ob_woX)>*,mMp&%Ap8Dr$2}=%GwJEb#C6Ms&G{nRhTQp`c*aVmX(,{97hw~XK%sxEn(Ku2yXHu03fUUD2;tJ|dq&p13s,HOwAlEcq-5xMo)Ae=lh(`tJ_V_,S;Tc~({.Z2yq*({GgKKpXpQ>`Zv.8+M,iyR:sv>cQpZT.>W3pJ9*~-G=DA=VF>FqiON91cQ-0g7ODF>P$Eh;a$ET-.ai+r2X1p~E-aq@4O:oBNRWg0dBuFdoygM@CWnQ#c!D2x!)Kx}X5kFKAtw^JJsrM:EsR)8=qg(UO~{s,~*EbdMy^5eyl2.1SFab,GNOD-R%zy|H/_DM|7X@>rZF~A*z~?er7Ja;W_v5H%)JLXL$F-zMGF%$&,iH4KDqKGWC08l%1O/|.051dDf^Q)vtyX4A|_qKNQGn4$i:=DdJg%GH=>;##;r3q`!UCACf%a8B$8a*vm=L`H^BO7}>g?cOWp5u^y%V9A)2%Mf=b_G%?Ma!!?)SW%1PU;k%(JCtas4-e_i2EqMGs>Z(aR}3;68d0:@d7`MiFd(,n#E,?}-8aNefNr;KcbXb~.r8N4k@hHi|oZX-V(H~R2H@!0=uH0Hr&|kRX_4`F#x+v_JHnr,k4vi#ndP0?2hSnd:y4iLwGgByLvLT&5%CRa{xp2Jlg+eD!yqu=~~B~wm$;qc%xf=O!38hc3&k(DfS5fRZS_Qz+QbvrU*T7T)!^S-H%^+P-(4NU_T$Uxy_T4WqyzS5FH@_2~)2~5ktXEw2iFb}5pWHlCP3_6ix7}pMo>_-pQwTo@}_}Gb9.5Ztx6;M4:QNJcdln)J$-6vbryw8-kKpWDCU2Mu?b%o>>bU|1&zbf_8F9g`to|pJ1#J!8!-Gs0S>s)F8TZ(9NqZi4|/WiB1#B+P+m}!pXHDLgT7p.o2-p*OwNc?OhkeJ9;E;m:iPzDpTh274!5sWBiuy*(rDahrnsGz~J=R|GZo~^>zB%KUva+C05W,P=4B5vfPl%O&*%{>+$7_-A:r&82S*>|#r?;=)6iA`Kq6oA)cq1%5,L#S#8_d._T^FA0uC:h?yD&Uc;yd(&,WF%+-M@Jyw;n=&n&;,Jlr@Ce@6LXqgApc~*`P}kd`#3oMJHxG`OmC4F!awu*MG8%O95n0M2i3>l4RKUNe0`=lUqe_6ki>6fXH40;Nqk04,~+5&x^r%c=HX+^SuVC&V9`c%.gtwb)}ru*m@i*};#_C#uAF^P-mh;W|yy:#tE7g,AfeAK=2hU/,`M6WsUi1ge}>vx@4PEUe`;%;*&{{96CeDEQ^GOtg|.fy0?|$H?wbx1fXQ4kdQC(B;baLK:C0;^XABVF#A^LE&#~mEJU;w8gfArq_-(-x60:Wr#{yZ+iqKZ*fHxiM7xh2./M5J$^N!X_PM^}^JUT%b0Q:5sLg(0!uo$DtTK5hbP??AFf{82=b(gUW2+oX%7zqUg`08yy.@T(WgrtSO0h#s$gZSnGw)B5Ask;&11l~qhhX@&3(p0lBN:ethBT$SJyUy_F*|AsaPE|&8}JFXqQE_3@&b2qARp0Epu*1%C;s@>_?rN=Zpn#QS:GB7*JR3iQkgl%WVu()za4B$~O1%!A!_Kp7K6H!{+#tXy7webiFCOhE_/N{nHnolR!Nfo`MUb`(KAr@:tcG0y6)dbtnrmZGdCkEGQ?g55~#>m/;hz{ssa8Mv2onkbwlwb&}JsXyx3:gu_RB?MM@`%;uSCG!,).V;Oni4?7ZTCiJ?d0D{er/Q^$xx+5-NOUEx!)h;8Jmp|/n^LAg1$@&ZfP4w)WZ9|g{~PD=yMepfn7s&,Q:(V3cnC4SBh$G6v?h~@yLM)pO?9V2pDVtqRF)4HOtw3sER`MBC+M+dW&_7G>83pa!Z`R0Xe_Q75qQ}e>rngDnAagaCa_>NaM-|!b4>#vHd/3kcfNH*ampq-u2&t*us84mL;;%MFl-X!VNsr9,zpV}HQ@osuH4.a78fOOe8pL{Nf7mlS>M,WkSXhyAm~tUi,>A}0G!#$;9g79-Vw5>*^tN+lbG?,Ah+ZxP,,vK:2i*6$Z)pm?SxwCp08`PK3Fh_8KlPp,$3d&Pr-Z/tk66xe4t~(aN?9/c|de`BP7B(?xZ#SAWkG&Jfs}g9LGO/v&xhsoa1-tOLUWqw1$Ez9(36`#7t&~SO?xB-rw5+OClN~}cZ*@lZD{kgxauZMa,:+An^l:.nG?PTf8cUNv34Ca39M7MAFB`NKT.QWrU(nMyFE(5J#%ec&R1gtf?7gdhA4wsykM4~dDw+;fez*{J`vRlkP8|~9w3>nCRS&f&4.0:A4yK4goKtoa,DAU6UEnQ5R;yScZueCoVb8M5l_3K@_q5S-UB65yK+)~,V:F%Q.KaJ.|,U|XHhJ.~T&=W*9qzG67yzHCHJqlMSZh}L|1K,-g8NCUR&{&!$=!6WAr{6|LcDoaZQq>b)s(pxral8Tzh%:tW$bEfAci#xCerf#4etU2Ckx/W9d;{MkPyl6^=CtQ4ctF+KwozBTH8tBRw9b5GlG!%x*q:&%#~lhmBeVgP**:V&NCu764*VzuB%-4OHl.Gq%o:Cwa=#L7pb`&Q,f+lMBf|c0?tAXvEZSa}o_(,.JCq/_G1kF_?Svf748lGq>(_g0.LmnZMTfy253y?f&of.sR?tQBEbeEu*8)+hsC,R??5{Np8FHw{|lp&wTE,+!R4:bh1F~*AQtRb.&q,{PrL}&K-{-f;RB,#~K%aSF!Jltv%suHuO4NRTuSfH-&WK2HC#>nuTk41oof+n|ukaJ_Z9Ob:mNwUQ#6g@BO43~1O/HgJ3UOmhP,hU)of)pxT;2c!xh(r7b}`bd}@tVxlW~viro/|nXC.^+fd-K#kpa:.edO1OF4!KZ8(:L9bK=feOQQM(KDNT(L~_bzEMPV+%;:_-fa?tJb~>_$:J}Cri#T+Uc3U~-TaN_M1xK+g6i9!*A!79!Omi^3ng5Eg.|&QM>6G~5a1C2.aLk&st`ROSZU2iF%dWld|ns@7$*:W`oQ||qk}_)>1Oypx_*bZ0L1a)fEnK86Z)X=F#oXh@~)a-oOy(y#u,0W7;O8eb0~rGtBf>L4EbDO?LXZ#3_=/T{.sO$VRC|v+|gSZ0p9lmt6e)L=k3EN^LtAU`{l`ihEN}_AGcECeoo-RU~ob}6G+}H;o:?1|p)x{_EG%ha7ml6tq6ET#*A3ilD8ngZZM7=9lS}{nW)7Gt?t7c%Xfx=^|*8-L_3LnyayQS#):1s&-WJo+bS6A{kC)C2BZKP#z4)^XZ(llp5p+t7t>p6F.s,n-ZMk!|!~Pdc/x~LpxoQB?F(ZhZW2=:S+0g0VpUC/tebiPJXeBVxP|2^@n,4yGUN1VKWC9>A;+vr>$Ey/qlurvW;~.UaDkbF=tn.sUSdp?p,,9>!LitN~*G0:L~R`r*h_AeHQ*Xtc.vn`_pTGe_rBEPU}@1&iTHRP$qX6t},RVLfid.udQLz3e`>:x${tZxW%zcpA:f}ieO9PLW7Q95ffm_d_Q$o;^F#zx=,y.i?z/6/dW~`DfZFwmV$gpS$.@F(ddh^34NaGtB>/KkH;38!T:?uT!whUc?6x9lh7W8f=Kg8M6?0qXq_rs:k$L-,x$iKnd>:T?F^qh61E}D&_CTi$tlfGg1n)kh:8nUOZ6o.}Zs-QwW1%MN{+W0Da@Oq*cTkwVx)R{:7BW{h(*s#%idkkmBoliL.R?&^sOU?sv#:vh(UhiRT9w0~xz{*Q%G0V7V%yr9T+{p~,QHF8y>R/8-eK4Sy5tp)v>0H)4,a7DR}spGzZ{7:+8ky1rq+!rrG#NkxC@SA=q~sdXCkT1J`n$V=J%,taZq1RvG+e.)f,z|d40tB8Arr%igDTqVfE&:&%gR@U?|g433-R}Ah>F4TL(m6bc,^~Jz?)~/7u$i=hWXU{h8??3_)/6t2:rUcS?Bt+;6}?|@32pOo,|Z1ly8{dfW$0)O-3D46(drwlw_=&lJcEx};vsd$ZESAVtEg(l9KaF|%vBF}5.v1mW+~M_%N!A%|StU-tAKkhb#}-!w{gV8F~5Np}Ba&kmv>KG*`,eQ5B*2)G)3X`K3zq7*RJ;NmR>f7CtmTi=*x^Jh/qk;~Pk*r&:U5lc8be{@M:gzBPG;7t&toMdQ>ZM+E8FU/8Pr2QO;l6Hf:cz3BJ.:veP-*@>8leO7ORgZhFiJhRGflz2q^#8Jc5Mlr=c|3dc3w?5~K%%.F*-LP8@f>G$&rk%GyX5edZD6_BZn#J1OOO#p+iyk9U*B,Fbe3FZ/aB|)-b27D(T{5,y_5xflPQ3|)x3n*P~4p%hA9N2,/c,$:hnQPkn_?>{Oz2~PSZBKJ~J(2g>o5p2>5Q^$30dFK_riX0iPO3:}9k?|8qBJ)fn#0KZL4y%^U.rkJs,f4&XQtePx!1HZH2islrLCR$*B/dk^M#TNs4Jg|CANp+0_B1|Q}pW~gwsc*X~uHn>NkM3%W`gz7!w8,/s@MAO-`^36`?SOQy4*%bxgyMg=M~z-|vcfAc@=PB5U9z(~#@/4s^{frkn5S5/zl$Px{c%NLV?9@_84yXR%mGvhrQ,-(bkxg6S##ez78?7%6C|}u~a?t0?5&)pcwMqMb:?@D7nZ(!pu4Ofgec2h/p|H$eD1QoQ1BNaJr5*gfE9ML(edGknsCL=6:&mRcz@1>XdA?~i~d+GT(!+_em3Ur.)8u5#xw|iPfP:9C3$_AqFW&J6d8dTBKq/D@6>XsGq#mAK}>RB;G^Sxb~}QBQpP)5X~*>Psb9`A_?f+)!vrt8o>8UQGS(@Ar1::Hzp%p05t!q&k?(R>#s3dh4oeR?^Qk@|aef`r:cnGg6madyPen5Jp/aWOXM45iJi>J|ls?FZfS1J;}2;!Gp%QO.7T9/f&&l_WdkR&S>_Ma-LGyAx>4b7,!*G7#NbZm2GbGw}Z#mC!tOvpeuJ;UOy*@EgtUm&n&w*CXxm|3wOprs0z4TqM;{^aivxr|)=6CC!ixMrvZ_%_X|,GaelC|CiND)WGT8V4P:63ei2#8B/%09OL|EMsmpB_G/ssii`M7B0cD#u:q0c,QB$.}{7?@^PnEEi&A-kzp0e7.6bsFiW~lFB#W%huu&30.LUtB5a^:Q;ZXAdfL.$Ts/8pB$+Zt8e90R4)>F.~+pP2~)eAt#@b8M/0N1;EH$!R:|70>4DhdT1Xum}{8m|E%?1Pov`(2XwkAHt6N!H2/WR?{K1`7_$}/ai^~gr+X(OmRe@#s&B1w*NvoE/ZLPbxp|Z!,!wS4Cv/fumsv>t4@C!*r^And(.Sl9HZcm>$>.N`}2a7mp;3oJ;G,-!1L_ip73&mSEQl0m@AF!kQ`Dd!0@V3~~g^;%RWU9K(KD*L8#xU)p4s5TULdwUH?T^R1`a-98J$O>{VpJxWq5q}+rQrr@|KK(?2QAt5_20yuwBpMMCJ$N>~$9G&s^&#(a}gP$o0QQM68Na,UmAE8i:SyT-L_9SS2l~U&^NZr2N})rOn;sQK|fBe-`z_DuJkg`G5v@(DJ1+V!B36~/JwcFo&0(:sgKo;wDC7$*uOCSr#96{c#UEB.-Q*=|W7?|ToSmTbNbTx-JyMM0&*Ru|fSxvm*kBc|O#WrDp4*_:tF->sD9Z#H2R2iCdl+ou{_e`L!G>:Du=508qr,T2*VrB*A^hf(r5-mLQMEu$7>ZVTWyta57F)+MsluN9pR+5Gu{C;;)0evsiS=xAmytr*iyUW;HGRJAKwF3ae(?v2ec0$|7XN+nb6(}%=5c{OsnEoDE=*F4/Ts@qS&GoJ9J:0K`g=HRiuq;o(F#wt?;SfP2df60:`JRZC-33_)LS|/e3sH=-BWL7n4#8yig=*{u:W>6P@KnCy;Qxc5_*n(;2}!@@Ghv?1|iVVCXe3@{S);p`i(!tp!DHf~66|SXQX=TMC$?#xlu^bKCU>v3APk`H$1Lc,S_c/OJz,_D/tUQ0coHa|?f&^.e@TcaiAFpD2@v_hEQfF9SpyHzw1u9G,4W=0Jk1.+,=:a#Vf>FZ-HEXMc4Nb~z3m{7WT_foy;3,/AdcbMzu/t&/N~-m>k4vod/_Lgp*7dCZsv_N=o@:h@%sDb`DZ=ts$hU>RB55V^8#06XnT6Q#x^>Tz1/$S.gDAs`~dcskQmme=Pqv?gBaFel}nBxch1>ZdP3e+gCq/yy3VXU>C^t{snxo@TL3cLDXzUo?6l_sr!Ni9$L+@zKxB*Rc/t3`:h6qiGh9BD4~XyVve)$vA)XZm&|L$;wy*!W&>gg7>+G-tbzdrz+ph2#Tt9%k%U|LaLg:WXX_s%R6$a*;}Rlbgq#g%eE(WX{6662*B29khS#Dq59/i&~RHE3GJ7mWnsCO-2U=Qq>FtlLXf`RlVyi,r)o)XLNW9nylTU:Ue714qxlu/VK4{:99kU-1v;UJ%fREOk1TgBCRDxF2C29yd4t0370*ROfFl4yVCp_TQ%${`,bt?xsX+yxR)qhP*W%=J$-^Sp..!$6T/h$JK#||GL=QRqX=pB;_:dK6eEio(qnyU.Q3LL^eA)#RsV*2GNk~lK42e$2.bbR9OFw|bPzU>OlCipf86E)0r5PGCc$:pl~Kvr(oqs%E8$_!,!=Zo5vfnz!)=B=5d3WA5R1-127|)z(>F`8vJ`e:B}aWW~QMK,;_x2s^3N!zD8Nvl,>aE{$QZW{/~>7UdxJ(,*tZ2qpbRe)xGZ5B1DiU(y?-{x;LC4OR{uS,+X0%DER4$!*-5xnV_nEDhc!3tf+uGdq61e#1+4,k(ESl_%ZXKTE^-96bN.V#1sa:b,g(wl0VpuWk%n%oC_a>bV@ovPKWLW!}AU(S&Xf#%2q,Z~_?`zUP6tafORG^u3J/zDgbKi6#X)hLue5@shq^93(e|84LgCK(LiOB,E)HnH@-qv7Z5%e49VZyGwE/G;ft|Z:u8CydSi|L-,9-1lZS|#3A4ttk4`R0@no4lX+KE!F3_f_zz(OmbMUdx%Hz_$/%UsSHDsdiXWBEa$H.f2M{G$3e8VDla%Dix+4;Z=XCeb=!=PT+`7vRn@7K5)0&SG0{B24Tn?=Z;LQ;{|i.hwo|M>OsdLzTK@wFV,-k/f+L`t^OqJ+^xhEferJA$HZ=$qFrw8uDNK^v$MDzX7;XSz33Cma{O3^/r)cx:L;-@=FdsB.nvW{W-i1q~nq:m_!CbbSqFaxW+|sEy>}}Glw9z?bS1CLf+>4nP?govhe#*^X;N2)P.f1#rpPPE}c;oikK6ADh_$N0tV6Kg03.O@L20!Kx|tCe*nMfM)WWRr.otGzv1@q0E~O#p:wqL1c.`rs/lAF}wwkGlQC%E@XFmAH)&;r{n6+_V9Sv=6!6#*?.)S,Bw}$yw-?^xn7iqJ=e527W@?mU?qoua{,hGtKFos0tl$-1oM0w%Oc~McZ0N&B633OEgEFcNvhr)@)G,y7VGnPU?%8WRTMlA2Va+J|dOx$$d+EJ@bGqmeDfMxF4=sX4>&p|(MCyMyS$Mn3k%,mk6f_}trX,-#spJ#*h^64ML)RC::?B8&_{boQ=t/H_39V*w//3P4u`p!he#Nu2dCgo+=!1;J/fiN_E!4W6ruwH?+MvkT,!nu0?S)5Q&{;pupcF*k1!VZ/KC2x!E;r93T9hCa?Nl/-v=AhkQHKlf(_u?(^,/+)Uk?W=d%#C>vCN=-,mi+|{:wCq4ibA,21L^Dub3qSy9,X7}=-_zl={Q+dJ@(%nLok)7EQxw*X5M70/f_s:C^L8ox{L57)SwHg=1|#{iu@DHnbt%Gf}/;zVK>Ma?n=7-fseOroAs2kgVTB5JW$TO:CK?biaZz5ne~rSQONrVwrMJ-9isZFk1rC!Gd~/AeDf/Jq_ZT`E(k;:2E2cd99t!nof6+V#|c=(|c38=7*FD~G}8DJ%5.?NT8foD2tekHk*cKXbx&P8vJ{7ULnP:GO/8hfLEZoM=;cKB?GQ,1ANMNuQJz?3|J)n^7AAHQDP3;;?feeWH@^CGxl!~5,fJmCzJ%AF2povv4G1ZQQuEWQ-RpD,q/6lAlVb7;|5FiDD4m13%B%s0Ec3?7cH%K;R;;3B?N5K>T|g;B}=DHmO;JJ:CioJB5Bqzr5i>vZlU-f77ifZ}Z^w,=pE9}5$9;BlN^9HE)HcihV`d+0_fbSr5%V|KyL5vkJ!ECHM#),!+=_*|`m.KfLkx5%w0oaX{sdf=b{bsOt*dpSvwxk.ooM>aKs_5n+1#atorsU_1L^rmbT&zCrgg|nq&N`Ov>gG5mo?7H5nD}FXtUxil9_SZZu;>zrcevdowt!LmDD+5LxM21HQ%dxy&a?v^/GBh-CRctFOw=-4cC^Adss+T^}cbc)}9WtsNCpnuDnmOF2+QFnxeQ`lkszle-n)/~SGNRJ@eRq,n^~~VhL98u9&;!k)r(9=S87K/=3xi%C0*7uvP?8lTK%zl=z/$M4atS+N+d^fc!#.Aspc~gu8Eht/*$Atsvx3ZT}CfSKhcOs;{_KD*7vzrEMP.nt(hSkJGG=A!Ph90)LThsEV3wS#qMiAD3Lm)g0gcD8mD{6:O=s&`e$NnT0v^{?ba??^Uhi!N`e0n:>O1-T)7:A@`3rUuJ)}pg0}GD5t,XxN8iGV1?&U.iCHN&`G/Vsvu8>.#JGmV@ZZ!cZ,1|v)P`wXW9/}F=2Z8&GAe4B!R:F>n2;Hap0nw~Eg&o$oeJ%6{-d|w8X;@pm?}c#WAQx/1>(X9=yKSqu,4=XZDW>n,3*Ew->EO/MQZB!OQg}EyA}1ZeV~ysp=g|ohDcA)A$pdiZP8U(J.!(5mQiOM_pR=G+_?1nrEJ_Fc/w1=Vr_#TR9L|eJENhZ=&Ezogn%EE)GpDpE!_LP}+LemMlk)|8~Ltd9WW!tFauZ>&Po2A1T>6e0e/1n2diDw`zb}hz?=m(l/OZH_|=(+xSc1d>A!--fpOlsbK&e^gSM5q?,/{PVgM%;{PWd7m:=$Fibt_*fidz9EN&5k`O@3i~KC,Bc86oU_/Ewt4+|zltXS{A9U%;300$WyBOH|lP3:wWBu(rw-ipvfF.BMGSE>x4{:o-6/=>q=fv$/Fz-Sd$=_LS^=BBSmW}q_&$/z5tb/gTvrgM&>mFh{hCzAeF)sU-6/|$!*~bObMm?8v#&Z@Q|(@+ww5{e#MvdxQV3aTwl:3:/Q%:d.7pU6Bl9M13;OKbvaC1;i$>UC`:&UMV41WEc*MW6Je)B*/#q7nSN44wB}R?=P1H}rfKg5~.^t`Cc:x=`HWoSu$0yLwUqw_sa2pO)ldhrb?o~X^TEwzsvd&u?#D_J(-6>H$DbTcd`syRN..Hf%#>7lE!+pFwnP`gsm0sW|yC+^0^#nNN#P~zTSgWbS>PHFe^2)-~1;caBL=V>`WC.r!idJT1@D&dg#vBE=dz3)xcn1y6Q?8uc_/qAdwH6|>ipvW1xo%$;D>wmwiR~Vk#2Gkc56Tg%t5mLw`p~dD{OsCg_1ml1}AbXwn9XzZ*!i.Jg3aK{SCGKK0O4ng^,@H^wm#i~8@cCgTFED{m@|$f>:4(Re,xz|-!HG9PF9-MPc5fUD$U9OQcwHT(WN75@9U-!nt4`pc)g7mbM:yaWsG2$`R!zcqSb%0p2B82$>9dwm):|J=xAqbMH*5Gi~ARq.fh@#J(a?7?tHVABV?hmgO-K/5?LCZoedQc,>Q@?GR}##}Uy,#$xdQ|>GXawlED,nXWwBZ7{H>i1fWbOnqWBA:~K/@cTV:1A4SevVw6Mxy1KE~Wq~SF>f21x5k2tXxGR+QZr11@lApB8e|4f,X{BwX_A2K?.z|Kw&^UJC(4^J>BORi*KUBT:yfB1#p&DLHQM8HHH-}T*#D9>B7Xy~`A;?>8eJsyBJd/7{svrRJoEExOzq?~).V~9J{n`0Go9.)}wF>^MkgxddxWpxdP%lReD.LPF3@kvEEAFd((r>Sqi:)JAih{iHBfKF2$9!eN.|n3=`}a$?)eWOe-`0fx~~o2-M`$6csQ.vd}qdQr{T@i`)H1N!sKTqlxgLyvwRFH&)%Q@(-X(h!m&S4-6pV:1Kck2WGF$kc!LHZtF-Es0$JnursKCwG5B-lOCGi0x/xQX}SNq1{^sblWpg!RE$MZ;FTyOWtMcsy$k!X-9kx(J`-8JG#2)OtxQWPgL;N.BShS?RJ}80;r_gH|fe__bux!kWxJc1^dlA^3p$(OwZg7zm)=-$W)+6G>uviW(zSSR2r(*ZLlF18w2ZApRm1(/k&=gqcGo,To>#wQCPX`4E_qhL2O6g(a/qSlU&SPDyHE}K!~RN)-y|8ZOb2@yo$MH3p0i^ZaWfReeLA*W0{a#iTHqt%)*fgX`v>i(,n18J,+?SRTKxX~B9(WRo9E=0i?ORewFQki)tLS>N|,yL8RW&Q(~S^3BD_bMZZ;Ax9Spy)QuZ)M!nPH/w#u5J1Ox0pe4AB&%K2zmQJH6$zPFE}{WP;yG#ccyoN.5oW;N/ZdRq6-#&?{u0?JWtvGL9G=l`L36~7iKAP7F8u:3,W2Pl:h?q|p2P5,~qk}CC_{wsPcF7$b+xdeA5n;fOP!lH;ypg0Z`t183:793{)BN.47p8~`RZv+K}raqzQT_$~NDW_W>:_:ac+1?RQB5=9y&{N~a97Zcg8wQp/ib%KVTn6lF*6D}99yE9kf%VeNu!=2,iAgbr.U&KTzleNC8TuG^,^dL(`|C89O0K&.:8y_(3)0?+_3Jtgf>QG#C&)S99o&2QOk`p*-yrFs^&HE/i1cM{{`{0y)s=g#zu(79Q/f%JQG~vc:#Zq=*)qbON/r~.x`vexho{f_kcsZ|HLCV9&#RKOra46Pq(dechl6_6rW?#hQ>F}dcBW~y4(VZsG6BOKb_+.~t~L.xoU|O2S|evAatc-b$8{Hl:v1K0s~tA!9lN(#aJHW^ubn7PE-sysU|7=erSc&psu6MDn9$$v0C!fC%!VG!x87N+qke.v:8M*Dmy6>:scnhT~@p6i*t8{h;|`+D@%mTpUWMP?~OmB.CX7MFGG|kGRCQSb~3=;/)m2DcZMaovlGiO@rBx{~~v^9h-qp*7A&F??f(_n,}2br%r~bL`a5b-MT-.-@DDfc{Dg0hwdzS?:=L(zmD!$:EwG{}5cxU;O&kH#M,3V{:F/yM2DPC$OZBVP?!PwcQ.G2RW;}2_.zNR*gkqCMC;exnu.|W#8>:}ifr4aC8$t~UZ3!cvH58b,7Qb@c&r})F|?6-_TM:dv8.H~iTXWQ/ZSg)},:z>0KOtOw:wfTN`SC,yz^5SfG;0Du1tqC~JyQd1P~@+#c*Gy50>/&s>,3PV5:%wwEwE~m/O;JuBA$p#y|Tz0#B,eE:%-D7kirFRM^>RF9!|}a*U0wkBTrvLl!,e+M+*7y%aKdha#TbRv*Jrp5rm&SvOd.F{Xu%*offB.cxoA-vodB-F3KD`UdzPg,GAb^TXlw:MXOLxoO5M=2Lzz4Ur%Vl3OPcz@-Zy-yeLTo7rbAsfC`$+cfP|Fd8kQR`g0QgdP+@Hor>b).SRby(A#ZhX`7ggQL-k|wV=UAB9#Mo_8{;UC4gR7_7Hpo#Q|1f$OR|~Cgn|oK(K3/}JF%O%&>uDNvX>BOLU&*4yT,&gzl3JzaTDvrTy%@q1udHUFGJ1P7@*f,Q>f+V&mxa5o-20#}7;2&?Gfg6Dvq(rM{`t=.yoTH$7oEsQF/N@{W1v.dN{?%/}X^z4c*xQ%|m&!PpK$coT`V&B6)`U`,rAl-qN?>Tv?MX2SPO|!pHg{P_M`Q|4Dr$A2cdctZvl^9w#@q&&}&Ci46$QP(k0db*LL_V8/lKV@mRNW+u%kank*Gs=?$hn?4xQ~O{m|_36uV:Dx2{TEzbpZ,z6a}`BmT.oD%2X0n~_cF2iNaB1RM#w7dB(ov!nMuf3`OOWBRNAT|ycldv_vFM.bbLGHN-Dl6~K4WOWR$h.-nQ@>zU1r-a:4/>b#cCg6caHcAR;aDmCZS-0u$t?Z#?S:on+_026_=^%}bwX)T*/vVq&Oma/?Jk.yz7~Nhdk0>~et;Po,29gBfv~v4D?t@v-0oXm+_.CCf>ilS7iQ`vnve3vcBvFSQ5BQ353L_Kx+zR=ef!HiH0V22e/xxu:6)19UZ=ke;{a7HMSGZA,{$zF{&9+=b2,`3w@n_SG4:/BalcO*T|iKT^1qG7+apo`HtGx66!kWEXd5l{NhMu$n6+5Km?BuGq/r9#n.Zf`}9a-2`^S~G_%/XH(grAU*MiLd-u2Qd%cm6srDCxygF~:$AXA=SOV2(LHSvR_heM-3GOth}grTRN;NmGD_?;q+&~_kseb`/,P#W1|muyuDBrMxlK{t,GtD?ze|w&12bA{ysR~VD2F4GzNpGig#S5+/Wg4?gH+C-,eR=cB0UWg)hUVx}.8(:`+/0z=}(&o~z-XoRHSON>`R55v_4k31GwGPG@}&$ZE(9{2O?iWU^OaXGWRE2f4C~1})oNRefTu=bTlkM4PnRS0bZk6.hLNO*RKr.x8M4?Q-L#W52q%d{K:WC*>s&cTLW.6k_!eTxdSp3yG}GmGPLZmvxLSlFg=VNB63,h3>_2(17M99%a(*n.=gd@a9k7LrFe~B5bAzVF./kQoG-NM3vO3_Bu={n9kzyk+{!!@hV}R,GK+Exfvac9ZVk+?nfqP^CG2a82G{dE(aJ8!Xw)Z;pM?S0?g6b9/pEqC455zw-25vE;Tqi%8t*po(1W1B~GM`iik2P},Xt6u;+:3#Gx%4a^GJ47(gxzJD5!PNE7!{,~H;r%br5vy1PNyCPXcqXfp5#cxBUJ%i+{hrJuawd_9~K.r>hQZ^i*wxEm|!^u{&Z.GO,rhJvQ;#;Hi:+!qNcL~rOTlfVG).k@}+J0~eo-NFMg8K=?+f.sml-/ULC-kUeT+9Xd{_W`4Ji)7P^!6%S!o,PcN/*/u(7MOB@^:(xZcse,c:CX)W98$^v=u#*#ud6siMgUUMlA4qqU/K#f&m@l@F)|FzU&b~P&%H&uQiz-7uc>}oOV#70fa@,ACs%2#eldWfaHNf~HPglZ}tglT{.i~^:~T=T!)Ah)2mp#g-~2P1V8fG02sy&h=:1E^{C,R7;F&56f6/a?>#Wq&&k#ys.Q1L>V9Aay^=KW1`Z|W+.#3WW+vT0d(nkC=mg|~.KE?kK@uw:brDUUMm1p~|G.83(wA_2Q^a>,Q;FiGNJFCT~VANQcl_eh&D?hP;W^kG10TNO9-FN(&SpiXhTK3MuX1`66+JB%_%GWcKX#`MA.Q%(mR9,:*W8AC,gh`5C>5aaX$,C}FurK>0h4C4X!Ozn63-qM^.1S@e~:)K^im^>d,S:J`x?XQo#+sf!FiV_b!>N>*4xPAKccHzxRKU51:sRG&NB7C3U.P8d/F*E%PFVmrT(}bL3dQ~ul8G8l=52um;h~(ll@%8tiEhT+2onB`LUc:ih;,B~-hB9$fXf#CskO1`6m*H*+X/qo0L=o+17Ef`4eat:vx2#((x;5V>#4PVO*6SO_Fi}hK{1s+iLDLns;eg:{72kqF`?K?nr-F~3>Cu#E`%!kssyZ:~AAsW-Z,5xX.V{)l=%`GxZe{7&c}f!@,f)1>4)PO2m7dB12}ok7S{8#=&$($02T93pPGG3mkH--$so-TLvyzlDSMJW;rS|n(Ca=S)+?yX23aM{;gb}P!vTJ.5FO=+W/%zuJP@tpWu|@#97QpZuPb(!hQhd#Zm+,N8nC)cU?B/F5}:bJ0lOAobeX;dMei}:lqLsE4XDy8vyLsQOf&OBn^T,Ah$Z_2bq}3xRu=1$^t)0$6Q_f/fxo`Nw:CWwAePR&}nb,D0^&`pv:dKQ~g&6hL.@>6>1:TO/@hQvXP%=1_s{nZg$_%n/*(5=1~r3Gb=Hg6mn5a3HVLT;*/%PR7w{h{=J!ZR%/*1ZG*KakuB(KS$VK,*oLpNmw%CFFvm!(8C6?0Q^0CvKJ.J}LdV#rm{qdf*x/Q(tw3:?^BHswL{qfF$lMTQs/o,-?mD4r*=/-8QE!VWoW2nE?`k.2ES{61)n??~Lml^}KL+R$f`)+/}iuc*4v5%~@=dfEuAk0},%zz/d0Om}&5W~v3DyeZ:y0+0H9>tb-y~,@(ne)50B*g&M0OkF:Tu{?KU:&1MfsWmE85Qfprd3(0_@?kJ)Qq/D`^r`q2_-&~y1vU}wiEHnc9c_:DL@S-&N+e_XE+bFZ6T>R%f=cnP_ylm7z9hJMO/(io7czf$TWOnKEk_!0G.?%v&+K{O#z3BG9;Rs6(q3h`8(tUu/CoZe1tnbmH=|(R2`H4+O/K8RD}3b@{^2Su9(C*R,fbZL4yllvwk`)wZM$s:S`9m!le#3c!rwm^g4aX2AG#}sE?gA-@B&7U5Bz|y{~4^C6ug(nV,}OPmzM6_*mH81_2*XV_y89/(me?6)=U2evb2@-W^$E!gC~HhZFJDr>m0JA^Gim|(%Q.n%lK=wf_cgVW&3NQ3%$Pg)q03f%z?Sv!%=6,QMCPgx^istvPpLu%(Gpwgm+5dTov9NkwsEoS8/H1A1G{6m$=c-$CbmAQB=Dlq?^ow*JLs3>iN%t~{w@d.Tm@)4ylWz;$Z==+Z6q?W7J:zex,{*zW/#~3tn)v1m|)bs-x,>HaG$TF_KQES6dm5$P7m:_MoR>KyMs-Fece~6S#}X&r>yieS#hBs8t;e&m-=!4fCEvQG*~JhHS}/o0G{}X|W&&W.Sd{R@Ps1*bEBOQq8O+;OzeSydE7u*-76Gc*vzHupFV~S!;p0TzKyK/&iZvFvZ8g~!EL8^`BUG%bz{Tnhe-drW+a8t2{D4.A_56Tdf%FMG,VLh(b!(HWl-TB^r8)HVxKeneUbQ~ox8xw:T+-m.nw52T?*6Eqkn{siD%w`dS6-?*bmbgw&`F70+Mimym4vfOh+Vhf;X/zMlBW};5Z*+ms0N)8n!oAfz0Hsq*Q|#h)*FwXB^K#y%/-/*6+%(*dhq~|7h;-hQE221#m4w&7Z)z}rmPVhy#8p@G}ccVBd6G,Ck89HJp,62WJ(`2yZ/z?~8CG!!.%*$p}:/6q8$tt)8e=#ly,y0qpC};RCU+--Xh)DCqy4p_VM3M},Cv=mCZwFLqAFz,fEK$;iyU$;7Hiw%&f_*xE3ulGuyNR~Wc.xkMM.+$BXF~Ul8F!-8mbG>oL:37,Q#Oy)uZo#wX#T{*.?7lPqznp}gWat#MF=}Pp|hgJa21X%Qv/QtVnZ$X85q:kDnQF|9sx;y%+Q{8sr,);e_Lvr~H{s:hhU~:^LefV50_CE_#K_sbK4U78RXa5-,42S`*So0|nCB5xDC:ZLi7kdMpK>3A-G7V$mWq0b8{i1/cf*!}yv06F)$wt~_h-ipi9uB6u4HW^,4$4`Ux=TlhyDovL?uAeXTs,J.vcBdh=ZnLV;%HCkmXhbvst9(yhb}FVfse9:vbX#%lEyfPrz~rA;R4a+^iu7lT-4:G:F!O^(2Wm)Z)(;~yBBHXC4tFue9#0B|hW2y;Frf&;U9TCa91#B;||-@sqE2w+/{E6z?0DL!!Hp6GUTk1(+KMat=m&_Tf~wb2))0:;1/Q@.qi%`#|7MmwsieZ)`lT4qK|t>_MN6sNUHLc3N-b+Hg%R)v|S?P)Dxf&(tcs?mb+LldJ{U#KR~hZOh.Hfn|E&E|-s!XuMS6=fKF(0(|U=pAtmm(lDNH9f|Z+H8>QH%Aslc=Q{6&xo=Ngp=8y5X4K8}e:D8,(`R.2pWwPv1u:>^zG0f#uC`1}0t(n{%f`B-w/3>>tBk!{b{-ByW^xEo/?~%>a;31aJfkp#gP5zBhLl,(7o5/#Lf18;D63)zA4HvO/~#X07^3Sw|>&!~4pdGi5=_yC-|UX3>gs5qpZ3vWMlkhcne~l+xMnt~4.9R?M{S?G+%D(@zS1yGequAq!J*!%mT/n&Mh/VU#B?tMTn$Rg`@)p}rnllW=+e+/DM?TNQE&qCoLM5t#(O3bV7Pilk/NT1/xlceZn3}N+S,oQLtC=QUD7r-3.Kq+#?=?o)tcOaSs:E.->TF^v2$`)+LL*_U?2et+x8;}2lF,wCuDMn1J>DPmC?Pzk};SBOxw6P,*~n:1{EbF`MW~d2;:EpT4c>&g8_nx&%,uHr19epE_w(`Q,+4?$qA{.uv`(m=B9$-q&/E0T(3VGo:KuRT:|~PPAu7x?.d0>uWPpc>k%%32g%qcy:Ar1Lik@0qsXMk#4/t{H~Ou4~m>eu8~KHS`$~/nz1Pbb@sb9D=d1*ze}*Fa542iv|2P87?}eioCU&Eear)b(>qN&ib9p8>mE8^(9k?8bpB#s_;;8?mM}yzxV(f_yyr@g@2{RE@kA!ZnX4ki)-U>~i.CUV;--p#T;vS--WE3mEK:gv`rzDJF(FXel36J@L`/fRNvBnnL,|oiR:=i/(yHANeGD)3#%D*p8yRtmbVTks2Cooa;ZKy8Jc#PaOy#b9i!)sAtA:_P=a#zK`a9G{NQ}Gm$U@Tv-m,;(lu.GsXdWmy5G#%q%K>_8DZ#7RsACvA@=59t/8QodcC!MPm?=dp,%w!NS/n)TO$_Qr:uthVzkDDz1L%w)$/bJ@bLBLrLv*;o&Fk{(.2*q+Dic1#MlX@^GhP|~,U$WcQH)ZeyZ;+92o&Mm#Vaqi9Js/lmD?_Ak,(WMTfL_zM8!HSTyF;Z)i0,;J>6+J0=Br4l1QE3NpD%!;v1Gc~$i;%P^H!0cKzP2E:+U{nsV93oKyJ+z>$c~7N+J*LcS(;/NuR*Sx(yNah1azvy6uumT^k2brbt1n;Z@wZK&ocK8;6S/gF4CVJu5ac_tge%lvm#Uv+cNi%$3^.;OHs7b,W=E`af6gpl:4~e=U.TQ!0|&NxfA_#EKK~nuJ_6:L|nL|L`3.cHE?*H;=0G4tb)zi%$uM+n%bg@69UcHDrte=nf0s9!CT*#/#O2ss3:|BafUin/>.i+tGt~6?U5H6Bi3?_xHNeh$|}M0^Ap~!|M,*KJ1-Hf)(h~Mmdn8>o-vzcZgmFQ.)O4HZcL@FDXrK%?~nl&k*0|*Zp46{2hck%Vd},05>^_(ESP|Q)eaR=Cw0g.Ap{k.UNDGDwzJ5LZWkXM@f10h|dx_>@{WZ~$gm$1-lcrh*Kd}_4g#cyv~1^F>xULUGcG@6EEuyxa7w#r3!A8R6!BWPua{%?i}r5,mU%EBrG:*4vaHr_l^ZKn?MCf:H~Mc|*=pzZ+HomB8F;&8NObQc}M%5dJbFU#Eh;lDTs8{Dr6~1>wQUWBbRo_difNU9p(e^7iHUy2;xR`sB3,@*344QZK=-`9b~Nq:~vn&sR0)5VA0HrqwW97&t1%Rh.$*X44Q#{x*}i?4_i!r`2a)h{p,F-zf2i15KSp.`^,FoL*dR.*`,y(L;818s>T5Q$&dh^Z4u1_U~rTR#4D/*+PW.0G=RuKa;km_%U*5{AD,)dr@nNU8lWcUz_0t:qL8c,y~irX`k&gc=Mm+M$7mDhM9oS*5mtJqQ8H0p|ptOkCkfZ4CFLp8(ZE6x=*4ZmaDvF{Wk_shg:$X;>s`CbiMoo-^^1$=9hOqE/hhaq7a(~T)=T,esXx5D24Z)h8ZXgHUnr%rB~P3%~f:c|X;UFF|Rp8xWb{;-@x+}/7(iH2.f#hdC12KorsHe7$&iD{9^e0X{E~_n5}05GP?yw-8.WN}i76Myf,_LS4)0PQGMpUz(mo1CA+ZAL{LcCGP47_@?~4OA5@WgB1kH2?6`(^gQpcM*d>*r4g57rA9u3eX%hc/0uQ#FuLGG?6{.w}0vOy=Xzyg$,K*7}Q}Jp,Wa>:P4.FRLET~,^)/xK?H#wl1%hT?.y|{@w~g)-!Ozkx6-}0RW996f9mzE&y8KUqB#;*3~mrw`RN-UQ=Q^r|bf5tTD-R0OzN^t8~}M=ev--{Op/#y*xxb~Tmpq~_cVSPC^$)gU$i;8$n1?F~;@-Zw(3ic!|4/?z.R.e4{h2Mz{pNMp$XZOGRxh:;5vd%u;.(>bXG.!O!&VPGQr%JJXZ5CU_o!QDF=(&_%k.G#4Va:gS!yh7U_E?+J41furX5TX{iNUAB@B%0.CvinxuMuc.c&Rd0`8VHGWL(zWQVDzX4y=@)Huy-=ey4b>.){6V^@$wcym@uF&-2XgVP32NT5N|5f^x;Bxs|5:L#xMzKukwUSbZ;lZoX_}lywT{(hNgLxiAnxNT7+Aif@vpDCrAmA3!:,vd7@,Vfc;{Z,)b.HaF4CP`TCF5kqB*@J:~#{?D5_B5*0LHZA&d1|)We$4ti%zL77Ftr`u#?}Z1M8z%/*2^%HsKpDNGiuikT`+AX4c*NA>t=dTM+%5~VXG0)V39-g3Rcm%fFg(u-h#Tx$5:Wzmt{?*>FQw;_2XQJDn3*4809{*3F$lgc!lOvC6HzOEt:t2r01{$n@Uc;>aTmSNgJ*dB6@&LvUP#u=`lC+PSBwizT5S6kEOd2pXKW!k,b?G(FLSb@OnXJy0(7:+B2AGyAa-C)*}x#Gw15}B}}czyC|:HqwQkcU3cMT9.t;vl1tfiOU-.qFpze{c?2a7zVS|CH,)},pN^.Uu6~#~C-Q|xQZx-%>F}27ks.$Nb5Gn*R9qE2ihnM!UM=PJz4ySn)g5z3Q)}!~f%ugmz/CAoxbpkE)`n)TUX|l:x.+4K#:w?QKk5vM:}Kxz?s}l#FPV>qP@4{tgnD5GH_Rsm:mx+>JynRkd_72{/`,!qc@?}X/0F7aExk|bmTa{,sCF=>O~v7+b+*.%x}Sq_hvXz+QuX&uqSJ@LS!XmCU-zP{v3~/1>JyEB6=yurJ2XtZSmcCk@4:m7gaEEWR8{XAbsv?QuUgJ9}#Gg|H81:wsr(.8B}+WU{@Bd#-dhk3f6)R{xd4Kd;/lNpA##*aD|8*>Mb1x1wV^Nempcxf,8o7$1eK$v|Uik?*Cmvz>(y^kUO4r%O_i.=eQ2pJk^QcpcF%R#$)VZxwiweBB~gqm>tw_A1B}BknN{?@Rd;0)AW|f_WMMll^D8b(Sl,S5duy`;B13}}^D{P@L0_}*{X(-$!6%ECL!v`C~Of)HV{.>L>03y):^OqS37X1U>BaFaOqSrx)7b1fL@O)_8?-_7`za8+}`al`wE~-53#oEL,v;mE*U+^=z.#6m_tTqBermHCT`T{0t#&,#g6oi9_b}CLanFZd6+Gix_2zQw;kzDEsQwvz$Eomrng{LK3Dg_3._O>;(5!0p^L_`tBay`:-n/;ZJa!8QMnP_EM*3v7g_B)hM8KZi,Q`WSzS7L>c?}k)Gt4C;#@lLSz^BKWs|q!o8yv8G{O~O/rz`qCWtuc#aL{KQ|/9d1fo-%w#2@hg/-N;?mJe6}6Z9.->7{o7PNG$#X,cL}A*e|qMXL|7&FVf,1E!z|a>+adXtZ&p.ws+?5flo{aJg.6{P3.EaGWpe.t9KeP;7l-eJONn8bm@hni*otv_d3$H`Vg!`HrWK$+S`yaeQw;RiUP)iQvt}Qx)/Oy%3ViwS.k:upoP_MJt458C$:&dHkuK9)8.t=$UCv54(v:}2F_#m!F.kcb`zQhqe;olbmmUp%t.`3hL,$kJ4D)+ORhN5ash)eaVXXpJN3Nirq)uHEoiWdnngdtWv$RzLrBGxOZvT^5ckR?B4~nG0w*+4BvuN~*3%so3b#%`vKKzT`gL`C+pKe;:}~5qxzN,KM=y?z/Lh:Nlee~nN$pzZ>qd!C}!`z>)NR!gN{@O-r#Kk:0U>5id^5!!3^$Zype^q5)sT&vOz3Fvg^SSl3|f#d_8{MD4cT4fbZ|XWk~Bb54l(0+(>^3gk;OZN4h>rE/@}MxlQ1R$2E466Jzz}{8vUi4h-agh|5$7m#3Q!R4z!r=kStXJZSaXD$yiy^&{`B3g!DL59^ogpgF}*8^MHws+-t*tq/EuW-1EgNa:z&o4heOfl1||KbO/dg9`nUPL:Hcm~Ke~Z_2Wl6?2*MFs|&R:0v|n1cS?Ts10xFJ:aw:%Nb6Xm(kmy`shd-zB0&7D?i971*T#q^.#R`J~CV+}sfm(*^JC)0u;i6LLggn6K!l)ON3UU%w8C?Df7z{C4?n})u=4T6x0CFg=:y#2.~~{Ce,m|4+#1l-x#-|B>kFkhy1@xX3wxsdME:w5!>@ZSN$K~!b+pxTJieX!TMo5b-C*;m8pspW_UpxA1HRgg`vof`BoF)yW%XX.~{SlUU2i(W>1z%5c69H&w3Ja4;oJ&$|Nr8:w|iQ$}@9MiWQLyM$3zZAb&+WsJin!M)}o}+}sPeH(ab&:V7/e6qxP~Dhx*bm{>4(vx0W`u(NpR0VntNXFb6qdb.2yTD}(H|olRGBTWLN)T4#}gNd.5BusJi;6ptSeLD?5KZSDTga-hdW~RGzOF5cKO;0h8A#~*OxqH/$V@m;vl~?MuV$C6zoq9b:Mu44zUP*-HtBlCs3;ov6WF=1ci%q+fvs/QGd0>h_KWz$$4~,DWq&Rpqn^VdzSq`TnXOZOx=ZBJeZs--fBpUXZ+Sft=v!>u>*?GHtG6}R85Rs6D?QsoO/lGm3{-Vi;m,+3wen~#We3c86Z6JLfl6)d`{/7F3E&&m$q1`,bfph$!qwR{9:N`T@5LkWU{svT%8)BC;P5:/@|+a{q|w.NJ-(?vZdKu;U>pK/x.1QN6e~zyaDZvC;q6e%L#|/vWmR.4RT^k*bN@*5!4*Rd}i*ab0e78,U&h&A1cpc/*b1sZJCpv&5Th+xE-)^@rh|Lc*qdHO=~bxM(doOu:fan#~>:g3AxozC_%q/&~~zQyBe}O4d5u,=7BiJxew6qrm>:%.aPJGvxAHJ|*|Q/JNyoxWfZPtcMwomihkBMl4#Gk@5?*{G:zBT70r3uLT1{Xa,r?qA#Z$`>~7|A_AAi+()V#lNtWn$H~+g092)Q>QpfHV7,*qQdX~,WL{M{ZDyGm_sA9oey{^vUtzdZcJ~rKMGJ*Q=b=R|%OqOqmyooL=(HMCeh?bM:PpUb%.ahipco;-8bGJPmTXL;?OZ?bq2$`g7->knBAKet_`eaRG|#l1E3mPnMBW#VEws1E53#$Pu},!y_m@O4O_yNPNm5n}C^).2^ec&@>qbX4Sqs(Q+^y#2$socW$AQA@yy-SFEsN9vp4$y5>`W>~^6EyMFTiqz?!OnQOg1r5mb?.bKfCna;BD.1:-h!$9#z@xubN-;ZQuv$#nB2^H{bWv7?CBL*#4,,Kpur5v&x(HLS9:ob|o|`*M7/X7m`68fEBt)ms)vA>{1Tte,&lLCvAW@L$m%h%|hQVNpr`ROMMFd!$GSx64%0A%,46J`}~zM_AET0%/rCOmN7DNH^7AbNs5{%QA?`BeS_;^1e5w~V5)vzuEg2h)8x}1X>9*$!L)&Dx?D)a_$)iML6(dZG~wg8B@@AGQOicUgac-(xs|Vb(.a+cvW-=vr#s)UaZ*rgzr>)(e3$AGidvh{aWzw^+8Jg~>#8.iqn4LxUXlTB?vrFmGn&0p%l1C/#y9ub(k(`D4pT+cONtH)@_mLLTRxo&gXbcTs2E6!/{sqQBm&J%ZAARX+fz4$oUmF2i}1hzAT`h1pP1kl;-Xe:6@4A3V?7NDCP;io*e6>31N5WdxfT?u5vUF&e(4@?MN}$NE_WCfNd;3s%;;M}2k5P`LH6Cd>U)2C:t$)2Rltnqye(,fq}?Re^5oeZ3g`r.;W!P8piU}/Klz?*QUg0&f#ewy4(mVs0/3Mk=FTaxl=W_)H1cfl*&9Q}s(NnWAKX-ew9:^{|v}$b1Q5SKi*D@yep6LoC7&sgfO~isz{15v2Po{G0&{Tf~C,P*$yysn9d;MEx*rg5~,P%KoFKomUEzXhBWq9LEfy!!mvbkKs@r~(~@yGzx;N-5:m@rvg+,xL{:)di43r,G`__?gU1%M;;1`)-}ZxWm7,(4A;X0igge{MMXgREC=hAe4U$wtmv?Q4E=18uMdgXc9q?,O-cO6Vt?b4q1Xm=EgB$~-fJRh!/PX$He#k,KovM1{+f~0AJRU9B5E~>k2J_g.s}h$stAk,_kV(m|ls-R|J()n3!.4Of|~`2RJ%c!a(3aF4eQ.3dh5R5Az4QoVkna@%=,1?VF./WNBP@06ZkaDG#o96ks:)*!r0W5_dB2;oS:ck.w`O827)uXma2O,ya-k(M;@x>/@Px7eF8upe-.P$8~2mbWS~#kfLg;-uL:X/,hK;n6*N/MHVN^u4aF.l{Qv7%%Mlu0nPyki`_@7|bO/p)J4#u6T41O#MOx$lKN*sxvezt2%(s~F8N&7@,^T-dlb@=C.!?|w*q3#M8_Rn?;QkGo!iGm=Jco+{>=,+:lQn+Aw6y6a%hzO}UUPB}VbwZOEaB:aCdNGbWN$~bUg,)0*wmx+}3PC2Lexp5}iMq@%SB/*1y@WfyEpLm>p6r:O7SlCTC8o:VMLVb(&A$%nKOg/v!DX!A@#?zLhf5audQ1i)Lh-}v)zM70!k^sT4pRdm?8UmO9wSnNN$>F@)r:g^T>ctx6oZD}&@cH,_(3n/be0DDF73+47CTQWKN>B!fmRd=ddS(WGz4{Rw30=8ydgyZ{o$+W|MMw-0KR~Mc>F+?qS>ZSkyTps!D*>+V1:n7S4e6P;vWa!FckQ8pScK$GKT|4+kcH:#-$%M{9n87{/E#gqsETvgr:C$eLywd(N2mQHu+MQD%>Ger~R@f.6V?v*`0$KAauder3(4Eht!3OMs%ekvbu#+bV$RL;*>+6kT*Q$~=u{CVkN@WOzv|~&(Bn}/T|(@e,:knD?=vS#AA)+Lpk,o8EoEOzfQf?#hO#voa_1h=#88T&72tW#,UP0F+`*S#R*3W4OSKOi(WJivq&4.};*Z>4ay$t>DFS|:PD@~{>~d^uhEU}wQ.}Kwp6M*B}/3tB`$5JN`-T9u(c)3`Mh:c1Lci!.ai7;/.i@9,=lb4aU~:1.wT,+:((zSegO{F9q,!L77WicwJS/}#-Kd?`=uce&b>iAcrU8-F)R{U3%&C+fw>uMdslU2$/1(5V|eQH2TGH^H>r`lfP>d}Fhn>#03%3rpa/|BzX%0CfbS%HTrGfEsa)htVoCGK&B#`-WwHgy}~{e?{e;y8+=6a~V^^AUA.BBFanGz.*Z0/Al.hS/*?1%CiwRd-zzy(|7;>G,cf`7uNRqb`2b}`!(`Te5WLzBm^)rRp6uaS)coVa&,~2U0r#hsXczqxhhT5wxGnu`?+&=;6xik{i;mbBmnZ&rR/iB2/hl*eKOG@Z8ZU=XTpVstd)nBc!T}t)lz?eh?%p:D+8:&oKvWLiP/6mirXKdWg:^_*lUieFO2nDdo&1JHC!pPoAdW=H4l7KN.u(|s19a=onAt48|>!1?_5WAJh/n,xvgz8,_`6B(Te_}abvN!l,2B,Mi/g7-^(q1XhxdV|zhCU!*5~Ha1bMpKd%5rmDxdet5dNVZUyF(12MkgKUU:lz_&rlHa>vz+Q`@|7^Sd0:4d9?AB!Ro@tmr^mk4=NLfNi6l!RQ2hW/xu&SZWB`9ol.i$&CL>Foa`+LCRS>mKXz6uTlZv1!_iERusoZeAW{i8PG0O8taP!%P?B56(KncQUq4e:*UoX#Hqkm{6DO1LVZU(#|S-Dl-;59n`1yq+$DA0Ls}xo`oa51zXL{xu8^2qAs>gwl-9Fo^:;ZvVO,sFf5@SO$c`NCSJeBX?!Ft*ky39Qa)M.o({Mv;1apCf-Q)e_wW5tX>U^D2eKRLlxPqq%XipELMM#OaQrngsZD(NZ0HBToFB|X02zG1u6$t5kz.vXxb#*NMibmL8(3!B+%00_cNW(9(Vbdkx./zpzka*oE~_4w-X@OpRF!>UJ5:?1qMz*NR|C.M^B2#-qiR3#+52KfbC$/s1XgxS`.F/aoAkWxQB.TTBHL:)w>obH7SRVUsrZH{eV*sh@z$`g2@kC5lXsbA2H`9sXAB|`aB:Ptc!WzG+>`6cSE,DbDJ>mgJ}xU:0(qgaGn`6!+LR}L4/3QD,@zm{%ON=U,{WMbrsqSBs%EK:bR!hXFn/`J=9Bw.y${+u4Z:KH+s,:!2EcBn>M$f2u}+_E4>-VyPChk3F@n?_vK&$r>`hqC)rog37sXg2,ilPqW8evChbWD,uc&}z(X6P|pHz+fM2>2AG)7|@&&a#M9??`$U`$VZ2%ub?%ZkT@h~i0l=J>z$N1E|Tq0xZ700tN|C(3v095Dpr:zG~.q??ShLSXq1$s>P$(pNxpFmbv?yt^}@N^DJi!38/.qH`LTpEzh78A)D^={NuyZw;GvH7{;reO!P=AvWHOb|7SWi36cVSa*NgM;&HGt*l:;4s^eT/t=Gv}$?*Nu(VWWP9(CJde)E,oDLX5xa>nW5z>Er8XPoN;n*{LA3UyB7}(y0knZAxR6^oiC/-T@{,w0}@!O{5Uh63?>&.`+Qzez&eUSAa*w3L9T%DmNq!r~vuOCMFeKi+oAJ`?L4:_a4$B/DgU?_Ur(FDafcOb)uF!7?}%p@S%?EGd:pEwsn:v^o!0HNCoqhOntx22J9eC06h?JrzVX(!b9G{L8El=#L|JQ%@1rs2)1E%|$zS}J%$;F$LDKk1143Thg9L*}`kC~;E}s&}k!GPf9~U-4yyDnr&xm?K3)Kb8/nB1v4e*&yOD_,aUA|@l%m9G8`4gTH@;3%F4:(:?0FeTo(Ml-a!dM$5!iFg{QL9/6E7GOe%38n9.nFV1gBXg&#x9b3P#~GcLgRyr~cn=uh1(tt8#!`$(%x.1%Z&RT?+Jtit;d8!v8~8,4+{4%x&-N|xNgTt+{n!~0XP%#Hn2r.UsKc6n3l?O#U)Z:xA|2>gthgCmv+W*CX/Oq8M73:qsq}Akz8CqKK5`l#~s5A3ocp:CEPHMum?SCKx$;C%9a=~x=v%/vE@tRF8uUfTEGBeN_bPiBd;x$0axUv7S1#E:/H@BH?x+rBG5,}GiG>c>)QZ?z?+?.;s(1&_#;lQu1OE/^5%1!2|ecR+K4f1y9Dh16>E!hu-M:b@HrvU73{)g/1UUKMBH+-27_Ucm*T:9$#;$g#DQW!gF%z%q:@-m>sT2sNbDldKCK~oZpa7?*S$G{8CkB0o(o@1=U;1ycP,.r(DQ>94N~*4|hH41o.)5G2:A9Ck8=d((k5eF~DTH@UTJ/3MfzA1ZHMVs#QQFmp?Nmtllq~,Od?RFL&}TyPewf4$>w}7onQ53y6u$XFCnJEG{OxuhLyliM/w}{{A!l@md9,ci_;wtZL:(DQ09ae@3npn>*Wf8bVS3iv%sh:}Rnb63$;hee!v8M>:7ry~|yutnn}cNZXiNlg.+^GJMv+ycxTQ1q_kziROw0ur$&iDD#GDoke:Myz,8v?y98f`,P}d,>`~Mp3c&o:*!lZgy07cc:SE!hE-N6f2W%vS2>Mbrq$GJsEde~P?%cu}x^EPx>H=SS@+huC9;rmE|%)G`^}6wWnH%a*:S#_LGDQ+?lMUa78-Z(|;}7(|JTiUzK&g1Ul=qtWh,wqmQQkS$$A+ZNW/HP8wdZL_o50yeD-#A3Ub_R3d{Nbxkq3TpgT&v7b=Nr2E-nO$b)=tRF/X.xZm_5{U1R&=+,}HXaA0Jg^-mTB:~o9}?$Dp,FuA->5wNhup$P.-,r9M-o!ao`u;eTEC:dug!85d?GR4Cwx-bO/6zAFtPh>k|Ob3+Ui^mwvX2:%#P#=4T9:n,(~rh9n113uw,^oz76GXC!!xvl;7$mCs?VW1o+.;m=xXSB|%051.(+Mu)lV$0M^;Ju$pA?p!ZT%G0M.E8(cAe{!q/O`A.~-Ts{8t(=$b44Bl_aaJ:my3XF7-337%>M%L>npE81_XnNJ*v^Sz{uZS^oDF3~$`t=Af;M0lbba(z@T5pvu{(*HyorS-baq$WQTRT3KqxzVS4?`;`K}b7*:.K{m;E}zsOz%@$M!PhLz}$X`=LTvTcafKG=8etS;2b2{/aDp2!N9DF9?}+a&e{r&V,iaa.@##f1RPc~tT-ui5Hp:7Np{r}L:SzFG:1+Kq;?M3(swbK@yF&2is^4ZJDK=Z.-Hek6n6h2U:d+U?8pM8c9v83ka,#0r`cXyb7:c%f&s39&N+ANw4qCzZH19c)LDaTz(xpMGK)kD4i4V;5,|cJtW3A&ZK):`/}5}oOPcQU~#FvSa%Z@tJ8;Rl08XR6L)51L^koP9/Qf}Q>p{01vDRB$Anu#n#i%@(v|ooH}0%u|z(K>uFg?.9Ar?TuxUFea^WHoKr*FTgMS.,a@Z8Sm7V9VL,e}}CtDX6vCmJ.`/ea;po;Q;lL.B%=)xipfOG6*Ou,AckX(6+~t$D`LF.,2/O,?~vTg_0}q9P{hE)Ee;=CcKn#rqOlwcP&HCz2dUT.m&RDN6**W$R{`>,H=P`_(Q#t7N*O:g@TsOw9!c}$R(lx79t:C_@ul?D5Cp50HO9PB/9$/eX#>E59/wO)i0U.Mm:`F#UOe;L}ps,ax*k:k+Gux6Uu&T?il+:#S^s_p^T0e@,pz$&!x7?CDN-V@xTuAP,hRgy@14up;mb:Wf,l@8Ub:.%F|R{pH;`mh:xd/}li(;Cu^+#wE09uXNt>?OV`;PqqUr-(U(b5xM>?uZ+?z5it.7usB_ix?Z^p=,D*F3Ffw/}m32E@q78$lKZpy4l0@k^^SB,OEkQL1;gWvR|%#D3BtlUJS@so^{aNXyOCBbeSusu1k)7aX!oo`SQ5V2J+7Ht|>PJgNcBD1,HE!md:cRlt!?OmJwCOPa/Ch3:a@OuB|KkXGUx;9_Tx7yH`GvpSk!2;VOEG*6DlsbnF9*mc>V(N*1hpq=mgVwu+x>7-8{h9wNCSu|#2Vl??)-r~{yEFd{G6hdr!uQ,R};_fLJ0Wxs%)Cq2Nry;)UTr;Xl.w~uoLw*un9yuNbTa=|`l4~s8n=t{#poC~zU/cNs8#Egeb8lK7^R$k3.&md8A6QnQimwkC5rPnc_?T#RrbFNbuOc%m25g(PZ-Mi1*3^*UE@_cJwJgV_(W+/|a=QAx@t7r6)$v&ML~v/1OiqUhoM2o62(UrZV=2{s?OSZ@D%w#,2nAGk,9Z~>}F_}gc;9Z}zEOX#+?Va^LWyoG}8#m0/nmt1=HU9|8sM-ApH$8Nz;8M_-u|02){D?g3(+DabCUvfvpxpP-Gb*6q-uXUgPKMq72`vtf5HakATe`AHl2y_AWBWM@:aTgeUhw|QToZ*9rXaFJL*t`t_@aC_SeWW}Xv+amH&EH__V*tT%^S2K3=MDA:ZJaSZCNkBnJp}K,g^;ACd1L&6!v4>{0pOL!w3C*ve6elBh!zosi!mRJOXK1,$$88=D@!WD?5R|T.,}9`.C4Pc9nM)id#Co+t8CX01XV.1/`8d=1VvZ$gm5)=4#/Z{F-!)D6Lm-XJn}VPCUsxD@}C*R@_+:T(XPg*>mos=v2J2SVAtXi:hd@_@4#nGW~iU$T{3}0:/23L0x@TS3DoHR*dhgwpq=ygNv25{{_RLg#X%H?UUa5(KkU$|?21v1c#Q{8qG*lOR?%E1lB?r0Agb/s{$WF(Gp;,pL~AOFhvgB#Nc{/c:$=MSJmQ>R5y/Zl6a0=(@Lsn0$k*`rtPuX+xA4Km6hA#Bg;>#q8J41DUNy=z.?Ci=eG^|>rsL!;aiQ~ahlo6Ae7Rnl+k$F/f*X+~i8use3wm^PR^Sus1a:}#u_LqolnZ~)V2aw8Nka`9qq?tx2gEB+!>}R`sCWGcMHfsf|O,&Oqlm)6$EqR2U;V!1L%=(nDAEBqQC_K;0VW01g,N^{D.0cl{12h-o0495XN-Kes:}2s3sD+eO*3>X,Pke|4,~&y*_:LFop~|>KD!f*v@H1Qh99_hR_z=G+rE.G9Kw?5dbAG#GTgrzsqGL8.zUaN>>4s;H,(z%it,&)5.(ul7R8re)*Glg`#7C18=?7t(PXuKrUK51&^Cw)i/yshTZ(iFTc/N_CHP$XtV8Q69K~(vKM@{8H/bqGoT>0{2@L;iPM=_n`@sA{?eP8EC,7-vP_qr052!$$o8G/QLuy#H97F*ynX:OfLa=.tRzwXUL,8lTzO_F3yt$SBP|xVQ(N@BCZ8x%9nT1|_M.K7wT=DCGaG^eP{Okgqrf8Gmo8RO;G`}~sqzza8Ji^U*lrBb%DWL:erxk3#6|4/OSC9Km=5BL-C;TV`P0V+qnrXsK29E|_a3%V>xveXPhX|{)A+NGg~MG;#ppg}S1^W2BF)#_85pR-fGH4F22s.A{+gAc1;(eAg3zC(_N:*>|-#u@dkFmGH8K>rk;{*otFO1QTQU-B>(C`X$6gZ2~dy&>mXD*O(x>n6:V#dVo~ft>OA`3rDZ2M5/N~2$:Qb>w*72;15=h:|`0~%(L^O_zX32OA{Wk5cyxGQbb8U!Q%b4`0*s5.Sk@8yNF23o={3e,^QG>%!nLuMCXMS5_Qn*d38y6/n9Xs5``$58w%ae+V@WicPMz3`8W/SlhM}$3ePpTB7ZLpCu|ZF|Bkm7Z+WE|fT`(y}t%D}Spc6qe*U%Pkn4e1osS9m(GKu~gBi*i-yb`7lMt1L%U!Ma~vMMR|Gv/NDkx6p%9-G(a4gMnLABSfBqZQ_ei|ksS=S,!eo?-02)s|KTD9ts!#UmA4A0y1BxWgr;LK_EK%E9x53x1=*{6A:i_#coQ|#%VK->y^t%;@R$PyOuq&O:Zz+2!(,pqo`7hw(W8:}i0AP!o4cd-kkx@i6JXS>fg^|B?,h0l!twP#W7_tDM&2%48KOL)>?z}/2y&.gQ#g.`3NctkxrRMerL/ZGl:+!d5=>CS/OS_Gf$k_+zUWHl.Qg>Ed;W@Df3BJLEepG_Gzkp/2AyT#*:^dW`agb2?Ksimr?WRb,Op~>fu7^sk:)&+}BrGX9EgG($hm~{Mq;84AE_ikyxm0tu+%~{>8E5`+l8J>2dHoE1Do3&!nT#;QpeegXJ(*FWrT:?pS4AxCpJ#aHnbp`15?9MtogECu@*fvH:|i9X%Ao%B)2r)w)P1mkvuUiG5M7*;?>e`d;*ZJADb28n`prg{Xh8!E1o^Ttz/)1A!_,4|p;wtCEmNuZ=!xAD?#-8Mm^4eRT7!B7&_y!v2S!3ots37=0`N0H,@drwwzL=%q~C,FX{GS#$RsxD/k8$PVO-2yO2Q;Q+`a4adTMJHn,@bxl2dd^en+$c1XNaDm,eXC&Dx=-T0l6~oO9,Db7i+,~W,6!Ue;S{`FCbv;D+aWu73qel*tEN(Wpl}eH&t7|shO$BoyT1S11d(vCX?#h3bFDl!yC9y$S0/gVnJUf5P`~bih*h)*`w>o=*}:>QC~#G2_:XZHi@pf1^$q&.$?3edZ?:rM`;U~=sB.+@+MwsvVOPvKKl5Z%1_f}x@HJJ++0b#lWW&O?>w8p8X/^yv=4w%r>G|~^.`HXw//JJ`zOUl,B=XPN217^^7Z_T64U_#7CC5B+QyXhuQ$%NVM-Jtp|1_M05X>5G0>&7t>ZfrP~7QTd11exEzU0AVZW*P54xSXN/:/(1hi/p$=}UE:;;SMX@rJ6.UbH7nL~35P&Gmgo-9FuSPq`+?)q_q2rin6/G#Dn8`/~aspA,qES;p{!Fg-J-68wK.A&`Pd*,dr~CD_{Fi!61F8*4n6vQVX!>Nt~Z;D!/5XLw1Piqc)aBBi@yZlCm^}sN9^c~`-cAn!{wmB69hXv7EgtQfsN,W!4z&+=}.V62@n~/A;V_hy:8Fu/N5M;P)1!`3vgsUHt0=QSZ:ev1|L+`=U4Xb0EGEtyMZV-Z,(RJGg7fw+-U|;HhZ.(krC)>va-):Ck-p/V8#,R3/,9iM@!RCvG9gC-_6n,Px~quCH81Rq|)hCuu7,)LMF&&rrf+|7,2%kJ9Q?hl/URB>1p^B?O^J9@G0VZ/mw5vo@GQB.c@BH_D=b~F4Wfd{x_9WhL-~S/^U|@B|2f4,)rt:7SdZN?.z3LKi%3*p?TX)nh-@ms;=zhc71!a:S4.0a3wvh;B}4dQ>rX|&Eu>;c?-TqmO.(,S^!$$6:UU(gZ1|naB#o$x.AM|n{?WRELb9+w/vkeT93?*Xq%&8#bn+1mRO;`2-cU^ZMxkuT@*,FqNm1?>~9x4U4JVLWWD#xQ,yv-@V6#Q16O>|z5CPMuQ(?#)Kn4ihSEfPA1fS?iWw8U~L8B:~aW-*NC3i:2W4feZLqi{oTc9oXC7*N(V0T5o~wWO!C@RS)uwgJ%78Hv!2~l=Nn&^8a5l,RL+z/oc#06c1A|T(vx%zl0s:t~.k2;N/4mX~5fm!#`,boBrGJNkfdt:=r6O&:w0)4sXpFTSCcU-dvO0NH7(iPefbqz+7m*J2GgycQl,$D,/$OU:1vOVa@rVkC1%RDBG5`{;x%|>1w*uKL)eGms8Mx}R+AJ?O8Dfh1-h2VH);|xdJG&W)=2kbNd>/}).+/%kd8_-qE=w^`azyqae~ZwJ?tFsi$mN46&;i*y/&5;UNDaTmUN(l_$Mm0Eea7qd)BRSz9WHptTB_$/`CfPe|1ZXJt?TV{rUr3s1/6yDbEVitwEoe-FU;wZ_8F~U=Ai$~%+OxNwW+M$=$wa+QOqe$%+b=;QO?-Q#>-{25ecozHk}D/Tnne^TDara#%rzT/a$)%D!0Xn-UG`Nk//{8}eJ@)d5|>Wp/KxwocEr0nidN7WN}*esOXi7MdV,eUg1bCW}F|rrs:h1?d94Pplchoa(QE;-cd;-SsuXeiM:Pyr|O`Jq6v9hKid%t{02wz>9&0?.^:W3bnEK-cvWlqEWW0:(&tQ@dGy}$@5mfK$lqwNdoZ##xhvR8#bP3?|ND349Fl}9SCq}?S-{{O@{%pC5p{Ht7Tvk1R~E|8:&|riCl9rd,u>/4O-g?`:qUOaDScGSiw}Xo|5o/*TV^{;.)NJ_5+*rl2;@||1W6yK>usDfzh~xNeL;`ls@OHafcCy|$|(A#4C:aZtdstL2vb+O%i.z(k0nt%,|OCf`:/Rc+}mhfgZJ;XAP-x1`dhhpdUc1dd7U7oH)$%`?,?@n,+r9!aayB%!bSUE;cpn$fo-++X>EwMlL(d0+Gug1Li:gOtxUSPwr5*fMa>*|D-,Jt^rqAJ=ydm*?}/ty~%-;gnm,+QPQFg?R&M(hBKV#y~*#AUh*iSi-_Nkq>5XrA-1cbsK~|C3|No^2H)g|L/@m*fd|l$>P*#W1nMKCM!*a"end O_lo[79]=function(OI11_,OI11_)return"N0t#XDD@_0|.+hH_!rSnUN0orT7=2c,A78E(dg4sFJrRbrXy&vJV/GNJqAD%5s-E_RF1+7?^eoi/rl.~z4,$L{DdPqB+Tk_!9C@=pXHAMi*)C#x5LGsfo=yO-B;s,:#)#Gvp~R|h+:FvptS^~ySH8@;Bzcak?w2^rh&;P#n(|b8O%hTFarG%))dLr9k?#m(,@UNxV=ll`xrBV@TtX)UlC~v;&-.T7.ig-,NLD7)|0K,rxmbvL@C0VK;pyu:tyiSt:Lgi2GU&Dirykc9,%Avz?a9da?mzf#qk>^F*pk}X|x)u!(m,p}r3|8N$NSEA5%=&cfLhPn}glg2yp>n|b`UisG:2&:h#9qbH~c%A/n{)xo2zxGkce.65)2A-T!M@l*cs4`sOgDrp*$Tvu`2:nke{(--HW2&U?/ifyRxTNQz#4cqEhRHeW^ARH4te,L2g!O#fUfQp:wwQO.!%}xTeK>#n&8Oo+u)OH+tZ;sVMek^m0i-v/K4TK|0!XW_kvJ|}g:#t@V(Hxo!~@wOH!y1M(dDnbKNavt9hRf`gQpbH4OvJ`#^G}CEt*fXF8_9-58Lv&qxlzM,5L5Pw5tLd.GPc)K!waqqk,-|mp;:qw(0M|x$hQdPNT+=??Qb`z/Be&J/CL88hSeVe4Gm~3?MD4-{p-WD5*TeEJvMxy8Hq/!en4dAcayzE{>3RE.%~*BVoD!>ZqaHZ0ZTag4Efu>Fko42`JTXN*iWKgTl:Ucso7&$%Q*e3&y|`S3vB>Az~a)!y{g{wZ-iD?@8`Ll,D+Dt@GchyroC82iLQmnGNh$C_{aK10Q/=RWtr=zzEz1^}6t5E~N5xUi^MCdX3$ZOZ&BWt>c;{!uEB}{HwgB,%UFe,6NA+xey65+;#zdE0+c6dhol%hKUUTFl}Nqt`SyvAH`^LrcO6G+8DS?N6HRD-+Z^XPNxiC>Bq51_sbO>?oov:*CMZNNtF~^4_PoFBtXCdS_kkxPt*SPpmz;.rC(m~O_D}+%bsk=r;4P)ek)NB0FW-8`7TXE1R_B:DE/7eG>9$eE(*G8C2*Jn?}Wh{TQHl;gBAu4GB1Pd^$vytrF{yM_0/~N5c:c/e+n5v;}+ceJqTLH:}v&~ZRQ,U(XK+m7;FE(h*tO=Ea(/b5`W{?R*dyL6o39./co>tp?7D8^XR0(!e@A0|aA|o#PootKqb,p>XJv6%?9Z64XilKgxURvLwzp&9Oq3^=9|L#H5LXMh&gA}DU!fFa;?=.R+40%--,$D7bLt{LoB$-~?$x%Cwlk0;})6+u*FVq9R35awT0b4u1#2N5vl:>xnL>>X2vBQQHzCp`s8WQ)r1r3?@ul,Ko~wQHnTdmCW1>)CgURR#r?JE|QcH3***)>wz=AQD.|W3r!KTu}b9%Vx4BJDrAq,Wpl%ygeK1$pf:w0Z>`5vT;8b;(^PqVdFwaR:e!+7taWN,1OzF{|zn,raU(%KRerSK{cm8E:hpG7}6Gw=6~SFtp$UJ3esKp@bP+%e)fNuD{dn/U12u2eoN82QiEb7`gLfW~p!:`ytJ}f)iWi8Qx1WRx6/9f3{0L))XRfp:@}#w3%KQ7KGSaG0L3A/wwSD&Q+Q-x6A{65U5,/$}gva9zBhvuUdR}/4e8N88@-LHxEt~zQseEF9VFs(9#=N#*ZLt1msUPJAa}MQvbc2KR=SZd|n/@AG!86*}gtnp,AtAZlQ7a+;tb!`myZ=n`Ca@l|vp*TqLnMnaR)l(Bs+RUUFzBkH:CX;gCU^y+9Vq+@g?m?i!PurD:.yU^yZ|{h;tue>Ln`rML)BQX86w*n)?o8V&o8e}zm9TmG4>tdEx9=8#,p}E=)T`|weO%ofxNx__e4d6lU4QaZk)$Rf6-F=OZ|0Lz+Q7w~Kc029nOZO~)%3}WCJsD(yT0vCsgq()p/?emZN`*+DLRhLS%$PgEt7Wl4N?ZdE=RvAHC@$a)}1h*9Lzz&#C,viRfLf-1E:VB6Pi|o##=|E!5WG66^0N%CiB/vB:h@=fD(v~~oe=).R$Bg%y=f-Az,5.k!|SV.S{vX1P4Q(n6FOdVlfdx6^iP0n@PNS(ZJC`&):{PHkbyP?n$N(dx0F=a+XGb0S%(Q#siG9cGg7^%!xFCys?)f9`OV:48Bdl(T>WM5/r+;Qwt>fBAQ@J*5@r_T/0%L9bHSVRew)!=V@8CUXFK?q_?2k)-Q/;5wbCa,=w/hLO~@nD!4Cdh%i8G%r%`W_U@4L;T#.T_M`?EsmJEaq(*RR$P6(wddSk}xv0}.M&Pz@f8?bi)k?:=)K456Ayl7$P0SkdBy3_&#VQ|34f#VV)XoafDqL.mPOvd{=7o>#x2,Kt+AnVXQ>=k,H;_S`mk:##/{G,NgxfH%U/{&L)N@=SN?P;8CT4DdbizlJnO*S9mG1,P03_4P-w;`X+LGMbnNr^+%{dZ!x$p^yL+>e&&Or|s~7Rhk3`/1R({si&qdNtry}:ph)U/cbAhpk=(0)KT+n1#L=.F6l{yOWS2cBx>Xf4!|mo!!X$>?=837UwE-Jrbw}=0=~W>||zi9e6vt%E|=llnKsZ*Z{wizW+ZDV{e/kacfHmqzzt:COyh+(`z3Lhn-o(>shRG=3ZG^QZ:Ut$7|h,?HuZc%=?LeGSK92:~(OWH{zw;G+WFtlNO}SwF/+6Oi0s5{bEz%(1%Jy$xTmala:*+OT%~C)P!PihqE;)x6w+a&e;,E-k^A;_|y^qu#;Jo59m%?dK4%v`B*Q+P_>hfC/WS7+ic8pZB@%MEkta0U3vf!nxUUXKs#_`8iNM2h2TpTwO{Ht-(,x%T;O>2{W&3T-d9O|Lgq7l4#62b{DkmV>)RMSSP^:fZ~m^QvQ!bbpzw_pRAub`U-B@(t~u.fFzfz=RQc#44Bsz.CJFVo,9KZl.?x}Av4x5%qe|OAC2oR$4O-4q8FbN{qQs3:OLCX55,NR-+grSiB$ZxmaG9Z`r{e.%?lp6+>#TXA$NpP@Kb%X,wXEhTE,A^@P6Cpr{ow`xP;a$oE?K,m=MZ!J*T}=_xhTd0FlFuJpf9nl%^ayB9&{Q~(%dy6*^aL*M4TaPyKK}}Xqk?mHJF~ll@z;LE@V#FciNqt73f^*TU3:{SALLz@(hF+U:*^r$>le-u+1C=V`SVC:Q/bd{f}fS>|HcPq;vT/Ft8mfWu#.`P~ry.b/r03Ep:H|G_.*U1%LT*`L%$b~D2V3=JyK*lfE8oA+P_q_CRxoV;~5;B?5gdXZE0Lx/D+$FTfTvzB@%}xR3idd8nm$@qu^K,Q`(tse{u69v2,EG/f@n&eFJ9ty|qO%0BrNX?JDS|Hn@)Zt%X?@J/Jqf5&/e9(a+E1?`X1H&{R>VR`o5943_OAA!B(T{1O{HwfBl2K3+Tw7;lS22:Ao%}|t,2ftdTA%;%&mAkiAcz>//s)mQ$Ol@^K%}bEh~=T,ay+P7GHN6@N)LE;Ch*~x87E|HdAKHcCAdGX;dF>L,R&x4$?R4J6Uanh..kMKBQ~3Xc4yVN(c=B,+(5h^5E2%2Bz:x+q_N@S&P{8G%gyMe~mZfXWh%:7#MO3(c(k.X&6W18k6!*i)P~>wN,dxTH$pyb(~pS15Ur%bO.`fFaLcU4Wckqb2b@$f!J8FAU)tWP^lep&KcABM=osehnzN~t@Bi%ie&h_.Dul9~iLyo*&(Q14LvJ:d)6?lGUn:h2H`h`@Z?%VAQE*UP?7U5{h=LgFU2)E>|KcSe2`4v890*-*B2WuOGF~F6eLr!XQ71,O8J_`pEE6.L8$Ehi!R`,DWV~213>Lrfo&2EPr*WGXX*yT0m#,XXl!)RhMGQ>40{4qiWue2S1cvD8?HTHUOQv#*7~:kUH,|?~>QLG7KydNbK>KD#B:`oW3w?5A_%wyR8~(eZ2TyBtAf//:Buu=FJF;5P>`oFmCmy+U9v{#h3r%fN3S@@)x9HgCr+SZw:2eorQ|=R:g1qh/fP{R,#Q=PiaXuH2sg=(dB0pd_>56H5;x-TLxBisFmm~6sQ3(c~WrWJ2@8Kl%/!m}D+q9>p:O@8vQ9$LVlnS1Ld_(PuGoLHuAK`7:dXmcPwmdu,)y`7;,yW9p2*xux(~Se|:iv#Tr&J8butotwe4/9^u5RmpR7Gl3eLqEWq}$;_Tq,MrQw5M3kxAfR,(Asn2B!.w~&yEm.S7>8hivQVwa>nx5|Okt+n>#c.k#8rXywuEt7!8`*P_ApNn#b@er-SGy~!*t?EoZ;EB1R-y9x>`A4Qv)khcLW:3acvO9+is}=X,)kwmK7aG?*k~e-g{/=WrmyLyfu:+%bSDO`v$16Z*V79ZmLb#%#l?A1c=+,RA^y_{E2a(%UK6*4O($+a-VFR8NJo#!?Ti0wl@3zC/L#du^.E(;9t`!$as_(rsF;RBF7rB@z^kS5g:LoJo62LnPLJ^r!WUJZ*LOQnRpc{O#%_Hv*2a8SUMsklCoF?D1(bU:0.2`oDOQ_kBX:Le{XaDhJ=4+ShW@F&c~_ZX}1,ddDFoDc1D8DePg|ng}Qz6q5}}5:00cnSE7qxa1U~^5/?:ue!cL4Bk8nS-gSH-pW!9fCk7}$B>fT=y=Gg}_l6&&vAc(aU(:1s7`V/b)ODB(0+F*X54$Q*MSW*g1|yeW!L9x(~2tHAnN2ffPmMM7*z=yRLf/hvtga@w)8.3h/T$-h_qmf{_UNuJ3a*lu+11#5?C1GxKJfw(94E)JMu&p0~}s`fxQe%3&G9W:SHd8?4WN-D~8FlX|qOr7gk38:x|sax4/V4`Wlzc5+p(A>CG(6yNJ5ciEi4trdbJn1-:Rd~/p+3m*q3vL{7fMo_guCkcGcnlaKa7MLJ`ciyym@dseDf>X85B#G+G_RS5`){$=Cv=NF_lSeiiWgMBXvv6~7{5mgQ#9SWbxJDp~Uk~E&XuH`:>-|ULi7oXu?S*^qGb`kUa`vD}bFp|:(qBy(Fwm+P!c){xpDJ_.GBJ;@Q9w>%T7ZU/M*1pl7>^1ciXGM!r7#.`XPx>3|TS9oeV5i7u5O~+m0FZ44ib&;|3MX$Pz08(!+~aGC:/ho$V`W!Xrqcfi8&N@#(JW2d@FG*FRNG0SPyoE@J=^DE%uA.AzJrbryd+XK(T7;NCe.M#+f3PdqW}coB^}ftoqZn~dhKoKCSRvmO,2zpPySaN8@`dd8@~QP%pF/*xG%LQP4eZXn:2aO4s8F~ff~&|E|zFaGpT{)#GxBFLD$cm*^,L,HqHext9Q_Hf_fa~Cc>o_$hQ.yi(ySf3MxJAOO5AbU/`FSUi5otGu2G4;4Dcv4hyE7i!_7?T>+LFWZ2Q4>*&&F;1}pCdOsx!$v/_J,wA@k&Fmd${UHE~WT&Wq@RE(f37Q}fFML_K63!-1#p(8lyC}cwh`l#M5WTS@9i4T!AnO:*d?l*H.4a+4v--Jd7/yJ+9!Qb>Qu$E.Bayviv$P@md0Ts,xa`Ny}?a(SA$GzyA=x19%u1uCS!L/2x4/WaU6z^*HM(A~t-*MDu3_tyxRJD8q9NkkWJ,4Z1M~y~o*fA2n{T2Bq+z6XuQRnG?xgS(fU>m6z7*B7n6ms@!T4}A4K(F!&;+1P(XxoJ1a;U6gb5yau28qA8O3`,p}TbU7U&6L7Bb$v85yfQty~$U/z*3f%AK;Tiwvdf^Mdk_@sh>30Qx9-QKy;l=4|`*12,q0;we=!~!(8))#8o69=|J&fQolF1dgV4WQq/(D;w+zTv1qN`bqz}(~1H^/7%{hsBPeFmrB,c7ykxMx6%>#n1BK=Ao.Du6$~4P2slZ|(|ZGQxKv5Z,#dvCi?y&N_BmP/6in:R/RE?n@2-To->Ssa/Td|VdzH3LXh2FED{kaupBSM=T8T/_ivci1%l}Rs>O}45+q&&3Cq|pEZka{E|J`*l&|rc|+bygF`k9^g0:~FOO?q,#XoAX#KLOH=9#*zgAF&34E8:=Wy5k.{&!JPim/LJJy_X!TeSmnoq(~pNH;oz#H6Gzf**;KrC/8m=`*fzxO+dTK9~/&m+b*%}%=&hcH#K_RM,E6ZE%&T~xPlwhMe&5~BPg9:$B4^.>RvGC0eEOfS0adfrS9N{.Bf`/|TVV@1)Wm:afpM,`wbODN~#}VLFFh@3AlsC)p$yO%>x3g^3bp5?;Kot6DaD*L{iVU!-,^FJG5J7$8h/G1AuQxGyDEWMRA?Z7u5{^7x%?LHoHK6vA$QM2MWx$*c:1d6{GD~iQd>u^(+Qz({dMtr`9bB|Z`}w2u,EWPcM#QixBmb4C>-)ur+()Vk>VRCCnX?dzsV,VH8mc:>+0c_(+L(,;?Q~~/+(#4*>;9`>J;8?k@{U~uoGSTz^F&}CgRsh+K5Myix:ik*(zKG!sAD)k^/kxm.1=~?pr_ta^@G_Ay3%8t#!a#w4eaCvq,~;4;>3~|?O7#gF3NGfS#x`Gaa0~xkeM{w2DnBHmZ~L-FPq#OL/#wkBFP$9S=`ekev(DBT|v,f/|3VUx?mH,q,e+R>Q0>)rmz#0oFR`f*:&UQDH_y87`@K-hsJAwq&0y3Sh1Mu2OHa6K3CCw?t8zr6Ft^)`(DgB3ZEe`1kGk2Wt{_my.!y{UMaLgmGzxUzkT>-heh7u|v!!B)5fu}`wbf$/*9Sx@tqXU;Vd-0Q1@u=Q{,eksQEP|,N:RPUHR`SOcf~hJ4XvD^uwnqLg2R95}zFw5nMkz_ukcl%TZC,Aa3x9e^W^x|2%Kg`WL*-1wg!yN-MQp.K(tOs+$WUKSl:NT36H:>!^-wSA6@zU>`&$*xSUuLf2T0bTvOXDGxOqDpZyQ/{7?F:H7nirkF{-C*fi/,r.S7n1u0_EBy&2^2!xW)1.w}XFXCFs%P7knxp+6`:Nfd/83-WQ-56OKo/cG>9d5?:f|:DnrVbe6y*lAaf^20C:*ZM~+RDh:.Nyf!6QOgJo~XUtP3RlMc8P{t6#|AUP_QyNH!E(Gf_N!&!cS|J)P.nW*Q,-a#^lQe2O+ZXQN.-S7Ua9D~o&:Bs2b0&0:t9Pl9or3gUG8PgL0#*|?QtJk+kc(o94(@K5!y&.hz?L0^|4zw%o&F~.k=,zd4h%c{ivgqErX2?ov9ca#uAaNC@FEqEd#NU?ACJZJL,hV_Z?B1;CCC&/M#;2avQ?e(&A*z6=|yc|qPdvRFmo^7_8,E%49u-t,9l1Spv>7d!J76J!}G5m1_eA13#/Atk@40#nb2aMln*:d{M:;dJ7xiP3KH355UL4qSF8ZksmLn}HZ#Q:bTGbJx)8brW}=-t#/U,b2_)/{T6T8&RZU0/vX>{?1z7iWX6to2*A#qRxd),1Ai-xfW~>`Nidw5d}:H#eiUbh}/gx#v^dVH&H7D;F4%=B!TFT:28`{^.Wm*0oM@Mepvz8h/LD^#k-FfMTk&0C0#ah}~c=d~,2p:&xrtXdd1TyFz~83mD0x)|cFsGr6?zLlRa9f1^x_DdsyeGx|mfBs%3&Z;cnFov0CpX-f#/{MW5Q%K=$K5x1xd7nF(*$_WQi`0@AiZ#QLe3J/oD&$t)@KOe9,ZlV{xfX*,G.SsM&T=;SL!vr{n|{8EFQEJ8WyuU_QgsoD3zP4>B6d*bLw1;t8x.VAq$EczBy!(f)+lt>bKUNlDJbF91|z.,^_w9X=GZFcF!uBlF293pM9*$XC}HOW`QKuTc&JpbU:>CRZswZ9E?p:bCm4^r_055JE(*,4+dQNy50x,6TSt10f8D%E;;A!Ptz0C}i`fD-)C`_}-zr(B?vwusQ/%45,Zzs#0g(iZD2l4rOc1g(atiJ_O(9mQM8`h,Mh)HuFcZs,Hp~FobDb-HCKD2a+>gt.|%KHan.G(WMUA;z~^f/w)M-+6}q&.%L&H?i&a4G9U1:Wdxo+.Cr~g}@2Ku7gzsw}i3b*eeBh+z0F:f~*(!5${J1Mlae.9n^HOM}kAo4rfb?`/s>GfPN!dRUfkmJZ~wUt4NU;tV1,G4~2mWxcf9F_wgRUd2KPp2hz(~ao%321EJZL}0SNtr*>Fw).Bzm=*$4+QE8%xXi|JbZ7e/bm$gEXNA?-@^{c=pR$Fpu88h|=)6M212_:,M%8KA|N;-#pO}+?7D~,D6*Fc|-5_X)wGx.(Rt8w+^b{u:zd8swlA,&1P%qrB2i(TloZ&gElmzGUOMP,EnQ(%k.Bu~1;kMUCP(15?Q??!T1c.$t&Q6dl{e^wp4+!hBiz(Z=pvdndl0OZf@yMS=rcDTPL{t342`?f(Aaa~UXgm6:HmH3w8#$l%z3o;*!BigdO.)fv@K>2Thi~Q5p)xKFEm/$bfB4/h*3bCA4A4KKg7rX|_bs6quA@c4z=f}yg$WF+*upcDo:WU_U1+ceNH&SU,lb7e$XQ-XG/BP6+!@EoT=Jq;0;};mK--N1xRPBm1?9A~a9S2aK~4NAayalZSvZ;1+29qR*dz{Jwc4ggMNzO=xAQ;59o3HG?4N&m04,-g+(32}nE#Jzv*|h!n+!Wv7zeZ/fK&(XCZ?9k0Dto:|CAOU1pRKR3T959K#ycy{Dt>k3e6(s=XS!,0`9ttMR:yT)(vzQ{4T@k)U.~NRqzxn*g3&,V+NO)#`fR=-tV`tw6T=|T?DTF5.L5S3M~M{sHflaKH^mH}hyKX4`xhfuzq~uqNeZAxpF9}(lQCL@nSBD52r/Di,($xu?9>v;VAbpyzWm~MH()bB1dB!Km2;*CRhl,?e{~R>EEmM}ewp}QH-(Owi{>}s?!+eo7zBA^c;ZpQvP%NRdxVutvzG(-:8SWr-!#0(a/Rm7Ne^o=BHspv{Uls*SLZ(C.E.J@V@U2B{+!1n4s*:W#4et8u;8R73zs|~E2l1)2O.v:U-f+A/+T83TK>wQ@WsoEr3POVE).Um2VMU@@@ftLN|!9dbp~5KqULCQeCZd=/ZKvMvU-Emw#1/LzivteD(9vw|fH1x/hHp86rM=~3onbuUQu$}#2Vv*RkMn`pJN+>qW1bc`bp{5L$w/1R26/X4WASgA%Qc{?|t8fS9D_vJ4Mfq/i{?alV0:s!zy(n?cX?{kU+`!~9WJfkR&~t.K}*`6:HufNnZt#&2hi2MD}uWSzMl3WPQP,f$n?0Lox9wr!i1|QsR#R,5Lf26tEAF9,?rJz8x5^ct_GsZ4#2(-;J`yqMx-8hTO-p/-VDsk3A7mLyQftFgo(Zl#e77,_nl8vD.D+sGV>Brc)g:vC)RD|>.K&5QSHH{&1xuGh&37p~?Nu)l~$P,FG{13i`E~lkkwW1T:Q=r$Zb1g|^,^4-p82su|&-o;27n;DK@*2$Q%h?:K~C&gJ*,}DsrcA?NfJ6ESkFAoSs;%UZ>lm`CkfnS?RQdprHCUNhTEz~4ko^4!x5(hc0eNgl=-AzFbmsxoCyTlnJ)_}!s_K7ddg#lxFOcT)/da31!AMuTFk39iD;}0FqxCC1+.>`bPe}3x}8F;gFP;.?5p|ul#QD:e4i|xJJ@44-Zy|DdMh/sAs!EDm3.$HyHgqDK%H/V-De{+=*Eh4P6P6vBKvJr8J=6dSrbd^}`4^2+C,>MuJ,Muswxd&Au5LJG%zdwi{KC/wwaqW_-!F4uaN5/51h5:Z82$TV-_DM4hW-*#AQUkuAnEMUN7v@,:iDaom8:LOSy}mL>zgfzcfTGE/=b&/2Z!RGm?>JJmd@^@h~/c%Byo?Xz;{?z}6}.WT:?k#MES;bFKB8rsxNRV8X2TKEFk(,RAMG`{u.bDfpfB$M0JD:!wiBcF6n,/Z`:F9p:n/_gUH&``-27Dm&FoGo4P=E-iycsD1a.7dEV8r4M6hCs)NM**.5.TXm*u=7dz2itM-2+ZZ0i/#..DnJmwy0-mFWxW0wLz|J75%n~U}LcAK{E9o-N;%bCS}Uwmg3i{.9dF1_Anq>6)ZuZ)Q:>VU%;rHlW/4~{ABx.WW(0}k>5N,Ks{/z7`qd.eCq`Fz:(%8WQ$-.b+}qh9DqGZ.D07z-`KBr@n^(2TwkXP@G;d/ZL~/9bxyf,#aF8?2:^/etXcSao4qKq&7:50e=Re)-~uG~Q!/+EXqQk(b}:NB(}#=-9:Wf;ZWs58k7k7k2,Q+8pEF88JF>9/^{E0^iACQL12&+m0=DO-gihkCM??F0`1sxSK%Xmv|JD93+m#=gN@9`$=ZBeo)X}B2l5)=L@,|aXw-tDxf)S}Gh6RS2ya*_}VQh?Z)dl$AnvrHDFtgUcG5yxwn):8(ggd*aA?dJN@9&Ft#i$J;qbXQi7N,iEZ3;W)#EQUr;9d4zmCsPO/F#38%wFRW_8o=N0mTpAE@CS$bF6xx)8aacy8/=Z~ao#UP|Zz3TF3iS.WoNyr>}H8-!+O-:3^0MJGZCkXTxUeQSPg#@`a|K9y~6+T:t%Eyh$=td6l^o`>5ZBDo!_G1u-X=>xk!AFEu9854w:,dX98wl!(=sOtA>/?@-JpkLKQE:,#f2&1nDUoS}:4?:5t-3(E=?$,rb6e`EvzKN-LZ%p~5M(=3cbBo~3`iZ,(uz;+?3$xC(PtuZNO;FB)=P5_ch7z1il^)c?5fPZPl;}z!):?f8i0nbe_SsCrl}gCpU8rS|?b1AUkm%Zgf9/t9,5C6yFs(G#le>|Th3Ar3m_|VpJJ4$&g;qoNE!CRkmp88g}zSAd->#JU_B0#CC|sS9dRn9X?15UXm~)JP=^bSq9*`94:rvW?HG_qC`KpH@7r1ys5qd{lFXcRme`2Bty1U;5N}u,WH+Bo!k7:uJAOWf7Tn:r,Hi=SE.zib|y3*Qv,12`54rL2BHrW*-0Z~zbPM`50PT}ZwdU+4{iizE!>t@ebt:z7h8OpE2);Z}u_}$4Bv=4~1B;:ZpcNeL@Fr,%)#h6l_`:6Cif#_(F||ESb/{LC,$z.rb.a?T~%r7HiZX-t!aH0fn}r,543n_)GE`Jd(ya$bcwP)ckEdwm-_NTm>mo#bbg{{>/z`V?`/,pF_,%?orRLr*?pQ-VH{q5M-J.LFJdo50PW&@V1-+|#meO@B@(n!a&(aEa~8Ano;Oa.2!tvzMH$Kvb~({F.pJ?19HT61^T0&}kxvzWmoFfB:sX;fG$5vgz%*8lw@U^Ux(>.l6bybx3!a:KRGWiCT-Vn-}qJ?W7wM{F`yL@Z_?Ddu/H1E!{xl;0#b/wCXDf8}F)-*El(=plq+=!G>@m~Kl:-=&UO7^5,1KC*aTh8!4_NC1es;ZNDGrW8pBybch3+~nP!Z4GbKU}xAbML5dZc4H0J~={:%K2Hc3{domi05^qL,511ag`6iirAX#tp_wZ)J.u52BSH9$^&J8Ep0_8:{0i(7}WPl)Z0O?Jn}QVHEck.yeGMn?{=9G>/C!1>E&{pEgL*Hl2$eQm6laO#o>SP`fl8-iT1v-hNz~t(}@~Qh%XF#)KWQVP:,&sfZvLtQ)NV=u~p:7*5uX.l|uwm6xm&q,RG;TxBrH=>@0S&KMf}~6S6Ab0b15hdZC60iMVrPk{UntRc5:%=,>!`*>bEVbzy,JDgn7%~N3pN%w*D4PLUw.#k13l-L|X+8pgXiu1iVD|n^lhwWrsgM_*-d8D9COW+HU9}N)q~dl0gH9b>~!xNdmzUx^|,6n9m>n%N9dis&^0c;ikeN40fp>-yr1{onb7}2d9;h#Xs)`L>Rux.mSM1=RD.tkOKz6;;xR@za;zTU}d*_@L$hKnem:MVnF;-z,=dyKWSRaQdoee$%==92l3Qv(?`lRNVQS>k?ZPHs^_v86yy!?,e4tDPw$K4{B{uEr2)_|HC=4>F29Qq?u>V0/(c(L>v_O:^+6tWSgH5,_1nVq*L|l$*iuSoa1*ChVKW$,C|P93lc%/3xK^6Wh!p|ncza#s,z*F)XAO|lap+f40}c?zW3U!;-shUy6p%;8bzDy$kxX*me$eG$Wn,c#gXg^+||:6Mw$Sf+^*t4R)O|RNr@aRis_aUATw9RsQ52odH0$P3VZlS!Nky$`AJ$nfT+b-*?wUK1i_rC;B:9@r}H$qBT)^i^_#|M|,0{;b/9.)x?n_OoQDepkCH*B0S}5?,GL$}&D|o2Fdm|n4r67J&/q%kyf1ER{-6bpis6Q(Jnkvcb(=#fTS-VJXf#E~SAw?>y,Q&E*B.2G1@R!b#rh7MXC~Hi8NKX~gqwTkBUA6@Bk_dvzTm1ZJVg+SK6t._O+>KSF$rpfpDTCkF:/(SBc8kAN>oZ1x(sra~qT6_Hn&7dktdO!_=6r|3?0+)A+gB.}(3X#WkR1;`QGA+mw+a0$,5d%@2}sb+i,Q$|R&)1TR~C9Oc41k~)UP:>v*?>(.47kx_|M_0QdHc`DE}_27EKlN6)b|~,r9dMK++}:y=c(_g5~#_0USeHw1.4!q72TSWcULO/Zh?KJ=^+h48CdJPqb~tOD:Lo6d^c$+p4~PJuh5P.H=M8SUQVWJ_AG-BfrNGC(}(y4^C^?du{Vrn~aLqaDc9tVK13N^A|z3L>:xe7:T^u817#y}rZf%d~f>@.U9dLOvnSaM3+96?!qc8?E;vK{wwSB)+!Rxoy^iP!LJ_}S3QS20A&+f5_{?/aD_RZ|VM.w9:/rLf}V81DL}L^1l5dt;L_x~W_h*~~*E/vt*qdL$nN;sv{9%7JEBKW6&3_ke&~4Gy&yE0oz3!-02N-~d`*5Qila7P@F-y8r(QSo6}#>EZQ-*qGu/4fGa@L3`o(=0@}_B`kBS=S)b7EO8p|u!EEL.>~7}Ht6d_oTQM)1)&zX6y17*.KVq_L7fw*Kz1n}r-#D`8lGm#*r,D$.|OS8dONu)LzB?Xs:mz..kK%Ui@dKt`>Px1:^F@caBin%`0zzSPq=zi&`/B%!Fp-B3Xi>C.y^xpce(ypDqxXJ.uxdDSy9_X1NtUCi%K/C)xgAAvWy^P#==gOZWn@Fui_XiJ&.Nb%4J3{lwGAc*t=-=Ef^B&;E21J?+/+$8#>9R_c1.S*/&WC$JrM9gFdCVSM_Zv!H{(TO@6|_TU9P&+JvQZsTXzVAJm2aJkxXUf!hetzQ7-2A:BV%c{3euU5&r8-uw|#3TT>Dfk&3L?|hP|{S7R|){N`)iv1_C7UM9-xqX:m{#V3QLR(6D9?BCF!WE,aG#eLh20Q,Uu$)G?KZGEgR,7as`&LiC0r8/-P=Pc*J}(gLNt>H2C#y9d`RWLCVnl*{RS-3)T)}c^H$LD}s:v//K-thnudz&98kTw.X1&^EvOGF,V}kAP{-X0-fG5AiS@,1G!*m>V-h,cuKJqKB(Qmi:Qg~&C40a&|/F61(8S4wdg+;85LUw_ua1:03x-3{lu(rQZ0pVsvRz11NuoqSH#Oubg@X;(Shs)9|4x)11J@w`Cp|Sobt-+@5x*$Ra;C`tOgcySZ2gW);c7s{2dKztNpQF54t`:f8%qs}D+a%A~T*BTyQ-9mEWi&/V+!2%?=tdiUTeii|0(BMN(_lz.|upT78rt@QJ1txz`Hw*v!){6G,5Hkf(/:/mESrzvse5h9(+c!}&Qr1ACX~/1HO,Z.+R|5:+9BD$;3r#>kL{#t|B$::5TmL`N$7E5?d|baRLa%.S!mZnhv1C@QX7QcnzUP-!on>_0h5^Vo3/+F0efs/kF6Am$@QK!s0CiOy$R(080xPFBr/oGR25F?PU;.A`S6:o5CZh?&l:LX}8sZKKek3s_zv}Oab*K2*;*Hfl{(J61$Sz_rcvM:oPUV+}KHsUUN2EH_1vE$Qw3wDKtE7SK*:w*kh5WoN+=f1g&{FTtd@Nl+q:Bv7qhB/&nHv*Dik,wh7B8q4ckV`Ga^!eB&+wLv/%dW^N%DWu@,e`GCv9@c@{}8C)Hi_Gf02^#%!m%aMJ^.bGO,aGFN#l5S4giHKR2bpr**79PP2Jref-ugv,kdSa-?0G1X4c6y@HGZuMO&lf+x1,3s0e/AtW7Hbfk&JpJ#oiBWX0TOH+s&=e>/q`^UOeW5A`0gWk+8wO&T8iM^QuM8y+;F{`22!#e9#6WB?TJ|*Ak?FxP;x/yAysB80$K`fwCyVR|kArt,dh$W/q4~O>VEa_P$r=hp54_^pwtvVow9*{+mnbF4XNoMr/EHg{{7G>f-4W8lMFF^B76%JB=M{A?|y3xZ_{Dz2y:$d1`3:7=8G2--0|f8bJt,|dwiVhK4upvMk2l5CSon-%c*i&fRG`?(QWTCg~J2GU>#X4=,og8K+OA(h=H)nW_#|/Ts=)xO)=v1o%/z3i&K%#WBrW5EC#u-(pPHW&!p05;$z3}0x;Z$4qNCH8P@}~#?luKp|,e+Ku|^$!6T0EsgE,E$s7n8gTt`(?=C&17$:6l(,_N:!F:!gA9L}ou@opVynFTwpUrlgQV+WGX/@w(drQ5Xs{%V/Eg6X*+y4Oh*?_zx_?OX^p4-C6fHRJ+WNz3-DWzFK07CVPH,Smai8@1p57(W8vM2)dC%`RfLp=X{^MkhFm9L|5S?FnnSN,KVb=q;GC-RUB3H-,:O4(/u^z$q9@e}itqrsD~QciG>guG8M=a#^4@Lxc}hKnqsW}v/kr{HS/=$G$_ncx_(*%o@_;K$0(%G~$u5Bniz@96ZH:Z!Sk`(u^|J.ztwx(!q>^!u,v=%q0){~G:5*hsX$bo*Gxq#v%TyzF+,/XBZe{a~boO#>LDEW)g)UQ*r-!QWbd9vfUgHl=0:Ov|H)SXX|)sQ!xen_-ZiD7$_6`;hW>XoA0:+24eF&}C6t_6+lWwPw)tXy=^r?rvSs5pX}c);wl{K*BEssVGRUNxFTkyiWH+93p8R^*Q!H&{-uWF~@p=-UR&lJ!?QyOO}Z03w9upoouyF:iK24tG21`JEDWk/?in*yrilaq:_T+2B7`8BmstGJF?;4(u~GTS$ifPWfGdyfZ_F{RKl0bHUg9PUP7|;%X:sP#qkXGh>-Mo1.=a9P;p(4vCMwf2|Q0X%HWFO(78B*lkN`G9t%,`Q.WlpDQT+O+7khGE^Dn.C`45>02?fr,qdJuh@Z$DbnnV}We=GOD.%)C+xG,_~3`f48#)p/BT_`k^%lPp#a~-XRk;t:D+FeXZ2MF?zM0ZE}_OcnZ+nVR`7eAV^3}|wd@b2E^@htC`{Ze==_P@F5hoil/:ik5evd-t9AUF9/|CyH>Lzb4;*Nh.5AD}w~B|:a~Xm{t?Wr4m0X:iytAt&W|pN3Qo=ynJnO&d~AK>9qbXfooK5e!H2d3E,H@/1Qzv@OkW`ynnFtUq5htFA!Mk&MTFMR;B/5?RH$g4Hl^8gvQs(O6W%=F>r6W{wx^Mr4T5~WMa89ub$:/FeU^Cu{nXv4=@+O0:z:h}_qvJkUFBsX0ZO+7(Ql+5rQ/JOavp~x->:r(V+o;tuU:`0M5vkl;55{6~x;M1AxnS=;yl:LWe9H_DAaaHmxy^v}QdtMFvoN8$;NP1~Go#3(zkJmQ}`1C^.H*(:-s;mB,qTS:zv/y2i:z8:P&b*ynwhL{HG(p@^xJEm{D%yVp*QlgC6!D3XiV;Vv!8AQrOeWb7c&r3%6#ni(#$PbJd/f`;/=#C22*>Grbp*{QLOr2({^/1K3tBD7/*PFBqFT{r:%6*)=+aPW{8/M1Mu(X{/v;ocfEZqlNP4nquL;~f7*Dms$^uAwCUzt=&t`QwJSxVs0!()F|h:(P9^!^8{.56J`;lE5#41Qr@U(:FtcyD0|p?S&mym//_1L7r}SM*63S:pzwR/S>A0zxQX8WUJ4>dPAm>K5t8*@J${Q:ff>3SQMen>^EMU?OQ->iS+##t.C@)t!5S3r:mTwLva{3v3Bk:JLz+zHOxSqbbg?d_tpDnKBw6wRTiE_5H5b24&KA4),-;Kk:2$;8}EZf5gV78rgM+huh3!-~d9dgc-4EF6gye@Asf{}Qg`qOfl6=agkHy5odGKzC~2h(pqpTSApMCVw$CAtWzC)^=`#3&~|B>Up*mtZTPO{2W:V8J*GwW~d(:^yfp(qnR%6D5}xU!>XNU5PtpJaVkZzy(nqU1exHTkbmA=evCN2:>hQR4WJnoxHWnx)iD2zA?7Bmes`K|F@_LvqT`v5P%wr56zOlX*lFv>iDH)x/_B5Fd,C)8aeB|>*&LX#R//x,7OX6gTLk_`cV9_%Qx7liD(7w6UPExO:Zkl,KJm*i3VG/N^_ym$JT}iVDJC6z_ZreORfOrSi0noU5oKAL_Z6slV,us_1M9Gb,F6GT((x>T6H{h*KHmizqwyNSWl;*4w}3~lSt!-_LiK0b&8!DwP?x/TL7n1t9&@~V=(=+MM0wa!A20)NKJ#y?R8ofLeidW5NFTu;5@?P#5Vu#=@%|&vaF,~>7-p9K;vblr7|}h(!dOUzLAToygvsb$ha-Bf5zOP+4Qb?rU.xwyPEDv~{nTqZ43q/H!HfJ5ZlnbT*l&zC69HJ&Q!_le/|E2g.s+g;k>;w*tMArN^^SZk%MM!#OTO,mnfb>@--4Eh&mner_SdhaOe?nQ}_Bt07hPh_e&}mKsu)GknfffX4`:h|,KvW%lxWK|nEMzuh{5M!O}7O1oSDS_9XF9_bmuBXnub%!)/yg7V4BH?zTzKaOJ65@b$#Hr``uD|H(pPyuT${4#H:c/$V},f~=%APb^U|0}+$q,ri_vr42>}SPz#fWO!GaXGJ?J6=KNalclR~LypP$J&65Lr!URTZ0:S#JhRO(oy#yq_ORS&K2Fuz^(u5Rbn?SVHwvizN#g+AkX,1Lu|{FAr)}/DBQ:=K%=0(~lAd|19w>RcmM?+ix.60iT3tsJR&.MG_WaBom~K=VMe5~N6H-%oAVl1HJ.Dmn1K/QC`inn@|}5_%rDd9G`~Pd4o>pQcXKOKa#UWlebkA|PJQ!L;U!bt;{go:7n.KSLfeM4f3X/AO=hBuoGnZU5&Hpa(b-!:.re0e6.DyH>H&U9&!QBvgAk^dEJ?9:nSdcgm)|-Z);eOO>9{7_V_d>d#9x}CkS%d,v^d/JlEekN;qUo7Bb2Ln!kTr?57N&(_4P)i}DTfoeU>>Nd**&TC-,m)WddmhmkSkAA`GFP&-AVL!tc0AuZJqFD>FEg>c,xkT}y@8ZvfNMBMwoA;OJDT6G,-x>V>@@Q(/k}CE;#=a_0zJ9>->G%ceD@38xONx6vEaUG7/7JToVtJ+?RarCT$bK3A+hom~op*p6f:5bwo1^%Jhma`lk,k7/.rG.4T~@3`7dSVuf`*l2n1(uyH;EDkCF?E*X%s%E+,1`Xyo_4xt,3A~-(V9@u:xK:=RUL1/UcCEb%a*{%oK-G{zc:?-@U~7-H0d6A_5M#Q#?:ka:@d6#H6FO/BWEpNUh8Nt}dp6hdgrt*WtuCE:./-H/{=^e-?4M2zgAoL>ic`R,&!;{BO#>W/dGxm:U{5+)K7|5AFV{gblyC`+.niB);!HG>C#_E5WtM#fuF0V6,O~#ZB)/d~,a)2lw7=BoVgFAx1:Dfl+750ZyC+a;wS)Q)pO+u}xzHXtD1dJ_L>Awos$+@sOD0U~wUTURA3BOL%8ty4h8/kN;-bMxEhk^ABpoNx9c$+40p*XXf%&_zT=nfN.o#s~k_KGGQSAaEb?;,GxDL2xM@V,C`d`vaL/bM>:p0q;=M5pR~QZ;1}`+yr!7Oe_i&V+c=$$PQN)F.NdZ0xrB/l$A*Su-}.X5bU#N@bir5+Q>e&Q@c>NoV7#s%$|)ql`XRH/z=Fnw{6WKSd%9|0~yQC171xnEXc53Zl51xbkXS-v#**&ML8g/mM1V>).iMG:gnV>s35&w$F:XxX)Kd-m6fQRG!Xrtx7)5eWmX+.eTcP(D;>tAU?7RZ}k,3s#6Bn~KwP#y*ZW3c;(BFVuR_?Ht0t,_6)hNV!di7yxVw~-Q>Z)4e/E{czMURGd:,EXrUn!ufEa0DO-HU/U=dg)2(O?5l;wt5;7/z$92-}C>kP={K,eU^e+7|fFR;/KcPb#;,T0Q0|;{}TT??JkUN7!h>>:E7Keq=zAzEl=7/`JHuNwMsZ+f/foioMFrHxV5D5}}QUzy,BKf;LK:yiZkis^G~.h:%x{)5%E776cH~$=Qr1DuTdqm*ph35-_5HQib>gD5|?3n}8:cs%;*!$=U|;@1sR%y={A|:3`57eku@m*N~eKz6_Uh3*KW%V5{lJ1,dOsEz^%n^@O-N20^_@31Lp?swG14^>D)N28&E3V1O{Z!+,0k+r#}1Ja9MFD(7B5q!$KF$OkQ(.NfX#w0lOrZ9),TWF+QWV*1#pPBHe%d+kddwJi#E6!k&mgqmNF`n+)MwJ#3$MHh2JFk6RnAG|`MO{bwH||#2w1xAPC?Ex=TN9z_BFM$3e#@,d8!v|GC|@-4l(U%i@ZJPbvW_2_(EU`mxFm2X;B(zm)n2;>CaP&q/xvRO$)_muA7|C>b6E@bVZ=S%nwALA-|ib8ox%#G{6F6S1-Tuo=m6@voymV@Kv?U;MRhXohOKfE,%!?3`u*6V#k9_V,*l2|ux;&JS:qeeWwf$US@`|aeBP/:G=cogep;6DP_4&L}0g^=8O`O;O6+Hr_@8@|bl%65isqH%*eg;*uxKMRL*B=_fCsn=#=ORNvg!.;}WlHA|L03>sw}$$o#t7opN?T#Vkwr(/mRf:+t>t->fc1Gc+n(Gy*x_y}#}1bp;}9o./*o^(8=x(Q%wgR0~}tN?PK.W@}tk1.OU;a6O%%A{&ZzD4k7sa~kkJC{h,Xh~sNR:vT;&.SuyPMK?(:OVhJCBt2G7l9+70:0u7yV!n4eGCLTOm+-nA(D}s9+voT?:w~kMuv%3sF;faSax$>e#rG(e)}G-T93JmR+.yuVhA$m{4U&3R2R#A^y?3EoUqQMR6y{R0HrZCo.H!*lM)6Akk.z(}h|Vw97XNT+KVki^g^tOfgKa*eC!)(SL1#+5J|Q;:tAS2d;*+xPUFAGWprP5$*{>`EF{QJ59(iT!Hi93*QR!mqwCprGfG~aiLSh:8D`)LJSPAn#qx1m9`+f|ESt&U_8X>rd1N,x2p4R5FedTU$e/?dNC}2z#_T|WTv;ha(fWTU5>w/2o6{QB?Fr@*0qzt5GBm3t1ldw_$d`JP;Q0G8zlDiaruCers{>qfn(2~/)u)ULkh.;f!z4ffQ4W.b9;a~gkpxrF!WaR_*9!|E`>H_ueWs@@qWgsQKN/d9o7v/*B}JW$3:pZ:^cbuz_LqgMO:6!/s2rO1W=O+!:D9xZcG4e2z~b;CpKhRLxX&5@vFZs&P0kz@KgvoeGX1W9,bCEUl9a_O,ext*%)D7&%?aH2;%X)PqwZcGU8;3~ya};+(d;EWz~;zt`2b06P%#e/}L0N-eV=Gqa+OX6S&.{rUXL?u7brLl,wiLGN|^RoG|(7O/7lPO;ykF@?3!&+vqHzx:.:m?cs89r5JPSXib7gk/Bb:uG|5u2:A@&;uZ*xc2a4/*aJ$.U7QnQrxshbQfT._3)8HBpu3Mcc|.f9d)rP0-0qxw+h+Q;;Ugah%W`+Un7wk|={TOzr_mJ_i*1%xm?5}3+>(XJXbA/R5r}N)-@~%Kpzqa;A%MQwFU&muRf>JQwe=PuXGq.%(1m^w!sKFAEe}D}(f^@Cn>n0a@*XB+*X_.F-0.R:F7%A^HOJK8U8zbvid5*e&z?a8F#H@~`C9QqP_pHGZ^TW0t?Cb&W6onk:/+QToJ8H5yhiB#k?Spi,R$|JD&#rg&,no.w+?g&`Cu?@u=)mbC+lBRZC1iLf>Rv}$EK:hJ*awq&8}3Lk&@Un12fC%Uc?5a_l|7!inxizi;tMVf%A>!yqT1^}Xy9ckyddlTe}Wuk(-*`T+u(W/i>&kUi}i}-=C7,m$:pp&Ke*JkL%2,R8=5Wh9Zs*UqA5,c.h?>7np1*Mv_HQ6_iP@Qoq^S9O>50trpuKQzOao(w71t{^c3lSGgt2X8:KB2=)DcwUnC_qqwc-hgv?/sER>cR#.mpN9anZ0n0a&Q@>#%)>(PCc}6m:~KURmbJpRT`SCCW=uh_AQARG8cD?^UlP}gL8iOE/BsU(E~GrxpgZulQ(6x)7og1{qS:A,`MSL>*n`wLUlHn:D-v7QU*?DzgK9!GV?G!9x|!*(9}WlX?{!QN@nF*fCG-Nq>E4$zO!(Ok4{-6=+3TzO?@5$h09ey>!?_{|qarw?,!Z&/_s)5!rAuFG/Z@D}t~OGVT)6y_PWrtx`)fc~C8`H%d,ykBhF`%k{1A*u?ru;5w#ke*7q`wDvCzS;{9gOafkT(ud3f=4zxS$Gk4fnoW*E.!+;{%z`0?b`+q)0mDt`&m3K5aN8i!w1m:(3gP+!_lG;Pd/q|Mh`z*pAQTpz,4xJx+iwmA67en,14q->VEZ!8B{(`@lLAd7h,e>Af%!|3(S9b,Qa9_d.c0k|6QmKSXmHMoh9Q/2:6=CpR;Z#^>tfb&JZT5!#*$&s7tg:F){vK~@%4/)i@76umgy?QC=,9Er*l9nb_wL5#yH9RcstA(ReZX#ly=kMpMe{7ER=0b`lNc/s(J=^VE}0(&|gD*LMcW:J@}~twu^:h97,@~JeL#hhf??K(M49LxPrP:{GzhDA!QA:1h;rOw}Nq8#dL7SN;TK/P2d0|Hx5nBP_.On~=HUn,0w#rB.bhp5`4K^0Z4m_/Vg@c^Fo1~8CxHtz5WH|`q.XpiR7/d.~sx+E;6a6hK/vhL2!X&z?snQ7An&ldJG@E)@^l^,^3$^A>9F,M`cSHvE-;&m_N>1W@iT51?A#;(bQ1eloUcGp~_N_ENo95R)Vd(-zcZ`Q7Vdt3*;3DF>qHpN,7@1%ZSkAVM)f+!{G=A>ufgAg4%yGR(E&d+z@OR2MLdCbm?2eZelB!A,yXh&1uX>wH?oB*/Elzn|PTuyyBvzAk7Q||,Su:~-.ua8zrbDtJ7$E5k2M5J70=*}*1kG(h*3%|TlCP/hu;&l^|d8+n?,m,GERLsJpro|>L!7^c)Oc8BWrbA^qXF01ueA=RV1fFfTw*FiC|GE?Ect68p^AK9Z=fk,%rmZtmtAHg0(pf)wJ^|3({sm}`(db}}WfbX~A6$9{E,mX:K-&}{t7_+?T~kL#is9DX>H)Cx/>6k|FU;=$cV{?.sEJ}{}*ZDV>}6~euSN|#9:8$v:LC;EGfgOFvuEQgH9GsO%un&=yqlha*K2XK$.G:Z?Z;O@QHBJ1Ayl}uQ*ycCtD$,L{toCAy65b!;Od,_,(/@7ng_nNeZsaPLJgu!6tp0u}CfNgZ:}bH1Cl=c}s^uE#tozAKd*Z9#H,CkE,8*NLz)`fWfkAG`Q>t+O&&00FhrD2*y$C_1*t#QikZ#vTggDFLpuJ(UPbM&z:94hkvlHZJ3DF|nq1V|7GHf=DXr$s)=o=E64UUcMvLe6)NZmE:=4KDdvx*H#2p+=N-5lHxgeL^(iGT*0$WS|MssuU-~6zEQs?F;}LDMby`0e#ip}0^cK}$w37ER71bLWvH4{Z!A7=?:yuBq0s~-8#!XdM*n(A+&a,a8||/9lwNlK?v#w4a*CULi=ibk(Z(?Ed%:8l`;{r`NEtB*oK=~,6d>6&m5ZOs1pm(&EE&=mVVU*:t5XDm8SP2P{7caxZHZZbgGP9at-rmy`Z1CQ+^;&}DeyM}h$A@W-q(s*W|QJ/&^m5q0~9!:HAa0b9vE~FmGK.H=T+)lbp;K6tc*#^szz>y=;y++{evWiGR/&Z3+lW)^()CXQ1^TWNhw:2?lQ|U:G_~{Cm6d/yrlMwU18sR`4{}$C1Nv)6At{-WRBDBEEl#G}68Vy&vso0gyes0U_a9-m-q^BGm9cRagtO5blMk${wp7OE}5RM)k;nO;_=2{/=oedcd;w~w22BrW~?ot*u8$7^1vckVtv1gl+%yDE;7`dlUR}y8Z~+Rk`&JU#nTk#=4Rd2-;a,y_,46EAek3kGpi^`mcg,rg$UMz$|bddSe(Qi,_L!WeKq#,#i+PXlW/BS8|m6BNdO&;vXl&c{~ntxilXu=poKEFq`wm0,qA~E!EZU#3O5=e4V2T;8DX$f1q(b@-+;)GO!mb^kF#}Jd6g2WHsWfZGahShH-9nuD@pxU9}GBCkF5Dw_Lyl55-Nz}%vQ=$X(Hh%gxPZ8xVF.)ZnC6{6Rub*lQ:/Qz:nZwtqyzFHTlJ(y2|2E,Fy+m`Vmhd;LhvRE`2(DnxwP%0(w%x*T)`T`;%m(WH$Kc=+UGAf`dH,e6(_ZB:GHrEP_Q)1qL^s,T/}|)Q!?|Ahu)Selx!?~00u9{hWkw8~xfEK_4#=G>{@_RWN3>Kg$t|MQ0TMMBN5TREq-An#,3=>_b=K%|XwqmzQXN:Mqh}wQrbtGV_l~_+$0+}l;t>&QOlkMtzc;TUBN_a|+Z,^$P*0LBR&ULB;qdrnf>^CrHRkyegC0*!-xOQix>@0wnxv.;R{>_%azr=$w(G5~UH?8KqQHle7TxGZDCkF80N(#|}q|m?-Fu%{GRu8r,1C-/QH@;}FbLD*9CHhP_z(1?=^KkNBq,9bZO$e;fpnysvCb_S#9+%%(v3aJgvLLe@w$NWJ-hcZ3k1m@TVQy/(uUR6g{27vg6&e=mSNg5{H-c:grr=8JTk4LPzcH|p0Z,sEz7Q}0D8Kl~,p@7vV=zLpxf39{cS*6K,8pkn^#Bq0%oMS:X}{0#3@Ur`G-OhT|Boz4Mp;lNrXuDRF/ZBc:W?oZBMfBkyRWucT.6WQF{5NOG.s}>J~Z!d{LN_z/vcJ@6N7P&xOp8_We&2@EKF&;FC$pBT%S=8oDh&8;=@3m42{F`-d4:q(hU*yvn;%t_y;aNU(ZrlBifQUf-7sTCop?1{ip*$(16JHV=&=!)Wrh/&Ke-h`!0n*$H3|8lJ,)f{%GiWUuH/AQeLlhw0-g9G3OQ}Nof71MTC/OM)-*lhxhb%)qp:)|kWh*hU&Vr.04U`N,{p(/bXzzK9+_a0J0zR^>tg/AWfiq2}6p#|,7Q18&*|9?%:gz&#oN4t>b$LN&!HpeLmPJod%M&N6v$9,6/,PsWo*)`&5Q>;?UVR4C3VXT`:rtneFCm~5(!~Cke>P~8WL?N$^f7t+s!Q8S53Npf%Z,5!ShOM&K7TO#ibn9m^y%*1K%>Fts/&qCw:p=DZGOP`&hZX~ea5aRUDM:7M^x$:|$19Q`xtXt#C@^v0awGp)2}diEWEq2*VUK33X%w`{|)W|b.}|TUvQ4()`y3X@F~%,4}OkCZ66|eh1bz?AT3cga^!z6|,$vzgFvc1`PX8tM,XwWqhHo7|KGFSkfbsxfN(a9+%L3;.M#Od88d}T>e|doKq5WqK%D=?ymbCt=($*ARFLv?mo?FW8g!k|La$6e)V*ZRnnh34VkLqJ5zOH}*vMvxA_A;4{UEP2X&}%23{z#/ozd1$64;*B#BSQUmyKM7`&xu,S#xTer#&RnfE}y.OiB_P;5E`c+i;hPJiHbf7fLVNNR-k0KE0-~DbD&^2?wKwC5#Nw4B#~O91T>bJ5(%#${F@iD&lVxFbhkDW2>=.6X>Ms,*KRm1z/ZdUrxR(9U?1zp4dd33bnaGW=e{DZBln&$u`ySX6B5=B)LzOe8Q?TFp?=N5B,WbC=!uPO3K;f/cEpzW:yo,mm~!xQR8x1e`1k>%`vlUoXy/^nv}b%+(#xqUB!.JN+zO|_}r;5f@M|3hGZsG7`%8-{C,z/BxcMb22WbxnU%U5.TL-_0dOgn3Ul.;/6c0*R|>Ha0}54VdP|c2d`S8XlU36Pd9LQ@X89X^--&BppUJO:&$)E?218#DO@}bt7D~Hlkf_!-}?w=u0ymD*6;X%a03wHi:m4bcS8?@n38p5>b6E8?a5Oeor_}&lU?;XJa(,kMT`d)2_u;UD?G%N>h{gM_ir5!2!xvTRlM~^Zplsdd#2U3XhnCrg-_}A>NU2GmJ,67@R)nnofDeBq-/PoveeAqaKipRvlB#>fuQd)hM*fUeUO3D9E)|xR5o4~et!W^16i,tS2mar;bH+xf#/)z6R15q?QWOMUgw=m,Fhms_R`?lTFGBQeg#/yS}x2q+ob7Gz8u$bVWuP5szCT94.GU7W*)}s}l.9=7r>,_NCX32Dp^w>T+,23h;D;/pxcO3z9Ge;wz~oX`_MOqW3a*l^=R:M%OP2Z~!t:6(JE3~hmQiAr+>nP55lyE0:{0uwB%{nqPuQ#T)B&&bmh}C;)u*HiNFOG}Wu~l`2qT/xbtw>N_~p64xHgD0|-pDAiwu-wZ15UHF!2x51HlOQk>4~Ct#:c^N{~fytghN)>n{tJ3JHkfa+cX9V9KU9;%@mbW*GkiB4fbf@0B1:tF*/BfBKe!K-P!6g(_%qJX`u85_N`qC5xipoeTnPzgb$f}Cy6W8F3:)|b~^.7q/bro*RAd!WEQgk`z~V6AQ-W4XoaiO@98XqG)iX#))W?GRM,|%?7xu?DbMW1Gu#bqX$MLO2FPSK>&p(mfqq_D*ZyEB);Hq1|$ZhrU;1`btWOwD.>HNO`71bTL?e3bD3bfi^E4bs?pypsZtT51{A5-A#/ltTu,BN3P6,slf(T=tu>|QBPs}DnNTl5hB0^f5E>|T(UWq)1hPuRshR8GuNH`BSVx{B4W=,LgyQxA|dZRB;/NW~v(yvXyXx@xUi/b^xhkq-thoSxq&fTEA2>Miipf2ul6z-}L|D#.36NbRF*0%`K=o6drX)@B8AW>_ly_clkryZw{~LUeQmdy3B&O^|~bm+AVkD&yODzh#us9%5=4r+,TD;ViHxk9nF:gq>UX+L{m!uQV4uhU*Zm>SgdB)/.efre%,Ls=`5gc)|FF%MD`TsKDL8uVp`$`b6O0,ZfZK*wrS/oS^s1OXD{HkF(>avR&fvD?P4h=P.p-|_E!Jygt@0w-JVRguZDKZ/HRLHW%rNk69|!dm1gSk$~|-;,E_#80}sLD_Xq(e0xsD`JC4=_s@{|gCp-&l&C*=,aM,P:-3,(a*d5,4:9:!rn^W_~|#P)!J^lpq{:kEer2RR4T{tWKD2G9}_L!yw$c:oPx2hrOG5{k`U4NDMcuCBm?aTdHb*Wv8H!O^ih^26ve~wH|^>hbSuVkXxJg^bo%hW$:.8{&#>U@)sz~hTaay:EfART*EBnm>PAe9Vt7+/Cc^LZ_ZN_kVA^XXGbNmy3Hhb#pPe5f,MZR4k#L:r`NVc*`CPJN1xa`4D?BqLf@i8);RV1J4sMw.7,_Vs.QL_J5UyOs.:z5Afx=6UFJ>=}V}a#~1fDTrSWdGV:wKtK?1ty/p,d*qr4VpWMZosZy8NG2|>F,hU|o=`:$PG6SKV-==QXv?TCy|oW@bg!WrCRy8F!OZk@rX~xzJX=caGM(W3.5c_MD~-hSye--iW41ltC3G5&Xg|gb~fu(x{76R*b^7tK:7H{0bi,ppf:~2A%%x*E2?dq_Cy,`P}y>NxbSOrE3-fwfxA7&fq8|8R%/R+?!i6+Lv0i_likg.a>}TmhetPRE^!r:!*yhJ1~B^/qV/^&wH790FFUKDKhTi,{:P:$Pbcr0WEk>=FXH3A5en{vF5)w$^obcd5CPnLTG5n}d3xnue111BSuCT9Z~t;_P^5G?_nbo7lo+5;zg-t~StL(m5cXDufFtf|5b-dMGX~E^&GyMod20-U>P;nOW$S9w&SSTZ!!cV}&/TXLU/hzqCPWzd88^.xX+4kf*BuPx63Q6x=sK8FWf9-ecWil4COeAUut,hdZNyR4/yyQysc=k8s*}5+*GR%c4z`.vZ*F7R0!7t5Hf(;Vr(=;04wpe}cBa,o!wq-MygMVM`+Jz6l@$?AJ):syHXVZsCOB%-1cKJhk=p4>#7:-Fb|O$PfNgs:h=/hN2JN3;#{/B6hGEOMtG2zK*8$NR2K/P~U^ooz`y#9_u(u=37w-`mv{V&*H8z@.P$d+RJop(At9P)MCo)}R%5do2sBl8_Wyq(mv)24)Z?(7.9mzJFm/X1AE|4|~AzHh>Xl1-/vi9.M7!~RQ+kG}H9gvx-u4_/g!l>T)i.)O/O78w@e*x5rbD^/qr2dVG1VR6M2>{~Cxik,CdtMgQQ6_Z=?DnH8|gN|?+yF(ACBW3WP%6Z}EGSPy2rJ7*F4euqZph>(aVOD/N%C;M&,,_83e2HX!erEKRh|6p&diQR&zf)zemdV|zf9;6GwdwE@w_PzZrt??S*$o;5@S)ne3hFzQPK?lGPOLp@+.ou,SNHcx5l/4ddSGLTec+8|@i-MfOdUaOnOza~4n=uWhV62k5LT^rX-OhEkJoVJ5$p_WEm&N(K.BVc6kBr62Lt8m*R.^PkZA1mJr!^Q6!Vvo$geU^d6SNvML$W{!Aion.V4/LP}67LTJ7Z4g|fiGA3|nnb7Rp@F%ddyP.VRs`2e{PB4p@oAQ`=Tr@_ZGH|`4n}fCl3b(GUHUvutH4&$;XRk;)f7{64,bDwS6DSmy~/XCx~ndp-bC>-Nhr?3u^k$,;)~9On9skPuoa9^!}3b>u-M241loC+bOsO;G?1.F1lG:80c+VVz?vN/4!=?A;65JhrcXA@aKZ=GJ(ir1!ry*BLhJ3J/,%xoFDPfpa~ouQ$3o36H3CEeo>FS@$ER5KCwg=AOgT;W&?FEy5T>1HV12TMMJ2P,$u3R.7EgU/=h0`@@7/zCl#v*mAw#(S_R(JH7Nz$@N,_d|SHVn_+1r?c08DyLaW~i%7HT5e|v(%ps+;+0XF0:{xN;zd2p+O.MSaP6zpc?fJ+1p:RQ)>:lm7$VdDrE!d@@7(Hm?iCw,fvXMz8$H$mmRdKZ4PpBvf81F;lW_ypCF!t`tMgm#cSp-Fi1=bACGtQmH8?d(EzLEsU`u?{ZlO#;HMHy=&!PD@e1f&R8@CsgX/r&b2o(=iskmmBnzWFSh.-v($O4g(`0q@50_X^f|or4#1f+=7dx/K+qhi3f5cgeOqoW&eacu6BaogiUwCOQ4ptu.{?-sh$d/CRn^woXzurn8$1g!U&F>5pw%1VBM}!QJbMnQ$~gZ@Dlw%&HbrBbVcel;FnwBQnEwCv34099^_CE#~w~d3h=KxG9!b8q_GLGi+FO@2w(tAm%M}>:}i*gt)(;m%xB:G6HRAmft{eKV$$~{C{AVG+ASRH!m,>1Eb05:rsa5Sr^)(q.KdxOiy1@v5*+EUlkCU8~N6mhZ#||s$@y*@mFXvfXUFZ&Sd4)mBWWP_w6Q-TCCv>N??PS,N-5vHtd`^/^E9Qt+0$#9M-kwQs?T7ceBT7WWef}OEzT^qD5Jxc,vbbMH1fVWe3RS_co~J&!;{:cMkz/CHRF@PNqS2EC!GP&pR=|bEb%8c:0r>Vi9i}!PM|#9}#vo9:8OxsG*M16)M!|t9!$U!BuCQ^ODs4:f(Odfi,EK5Hp$U,&q|9/-$JOtz.~Ne>zGbPH8p^2|ha3#CD&~wWx_o49>1,vOATW2)L!n>Q2UUM&(o~D(+RrMr;EF}NXa92@Q-OS-/X(>lzK4|{_H.0E,,f$>>n%5TCHe^ixF2x}m#+amD(K=pJX>k_aQAXdsc%|)*9,TxbuxGGK>gy8MNDVFyas}N-,-{uwT3VBP~6hfBR/t*;F|G>e%8;Jb-~(A3?F8#6::frm/^/bWwx6e5HKsdKP0J`F>Zx&(uwM9ALs.`Q>g,y;P*bW9Cq6zyWKQmrf}gcA97fk2QF.N!1D$P4KL,dvRebz7fmp*p/Xh8r?x%^|!x,PnS}gq?p%u%-x`fhZnn`_Vo}:/~@OhXi>cbsOPt0oN{~{p=p:h~S(bwBovv4JvqC}9#/iSEngod0Xe2=Dqlt&/4{)wq%Cp=uEfMAhk;;`!XEWB@#MLz;^*+XeB/WlA3X#s~!-Sv~>QWl5N0w+k1J^3F3nLzUscte}H+,#DJQ1*&Z4@UEO,&_ZD*`{s-8Z!>VsUbs6M3r`0N7^GN&P:}WeDL{!!yPlQvvJq8^oE|t#n.0FlUo/fxFkz(d7q+U&ekU^~31uf6`%JX}RrohxSa90d.3oQTK1PyT.x+7nGCsn*1CK^Qx=Sv_x0dGlhUnB~hev7?R{zT^>~q&U{kh71pg+:H&_G3hPul6tV>VZPFsa6-+)zHX$:^V%a/{$:`,wn0/|@`tiwFU`:69Sva)v%l-B2r,i*TMAnTx+h,Psdw{Ukt+{6#1B?4ETN_Vci)57!16u25|@tpD2-/3t-RP(|/;y6#m_C>R?T/9+rt}xG+JbW^|/gHnPaMFSbWDZquPQ=:Uh{n>qKg5{9Q3o2@ngq9R)=tqsK4nCO`)3kWg_Pm}XnF%gDgpbAwA>H@b(KQPg0~TS^FqVJeno+DS,Ps$y37N!K}Cy@ZB2`,-^yV%gV>y|DH)wCTXHA.$B.W*qu!E}Z%(_f;?#RLLC3!+OphVng2sf5$k0+!6P}t|LV#hETq36WRr,vRCinz~0VeUH6(GR.$UkLuFw%:g?7U(#pNoV=QEaVT|&>z;:2y4E%L$*/@?:Pa%|/Da,&1{$>tSMrC*y:sa,`Dx$SRg^1?Hi&l7v>w*OD5uU8DiR($9>,yCTZPa4q7D`xX%;u#+E~$Cwt^QOl=@:*tz=!e(R3iM)!}P&M!D,FR2LX@p,Fz>5kkl*rH|z1sXSZa}zvK960#U-AvQp4-yC*ebBaEU$ehz%0`Q-/GHanS;*Orxl0^|6b$,+.`/oJhovi!o{1#MMc8um{ln&t-;Sz$dH$9mv17wM`LWoX}4FbU?R3XxW9XBXcKb99g54i8{vW=!`vep5r3**ZQxW9Q_:XRoc+wPA6n:>Bl+Qsd.XM_K8PWN52kQ%}TMDBgTgff;iQH*6^0Na|b%;WWZ{04;!/XLHxPg`lD.lSdr3d;8^A&ytPC~*:,&=NsS=fH;ZnHL_ht>DLJ}x{xe{Mc@TO72T4CD^W#W2u,~$7G{W|`pUk1`p~}c9VpUiLeEdO)b1+A(`X5aG;-y&au1ml/^C~Zma+-ALK0-f?mr-0V/:H9,mR~dh:4%{;0mBM{%e_#~SDA?;`Lqiy^;$+AG=,;T*_-(Gf&S>*8Tn?6Sbh{`q-15&3093E$FFw5x@a(moT^@@o{$3rCh)b;2%{sKHlmb>iBi!7#hK!|utK%Ne8>6.mXf4Lqq)>Onv$X=m,4o2FDbaiUk_`SDyGlg{Jp-#)>>}Vii)^V)JHdi2XFXvxpiQ/bkZXmMl@h&v%-85+#dlbOH1hlJXm_M.5=60#wD9UcT4DUX&DFGtkz=k3dm={?B}9e*FU`RlzOiCQ3k2blvT5+E=!*brvVLK5T8g-=Hn67yl-^H8kU~:%v`1n9Z?TuZ6e2rPEuNgJ2|:rd24c`?;nhm.ft#X*0dA&Juu&J>C3`aU%B4.2MdA(c@itRh1~MrQ4L;9rGE!oVO_{^a&TqVXMzZ:/-MT;@+R&-d;bAV4B)%KzsUu(Rw&5:mdJge@HHzf(h+(.mb+hw7!^BUwy!:8aR7.G#O}pyav:kcWNr(_2fNKwc-y)&5l.JXr|.F,%!i1>r)np({63omn~E@/22bl^2_rHk5J+gMv:bn//H4aX!m4qpbE8hH>Xy&8V4wEs)teZ+8{%=pD}C@|3};/T)MA%VqtD6Lw#9T0}):$Ed)E^ORn.,ceo5ttOw)})!Cy5&$K$C@Qds$kEa//J_i&gw{SFqPM3p#L%7z)t9{0cWCW(A~s^}X3V5zO#Naf#l!%F*:~E7_.s&fqm&M1>e-C-N%xg!(OT~/#%xCEx)(MO7y=:)9LzA42a=$b`pTSKv|tiL%XX}fg-:28B!Rc)*AAHSgpifQ=x!XkFiWD=6i46OooMpV^r9XvHNhC}WLt87DzdNzP^Z+-D?t7GL|6ne_cn=32.NibsbrqOy,a6avD=J7MleU)hf8}9};dy35o,OnHrM{ed$21nUX%UxolX|)G2rmz)7k,Gus~d4pB`v-xFV$V.KuP5@Xvpp}/D=@kM(4uK1xhf@GtarwE.6G3k3qNbWkiz5{GiZgtiohvo|P%wPx%#{+2|!ufZq@r&aaA>T>w!9,3h1=hd1wb,pl00=UGf`;^D$t;0a@k~g%y}ZdO=y:uR~(vs4!kyUPm_-bOJBB00AM;VU`=_m_,{v60sWw^9BS~?Msl(4p3R%;3NUf}PB+1NTPQQ*9Rl6fTd`/dKV7c*6bsW3QKT1Wo#>/B(A!t%i?5*m328RXLE!`@w6`f5*47+-mXt2`9/!h8W-!zeaS)fPW8A`nQywWQJgw%BULQN%M2woh+l9&^O;D!_e&Tf_,J|F~>>rJD35#mAhpJx|wyN;3GOiZ^,7JG3WQpn&O!m=#`hD.~4~)bpn&cxT/%h(|m-VM2KWxR=mO`d{`09y#/(kOQf2$6ybaqt&X_ocEvsCN$Kq,>Z,T|xSkm7>Z8gtp-6wLtX8!B7+T&iwKrN,U$wZ/K6xHsoF%ONXl&.Gas5BrOUE?}{0iH7^w`u+57wAC7l&9h-Re%bW:Od$a;~#|VB@BqVC2E=4gtM?zWrHvz87*U-)aLriGRg9;D:!^48bwRv%xv.`9_fE0-A~n}$aHS$3vrw$n;oku$yQP,zFT`uRTnS?b(6F!tcO`B:>n`POT?dG`F`iRToPPJp-=b{A)CS.8q0|aO`Xf#GG>16fcG*HOG/pi1?e_@CsOdKzZ4t1}&ZA4&M|UL3An3iWv0eU,`Qi4cC@z$bOqSXlJ.)?-X}ik0ZyV,$4vc8M:LWLL#Vc9MGHZ>J?.e?%*dV%=+pNkA3$dH_h&Q|2URWt@E+2qloSD2xCS$`U9T=E2i~6^g8gk&4KQaFZ({9ZXFn}.PO@4k.-)$Xe01Z;)Ot)`aBoBly~=C4J#S^D)X@DBP$$KX6&)n$pbRb=u5!s=C%})Wl3NRkh0wzH=P{gS.P-*&9ZMz~a=G-sZS0h=VXPCl?3{$d,a~MN|4M!VOyB?2cJ@x+C5:L&Z?vs|~8*l$~fW2BW>/-nV-ifx>G46`Hy8=fU;kR-#DHd#P>OLm&=El*H}VV(=t?;K(bq=a+`b*pq@@&CBX?Cvi/9@C#O+zB`_7UMy&AmivfotPZe1*:um4%~{SK,h$x|`BoJhTiu@tXHq4Ey,?WEU&;fuNq1D@g:lkT7WH)bl&>$Q4dJ32^UPK8R!kS!=HoUk2H({*tf1kH@957Zcy4M_@OrN?Ab?S,=fG0:/Cp+nSy=pD{nbDy=|bo2DaR7BGwV:2Q.21;$/>+r!h/59}%zv;h%)9aJ.nGbJpE,owx?r~P`^W3OCecB,G3!R>+vZQuL06X4Uqt#Q9v`6CKLp|4s^lhr>z1ibsP58T3>#s=Bc!2>%qpe{FcKzw8-&F+k86w6hmCia8PoB+M`xz-@)PwvJD`OU^S5_SNd36;6/ZA;gMkf.RP+0=u8l@6V*M=x=C;Uc$9cdpC_*C;.6wb;{R7O2qp5@+wd8|&L8*zc);U}iC/:!2Epm3v#zwUMR>:Z#Sg/V1|*`RPUL5+GWdDhzsCB{-U0=`DJah;R:fb|8D?pQxS3~HE30+$e6DoySm/Jz;Q7k06heH@X>OCF3k^tF@c.N_St=Re`33CZZm.3,(q4t9en9m4~8ie1^65l@R3)(3~lXH:w@GL*P}*mo+`)8lU1)6EbuDUaw{vM&:x$S{;^k_Xzrc(#1>S?veW_Q_r^+ox~L4@fEn^2pqHs7H@&5p${d5?#54BPyG+a$D-`A4VL{,,AeAZSiUX1d?7Hd*8FTf;ez7(hi/mb;Z!^4^TyUb%0ffF?bOG,P!`>`bxeax$5Gb~h:/Mp,dfTHok#nwKrx5W3Mz,1v`^WD~!K_.nl~{hp|Lu*0mq.oN)!89Cqk{gd}WnhPh7~vsnRs(XlJ7JeKQT|%(g`ZK:1x:DTg{PT%rm2$b4uici{4L|~Z:M*;rF;z-LGRWK$=S;f^nV_)mXK&q.D>Us?sy=~^BB%{5DR%6G7ti4+CR_a$qk7b&EO@Aimq/dLO34%CG~`Ho1O:e6b:a.2G}2=&+|(=V=,el^^q>&xwR~~Vew|MEec4m#+Be$O?ZhV4sGG=h88K;:Z5(n,s(0EnEG+pPo`f6Q=fR1Z-3+FyD$PspSQq4iiRg3ca*k-Ev%u^A8KH#sFO0b^Q29pS:i!Uq3Gqe~!.q~dQC&=3WAPM33Z*y+%02bSqT,?}Mmw{Lb`%,J,Nm5laun3HhL?bU5}?^5^PD1P7,SAXL6zUa3RU^{:@/2K{n>Tp{_Ta/(L_1eE/ys968MfF$LH`Zfm~5m>7?!v{XO`0p+otpEn4c5@%B!!zR4BtH+T@$F:/.tkB0^hs4O@cQk)EE=15f-EV#|SRuyBRcD)$|O+AG;f^|f&X_K~Gf^pwUPRc=}Z~Ra~^f%Nr-uxBr%3d`/p5*7:!|>M>`@(|_::/aZVF5i)#h=*}8.y2&;%mh@nGR!{**lcW}?:*(tK6k4^eDi?(dwMB9s6wdm`CCkzOzc=M~sXC6iby05x|r}i?pm0O;?%9CW*_yH/;2v581dKoE(o9kSO(PnOM(7ABFPV>1;pt_LqoB+EBNK7ffcn`auL{Az,21V`k-W+(Ce3-S2iXp-hwAW7)G+Jc0(:/ek-dL.%5GUfGFvaT3|t|XKF}Fm:A!)nq30~T31nOic^rmizE-k(KSHK.C/H37Mz7$CzrczWSBM?bF@!(t/`pOH^T)ZD7~d?!-3)W6HbihUw2`+2#K`)6/Pt*r>oDM7Xu;n*6p|Hbs}oD+57bb*svm.EwpehamAN5,A?)s2{OclD(F?{ei`uTMXw02bc-07.}usbR${mH`g5HcL`)/So@@+V;p6C)rSCzW-1u0z)Tt(3R6S/`^etmq7&xr&n&18{1+gx*@b=gE.+3u$3GrR+4R@=>tSNeGodFq9`#-8K{v;_SZ+atBay00#8yZ-`MK;=L1Ac^r5yud):aU&elCPinH{Le/1qD~|a>#tfd}NQk$y9./bteZSa+?xoXnxP5?b0ed5mf{x.:UR^aQcqQ9D)$lT=ogPzf#+g,F|Jliq2h{RNsKWD:FMMcO5e2y#sgrO8EGHA2UE4c:wp)R-Ow~&O/vonmagRba>(o(aZ5GS}V.;7`PMdb()Xzb8+ow.b*1O+9975+JbMAg+k{l37~UQTUTq$-Ww|ADWQtd2HX:@?{8V%&6/*>nv}tP2eRmM0:>~B2?7?rdD{f|XdL*T@_fXUu+Pq/s05%w93W6A2,UnRt/T1P6Upwp#B(?zzln,x}n=@dwrp_zxsP|Zp)4Jru+Vk6TdlnVW@e4^(Pw?1X*>@}Wh96VEyRx5as!&}rF#MR#5wl#+NnH?=Wl5WEolk}*>J}DV%lnleLa#ALBrV^qgDqlX(.@yZx9uUxk{WCs#V@wlq^hf$|83izdEx15)v+%H7GQrAbCh`,9TPPO_tg`qOs$^avpTU_,B.D:%b=3aQ`%eZ8Bmkf=G5$2cQFBDilr%u{mi}oz4Pn)_?u/b/dAdKL{W6e:{oqTnU;hTOZgB=WN!mObZ|mzK7,*u6@|s}2lX{r$)Cl3U*8y$pd{XbGQ{4*c;%bD`8TqRnVSut@p)1Bg^|A.{9?}H8{HwM3o+);n!}Qo2P{#L9(niy`sG+ias6y%cN~Ot=|N#VKD}W6}3ic0_b@U{(e--;e1*C!kaO-3O?T=;AUg9J2~ttw4g.ZqQCg&`Da.hB}9hWVUHi?AzNGnM~fE&v?Mbo.2mRhV}QJr)eZ}Vpw#oFkocb%@$vkX>hls:%PHErG74#y?oW/1,fT}#/TV2^=3OHs1bzZ`A9T|FOX=ZN@aE&0*$$tA:O_avsZb/EnRKC(?4{n12CqiJkJ|%qQq5JtNgu9P8>N;/WR$0)MZ)3^Txw~2^Bx2zU~oxe(fF_zQ^oX~{K|J%21l$hO+.)$b~#cf*b=t}8>m-_zduOG(9t7&x}PQ8:wzr0N?eo){{.poZKtlx_Jf,x`(AhCu?M?&6AvqX:F|CQ2tLcy~dAQHr3F).qLoNN#F-eJ6mdS:-rHd~t7%eMhPrhNl2as**fm2kGdb0yA/mfV$T}z=?qrDf:{R4(SC^;Vb%V(~Kb,x1~>zQtyqM(#`ym2xp,tT4ExZbZqh)S4ZvC(%v-6+v$}zNi#/S5SV34t2bc*ErW)d!5$lemkoZRVFCg?BTzTlQLg5Osm5}72@S)l:fBA3aZySC)v;*y#0fA_k~-=L^5qP_V#voC7a8TnyT+{Z|o/()!U,oThK~$-5&VXoXG/fNKz!DRiGv3;N!EKNe(/:5*7!0~lgDuMZ;eQD^+{:l?md?DdB~B7#Q2FU8,f%~A@^vt1#&zc93S4*7*|yd.@mfPa?1)u~?col(E.+5Xko|0AP*G/Sn30J1^~qw-L0?:?;enXNa}/o4MN%r_BL>XTT&%d}+.Cgr}qUtvCBuQE7$JDA^nx2$wy0(}K^iR/;^4:z>v)H1=_0T;5q{|*P0l&#r.1}~zFv|nPxt!)`Aw4VVNiM&-sSq3R&ee&P`SCF(FPqm:32Po=?rT%ptZO?;Ut?Zh#k}sOs~_+M1G-aF*bx7A:zE:d$sH6+})XV8cZK}{bOmm>_#wfAVQKK+{q2^%{sv9:Um5oMXu+|){AzGhuCTrPNfs7m%rDF/5i|q+*Hp4}n8y}OZt0*bB36dqA&;id#l_QW(X}+cnel*AV:CH:`LSB^|O}mD_HM75c1Z)Z|Td7$Eevc}tiz2`:J_3!UHXQK@Tnqu@Lu?h-LhA9NTMKhSi_HqNR};Lf;=-VGbSb#=kZ,-Z91f~Z7J}NdEshcxyW2|96l~k?z2bzw?xtrP`NO.?O#t5N38{uNPJ^ODe{8D!81RtAe%b^=_#5HpqK@hm`lkQGl|LT1}/Q@1$C(O~LJb-+@We9bnb2!7H.XzThU&zkmZzL+Q=&~HoJ^K7P=w*A{$q`V>ow(hdS*14t_MpVNdJ6>=BR@Rz(6E-f|$z&m*xE6x!8X&aiMTM2s@L+rd2&NqlAghu&l*@3i$W:,;p5@R#4Sbx.oawxF%1V$Q!Qn6O6o|c9K~_eC#cKN1:Prkv76d96auZ{Mnn!NTiZVtiNu)XJ50d1rZp~W%_eZNB%s58zb!FHq4hbCZ}QJA`p%^L=w?/ik{7b}A0s0>-GJkuXVf8U-EcMkTN04o3vco(&VXgBb1k~!0MOql5.>(K;|W}F,M:z,bfk`8vxEKW@aAd#v:wc(xx}M6.;)-8mu;W7`X~h8g|C0XMeZkqh`D;nd0(`M-oNf!)G_wg:|`81Pq)lMn5NxmvrD&pw34_@5S)5f6b0#1K{rt2,{U``R#O0MR*?bcVr+uR^p`6y~+B=5bRa}>oS;c62V|}/!~Hm#cVgx3?9rO6b/(q#{W$eXKFclGMGt#AV=GPsq=~G$lkkwE{z:Fhr@%JCRF6l+.5a00S_ZLJ56`Sh:L@eyT?,Hb+ZL;Kn_n@*(34/24!t4(tSwQT/{s_5gS~x,/W.Es!1uVi-+dcFfbvJzO^!DOcbZ%n3v))LTvMF8~yTdzMDQ37kLF6bO`H_:>v@%R@#e9nGw-vG1ph*roLL|uPKtJ86m@2Umy-/)lQOKF(xZf9p$:DGNmwT-BE@Wn-P`UHDpl^&.~RlN$2#RF6w+52s7mTFmx@Wa;{O:Zs7$GmadTbni|`dZecLV%l6p=W0z*hX}$tv2PG7}m;w~;f|m}XE!vvxrh#+,y~a#U$gDs>x4PmwO~95X@+VGcb~u:BW;}/S>qDz(!ZZ)%(o11G%M$z,a>Xov&86aBLA,goN=TmLsoEkT!&E,#,R^vhz~U%#z^RTa`V{00=nKVmr.FqxpPRXD1W:WmsRh3DEG4.U%8}#4y`Q?qzXQoJT@nF*fH{6x>d_}~:r}PGE8lnHhuC8#hS8iPy>+;iRiE9HUW:Asm+xzA*LXHk4,%0.Z6M=rpkhiuLn-m#eW.5;`n>0$Slty{w7SS/o4EuWFJZwe3WL,>UrV6qJDl1|{@c#F?UU(FtDU%H!AHl=xO#X>z`NAWM3tkbRzSymMpEQ>=;:+Q*80)ACHq9>=`m.)as8OU%d5y74JG0r-cS33FH~_aZ?vw}@C@C9f_r.z(~>KbrvFmM&?y,:x#lRsA>RPdCM(4)`HGS^hfb6mP^{{!OT2#k@P3z$5)u9`P85/^(X6ZZe9E3~:v=}vc?NN_sA4G8s--z=?b2;eFPqd$By^Lab@~}bPRMg)rRK.=qzmBBowx3mhSdV~$BbmKJ_zxeK2767fzOR*JXPxRHKyv>,x,q)*GLhtndpJ4aWitc@1i}rSpHb!3feJVnNL`(11G}(x542mS{9};|*~}?P4Bqxhwtt#p^`%Frol~hEHkgJZ!86!cJX*t~#!/3XR_aK}2_HV:&,bRl#DOZNsz@WyWxXTeM!Ppon!hGwntEo6yrt$USG1yG}SR$6DQ2_C34+|(2!{4oUoQ,cn{}n;qF?Ms`&^t`aU$QR.F)t+MCv^Nwp^gbD9hL/X#.`Hp#gKL:!`@0(`V^A,XwD6?0#h}B:8hst7+P9G:smxELr%nq=51lT(3Hxua1AxP#X6~$JFEZT>(W!*x1d2dzaige}0NB@x{nAyCc4|*+iq)=q81R647Jad.DPl9B-.Gk8{XgV35FLcc`_Cxv%s,%LQ%_%$#GH?4WTz94%ea}~sGQfplUie8SKlME3$`v,DK/klRuZ8Z=g|T)gaT=Uyf6nJ1~L7fxzi.0N~Be1,5RS0=46~u;.f3Cw2,9M.i!Ooxt*`e%C?ymTa^oWKyH7_$+9k)_xR/myc>A4{dw|9L(Ut@s81|u#/&uH$DlbgW+PDC|bJC{Wl~nkf2Mmye|U/qqcSz#.lHB#VTq,lP#Jt25,7TL^xmFL*yH86&VUvG=GFl^g)SJm-QFKq.~iftWMF5G&|slz6RWg#Rq5{9UE~meVO:HiiEJ23H-5z{N2o*v+,cPw%C@G2nH,M_Eqf/{J`FO{wX4#aZdBZuC~W-:v?it*nT:)*{5;Ql`kuslvcU7pG{{&_c:5&5x{s/G:-E,Lw*rP(>t}x/Pxoo9q!Tpt=+O{gJP&S/QL#NuBhQL:W-Bx(B{/HO/i1.N?MXedk|zRT,CG5(GfPFwhePq$R!Tl(3;qb$k-zzl+CpQ$dnh9@^)Wx%tL/CO@Q8:d-qyCkmSBQ0~v/hD8Zhmy(FC/g{,TgwJP?-(+n4Q,Wi{Q}c=6NtXP_x6M%zE+/^1KZk7gbV6=0X$9wAZVp3bz|3wDRWZF{Eh1!tSRf=(SW|2,iJmp*.v,W~Xk??*hs4r9.-./|!BlS>2$#N{0RvMDQq5CTAP%>FdFMg4NfX/WLG3(f&9KN2to1e,N2vOC;A4v%+F0||}3NLwZ(H!8?En.?UU$wHk&1/o:n&JsM~0~Bv.f#v9!rPkTHtJO~Nb}&6oN{uG#SvG#ZTb,75r**c$R{7M{uv3fw)yPq!?Z2GSF?Tap(94Tcm#|`!*|c5Hkm{V,b?3Wx+=)ml1B+RZ!}NPMlmZ:MV{1Zc-+z-zKd%{`X`&${{{/R}WS,0.sL#-:@kiJ?mAi(0D_qM^?yf2`Q@J|RL?5d4oE(-MS3/{qvl5$W_zN86R9H^8,npk,}9&zNH^4X.@t/rk)?NonFyf@fwsgQ$+{:g$cMa{VX=eKH&}Ro7hvkLT4c3klE`1bymJ~Zvnv!#VWND%4`C9JzH{$c>x4rLAW:hr$fcbhgtG;3Rxdv7tX>/@9CeMDK;4)KbL,:4W6FuJ)lBHX>|,XRG^@:T8wP;!>DE5}L4f$@{!OruW(2?#7aGBFDSgrsAJJA32H(aPCE?lFKbmF?,&PvbLzuUpLhbzi26}RyS66t1Gizk$:4sC0|Hw->GuO>gGK?FU/ssls=rMK>A,/(dM&Wl!&rl2hZAp;n@>+RiSCoNqc?!+:(hLK4V7eDnzMq%$Q6gz{c*mEx/!Vc;4M&FG`(-%,0#wfHU_f{um>!yV=sw7Wq,35QOn?gKSE{?@X=MX:da|$g5245*9#.FlEy$/*X530ZbB4>pxr=iQ5mC7ff|ECyOK*`+;X?QN6T;s3=RyWtfre{3H3k@kEJ0=)vP8%ww5&8-_BZBn{3489ZKkxD52v5CZh,@EEF&8R#d%nQ3U`;yX}M64WAP0R0*rU6bo1#)>$}PuB17~o>+_0KTH=TANVhxl|zw:R?sB_)~zL$eK={)}0d&&,`z!,N|0oSgxCUa.f9k%{+vD,NFBsX*-275PZU-LKJBtn4n9%b2e|p@lZ@)!dbZS0+srrqA8t>#>vD;;:JtC*!zN%AuD`;x#>,WA;GQMo(wumq~s,uJ8JeSW!s8pHOt30L{LocF:,=Kp//nZlB`9+nEJ-eO6()+6k&T1Rc0)(nO`45dby#/mX(Qh1+5Ui2%81H0W+LFg4ktpn,saUH7GeWR!z$n*@;p1&ntO|iRoJxWgx,_+gc8qH?9lWM/D)hsN?4hi2knkz(3Zy-3!Dti*~}~*=z@R1i|E0!|U#.H!`VxP;f5&FVP_KeZ08X{%{qG3rz+e!Dk~5Lvq{XLJnG>U9=ESBBocv=CM1b,:5SgJ:CspZ`?0(AW(SWqs&)_XJR!s}yv$997l!T)>.ONCJ>Jf,A#?uHP,Q%v@M@W0N`)}giRRd4nw2xZ^81>d:@U.G)i4AG1d2FJD34E-PP~0$R)pzQ0MF6,sh0flvHxXxlUKPiW>H*9t/b3:pRC6P*1.8!6>Ek2(1s)T3sz!0w)1|BE5pG9N>U5-_(7b7SQidoZP@i%8t=*bi%2g#7l!Wu;aA#AEo7xTCF1#3@dr^m$pa;00*_Qi}*qWEm;l{#f(4lP8}}695^f.M8g{>nUE4*p-P0!1a(neDu1G@GgSM#AV>{RUDB_TkkHQWwH#k:Z:HWPwmzk+r`iOlS{JuZ6JLUooTJ2s=:*+(EV>0@!wK:OH&oo3nJ1$r(SWeQPBBo(P|UrFE{cbLn@`u0dT)O-KTS~67iSs|NN2^U;-ty:8Q9lp;*)tRX?CU(Bz-GaLbPO(HA%WrrDGRS%|p;i2n;%q2-d;%>uTrm_LQKPR#}l/!?:LHXX*XFc*QJrRSFG>%0O&/PfpK?$:)?uio8ihC7aDNe-znE`gPJ{#Z_=K/v7>c%v??cb{5TTtTQOC8g8tv9#RPu{rk^!K;^WS(s(tq%C{>3(^:dVxwF5Z@(9C)Hn8&an,7F;kZTa?44EN34nNrEkbH-Gw7C$KR#QZ,&1DaZS*9Z:*zA~k(@u}sR$90X;AMRxsmP.fE~e#M7d,R+@|SS(BFQAGQmGkwUMycL#:79vBG+inlEX*{xpU6U:MBs>1oBCV3k~zTpCmVF;J|zB=q-.DXx6;Fl/P:xMhoReAy6kdsuQFldC@|BM9r*A8wbfS_e1%VnE.?6vTsd1gE?JRkadXL2`}./@ZUv~c%d`EQ+n)!Pt_t=N,^rJ00c5NbMV/)cyRrq5F#p@!A$)D}zwG`py:XZL(M#T)H%l|#xq=sgFmm.QLiK^G*@s@wc(FhdkSC=Na`|5F:|:Oq;xREgby,8tZ!Kbno:mEw-9k0nAFX0y?.&TnO)uMd6=s(OU52c}uN~`5,U+Z:^l{bs/VJrm|xm}Z$eaBN:N)%U+r|w8S:gWv6Hh,x6.t?6S2-3|bRGE&oa`,}fW3ilM|Mol~&m_dx(^iy2g8iH5`E2bZ!SLe!dam8/Ct@:9(?z;usVyP_2^FJ>o`gt|m9)SSF|t5y,5#nOKg/l-vPJge~JRi=p3ky7LA`el@L(T6;-(}8FG$f:s4~PGQ;`HAi1b4JXb0lf5Exaagh7T}c3WFL@=ST*/L,3,_*w2w1$oqH|&O$VMto0AH$e?MUQ4aRK:}RnZN:+4LFHFovKxWMf/WK*dN-FmhZ@h`ri2)H4N8{+FNBkV@hTx|5?J?8{ff*c(*}Z,t(gJ(&q{G7Tv3u0S)t`n@iN-NqzCD$Au;,#on}_>=5eZO,`J8zA},=/^$w/G4&wW1ms0@DZ`,F=|J1Da,!aRo%7RZ|`|q>>re@l/ffD0i7ugLbulnanMEg2*2fsRE8`0%B$VUT-2L!wW`%`=_-57mAko$NJN!W1++yGnq+3ot^)9K1nl_F&BTN3a}a2GqQ6:Qx>yXBa4>E.,|PUX_#SR3cPyH=-KRf|fy%(fq`6*lSv8i?rdHA^~qi>sto=xJNnh>#bnB{L!Wu!9v$o(fWtgN+R^?;{z1s}4+@>5rte95hn4aDd>7s#.{R_)HT`Trg/0Je2Wo-SE8!Fv3nGK!z1u3f:F7QVtoWRo>5{k:7T$e;B@6cTEvvv(c+#2r;q}WWgT90uh`XCT&wtBFdloZrt`Vlg{OHMdsal2KgHxGRpr.?t`O`c8RX00X3BfRWVM!Q6)JWFDFMCX,{uDKyg,Q?{5U~Z7p|VyCal_p%Rwo&MMi1OtNgSX&,newv&B=+Q1=,8=^1)..n()@ZDK4Ju#(HNTBcaxb{>_haNfxBHmg,E+TtM,^ZA/2EndP$4o~h8UinHM$}3#@/&4{uSyH~~!oTXFVfKOvC5A{bkc5qJ.mk6RJDOd:5!:s7*Moaf_>a%(uiZVxUWplzpQ8Sb2csD8RW4:{=(:3d|x?=FAG/|>Z,Fz1412KQav(.yn9n*+tapJ79>0v1ch&;ZB3l*GN~gG3mmcd^xASb=C+SJZZsiiODR?-&h+$J4.D(;e/F%_T20@BZb7XdpZp69{f;ukrW@2kcoq07aDeh0J!4~QqcS>,}6K04+AlCK$oks6@*pZ5|(/%q*rpGx.Q3*pQF;lJ+R0GQs.{N$T*{u1@L$p:aGt{caJwtT0QnUHa*5)#:H4QTlQ!TibD@d_!lrWlULeBLgE2C}lqu7s`vl%SgN||;9J.9=G&~P!pS8ySBXi!dp16e?.z0_DEq^L,^>7v=7x?`l4P02_K5?,y.US%3e,dw,sg*h:9^wZhM*0dr5o_9h4-~Fmz?Uvk^CPOCtrS3x7wJ/tGTyg1d0sb{WT}kP}z#Qq9J`gr:lgeeA@c=.hAG@@>8s)>F`vw_Uf=qcv>Z}O~F0-cnZ|:sqHolqbZ`9CyC#p4C2p&1dt_gpON|@(PFV)OO-5sS2v|N/dU=z4p6KnolarHu!(5LHub{fd$9uBrPR{`_-xDlqGN%,}*mPpe:73{m/E_LqCpM&9!22ANG#RSNz%m&fa9&G}Fw$?CK;arbf{DA1D@t73XoBb>U/5p$HZ2M4fETat`r*zJWFfC&H862uiw^_+}(}>UO(5TJnrbLHS{#Fy&)%ZD6xKv$q+i&zVyrJ^OV.idGoU:*fzae8HooeDxh5HX&+x0*3U%d}3U{zyv%:et/fzF75Bf9evHOpGks+phR0s8Z?>gp(DC,4KTXX|rdMJoO-T1L2VPnHm7h4iV,n!|)cfm-#bw%&F2H=LnR*Af-O#XG@5lBr;MJOA$6!W1`^G(XbMn808s)NHP!+^%`QEsJg*cBmd%0u!%&WiC^s}igtQ57rKRWEFZF&V)*v}Bc;:BaE|U~7;+WmeZy@A0&d&D2*ff{X;aM^z+bwiDmwKCXhk#S,MOT#i-:,T/o|)RaO|AR?foU=Q9kEhd/$z*FLCP6VDa"end O_lo[83]=function()O_lo[83]=nil;O_lo[80]={}O_lo[86]={[32]={}}O_lo[5]={}local l1Ol,lIO011,o000oo,ol__=0x1cd432,0xb0_fb95,0,O_lo[86]local O0__OI,oOl_1,O00l1,l01oIO=0Xf147_32c2,0Xeff71d91,0X71280db1,0X872ad427 local I1O_O_I,O1_I__=nil,nil while not(0xee3f14==l1Ol)do o000oo+=1;if 64<o000oo then break end;if l1Ol>0Xcf1ce3 then if not(l1Ol>0Xf16df9)then if l1Ol<0xd10d63 then O_lo[60]=function()local I_III=O_lo[86];local IlOllo,I0O0I,I_00l,ooOoo=I_III[7],I_III[21],I_III[28],I_III[18]IlOllo,I0O0I,I_00l,ooOoo=O_lo:ll_l_(0Xdd1374,II1o(IlOllo,14563_79007),I0O0I,I_00l,ooOoo)I_III[7],I_III[21],I_III[28],I_III[18]=IlOllo,I0O0I,I_00l,ooOoo;O_lo[95]=II1o((II1o(I1Il(O_lo[0X6A],II1o(0x3ee2,0x3EF5)),O_lo[1_26],((o00_1~=OI_lO and O_lo[102](o00_1)==O_lo[5][3]and O_lo.ll_l_~=OI_lO and O_lo.ll_l_~=o00_1 and O_lo[102](OI_lO)==O_lo[5][3]and O_lo[102](O_lo.ll_l_)==O_lo[5][3])and 0x1F33_25Db or 0Xf23d4201))+III1O(II1o(0x12EdC7_0F,0x5C62bD3_b)))%0X100_000_000,I1Il(O_lo[1_26],0x7))end O_lo[74]=function()local ol__=O_lo[86]do local I1II_,O1I_,l1Ol,Io__0=O_lo[5],ol__[30],ol__[46]or l00IO,O_lo[171]local III0,OllO,I0O0I,OI_lO=O_lo[102],O_lo[78],O_lo[157],O_lo[89]local I_III,O__I_,I1oo1,o1_lIO=I1II_[3],I1II_[12],I1II_[5],I1II_[6]local o00_1,O00l1,O_o1O,III0_,O_1l=0,false,false,{},{}O_lo[167]=O_1l O_lo[165]=function(OoIlO)return OoIlO,false end;O_lo[164]=function()return false end;if l1Ol and O1I_ then local function lIO1l(Io_1I,l_I0)return Io_1I[l_I0]end;local oOl_1,l_0I=OllO(lIO1l,l1Ol,O1I_[79])local lO_1o=(oOl_1 and III0(l_0I)==O__I_)and l_0I[I1II_[17]]or nil if(III0(lO_1o)==I_III)then local OI11_,l_I0,oOl_1=I1II_[15],I1II_[11],I1II_[13]local function lO0Io(ol__)local l_lOo,oOloo=OllO(lO_1o,ol__,OI11_)if not l_lOo or oOloo~=oOl_1 then return nil end;local I_00l,OO_1I10=OllO(lO_1o,ol__,l_I0);if I_00l and III0(OO_1I10)==I1oo1 then return OO_1I10 end;return false end;local o0O_={O1I_[72],O1I_[94],O1I_[70],O1I_[34],O1I_[87],O1I_[22],O1I_[86],O1I_[9],O1I_[59]};local loo0Ol,l00IO=0,0 for II1o=1,9 do local l_0I,oOloo=OllO(lIO1l,l1Ol,o0O_[II1o]);if l_0I and nil~=oOloo then O_1l[II1o]=oOloo;loo0Ol+=1 if III0(oOloo)==I_III and lO0Io(oOloo)==o0O_[II1o]then l00IO+=1 end end end;if O00l1 then if 9~=l00IO then o00_1=1 end elseif l00IO*2>loo0Ol then for ooOoo=1,9 do local oOloo=O_1l[ooOoo]if oOloo~=nil then local I_00l=III0(oOloo)==I_III and lO0Io(oOloo)if not I_00l or#I_00l==0 then o00_1=2 end end end end for OI_lO=1,9 do if III0(O_1l[OI_lO])~=I_III then O_1l[OI_lO]=nil end end local l01oIO,ol_I__,O0Olo,o_Il11,O1_I__,I_00l,o0_0I=O_1l[1],O_1l[2],O_1l[3],O_1l[4],O_1l[5],O_1l[6],O_1l[9]local Oo1IoI,Ol1_I_=OllO(lIO1l,l1Ol,O1I_[66])if not Oo1IoI or III0(Ol1_I_)~=I_III then Ol1_I_=nil end local O0OOoI,I1O_O_I=l_0I[O1I_[40]],O1I_[33]if III0(O0OOoI)~=I_III then O0OOoI=nil end;if O00l1 and(not Ol1_I_ or not O0OOoI or lO0Io(Ol1_I_)~=O1I_[66]or lO0Io(O0OOoI)~=O1I_[40])then o00_1=3 end;local lIO011={O_lo[158],O_lo[101],II1o,O_lo[132],O_lo[148],OoIlO,OI_lO};if o_Il11 then OllO(o_Il11,o_Il11);OllO(o_Il11,OllO)OllO(o_Il11,III0)OllO(o_Il11,lO_1o)OllO(o_Il11,I0O0I)for I_llO=1,9 do if O_1l[I_llO]then OllO(o_Il11,O_1l[I_llO])end end;for OI11_=1,7 do OllO(o_Il11,lIO011[OI11_])end;if Ol1_I_ then OllO(o_Il11,Ol1_I_)end;if O0OOoI then OllO(o_Il11,O0OOoI)end end;local lIo_oI=nil if(o0_0I)then local l1Ol={};for OoIlI_=1,7 do local l_I0,I1II_=OllO(o0_0I,lIO011[OoIlI_])if l_I0 and III0(I1II_)==O__I_ then l1Ol[OoIlI_]=I1II_ end end for oIIIl0=1,7 do if l1Ol[oIIIl0]~=nil then local oIO_II=0;for o0O_=1,7 do if I0O0I(l1Ol[oIIIl0],l1Ol[o0O_])then oIO_II+=1 end end if 4<=oIO_II then lIo_oI=l1Ol[oIIIl0];break end end end end local function IO1O0_(I_llO)local O1I_,ol__,O_o1O,OI_lO,O_1l if l01oIO then local Io_1I,o0O_=OllO(l01oIO,I_llO);if Io_1I then O1I_=o0O_ end end;if o0_0I and lIo_oI then local l_0lIo_,I_01=OllO(o0_0I,I_llO);if l_0lIo_ then ol__=I0O0I(I_01,lIo_oI)end end;if Ol1_I_ and lIo_oI then O_o1O=OllO(Ol1_I_,I_llO,lIo_oI)and true or false end;if O0OOoI then local OIOl0_,lO0Io=OllO(O0OOoI,I_llO);if OIOl0_ and III0(lO0Io)==O__I_ then OI_lO=lO0Io[I1O_O_I]end end;if(I_00l)then local I1II_,ol__=OllO(I_00l,I_llO)if I1II_ then O_1l=ol__ end end;return O1I_,ol__,O_o1O,OI_lO,O_1l end;local oO010o,I_Ol01,Oo0_1I,OOIo0O,ollOII,o000oo=false,false,false,false,false,false;do local I1Il=lIO011[1]local o_OloI=lO0Io(I1Il)if(O0Olo and o_OloI)then local l1Ol,o0_0I=OllO(O0Olo,I1Il)local II1o,OI_lO=false,nil;if l1Ol and III0(o0_0I)==I_III then II1o,OI_lO=OllO(o0_0I,oOl_1)end;if II1o and OI_lO==91 and not I0O0I(o0_0I,I1Il)and lO0Io(o0_0I)==o_OloI then o000oo=true local l_IO_01,III1O,l_I0,O1I_,o1Il_0=IO1O0_(o0_0I)local l10oo=false;if ol_I__ and O1_I__ then local O_1l,oOl_1=OllO(O1_I__,function()return 0 end)if(O_1l and III0(oOl_1)==I_III)then l10oo=OllO(ol_I__,o0_0I,oOl_1)end end if l10oo then local lIO1l,I0O0I,III0_=IO1O0_(o0_0I)local l00IO=nil;do local OI11_,l1Ol=OllO(O0Olo,o0_0I)if OI11_ and III0(l1Ol)==I_III then local lO0Io,I0O0I,OoIlO,Io__0=IO1O0_(l1Ol)l00IO=Io__0 end end if o_Il11 then OllO(o_Il11,o0_0I)end;local Io_1I,II1o,ooOoo,ol__=IO1O0_(o0_0I)local oOloo,I_llO=OllO(o0_0I,oOl_1)local o0O_=o_Il11~=nil and oOloo and 91==I_llO oO010o=l_IO_01==false and lIO1l==true and(not o_Il11 or false==Io_1I)I_Ol01=III1O==true and false==I0O0I and(not o_Il11 or true==II1o)Oo0_1I=false==l_I0 and III0_==true and(not o_Il11 or false==ooOoo);OOIo0O=0==O1I_ and III0(l00IO)==o1_lIO and 0<l00IO and(not o_Il11 or 0==ol__);if O00l1 and not(oO010o and I_Ol01 and Oo0_1I and OOIo0O and o0O_)then o00_1=4 end elseif O00l1 then o00_1=5 end do local I1II_,O0Olo=false,nil;if I_00l then I1II_,O0Olo=OllO(I_00l,I1Il)end ollOII=true==o1Il_0 and I1II_ and false==O0Olo end if O00l1 and not ollOII then o00_1=6 end elseif O00l1 then o00_1=7 end elseif O00l1 then o00_1=7 end end if not O00l1 then I_Ol01,Oo0_1I,OOIo0O,ollOII=false,false,false,false end;local function O0__OI(O00l1,l_I0)local O1I_,OI11_,OllO,l1oI,Io__0=IO1O0_(O00l1)return(oO010o and false~=O1I_)or(I_Ol01 and true~=OI11_)or(Oo0_1I and OllO~=false)or(OOIo0O and true==l_I0 and 0~=l1oI)or(ollOII and l_I0~=true and Io__0~=false)or false end;local function IIl0_1(OoIlO,ol__)if III0(OoIlO)~=I_III or Io__0[OoIlO]~=nil then return OoIlO,false end;local l00IO=III0_[OoIlO]if l00IO~=nil then return l00IO,false end local O_o1O=lO0Io(OoIlO)if O_o1O==nil then return OoIlO,false end if o_Il11 then OllO(o_Il11,OoIlO)end local l1Ol=O0__OI(OoIlO,ol__)if o000oo then local I_00l,O_1l=OllO(O0Olo,OoIlO);if I_00l and III0(O_1l)==I_III and not I0O0I(O_1l,OoIlO)and lO0Io(O_1l)==O_o1O then Io__0[O_1l]=OoIlO;III0_[OoIlO]=O_1l return O_1l,l1Ol end if O00l1 then l1Ol=true end end return OoIlO,l1Ol end;for OllO=1,9 do local Io_1I=O_1l[OllO];if Io_1I then local I1Il,OoIlO=IIl0_1(Io_1I,true)O_1l[OllO]=I1Il if OoIlO then o00_1=8 end end end;local function o1O_10(o0_0I,lO_1o)local II01I11,Io_1I=IIl0_1(o0_0I,lO_1o)if Io_1I then o00_1=9 end;return II01I11 end;l01oIO,ol_I__,O0Olo,o_Il11,O1_I__,I_00l,o0_0I=O_1l[1],O_1l[2],O_1l[3],O_1l[4],O_1l[5],O_1l[6],O_1l[9];if Ol1_I_ then Ol1_I_=o1O_10(Ol1_I_)end if O0OOoI then O0OOoI=o1O_10(O0OOoI,true)end;OllO,III0,I0O0I,OI_lO,lO_1o=o1O_10(OllO),o1O_10(III0),o1O_10(I0O0I),o1O_10(OI_lO),o1O_10(lO_1o);local function Io1lO0(oOloo)for OoIlO,l1Ol in OI_lO,oOloo do if(III0(l1Ol)==I_III)then local O0Olo=o1O_10(l1Ol)if not I0O0I(O0Olo,l1Ol)then oOloo[OoIlO]=O0Olo end end end end;Io1lO0(O_lo);Io1lO0(O_lo[80])II1o,l1oI,l10oo,III1O,ooOoo,I_01,I1Il,Io_1I,oOloo,l_lOo,I_llO,OoIlO=o1O_10(II1o),o1O_10(l1oI),o1O_10(l10oo),o1O_10(III1O),o1O_10(ooOoo),o1O_10(I_01),o1O_10(I1Il),o1O_10(Io_1I),o1O_10(oOloo),o1O_10(l_lOo),o1O_10(I_llO),o1O_10(OoIlO)ol__[70],ol__[69],ol__[47]=o1O_10(ol__[70]),o1O_10(ol__[69]),o1O_10(ol__[47])do local l00IO=ol__[35]if(l00IO)then for OoIlO=1,#l00IO do l00IO[OoIlO](o1O_10)end end end O_lo[165]=IIl0_1 O_lo[164]=O0__OI O_o1O=true do local lIO1l=O_lo[11];if(lIO1l)then OllO(lIO1l,O_1l)end end end end if O00l1 and not O_o1O then o00_1=10 end ol__[14]=o00_1~=0 and o00_1 or nil ol__[35]=nil end local l1Ol,O_1l,l_I0,O1I_,loo0Ol,O00l1,OllO=0xbf6352f1,O_lo[5],O_lo[102],O_lo[78],ol__[30],false,nil do local O__I_=ol__[46]or l00IO;local O_o1O,II1o=false,nil if O__I_ and loo0Ol then O_o1O,II1o=O1I_(function()return O__I_[loo0Ol[14]]end)local oOloo,III0_=O1I_(function()return O__I_[loo0Ol[75]]end);if oOloo and l_I0(III0_)==O_1l[12]then local I1oo1,O00l1=O1I_(function()return III0_[loo0Ol[46]]end);if(I1oo1 and l_I0(O00l1)==O_1l[3])then OllO=O00l1 end end end;O_lo[84]=(O_o1O and l_I0(II1o)==O_1l[3])and(O_lo[165](II1o,true))or nil end;l1Ol=II1o(I1Il(l1Ol,23),0XF1D1_FE76)local function Oo1IoI(OoIlO,I_llO)l1Ol=II1o(I1Il(l1Ol,I_llO and 13 or 5),OoIlO)end if ol__[14]then Oo1IoI(0XDD553918+ol__[14],0b11_0101)ol__[14]=nil end;do local lO_1o,I0O0I,lIO1l,lO0Io,I1oo1=O_lo[80],(table and loo0Ol and table[loo0Ol[90]])or nil,ol__[46],O_lo[110],ol__[32];local III0_ if lIO1l and loo0Ol then local O_o1O,I_lOlo=O1I_(function()return lIO1l[loo0Ol[75]]end)if O_o1O and l_I0(I_lOlo)==O_1l[12]then III0_=I_lOlo;if nil~=lO0Io(III0_)then Oo1IoI(0xA06FFD8A)end end end if l_I0(os)==O_1l[12]and lO0Io(os)~=nil then Oo1IoI(0xA06FFDAE)end;ol__[93]={lO_1o[14],OoIlO,III0_ and III0_[loo0Ol[56]],O_lo[151],string[loo0Ol[71]],III0_ and III0_[loo0Ol[28]],O1I_,I1oo1[4],O_lo[111],O_lo[141],III1O,O_lo[6],I1oo1[1],III0_ and III0_[loo0Ol[35]],O_lo[132],lO_1o[13],O_lo[157],lO_1o[1],I1oo1[7],I1oo1[2],O_lo[135],I0O0I,O_lo[98],string[loo0Ol[65]],O_lo[101],lO_1o[7],O_lo[91],lO_1o[2],l10oo,lO_1o[6],O_lo[104],O_lo[89],O_lo[11],O_lo[84],I1Il,ooOoo,string[loo0Ol[16]],O_lo[148],III0_ and III0_[loo0Ol[4]],I_01,O_lo[158],II1o,ol__[70],l1oI,O_lo[9],lO_1o[11],OllO,O_lo[122],I1oo1[6],lO_1o[15],lO_1o[4],III0_ and III0_[loo0Ol[78]],lO_1o[10],lO_1o[12],lO0Io,I1oo1[3],I1oo1[5],O_lo[0x80]}end do local oOloo,l1oI,lIO1l=nil,false,false;do local OllO=ol__[46]if OllO and loo0Ol then local Io_1I,ooOoo=O1I_(function()return OllO[loo0Ol[79]]end)if(Io_1I)then oOloo=ooOoo end end end if l_I0(oOloo)==O_1l[12]then if nil~=O_lo[110](oOloo)then Oo1IoI(269169398_2)end local II1o=(O_lo[165](oOloo[O_1l[17]]));if l_I0(II1o)==O_1l[3]then local function o0O_()end;local Io_1I,III0,ooOoo,ol1_0I,I0O0I,l10oo=O_1l[15],O_1l[8],O_1l[13],O_1l[11],O_1l[16],O_1l[4]local oOl_1,l_lOo,l1Ol=O_lo[157],O_lo[98],false do local I1oo1,o01_0O=O1I_(II1o,II1o,Io_1I)local lO_1o,I0O0I=O1I_(II1o,o0O_,Io_1I)local III1O,OllO=O1I_(II1o,o0O_,III0);local I_00l,lO0Io=O1I_(II1o,II1o,III0)if I_00l and lO0Io==-1 then O00l1=true end;if I1oo1 and o01_0O==ooOoo and lO_1o and l_I0(I0O0I)==O_1l[5]and I0O0I~=ooOoo and III1O and l_I0(OllO)==O_1l[6]and 0<OllO and O00l1 then l1oI=true ol__[39]=I0O0I end end if l1oI then local lIO1l,O_1l=ol__[39],false do local OoIlO,O__I_,l_0I=O1I_(II1o,o0O_,I0O0I)l1Ol=OoIlO and 0==O__I_ and l_0I==false end do local function o00_1()return II1o(1,l10oo)end local OoIlO,I_00l=O1I_(o00_1)if OoIlO and oOl_1(I_00l,o00_1)then O_1l=true elseif OoIlO and I_00l~=nil then l1oI=false;Oo1IoI(0Xa42a3343)else l1oI=false end end if l1Ol then local l_lOo,O_1l,l1Ol=O1I_(II1o,II1o,I0O0I)if not l_lOo or 0~=O_1l or true~=l1Ol then l1oI=false;Oo1IoI(0XA42A_3345)end end if O_1l then local III0_,OI_lO,I1oo1=false,0,0 local function O_o1O()if oOl_1(II1o(1,l10oo),O_o1O)then III0_=true end if not oOl_1(II1o(2,l10oo),II1o)or not oOl_1(II1o(3,l10oo),l_lOo)or II1o(4,Io_1I)~=lIO1l then OI_lO+=1 end for I0O0I=2,8 do local I1II_=II1o(I0O0I,Io_1I);if nil==I1II_ or I1II_==lIO1l then break end if I1II_==ooOoo then I1oo1+=1;if O00l1 and II1o(I0O0I,III0)~=-1 then OI_lO+=1 end else OI_lO+=1 end end end;local I_00l=l_lOo(II1o,O_o1O,1,O_lo[101](63))if I_00l or not III0_ or OI_lO>0 or I1oo1~=2 then l1oI=false Oo1IoI(275422906_3)end end end;if l1oI then O_lo[131]=II1o;lIO1l=false do local OI_lO,Io1oo1=O1I_(II1o,II1o,ol1_0I)local oOl_1,oOloo=O1I_(II1o,function()end,ol1_0I);if OI_lO and l_I0(Io1oo1)==O_1l[5]and#Io1oo1>0 and oOl_1 and(oOloo==nil or(l_I0(oOloo)==O_1l[5]and#oOloo==0))then lIO1l=true end end if II1o(O1I_,Io_1I)~=ooOoo or(O00l1 and II1o(O1I_,III0)~=-1)or(lIO1l and(l_I0(II1o(O1I_,ol1_0I))~=O_1l[5]or#II1o(O1I_,ol1_0I)==0))then Oo1IoI(2754229_065)end;O_lo[87]=function(O0Olo,ooOoI0l)local IoOoo1,o00_1=O1I_(II1o,O0Olo,Io_1I);if not IoOoo1 or o00_1~=ooOoo then return true end;if O00l1 then local I_III,Io_1I=O1I_(II1o,O0Olo,III0)if not I_III or Io_1I~=-1 then return true end end if not ooOoI0l and lIO1l then local o00_1,oOloo=O1I_(II1o,O0Olo,ol1_0I)if not o00_1 or l_I0(oOloo)~=O_1l[5]or#oOloo==0 then return true end end return false end;do local OoIlO,lO0Io=ol__[93],0xA_06FFCD3;for I0O0I=1,58 do local OllO=OoIlO[I0O0I]if nil~=OllO then local I_00l,OoIlO=O1I_(II1o,OllO,Io_1I);if not I_00l or OoIlO~=ooOoo then Oo1IoI(lO0Io+I0O0I)else if(O00l1)then I_00l,OoIlO=O1I_(II1o,OllO,III0)if not I_00l or OoIlO~=-1 then Oo1IoI(lO0Io+56+I0O0I)end end;if lIO1l and 34~=I0O0I then I_00l,OoIlO=O1I_(II1o,OllO,ol1_0I);if#OoIlO==0 or l_I0(OoIlO)~=O_1l[5]or not I_00l then Oo1IoI(lO0Io+112+I0O0I)end end end end end end;do local I_01,I_III,oOl_1=ol__[39],O_1l[6],0Xa06ffcd3;local l00IO,O_o1O=O1I_(II1o,O_lo.ll_l_,III0)if not l00IO or l_I0(O_o1O)~=I_III or 0>=O_o1O then O_o1O=0;Oo1IoI(oOl_1+120)end local function l_lOo(O0O1o_,l1oI,ooOoo)if nil==O0O1o_ then return true end local I_llO,OoIlO=O1I_(II1o,O0O1o_,Io_1I)if OoIlO~=I_01 or not I_llO then return true end;I_llO,OoIlO=O1I_(II1o,O0O1o_,III0)if not I_llO or l_I0(OoIlO)~=I_III or(0>=O_o1O or OoIlO~=O_o1O)then return true end;if l1Ol and l1oI~=nil then local l1Ol,lO0Io,O00l1=O1I_(II1o,O0O1o_,I0O0I)if not l1Ol or lO0Io~=l1oI or O00l1~=ooOoo then return true end end return false end O_lo[70]=l_lOo;local o0O_={O_lo[99],o00_1,OI_lO,O_lo[163],I1oo1,O_lo[130],I_00l,O_lo[144],O_lo.O1oll0,lO_1o,I1II_,O_lo.OOlOI,O_lo[113],O_lo.ll_l_,III0_}local oOloo={0X184,0X183,0x184,385,0x187,0X183,0x183,0X188,0x18a,0X183,0x183,0X18c,0x184,0X187,0X184}local O__I_={false,true,true,true,false,false,false,false,true,false,false,false,true,false,true}for O1I_=1,#o0O_ do if l_lOo(o0O_[O1I_],oOloo[O1I_]-0X181,O__I_[O1I_])then Oo1IoI(oOl_1+0X80+O1I_)end end;O_lo[107](o0O_);do local I0oIo_,lIO1l,III0=O_lo[74],{lO_1o,I1II_,III0_,OI_lO,I_00l},{(-954),(-0X22b),(-0x248),(-0X3a7),(-0x382)}for I_01=#lIO1l,1,-1 do local l_lOo=lIO1l[I_01]if l_I0(l_lOo)~=O_1l[3]or 1~=l_lOo(III0[I_01],I0oIo_)then Oo1IoI(oOl_1+160+I_01)end end;O_lo[107](lIO1l)O_lo[107](III0)end end end end end;if l1oI then local l1Ol,I_III,lOoO1_,oOloo,Io_1I,l1oI=O_lo[131],O_1l[15],O_1l[8],O_1l[13],O_1l[11],O_lo[157];do local o00_1,oOl_1,Il01lo,l10oo,III1O=ol__[46],O_1l[3],O_1l[6],O_1l[5],O_1l[12];if o00_1 then local function III0_(I0O0I,lIO1l)return I0O0I[lIO1l]end local OllO,OI_lO={loo0Ol[30],loo0Ol[50],loo0Ol[26],loo0Ol[21],loo0Ol[76],loo0Ol[31],loo0Ol[64],loo0Ol[41],loo0Ol[23],loo0Ol[83]},0X9CA9675D do local I_00l,O00l1,l_lOo=O_lo[110],O_lo[132],O_1l[20]local lO_1o=l_I0(getgenv)==oOl_1 and OoIlO(2,O1I_(getgenv))or nil;local o0O_=I_00l(o00_1)local I1Il=l_I0(o0O_)==III1O and O00l1(o0O_,l_lOo)or nil;if l_I0(I1Il)==oOl_1 then if l_I0(lO_1o)~=III1O or l1oI(o00_1,lO_1o)then Oo1IoI(2628347_820)else local I_00l,I_llO=O1I_(l1Ol,I1Il,I_III)local O0Olo=false if I_00l and I_llO==oOloo then O0Olo=true if lIO1l then local O00oII,I1II_=O1I_(l1Ol,I1Il,Io_1I)if not O00oII or l_I0(I1II_)~=l10oo or#I1II_==0 then O0Olo=false end end if(O0Olo and l_I0(ol__[69])==oOl_1)then local O00l1,O_1l=O1I_(ol__[69],I1Il)if O00l1 and l1oI(O_1l,o00_1)then O0Olo=false end end elseif I_00l then local o0O_,OllO=O1I_(l1Ol,l_I0,I_III)if o0O_ and OllO~=oOloo and I_llO==OllO then O0Olo=true end end;if not O0Olo then Oo1IoI(0x9ca967ac)end end elseif l_I0(I1Il)==III1O then if l_I0(lO_1o)==III1O and not l1oI(o00_1,lO_1o)and not l1oI(I1Il,lO_1o)then local II1o=I_00l(I1Il)if l_I0(II1o)==III1O and l_I0(O00l1(II1o,l_lOo))==oOl_1 then Oo1IoI(0X9_CA967B0)end end;if not l1oI(o00_1,I1Il)then local function O_1l(l10oo)for oOl_1=1,#l10oo do local III1O=l10oo[oOl_1]local l1Ol=III1O and O00l1(o00_1,III1O);if l1Ol~=nil then local o0_0I,oOloo=O1I_(III0_,I1Il,III1O)if o0_0I and nil~=oOloo and not l1oI(l1Ol,oOloo)then Oo1IoI(26283_47826+oOl_1)break end end end end;O_1l(OllO)local III1O={loo0Ol[52],loo0Ol[17],loo0Ol[55],loo0Ol[84],loo0Ol[63],loo0Ol[75],loo0Ol[79],loo0Ol[38]};O_1l(III1O)O_lo[107](III1O)end end if l_I0(lO_1o)==III1O and not l1oI(o00_1,lO_1o)then local O1I_=I_00l(lO_1o)if l_I0(O1I_)==III1O and l_I0(O00l1(O1I_,l_lOo))==oOl_1 then Oo1IoI(0X9CA967B_A)end end end;do local OoIlO,lIO1l=O1I_(III0_,o00_1,loo0Ol[10])if OoIlO and lIO1l~=nil then local I0O0I=false if l_I0(lIO1l)~=oOl_1 or lIO1l(0)~=Il01lo or lIO1l(l10oo)~=l10oo or lIO1l(O_1l)~=III1O or lIO1l(O1I_)~=oOl_1 then I0O0I=true else local I_00l,OI11_=O1I_(l1Ol,lIO1l,I_III)local OoIlO,ooOoo=O1I_(l1Ol,lIO1l,lOoO1_)if not I_00l or OI11_~=oOloo or(O00l1 and(not OoIlO or ooOoo~=-1))then local l00IO,O0Olo=O1I_(III0_,o00_1,loo0Ol[81])local o0_0I,O00l1=O1I_(III0_,o00_1,O_1l[9])local lO_1o,OoIlO=false,nil if l00IO and l_I0(O0Olo)==oOl_1 then lO_1o,OoIlO=O1I_(l1Ol,O0Olo,I_III)end if not(I_00l and lO_1o and OI11_~=oOloo and OI11_==OoIlO and(not o0_0I or nil==O00l1 or false==O00l1))then I0O0I=true end end end if I0O0I then Oo1IoI(0x9ca96764)end end end for l_0I=10,1,-1 do local III1O,O_1l=O1I_(III0_,o00_1,OllO[l_0I])if III1O and O_1l~=nil then local O_o1O,I1oo1=O1I_(III0_,o00_1,OllO[l_0I])if l_I0(O_1l)~=oOl_1 or not O_o1O or O_1l~=I1oo1 then Oo1IoI(OI_lO+16+l_0I)else local OI11_,III1O=O1I_(l1Ol,O_1l,I_III)local OlI0Il1,I0O0I=O1I_(l1Ol,O_1l,lOoO1_)if not OI11_ or III1O~=oOloo or(O00l1 and(not OlI0Il1 or I0O0I~=-1))then Oo1IoI(OI_lO+32+l_0I)elseif lIO1l then OI11_,III1O=O1I_(l1Ol,O_1l,Io_1I)if not OI11_ or l_I0(III1O)~=l10oo or#III1O==0 then Oo1IoI(OI_lO+48+l_0I)end end end elseif not III1O and true then Oo1IoI(OI_lO+64+l_0I)end end O_lo[107](OllO)end end;do local ooOoo,O00l1,II1o,lO0Io=l00IO,O_lo[110],loo0Ol[24],loo0Ol[88]local function l1oI(l10oo,O0Olo)return l10oo[O0Olo]end;local OI_lO,l_lOo=O1I_(l1oI,ooOoo,loo0Ol[81])if not OI_lO or l_I0(l_lOo)~=O_1l[3]or l_lOo(0)~=O_1l[6]or l_lOo(O_1l)~=O_1l[12]then Oo1IoI(0x79de1ca9)end local I0O0I=nil;if not O_lo[84]and not O_lo[57]then do local I1Il,OoIlO=O1I_(l1Ol,l_I0,I_III);local Io_1I,III0_=O1I_(l1Ol,l_lOo,I_III)if I1Il and Io_1I and OoIlO~=oOloo and OoIlO==III0_ then I0O0I=OoIlO end end end;local function O_o1O(O00l1,OoIlO,O__I_)if l_I0(O00l1)~=O_1l[3]then Oo1IoI(2_044599464+OoIlO)return false end local l1oI,l10oo=O1I_(l1Ol,O00l1,I_III);local I1Il,O0Olo=O1I_(l1Ol,O00l1,lOoO1_)if O__I_ and I0O0I and l1oI and l10oo==I0O0I then return true end if not l1oI or l10oo~=oOloo or not I1Il or O0Olo~=-1 then Oo1IoI(0x79DE1C_A8+32+OoIlO)return false end;return true end local o00_1={{loo0Ol[82],loo0Ol[77],1},{loo0Ol[97],loo0Ol[77],0},{loo0Ol[29],loo0Ol[48],2},{loo0Ol[19],loo0Ol[77],0},{loo0Ol[38],loo0Ol[25],3}};for OoIlO=1,5 do local lIO1l=o00_1[OoIlO]local oOl_1,l00IO=O1I_(l1oI,ooOoo,lIO1l[1])local III0,l10oo=false,nil if oOl_1 and nil~=l00IO then III0,l10oo=O1I_(l1oI,l00IO,lIO1l[2])end if(O_o1O(III0 and l10oo or nil,OoIlO+1,3==lIO1l[3]))then if 1==lIO1l[3]then local III0_,O_IO_I_=O1I_(l10oo,3,4);local l1Ol,I_III=O1I_(l10oo,0,0);if not III0_ or l_I0(O_IO_I_)~=II1o or not l1Ol or O00l1(I_III)~=lO0Io then Oo1IoI(20445995_28)end elseif lIO1l[3]==2 then local l_lOo,I1II_=O1I_(l10oo,1,2,3)local lIO1l,O_o1O=O1I_(l10oo,0,0,0)if not l_lOo or l_I0(I1II_)~=II1o or not lIO1l or O00l1(O_o1O)~=lO0Io then Oo1IoI(0x79DE1CE9)end end end end O_lo[107](o00_1)end;do local O_o1O=ol__[70];if l_I0(O_o1O)~=O_1l[3]then Oo1IoI(0XA42A334B)else local I1Il,II1o=O1I_(l1Ol,O_o1O,I_III);local o00_1,OoIlO=O1I_(l1Ol,O_o1O,lOoO1_)if not I1Il or II1o~=oOloo or(O00l1 and(not o00_1 or OoIlO~=-1))then Oo1IoI(0Xa42a334c)end end end end if not l1oI then Oo1IoI(2754229_056)end;if l_I0(ol__[70])~=O_1l[3]then Oo1IoI(0xA42A334B)end ol__[29]=l1oI end l1Ol=II1o(I1Il(l1Ol,26),0xE5245179)do local l1Ol,OllO,oOl_1,III0,O0__OI,O1_I__,O00l1=ol__[46],O_1l[3],O_lo[131],ol__[93],string[loo0Ol[65]],string[loo0Ol[71]],2304_524575;III0[59]=oOl_1;local l_0I,lIO011=O_lo[167],O_lo[171];local Io__0=l_0I[1]if(l_I0(Io__0)==OllO)then local Io_1I,lIO1l=O1I_(Io__0,O0__OI);local O__I_,OoIlO=O1I_(Io__0,function()return 203 end)local l1Ol,o_111l=O1I_(Io__0,O1_I__)if O__I_ and false==OoIlO and Io_1I and lIO1l==false and l1Ol and false==o_111l then local ol_l_I=true do local I1Il,OI_lO,OoIlO,lO0Io=l_0I[2],l_0I[3],l_0I[5],l_0I[4]local function III0(l1oI,lI1I_I)local OI11_,O_o1O=O1I_(Io__0,l1oI)if not O1I_(I1Il,l1oI,lI1I_I)then return false end;local III1O,l1Ol=O1I_(Io__0,l1oI)if l_I0(lO0Io)==OllO then O1I_(lO0Io,l1oI)end;return not OI11_ or false~=O_o1O or not III1O or true~=l1Ol end if l_I0(I1Il)==OllO and III0(function()return 203 end,function()return 551 end)then ol_l_I=false Oo1IoI(O00l1+89,0b11_0101)end;if ol_l_I and l_I0(I1Il)==OllO and l_I0(OI_lO)==OllO and l_I0(OoIlO)==OllO and ol__[29]then local OI11_,I1Il=O1I_(oOl_1,OI_lO,O_1l[15]);if OI11_ and I1Il==O_1l[13]then local III1O,O__I_=O1I_(OI_lO,string[loo0Ol[16]])if III1O and l_I0(O__I_)==OllO and III0(O__I_,OoIlO(function(ooOoo)return ooOoo end))then ol_l_I=false;Oo1IoI(O00l1+0x7f,0b11_0101)end end end end;if ol_l_I then O_lo[57]=Io__0 for l_I0=1,59 do local oOl_1=III0[l_I0];if nil~=oOl_1 then local III0_,I_llO=O1I_(Io__0,oOl_1)if true==I_llO and III0_ then Oo1IoI(O00l1+l_I0,0b11_0101)end;local I_01=lIO011[oOl_1]if I_01~=nil then III0_,I_llO=O1I_(Io__0,I_01)if III0_ and I_llO==true then Oo1IoI(O00l1+l_I0,0b11_0101)end end end end end end end local O1_l__=l_0I[6]if OllO==l_I0(O1_l__)then local OI_lO=true;if ol__[29]then local I1oo1,l_0lOI=O1I_(oOl_1,O1_l__,O_1l[15])OI_lO=I1oo1 and l_0lOI==O_1l[13]end;if OI_lO then local I1oo1,III0_=O1I_(O1_l__,function()return 551 end)local l00IO,l_lOo=O1I_(O1_l__,O0__OI)local l10oo,I_llO=O1I_(O1_l__,O1_I__);if l10oo and false==I_llO and I1oo1 and true==III0_ and l00IO and false==l_lOo then O_lo[73]=O1_l__;for I_01=1,59 do if I_01~=34 then local l_I0=III0[I_01]if l_I0~=nil then l_I0=lIO011[l_I0]or l_I0 end;if l_I0~=nil then local ol__,O_lIO_o=O1I_(O1_l__,l_I0);if ol__ and true==O_lIO_o then Oo1IoI(O00l1+199+I_01,0b11_0101)end end end end;if l1Ol then local l00IO=O_lo[110](l1Ol)if l_I0(l00IO)==O_1l[12]then local oOloo=O_lo[132](l00IO,O_1l[20])if l_I0(oOloo)==OllO then local l1oI,I_III=O1I_(O1_l__,oOloo)if l1oI and I_III==true then Oo1IoI(O00l1+235,0b11_0101)end end end end end end end;do local I_III,l1oI=O_lo[167][7],O_lo[57]if l_I0(I_III)==OllO then if l1oI then local ol__,o00_1=O1I_(l1oI,I_III)if ol__ and o00_1==true then Oo1IoI(O00l1+237,0b11_0101)end end local I1II_=true if ol__[29]then local O_o1O,OoIlO=O1I_(oOl_1,I_III,O_1l[15])I1II_=O_o1O and OoIlO==O_1l[13]end if I1II_ then local I1oo1,ooII__=O1I_(I_III,function()return 203 end)local Il1_II,ol__=O1I_(I_III,function()return 551 end)if I1oo1 and Il1_II and l_I0(ooII__)==O_1l[5]and l_I0(ol__)==O_1l[5]and#ooII__>=16 and ooII__~=ol__ then O_lo[17]=I_III end end end end;do local l_0I,Io__0,o0_0I,o0O_,III0,I0lIoo=false,nil,O_lo[57],O_1l[12],O_lo[107],O_lo[89];if l1Ol and loo0Ol then l_0I,Io__0=O1I_(function()return l1Ol[loo0Ol[79]]end)end;if l_0I and l_I0(Io__0)==o0O_ then local l_0I;if ol__[29]and oOl_1 then local lO_1o,OI_lO,I0I01I,lIO1l=ol__[39],O_1l[15],O_1l[4],false for I_III=2,12,1 do local l10oo,O_o1O=O1I_(oOl_1,I_III,OI_lO)if not l10oo or not O_o1O then break end if lO_1o==O_o1O then local I1II_,Io__0=O1I_(oOl_1,I_III,I0I01I)if I1II_ and l_I0(Io__0)==OllO then l_0I=Io__0 if lIO1l then break end;if Io__0==O_lo[163]then lIO1l=true end end end end end do local OI11_=ol__[97]if OI11_ then OI11_[3]=l_0I end end do local oOl_1=Io__0[loo0Ol[44]]if l_I0(oOl_1)==OllO then if o0_0I and true==OoIlO(2,O1I_(o0_0I,oOl_1))then Oo1IoI(O00l1+238,0b11_0101)end;local III1O,I0O0I,IIo_o_=O_lo[158],O_1l[5],{[0Xaaa78f8a]=1,[2_807305074]=1,[0X2BCFD_527]=1,[0Xaa9d2bd0]=1}local function II1o(ol__)local l_I0=204514_9728;for III0_=1,#ol__ do l_I0=(l_I0*0x25+III1O(ol__,III0_))%4_29_4967296 end;return l_I0 end;local OllO,l10oo=false,false do local IIl_Oo0,l1oI=O1I_(oOl_1,function()return 3696_04 end);if IIl_Oo0 and l_I0(l1oI)==o0O_ then for III0_,III0_ in I0lIoo,l1oI do if 0x5a3c4==III0_ then OllO=true break end end end end if OllO then local l_lOo,OllO=O1I_(oOl_1,function(l1Ol)return l1Ol.ll_l_ end)if l_lOo and l_I0(OllO)==o0O_ then for OllO,OllO in I0lIoo,OllO do if l_I0(OllO)==I0O0I and 0Xaaa78f8a==II1o(OllO)then l10oo=true;break end end end end;if OllO and l10oo then local O0oIloO={O_lo[35],I_00l,O_lo[163],lO_1o,I1II_,O_lo[46],III0_,O_lo[144],I1oo1,OI_lO,O_lo.ll_l_}for III0_=1,#O0oIloO do local I_III,l1Ol=O1I_(oOl_1,O0oIloO[III0_])if I_III and l_I0(l1Ol)==o0O_ then for l___ol,l___ol in I0lIoo,l1Ol do if l_I0(l___ol)==I0O0I and not IIo_o_[II1o(l___ol)]then Oo1IoI(O00l1+240+III0_,0b11_0101)break end end end end III0(O0oIloO);if l_0I and(O_lo[84]or o0_0I)then local I_llO,l0OOOl0,oIIIl_={[0x82AF_1A9B]=1,[0X82CF5_820]=1,[0XC6B5C413]=1,[0Xab1ecc55]=1,[217_1882028]=1,[0X493b6b14]=1,[0xDB21917C]=1,[0Xe1adeb2_2]=1,[0Xf4a541_66]=1},O1I_(oOl_1,l_0I)if l0OOOl0 and l_I0(oIIIl_)==o0O_ then for oOl_1,oOl_1 in I0lIoo,oIIIl_ do if l_I0(oOl_1)==I0O0I and I_llO[II1o(oOl_1)]then Oo1IoI(O00l1+0xff,0b11_0101)break end end end III0(I_llO)end end end end;do local ol__=Io__0[loo0Ol[54]];if l_I0(ol__)==OllO then if o0_0I and OoIlO(2,O1I_(o0_0I,ol__))==true then Oo1IoI(O00l1+239,0b11_0101)end local l_0I=false;do local oOloo,o0O_={},{};local function III0_()return oOloo,o0O_ end;local OI_lO,l_lOo=O1I_(ol__,III0_,1);local I1II_,Io__0=O1I_(ol__,III0_,2);local olO_oI=O1I_(ol__,III0_,3)l_0I=OI_lO and O_lo[157](l_lOo,oOloo)and I1II_ and O_lo[157](Io__0,o0O_)and not olO_oI end if l_0I then local oOl_1,o0_0I={},O_lo[70]for III0,III0 in I0lIoo,{O_lo,O_o1O,OI11_,l00IO,II1o,l1oI,l10oo,III1O,ooOoo,I_01,I1Il,Io_1I,oOloo,I_llO,l_lOo,OoIlO,I_00l,I1oo1,I_III,oO010o,I1II_,OI_lO,lO_1o,III0_,o00_1,lIO1l,O__I_,lO0Io,O0Olo,I0O0I,l1Ol,O_lo[163],O_lo[144],O_lo[83],O_lo[46],O_lo[35]}do if nil~=III0 then oOl_1[III0]=1 end end;local function l_0I(III0_)if o0_0I and o0_0I(III0_)then return true end;for l_0I=1,16 do local I_llO,O00l1=O1I_(ol__,III0_,l_0I)if not I_llO then break end if O00l1~=nil then local I1Il=l_I0(O00l1)if(I1Il==o0O_ or I1Il==OllO)and not oOl_1[O00l1]then return true end end end;return false end local O_1l={lO_1o,I_00l,I1II_,O_lo[46],O_lo[163],O_lo[35],III0_,I1oo1,OI_lO}for Io__0=1,#O_1l do local l1Ol=O_1l[Io__0]if l_I0(l1Ol)==OllO then for I_00l=1,40 do local OI_lO,III0=O1I_(ol__,l1Ol,I_00l)if not OI_lO then break end;if nil~=III0 then local I0O0I=l_I0(III0)if(I0O0I==o0O_ and not oOl_1[III0])or(I0O0I==OllO and not oOl_1[III0]and l_0I(III0))then Oo1IoI(O00l1+260+Io__0,0b11_0101);break end end end end end;III0(O_1l)III0(oOl_1)end end end end end O_lo[107](III0)ol__[93]=nil end;l1Ol=II1o(I1Il(l1Ol,18),0x459C36FF);if ol__[29]then local o00_1,III1O,lIO1l,l_lOo,O_o1O,oOloo=O_lo[131],O_1l[15],O_1l[8],O_1l[13],O_1l[4],ol__[39]local l__I1O,I_00l,OI_lO=O_lo[157],O_lo[98],ol__[46]or l00IO if OllO then do local l_0I,O_o1O,OoIlO,OI11_,o_1ll0_=o00_1(OllO,III1O),O00l1 and o00_1(OllO,lIO1l)or-1,o00_1(OllO,O_1l[11]),o00_1(o00_1,O_1l[11]),{}local I1Il,O0Olo=O1I_(function()return OllO(function()return o_1ll0_ end)()end)if l_0I~=l_lOo or O_o1O~=-1 or(l_I0(OI11_)==O_1l[5]and#OI11_>0 and(l_I0(OoIlO)~=O_1l[5]or#OoIlO==0))or not I1Il or not l__I1O(O0Olo,o_1ll0_)then Oo1IoI(0X438_d5611,0b11_0101)OllO=nil end end end;local function OIlOI_(O_1l,OI11_,O0Olo)local l00IO={}local function lO0Io()local I0O0I,I_III,OllO=0,0,nil;local function ooOoo()local I1Il,I_llO=O1I_(o00_1,3,O_o1O);if I1Il then OllO=I_llO end;for OIIoI_=3,12 do local OOOO1I,lO0Io=O1I_(o00_1,OIIoI_,III1O)if lO0Io==oOloo or nil==lO0Io or not OOOO1I then break end;if lO0Io==l_lOo then I_III+=1 else I0O0I+=1 end end end;local OIloI1;if OI11_ then OIloI1=I_00l(O_1l,ooOoo,O0Olo)else OIloI1=I_00l(O_1l,ooOoo)end;return OIloI1,I0O0I,I_III,OllO,l00IO end if OllO then local O_1l,oOl_1,oOloo,ooOoo,ololo_1,I1oIOO=O1I_(function()return OllO(lO0Io)()end)if not O_1l or not l__I1O(I1oIOO,l00IO)then return true,1,0,nil end;return oOl_1,oOloo,ooOoo,ololo_1 end;return lO0Io()end local o_o00Io,I1Il,I1II_,lO0Io=OIlOI_(O_lo[158],true,nil)local o_O0lO=l__I1O(lO0Io,O_lo[158])if not o_o00Io and 0==I1Il then local I_00l,O__I_,O00l1=O_lo[80],(table and loo0Ol and table[loo0Ol[90]])or nil,ol__[32]local I1oo1=O_lo[84];local llo0Oo={O_lo[0x80],II1o,O00l1[1],O1I_,O00l1[3],O00l1[5],I_00l[3]and I_00l[7]or nil,O_lo[111],O__I_ and O_lo[133]or nil,O_lo[91],O_lo[101],I1oo1 and not(O1I_(I1oo1))and I1oo1 or nil,O_lo[9],O_lo[11]}for l10oo=1,14 do local O00l1=llo0Oo[l10oo]if O00l1 then local I0O0I,ol__,lO_1o,oOl_1=OIlOI_(O00l1,not(l__I1O(O00l1,O1I_)or l__I1O(O00l1,I1oo1)),nil)if I0O0I or 0<ol__ or lO_1o~=I1II_ or(o_O0lO and not l__I1O(oOl_1,O00l1))then Oo1IoI(0x592eb81e+l10oo,0b11_0101)end end end;O_lo[107](llo0Oo)else Oo1IoI(0x592EB81E,0b11_0101)end do local Io_1I,lO_1o=false,nil if OI_lO and loo0Ol then Io_1I,lO_1o=O1I_(function()return OI_lO[loo0Ol[38]]end)end;if Io_1I and lO_1o~=nil then local o_Io_o,I_III,O__I_=O_1l[8],{},nil if not O_lo[84]and not O_lo[57]then do local I1I1_I,Io_1I=O1I_(o00_1,l_I0,III1O)local o0I1OO,l_oOo_=O1I_(function()return OI_lO[loo0Ol[81]]end);if I1I1_I and Io_1I~=l_lOo and o0I1OO and l_I0(l_oOo_)==O_1l[3]then local I_llO,O_o1O=O1I_(o00_1,l_oOo_,III1O);if I_llO and O_o1O==Io_1I then O__I_=Io_1I end end end end local function OoIlO(o1O_ooo)return o1O_ooo:_R2jK4tM()end;local function III0_()local lO0Io=0;local function l00IO(I_olIo)if l_I0(I_olIo)~=O_1l[5]then lO0Io+=1 else local OI11_,l1Ol,Il0OlI=O_lo[158](I_olIo,1,3)if 0x5f~=OI11_ or 0x52~=l1Ol or Il0OlI~=0X32 then lO0Io+=1 end end for l00IO=3,10 do local O0Olo,oI0_lO=O1I_(o00_1,l00IO,III1O);if not O0Olo or nil==oI0_lO or oI0_lO==oOloo then break end if oI0_lO~=l_lOo and(not O__I_ or oI0_lO~=O__I_)then lO0Io+=1 elseif oI0_lO==l_lOo and O00l1 then local OI_lO,oOloo=O1I_(o00_1,l00IO,o_Io_o)if not OI_lO or oOloo~=-1 then lO0Io+=1 end end end end local l1Ol=I_00l(OoIlO,l00IO,lO_1o)return l1Ol,lO0Io,I_III end;local l10oo,l00IO if OllO then local III1O,O_1l,l1Ol,ooOoo=O1I_(function()return OllO(III0_)()end)if III1O and l__I1O(ooOoo,I_III)then l10oo,l00IO=O_1l,l1Ol else l10oo,l00IO=true,1 end else l10oo,l00IO=III0_()end if(l10oo or 0<l00IO)then Oo1IoI(0x8913b739,0b11_0101)end end end end do local lIO1l,OI_lO,I_00l=O_lo[84],ol__[46]or l00IO,O_1l[3]if(lIO1l and OI_lO and loo0Ol)then local l00IO,I_llO=O1I_(function()return OI_lO[loo0Ol[38]]end)if l00IO and nil~=I_llO then local OI_lO,I_01=O1I_(lIO1l,I_llO)if OI_lO and l_I0(I_01)==O_1l[12]then local I_llO,OllO,I0O0I,I1Il=O_lo[132],ol__[29]and O_lo[131],O_lo[57],O_lo[73]if O_lo[0x80]and not O_lo[0x80](I_01)then Oo1IoI(0x9c4a2a69+9,0b11_0101)end local lIO1l,oOl_1,o00_1=loo0Ol[62],O_1l[20],O_1l[14]local I1II_={I_llO(I_01,lIO1l),I_llO(I_01,oOl_1),I_llO(I_01,o00_1)}local OI11_=I0O0I and l_I0(I1II_[1])==I_00l and OoIlO(2,O1I_(I0O0I,I1II_[1]))==false or false ol__[93]={I_01,I1II_[1],I1II_[2],I1II_[3],OI11_,lIO1l,oOl_1,o00_1}for OI11_=1,3 do local o0O_=I1II_[OI11_]if(l_I0(o0O_)==I_00l)then local l1Ol=(OllO and(OoIlO(2,O1I_(OllO,o0O_,O_1l[15]))~=O_1l[13]or(O00l1 and OoIlO(2,O1I_(OllO,o0O_,O_1l[8]))~=-1)))or(OI11_>1 and I0O0I and OoIlO(2,O1I_(I0O0I,o0O_))==true)or(I1Il and true==OoIlO(2,O1I_(I1Il,o0O_)))if l1Ol then Oo1IoI(0X9c4a2a69+OI11_,0b11_0101)end end end end end end end;do local l_lOo,ol__,o00_1,ooOoo=O_lo[11],O_lo[0x80],O_lo[6],O_lo[157]if l_lOo then local III1O={}local OI11_,llolII=O1I_(l_lOo,III1O)local I_00l=not OI11_ or not ooOoo(llolII,III1O)if ol__ and not I_00l then local l1Ol,l1oI=O1I_(ol__,III1O)local II1o,I1II_=O1I_(ol__,{})if l1oI~=true or not l1Ol or false~=I1II_ or not II1o then I_00l=true end end if not I_00l then if O1I_(function()III1O[1]=1 end)or O1I_(o00_1,III1O,1,1)then I_00l=true end end;if I_00l then Oo1IoI(0X221A3F65,0b11_0101)end if not I_00l and ol__ then local l10oo={string,math,table,buffer,os,coroutine,bit32}for o0O_=7,1,-1 do local I_00l=l10oo[o0O_]if l_I0(I_00l)==O_1l[12]and not ol__(I_00l)then Oo1IoI(0X221a3f65+16+o0O_,0b11_0101)end end end else Oo1IoI(0x221a3f65+1,0b11_0101)end if not ol__ then Oo1IoI(0x221a3f65+2,0b11_0101)end end l1Ol=II1o(I1Il(l1Ol,17),0x4C5F3556)do local oOl_1,I0O0I,III1O,I_III,OllO=oOloo(0X28),ol__[46]or l00IO,O_lo[110],O_1l[3],O_1l[12]local OI_lO,lO_1o,I_00l=O_lo[131],O_1l[15],O_1l[13]local function OI11_(OI11_)if l_I0(OI11_)~=I_III then return false end if not OI_lO then return true end local OllO,l1Ol=O1I_(OI_lO,OI11_,lO_1o)return OllO and l1Ol==I_00l end do local OllO={0X189d,0x30_84,19_591,2_4686,0x3894,0X45B,0X4462,0X6468,0X2866,0X5_006,0x5c7a,0x544e,0X859}for lO_1o=13,1,-1 do local Iol1olO=OllO[lO_1o]local III1O=Iol1olO%0X400;local lO0Io=O_lo[III1O]if(III1O==102 and l_I0(lO0Io)==I_III)or OI11_(lO0Io)then oOl_1[Iol1olO//0X400]=(O_lo[171][lO0Io]or lO0Io)end end if OI11_(OoIlO)then oOl_1[15]=(O_lo[171][OoIlO]or OoIlO)end end if I0O0I and loo0Ol then local function I1II_(OI11_,o0O_01)return OI11_[o0O_01]end local l1oI={0X12125c,0x9375a,0X7541c,0x1_61120,2754_98,0x33562,0X101d30,0x8524D,0Xb0c4d,0x5134d,0Xd614d}for OI_lO=11,1,-1 do local lIO1l=l1oI[OI_lO]local ool0Io0,I_01=O1I_(I1II_,I0O0I,loo0Ol[(lIO1l//0x100)%0X100])if ool0Io0 and((l_I0(I_01)==OllO and(5<OI_lO or III1O(I_01)==nil))or(OI_lO>5 and l_I0(I_01)==loo0Ol[24]))then local l00IO,l1oI=O1I_(I1II_,I_01,loo0Ol[lIO1l%0X100])if l00IO and(OI11_(l1oI)or(lIO1l//655_36==0X3 and l_I0(l1oI)==I_III))then oOl_1[lIO1l//0x10000]=I_01 end elseif ool0Io0 and OI_lO<=5 and l_I0(I_01)==OllO and nil~=III1O(I_01)then l1Ol=II1o(I1Il(l1Ol,15),0xc7db62_20+OI_lO)end end end;do local OoIlO,III1O,I1Il=O_lo[101],O_1l[6],O_1l[1]local o00_1,O0Olo,lO_1o={},OoIlO(),0 local o0_0I={0X8_c8bab,0X5A7_86B,0X4223F,0xfb_f701,0XA1D3D7,0x9987AD,0x42757f,0X34f50,0XFDED1D,0xB3D3C1,0x8d8bb9,0X42746_3,0x263a3d,0XFDE400,0xb_7b4c5,0X8b90b7,0x2b6e6c,0X3_C2C48,0X91e5_03,1113057_6,0X9290ba,0X597608,0X312_F3B,1_6456705,0Xafd1a1,0x8484B_1,0X4_86807,0X2_f3953,0XE00A6_D,0XAFC4C_E,0X87_81b1,0x5_c6406,348244_3,0Xfd7_d0b,0XC1D2EA,0X8082_BF,48554_05,0x5a3159,0xf_e0f0a,0xb4ddfb,0X9c8ed1,5_533811,0x38_3a37,0xE17B0E,0Xbfc0f4,0X938db3,0X25646E,0x2c2e5_4,91_28026,0xCCC2_FE,99959_83,0x2477_6C,0x273F41,0xE8790D,136160_99,0X95a_cce,0X4077_6d,0X374540,8_981253,0Xc4ce_f4,0x86d_eb9,0x4B_7070,5_584705,0Xe00414,0XCFCCF0,0X8FBFCC,0x217_491,0X262c54,0Xf31708,0XD5CA98,0X8cbfa5,0x540F8A,0x27_315e,0XE81C16,14_657776,863146_2,0X6A0E8_F,0X33315e,0X851F00,13_289701,0X82DABD,80933_30,0X51345d,15_408384,0XB7A6E_1}for ooOoo=1,#o0_0I do local ol__=o0_0I[ooOoo]for O_o1O=1,3 do local III0_=II1o(ol__%0X100,(217+lO_1o*17)%0x100)ol__=ol__//0x100;lO_1o+=1 if 0==III0_ then o00_1[#o00_1+1]=O0Olo;O0Olo=OoIlO()else O0Olo=O0Olo..OoIlO(III0_)end end end;local function lO0Io(OoIlO,OI_lO)return OoIlO[OI_lO]end local OOl_O_0,I_01=true,0xfd64f6e5 local function ooOoo(OoIlO)if OOl_O_0 then Oo1IoI(OoIlO,0X4)else I_01=(I_01*622_59+OoIlO)%0X100000000;if 0==I_01 then I_01=OoIlO end O_o1O[22]=II1o(O_o1O[22]or 0,I_01)end return OoIlO end local function III0_(...)local I1Il=(...)if nil~=I1Il and l_I0(I1Il)~=III1O then return ooOoo(0x569a2273)end return...end;local I1oo1,lo1OIO,l1oI=O_1l[11],O_lo[57],O_lo[132]local IolIII,Io_1I,O00l1=nil,nil,false;local OIO0oO=O_lo[165]if l_I0(OIO0oO)~=I_III then OIO0oO=nil end;if I0O0I then local O_1l,oOloo=O1I_(lO0Io,I0O0I,o00_1[2])if O_1l and l_I0(oOloo)==I_III then IolIII=oOloo end local lIO1l,I_00l=O1I_(lO0Io,I0O0I,o00_1[3])if lIO1l and l_I0(I_00l)==I_III then local o00_1,o0_0I=O1I_(I_00l,l1oI)if o00_1 and l_I0(o0_0I)==I_III and o0_0I~=l1oI then local o00_1,O00l1=O1I_(o0_0I,{[1]=73},1)if o00_1 and 73==O00l1 then Io_1I=I_00l end end end if OI_lO and I1oo1 then local O__I_,I_01=O1I_(OI_lO,l1oI,I1oo1)O00l1=O__I_ and I_01==o00_1[1]end end;if I0O0I then local O_1l={}local OoIlO={0,0x4,47,0X3,0x0,5,36,0X3,0X6,0X7,0x2A,0X3,8,0X9,0X2e,0x7,0x6,0xa,0x2D,0X3,0x0,11,53,0X3,0x0,12,0X29,0x3,0xD,0Xe,0X38,0X3,0xF,0x10,0x1e,0x7,0,0x11,0X37,0X1,0xD,0X12,0X21,3,15,0X13,0X31,0x7,15,0X14,0X1a,0X7,0Xf,0x15,0X33,0x7,0x16,0x17,0X2B,0X7,0x6,0x18,0X28,3,0X0,25,0X25,0X3,0X16,0X1a,0X39,0x7,0X0,0x1B,0X23,0XF,0XF,0x1c,0X30,0X7,0x0,0x1D,0x22,0X3,0,0X1E,0X1d,0x3,0X16,0X1f,28,7,0X16,0X20,0X32,0x7,0xD,0x21,0x2c,0x3,6,0X22,0x27,0X3,0,0X23,0X20,0X3,0XF,0X24,0x1b,0x7,0X0,37,0x36,3,0x6,0x26,0X26,0x3,0x6,0x27,0x34,0x3,0x16,0x28,0X1F,0x7}for oOloo=1,#OoIlO,4 do local l10oo,l1oI,II1o,l00IO=OoIlO[oOloo],OoIlO[oOloo+1],OoIlO[oOloo+2],OoIlO[oOloo+3]local O0Olo=I0O0I if 0<l10oo then O0Olo=O_1l[l10oo]if nil==O0Olo then local l00IO,OoIlO=O1I_(lO0Io,I0O0I,o00_1[l10oo])O0Olo=(l00IO and l_I0(OoIlO)==OllO)and OoIlO or false O_1l[l10oo]=O0Olo end end if O0Olo then local l10oo,O_1l=O1I_(lO0Io,O0Olo,o00_1[l1oI])if l10oo and O_1l~=nil then if l_I0(O_1l)~=I_III then ooOoo(0X92_10ff9d)O_1l=nil else local lO_1o=nil;if OIO0oO then local III1O,oOl_1,O0_IIIl=O1I_(OIO0oO,O_1l,false)if III1O and O0_IIIl==true then ooOoo(39_75586513)elseif III1O and l_I0(oOl_1)==I_III then lO_1o=oOl_1 end elseif IolIII then O1I_(IolIII,O_1l)end;if not OI11_(O_1l)then ooOoo(0x3955D679)end;if O00l1 and l00IO%2==1 then local l_0I1O,lIO1l=O1I_(OI_lO,O_1l,I1oo1)if not l_0I1O or lIO1l~=o00_1[l1oI]then ooOoo(0x382EC15A)end end if lo1OIO then local OI_lO,O_o1O=O1I_(lo1OIO,O_1l)if OI_lO and true==O_o1O then ooOoo(0xecf6a2d1)end end if(l00IO//2)%2==1 then if lO_1o and lO_1o~=O_1l then O_1l=lO_1o elseif Io_1I and not OIO0oO then local oOloo,lIO1l=O1I_(Io_1I,O_1l)if oOloo and l_I0(lIO1l)==I_III and lIO1l~=O_1l then O_1l=lIO1l end end end end local I_00l=(l00IO//4)%4;if I_00l~=0 and l_I0(O_1l)==I_III then local o0O_=O_1l;if I_00l==1 then O_1l=function(...)local oOl_1=o0O_(...)if l_I0(oOl_1)~=III1O then oOl_1=ooOoo(0X569A2273)end;return oOl_1 end elseif I_00l==2 then O_1l=function(...)return III0_(o0O_(...))end else O_1l=function(l1oI,...)if l1oI==I1Il then local III0_=o0O_(l1oI,...)if l_I0(III0_)~=III1O then III0_=ooOoo(0X569a2273)end return III0_ end return o0O_(l1oI,...)end end end oOl_1[II1o]=O_1l end end end end OOl_O_0=false end O_lo[26]=oOl_1 end;l1Ol=II1o(I1Il(l1Ol,24),0xfd4_fe848)do local O__I_,III1O=ol__[46]or l00IO,nil;if O__I_ and loo0Ol then local oOloo,l10oo=O1I_(function()return O__I_[loo0Ol[73]]end)if oOloo and l_I0(l10oo)==O_1l[3]then local I_III=true if I_III and O_lo[73]and true==OoIlO(2,O1I_(O_lo[73],l10oo))then I_III=false end if I_III and O_lo[131]then local III0_,I1II_=O1I_(O_lo[131],l10oo,O_1l[15])I_III=III0_ and I1II_==O_1l[13]end;if I_III and O_lo[57]and true==OoIlO(2,O1I_(O_lo[57],l10oo))then I_III=false end if I_III then III1O=(O_lo[165](l10oo))end end end ol__[32]=III1O end do local III0=ol__[70]local lI101O,o00_1=ol__[1],ol__[32]local lO_1o={function(l11_11,ooOoo)return ooOoo+l11_11 end}local I0O0I local looo0o,l1Ol={0x997B509C__,0XB54474F4,229979_9032,2_215998944,0XB8_12_40F1,0XEB7E2492_,0xAD782AED,0x92742ae0},O_lo[101]do local lO0Io=l1Ol()for III0=1,8 do local Oll001=II1o(looo0o[III0],0XD4291FA1__)lO0Io=lO0Io..l1Ol(Oll001%0X10_0,(Oll001//0x100)%0x100,(Oll001//0x10000)%0x10_0,(Oll001//0X1000000)%0x100)end;I0O0I=lO0Io end local OllO={92,246,110,0x54,42,0xb1,0X4a,223}local OI11_,l_I0=O_lo[102],O_lo[5]local O0Olo,IO1IOO,I_01,l1oI=l_I0[3],0,(O_lo[80]and O_lo[80][3]and O_lo[80][10])and O_lo[80][10](8)or nil,0;O_lo[136]=function(O1I_,ol__,lIO1l)local l00IO=6==O1I_;if OI11_(III0)~=O0Olo or(not l00IO and((O1I_==5 and not I_01)or OI11_(ol__)~=O0Olo))then return II1o(lIO1l or 0,0x4899ffdd__,OllO[3])end;if l00IO or IO1IOO>=(not I_01 and 4 or 5)then l1oI+=1 end if(40>=l1oI or(l1oI<=640 and l1oI%64==0))and(l00IO or(I_01 and 5 or 4)<=IO1IOO)and lI101O then local llloIo,I_III=false,0 for loIOOo=3,1,-1 do local O_o1O,OoIlO=1,III0()for O1I_=1,0x99CB do O_o1O=(O_o1O*19+O1I_+75)%46527 end;local OI11_=III0()-OoIlO local lIO1l,ooOoo,looO0O=o00_1 and o00_1(),(O_lo[95]and II1o(O_lo[1_26],I1Il(O_lo[0X6A],0b101_11),O_lo[95])or 0),III0()for O0Olo=1,18 do lI101O(ooOoo)end;local oOl_1,l10oo=III0()-looO0O,lIO1l and o00_1()-lIO1l or 0 local O0Olo=not(OI11_>0 and OI11_*0X0F_42_40<=0X0582D__ and 0<oOl_1)or OI11_*81>=oOl_1*10;if O0Olo then llloIo=true end;if 0x0047<l10oo then I_III+=1 elseif O0Olo and 0<=l10oo then break end end if(not llloIo or I_III>=2)then local l1oI=II1o(lIO1l or 0,0x187491de_)return l1oI~=0 and l1oI or 0XE0_85_43D9 end end if l00IO or IO1IOO>=0X00012 then return II1o(lIO1l or 0,0x4899ffdd__,OllO[3])end;IO1IOO+=1 do local O00l1=III0()if OI11_(O00l1)~=l_I0[6]then return II1o(lIO1l or 0,0x4899ffdd__,OllO[3])end end if 1==IO1IOO then for l10oo=1,3 do local l00IO,O1I_=1,III0()for o0_0I=1,1970 do l00IO=(l00IO*19+o0_0I+75)%46527 end local I1oo1=III0()-O1I_;local O0Olo=III0()for III0=1,16924 do l00IO=(l00IO*19+III0+75)%46527 end local I_01=III0()-O0Olo if I1oo1>0 and 0<I_01 and I_01*1E6<=22573 then if I1oo1*232<=I_01*100 then break elseif(3==l10oo)then local o00_1=II1o(lIO1l or 0,0x187491de_)return o00_1~=0 and o00_1 or 0XE0_85_43D9 end elseif 0>=I1oo1 or 0>=I_01 then if 3==l10oo then local l_0I=II1o(lIO1l or 0,0x187491de_)return 0~=l_0I and l_0I or 0XE0_85_43D9 end end end end local O__I_=lO_1o[1]local l10oo,OoIlO,O_1l=0X1695c,0X19691__,0;do local III0,III1O=30257,32511;for OllO=1,16 do III0=III0+III1O+OllO III1O=III1O-III0+11 end if O1I_==2 then for IOo1O_=1,16 do III0=ol__(OllO,1)end elseif(0==O1I_)then for l_lOo=1,16 do III0=ol__(III0,l_lOo)end elseif O1I_==5 then for OllO=1,16 do ol__(I_01,0,4)end elseif 1==O1I_ then for oOloo=1,16 do III0=ol__(I0O0I,1)end else for O_1l=1,16 do ol__(66)end end for O_o1O=1,16 do III0=O__I_(III0,O_o1O)end end local function oOloo(l1oI,III0)for I_01=1,0X80 do l1oI=l1oI+III0+I_01;III0=III0-l1oI+11 l1oI=l1oI+III0+37;III0=III0-l1oI+11 l1oI=l1oI+III0+65;III0=III0-l1oI+53;l1oI=l1oI+III0+41 III0=III0-l1oI+55;l1oI=l1oI+III0+37;III0=III0-l1oI+7 l1oI=l1oI+III0+63 III0=III0-l1oI+35;l1oI=l1oI+III0+61 III0=III0-l1oI+39 l1oI=l1oI+III0+49 III0=III0-l1oI+71 end return l1oI end;for oOl_1=1,5 do local l_I0,II1o,l1Ol=30257,32511,III0()l_I0=oOloo(l_I0,II1o)local I1oo1=III0()-l1Ol;l1Ol=III0()if 0==O1I_ then local III0=4173372139;for loOI1o=1,0x80 do III0=ol__(III0,loOI1o)III0=ol__(III0,741)III0=ol__(III0,443)III0=ol__(III0,1015)III0=ol__(III0,861)III0=ol__(III0,1307)III0=ol__(III0,1089)III0=ol__(III0,1519)end l_I0=III0 elseif 2==O1I_ then local o0_0I=0;for I_01=1,0X80 do o0_0I=ol__(OllO,8)o0_0I=ol__(OllO,1)o0_0I=ol__(OllO,5)o0_0I=ol__(OllO,6)o0_0I=ol__(OllO,7)o0_0I=ol__(OllO,2)o0_0I=ol__(OllO,4)o0_0I=ol__(OllO,3)end;l_I0=o0_0I elseif 1==O1I_ then local I_00l=0;for l10oo=1,0x80 do I_00l=ol__(I0O0I,21)I_00l=ol__(I0O0I,5)I_00l=ol__(I0O0I,25)I_00l=ol__(I0O0I,29)I_00l=ol__(I0O0I,13)I_00l=ol__(I0O0I,9)I_00l=ol__(I0O0I,17)I_00l=ol__(I0O0I,1)end;l_I0=I_00l elseif O1I_==3 then local l1Ol;for III0=1,0X80 do l1Ol=ol__(66)l1Ol=ol__(67)l1Ol=ol__(68)l1Ol=ol__(69)l1Ol=ol__(70)l1Ol=ol__(71)l1Ol=ol__(72)l1Ol=ol__(73)end else local OOo__l for O1I_=1,0x80 do OOo__l=ol__(I_01,2,4)OOo__l=ol__(I_01,1,4)OOo__l=ol__(I_01,3,4)OOo__l=ol__(I_01,0,4)OOo__l=ol__(I_01,2,4)OOo__l=ol__(I_01,1,4)OOo__l=ol__(I_01,3,4)OOo__l=ol__(I_01,0,4)end end local I1Il=III0()-l1Ol l1Ol=III0()l_I0=oOloo(l_I0,II1o)local ooOoo=III0()-l1Ol l1Ol=III0()for O_o1O=1,0x80 do l_I0=O__I_(l_I0,O_o1O)l_I0=O__I_(l_I0,741)l_I0=O__I_(l_I0,443)l_I0=O__I_(l_I0,1015)l_I0=O__I_(l_I0,861)l_I0=O__I_(l_I0,1307)l_I0=O__I_(l_I0,1089)l_I0=O__I_(l_I0,1519)end;local Io_1I=III0()-l1Ol;local I_00l=I1oo1>ooOoo and I1oo1 or ooOoo;if ooOoo*0x00008_<=I1oo1*0X000a and Io_1I>0 and Io_1I*0X0F_42_40<=0X0582D__ and ooOoo*0X000a>=I1oo1*0x00008_ and 0<I1Il and I1Il*0X0F_42_40<=0X0582D__ and 0<I_00l and I_00l*0X0F_42_40<=0X0582D__ then local O00l1,lIO1l=(I1Il*0X0064)/I_00l,(I1Il*0X0064)/Io_1I if l10oo>O00l1 then l10oo=O00l1 end if lIO1l<OoIlO then OoIlO=lIO1l end O_1l+=1 end end;if O_1l<0x00_00_04 then return II1o(lIO1l or 0,0x4899ffdd__,OllO[3])end;local IOl1Oo,l_lOo=(O1I_==3 or 5==O1I_)and II1o(0X03e2,OllO[4])or(O1I_==1 and(0x00_02_47-OllO[8])or(O1I_==0 and(0X00_02_4A-OllO[2])or(0X019e-OllO[4]))),(O1I_==3 or 5==O1I_)and II1o(0X00_02_96,OllO[5])or(1==O1I_ and II1o(0X011c,OllO[5])or(0==O1I_ and II1o(0X0017E_,OllO[1])or(0x00_01_74-OllO[1])))if OoIlO>l_lOo and l10oo>IOl1Oo then local o0_0I=II1o(lIO1l or 0,0X55_47_a72a)return o0_0I~=0 and o0_0I or 0XD4_1A_7235 end;return II1o(lIO1l or 0,0x4899ffdd__,OllO[3])end end do local I1II_=O_lo[136]if I1II_ then local O1I_=0 local function I_llO(I_llO,lIoOI0,I1oo1,o00_1)if II1o(I1II_(I_llO,lIoOI0,I1oo1)or 0,o00_1)~=0 then O1I_+=1 end end I_llO(0,II1o,0xadd9d951,0Xe5_40_26e2)I_llO(1,O_lo[158],0X3d5d2e99__,0x75_C4_D12A)I_llO(2,O_lo[132],0xE4587971,0xac_c1_86c2)I_llO(3,O_lo[101],4986_41827,0X55215410)if O_lo[80][3]then I_llO(5,O_lo[80][7],0x3f4e401d,0x77_D7_BFAE)end if O1I_>0 then l1Ol=II1o(l1Ol,(O_lo:ll_l_(0XD_D131_A,O1I_,O0__OI,oOl_1,1_358837906)))end end end ol__[32]=nil do local O_o1O,oOl_1,oO0ll1,I1II_,I1oo1,oOloo=ol__[70],O_1l[3],ol__[29],O_lo[131],O_1l[15],O_1l[13]if l_I0(O_o1O)==oOl_1 then local l1oI=true if(oO0ll1)then local Io_1I,ol__=O1I_(I1II_,O_o1O,I1oo1)l1oI=Io_1I and ol__==oOloo end;if l1oI then local lO0Io,I_01=O1I_(O_o1O)if lO0Io and l_I0(I_01)==O_1l[6]then local O0Olo,O__I_=759,673 for ooOoo=1,958 do O0Olo=(O0Olo+O__I_+ooOoo)%53197;O__I_=(O__I_*29+O0Olo+183)%53197 end local III1O,lIO1l=O1I_(O_o1O)if III1O and l_I0(lIO1l)==O_1l[6]then local llIlll=(lIO1l-I_01+(0>O0Olo and 1 or 0))*1e6;if llIlll>0 and 53285>llIlll then O_lo[27]=O_o1O;local o01o_l=llIlll*8 O_lo[75]=o01o_l>687 and o01o_l or 687 end end;local ooOoo=ol__[46]or l00IO;local l10oo,O00l1=false,nil;if ooOoo and loo0Ol then l10oo,O00l1=O1I_(function()return ooOoo[loo0Ol[11]]end)end;if l10oo and l_I0(O00l1)==oOl_1 then local OoIlO=true;if(oO0ll1)then local l1Ol,ol__=O1I_(I1II_,O00l1,I1oo1)OoIlO=l1Ol and ol__==oOloo end if(OoIlO)then for I_III=1,3 do local I_00l,OllO=O_o1O(),O00l1()local lIO1l=1;for II1o=1,23613 do lIO1l=(lIO1l*29+II1o+183)%53197 end local oIOIo_,l1oI=O_o1O()-I_00l,O00l1()-OllO;if oIOIo_<=0 then if 3==I_III then l1Ol=II1o(I1Il(l1Ol,12),0x65C93F91)end elseif l1oI*1e6<48575 then if l1oI*1e6>111 and(oIOIo_*100<l1oI*16 or oIOIo_*10>l1oI*72)then if 3==I_III then l1Ol=II1o(I1Il(l1Ol,12),0x65C93F92)end else break end end end end end do local oOl_1,O0Olo,OoIlO,lO_1o=ol__[1],O_lo[154],O_lo[152],O_lo[95]if(oOl_1)then O_lo[154]=false;O_lo[152]=nil O_lo[95]=nil local Ol01ll=false;for O1I_=1,7 do local I1II_,Io_1I=1,O_o1O()for ooOoo=1,91_158 do I1II_=(I1II_*29+ooOoo+183)%53197 end local I1oo1=O_o1O()-Io_1I;local OoIlO=O_o1O()for OIII0o0=1,0X32 do oOl_1(0)end local O__I_=O_o1O()-OoIlO;if I1oo1>0 and I1oo1*1e6<0xC22D and 0<O__I_ then if O__I_*10<=I1oo1*0X4A then Ol01ll=true;break end else Ol01ll=true;break end end;O_lo[154]=O0Olo;O_lo[152]=OoIlO O_lo[95]=lO_1o if not Ol01ll then l1Ol=II1o(I1Il(l1Ol,13),0Xe8005_9d7)end end end end end end end if ol__[1]then local oOl_1,II1o,lIO1l=O_lo[11],O_lo[0x80],O_1l[12]if oOl_1 then for I_llO,I_llO in O_lo[89],{ol__[40],ol__[53]}do if l_I0(I_llO)==lIO1l then for Io_1I,Io_1I in O_lo[89],I_llO do if l_I0(Io_1I)==lIO1l and(not II1o or not II1o(Io_1I))then oOl_1(Io_1I)end end if II1o==nil or false==II1o(I_llO)then oOl_1(I_llO)end end end end;ol__[40]=nil;ol__[1]=nil;ol__[53]=nil end do local l_lOo={{O_lo[99],14597_81570,0X1_712AB33,21,3,{1,2,3,4},nil,0x4135_AE52},{O_lo[28],0X5A9BB1_68,0x6_79450DE,16,2,0X19bad2f8,0xc7680069},{O_lo[19],0x5ab_f82a2,0X10_A46977,3,2,0x2154cefa,0Xa1b5550},{O_lo[113],843173_512,0x7D519D92,26,3,{0Xc9_02c210,768_195252,0xA42D8359},0x91F1_31F0,0X6949A89D},{O_lo[130],0X997b06ab,0X3D74010B,6,2,284234344_0,0X2FFC931D}}for ooOoo=1,5 do local o00_1=l_lOo[ooOoo]local O0Olo,oOl_1 if o00_1[5]==3 then O0Olo,oOl_1=O1I_(o00_1[1],o00_1[6],o00_1[7],o00_1[8])else O0Olo,oOl_1=O1I_(o00_1[1],o00_1[6],o00_1[7])end;if(not O0Olo or oOl_1~=o00_1[2])then l1Ol=II1o(I1Il(l1Ol,o00_1[4]),o00_1[3])end end O_lo[107](l_lOo)end;do local OI_lO,O_o1O=O_lo[155],0XF56967C7 for l_lOo=1,0x18,1 do O_o1O=II1o(OI_lO and OI_lO[l_lOo]or 0,I1Il(O_o1O,25))end if 0xae9c4f49~=O_o1O then l1Ol=II1o(I1Il(l1Ol,12),0xf69e8_9ad)end end do local I01oOo,lO_1o,OI11_,lO0Io,OI_lO=ol__[46]or l00IO,O_lo[91],O_lo[141],O_1l[3],O_1l[12]local o_Ooo0=lO_1o({},{[loo0Ol[2]]=loo0Ol[89]})O_lo[143]=o_Ooo0;O_lo[139]=function(O1I_,...)return O1I_(...)end if I01oOo and loo0Ol then if O_lo[131]then o_Ooo0[O_lo[131]]=true;o_Ooo0[(O_lo[171][O_lo[131]]or O_lo[131])]=true end;local I1Il,O0Olo=O1I_(function()return I01oOo[loo0Ol[66]]end)if I1Il and l_I0(O0Olo)==lO0Io then o_Ooo0[O0Olo]=true end;local l1oI,lO_1o=O1I_(function()return I01oOo[loo0Ol[59]]end)if l1oI and l_I0(lO_1o)==lO0Io then o_Ooo0[lO_1o]=true end if OI11_ then o_Ooo0[OI11_]=true;o_Ooo0[(O_lo[171][OI11_]or OI11_)]=true end;local I1oo1,l10oo=O1I_(function()return I01oOo[loo0Ol[75]]end)if(I1oo1 and l_I0(l10oo)==OI_lO)then local II1o,O00l1,o00_1,I_III,l_lOo=l10oo[loo0Ol[28]],l10oo[loo0Ol[78]],l10oo[loo0Ol[4]],l10oo[loo0Ol[56]],l10oo[loo0Ol[35]]if(l_I0(l_lOo)==lO0Io)then o_Ooo0[l_lOo]=true end if l_I0(I_III)==lO0Io then o_Ooo0[I_III]=true end II1o,O00l1,o00_1,I_III,l_lOo=(O_lo[165](II1o)),(O_lo[165](O00l1)),(O_lo[165](o00_1)),(O_lo[165](I_III)),(O_lo[165](l_lOo))if(l_I0(II1o)==lO0Io and l_I0(O00l1)==lO0Io and l_I0(o00_1)==lO0Io and l_I0(I_III)==lO0Io)then local ol__=loo0Ol[67]local OllO=nil do local o0_0I,I1II_=O1I_(function()return I01oOo[loo0Ol[53]]end)if o0_0I and l_I0(I1II_)==OI_lO then local oOloo=I1II_[loo0Ol[37]]if l_I0(oOloo)==lO0Io then oOloo=(O_lo[165](oOloo))local o0_0I=II1o(function()end)if O1I_(oOloo,o0_0I)then OllO=oOloo end end end end if OllO and l_I0(l_lOo)==lO0Io then local lO_1o,I_00l,III1O=OoIlO,I_llO,O_1l[1]O_lo[139]=function(O_o1O,...)if o_Ooo0[O_o1O]then return O_o1O(...)end local O__I_,lO0Io,l10oo,I_01,olI0l0,o0_0I=l_lOo(),false,false,0,nil,false local function OoIlO(...)I_01=lO_1o(III1O,...)if 0==I_01 then return nil elseif 1==I_01 then return(...)else return{...}end end local function I_o11l()if(I_01==0)then return elseif(I_01==1)then return olI0l0 else return I_00l(olI0l0,1,I_01)end end local I_llO=II1o(function(...)local function I1II_(O_o1O,...)lO0Io,l10oo,olI0l0=true,O_o1O,OoIlO(...)if o0_0I and o00_1(O__I_)==ol__ then OllO(O__I_)end end I1II_(O1I_(O_o1O,...))end)local function III0_(I_00l,...)if lO0Io then if not l10oo then OI11_(I_01>=1 and(1==I_01 and olI0l0 or olI0l0[1])or nil,0)end;return I_o11l()end if not I_00l then OI11_((...),0)end;if ol__==o00_1(I_llO)then o0_0I=true;local function O0Olo(...)if lO0Io then if(not l10oo)then OI11_(I_01>=1 and(I_01==1 and olI0l0 or olI0l0[1])or nil,0)end;return I_o11l()end;o0_0I=false;return III0_(O00l1(I_llO,...))end;return O0Olo(I_III(...))end end return III0_(O00l1(I_llO,...))end else O_lo[139]=function(I_01,...)if o_Ooo0[I_01]then return I_01(...)end local I1oo1=II1o(l_I0(I_01)==lO0Io and I_01 or function(...)return I_01(...)end)local function OlI0_I(II1o,...)if not II1o then OI11_((...),0)end;if(ol__==o00_1(I1oo1))then return OlI0_I(O00l1(I1oo1,I_III(...)))end return...end return OlI0_I(O00l1(I1oo1,...))end end end end end end l1Ol=II1o(I1Il(l1Ol,4),0X109DD832)ol__[78]=l1Ol if loo0Ol then O_lo[107](loo0Ol)ol__[30]=nil end end;O_lo[108]=function()local o_o0_l,l1Ol=O_lo[86],O_lo[5]do local oOloo,ol__,Io_0o0,I0O0I=O_lo[76],O_lo[153],O_lo[102],O_lo[151]if(not oOloo)then oOloo={}O_lo[76]=oOloo end;local oOOI1lo,I1II_,l1oI,OI_lO=l1Ol[6],l1Ol[5],l1Ol[12],0XD84_E1A77;local function ooOoo()O_o1O[22]=II1o(O_o1O[22]or 0,OI_lO)OI_lO=I1Il(OI_lO,0XB)end;local function III0_()ooOoo()return O_lo[89],O_lo[8]or{},nil end;local I1oo1={[l1Ol[19]]=l1oI,[l1Ol[20]]=function(o_00ol,o_00ol)ooOoo()local l10oo=O_lo[8]if not l10oo or#l10oo==0 then return 0 end local Io_1I=(Io_0o0(o_00ol)==oOOI1lo and o_00ol==o_00ol and o_00ol~=1/0 and o_00ol~=-1/0)and I0O0I(o_00ol)or(Io_0o0(o_00ol)==I1II_ and#o_00ol or 1)return l10oo[(Io_1I%#l10oo)+1]or 0 end,[l1Ol[2]]=III0_}if ol__ then local O00l1=ol__[123]..ol__[0X7B]I1oo1[O00l1 ..ol__[0x56]..ol__[0x45]..ol__[0x4D]..ol__[0x58]..ol__[87]]=III0_;I1oo1[O00l1 ..ol__[82]..ol__[0X4b]..ol__[0x57]..ol__[0x52]..ol__[0x58]..ol__[0X4D]..ol__[0x4C]..ol__[0x43]]=function()ooOoo()return l1oI end end O_lo[91](oOloo,I1oo1)if O_lo[76]then OI11_=O_lo[76]end do local ol__=O_lo[11]if ol__ then O_lo[78](ol__,I1oo1)O_lo[78](ol__,oOloo)end end end;do local lIO1l,III1O,ol__=O_lo[102],O_lo[78],O_lo[157]local IlOlI_={[1]={},[5]=0,[8]=O_lo[110],[9]=O_lo[5][6],[10]={0X71,0X88,10_7,0XAB,0XA7,0X99,0X90,46,0x85,76,0x21,0X83,73,0X52,57,0x8f,0XB,0x63,0x24,0x14,0x1c,0xa4,0x13,9,1_11,0x82,0x57,16_1,0x4b,0x54,16_5,12_8,0X23,0x8b,0x1b,0X46},[12]={69,22,23_3,17},[13]=O_lo[5][12],[14]=O_lo[5][3],[15]={0X12,0x16,9,4,0x7},[16]=0,[17]={III1O,O_lo[148],O_lo[80][7],O_lo[111],O_lo[11],O_lo[9],O_lo[27],O_lo[101],O_lo[158],O_lo[0X80],O_lo[80][6],II1o}}do local l1IIl10=o_o0_l[69]if lIO1l(l1IIl10)==IlOlI_[14]then IlOlI_[6]=l1IIl10;local O_lOO_,lOll1o=III1O(l1IIl10,OI_lO)if O_lOO_ and lIO1l(lOll1o)==IlOlI_[13]then IlOlI_[7]=lOll1o end end end;do local oOloo,III0,l1oI=O_lo[87],O_lo[57],{[1]=table and O_lo[133]or nil,[2]=O_lo[111],[3]=O_lo[84],[4]=O_lo[11],[5]=O_lo[0X80],[6]=O_lo[9]}for I1Il=1,6 do local O__I_=l1oI[I1Il]if O__I_~=nil then if oOloo and oOloo(O__I_,3==I1Il)then IlOlI_[5]+=I1Il end;if III0 then local OI11_,O_o1O=III1O(III0,O__I_)if(true==O_o1O and OI11_)then IlOlI_[5]+=I1Il end end end end end if O_lo[76]==nil then O_lo[76]={}end;do local I1II_,O_oO01=O_lo:ll_l_(1_4488436,O_lo[13],O_lo[94],O_lo[95]or 0,0x3124d25b)IlOlI_[2]=I1II_ IlOlI_[3]=O_oO01;IlOlI_[4]=(O_lo:ll_l_(0XD_D131A,I1II_,I1II_,0,0x94CB8BA_1))end;local oOl_1={O_lo[144],lO_1o,I1oo1,OI_lO,o00_1,I1II_,III0_,I_00l,O_lo.O1oll0,O_lo.OOlOI,l00IO,O_lo.ll_l_,II1o}do local II1o=O_lo[17]if II1o then local Io_1I={}for IIOolo=1,9 do if oOl_1[IIOolo]then local l_lOo,l1oI=III1O(II1o,oOl_1[IIOolo])if l_lOo then Io_1I[IIOolo]=l1oI end end end IlOlI_[18]=II1o;IlOlI_[19]=Io_1I end end;if o_o0_l[93]then IlOlI_[20]=o_o0_l[93]o_o0_l[93]=nil end;IlOlI_[21]=O_o1O[22]do local O1I_=1;while O1I_<=36 do oOl_1[13+O1I_]=O_lo[IlOlI_[10][O1I_]]O1I_+=1 end end;do local O00l1=O_lo[26]if O00l1 then local III0,III1O={[0]=O00l1},1;while 0X19>=III1O do III0[III1O]=O00l1[III1O]III1O+=1 end;IlOlI_[11]=III0 end end local function o0O_()local OIO01l,o00_1,l10oo,OI11_=O_lo[99],O_lo[113],O_lo[130],IlOlI_[14]return lIO1l(OIO01l)~=OI11_ or lIO1l(o00_1)~=OI11_ or lIO1l(l10oo)~=OI11_ or ol__(OIO01l,o00_1)or ol__(OIO01l,l10oo)or ol__(o00_1,l10oo)end;if o0O_()then IlOlI_[5]+=61 end if 0~=IlOlI_[5]then IlOlI_[5]=(IlOlI_[5]*16960_25)%0x100000000;O_lo[109]=II1o(IlOlI_[2],IlOlI_[5])else O_lo[109]=IlOlI_[2]end;O_lo[56]=IlOlI_[1]local function l_lOo(l1oI)l1oI[0]=0 end local lO0Io;lO0Io=function(l1oI,I0O0I,Io__0)local oOloo,l1Ol,I_01,O0Olo=IlOlI_[5],1,O_lo:ll_l_(0Xdd1374,lIO1l(O_lo[13])==IlOlI_[9]and O_lo[13]or 0,lIO1l(O_lo[94])==IlOlI_[9]and O_lo[94]or 0,lIO1l(O_lo[95])==IlOlI_[9]and O_lo[95]or 0,0x3124d25b)local l10oo={O_lo[144],lO_1o,I1oo1,OI_lO,o00_1,I1II_,III0_,I_00l,O_lo.O1oll0,O_lo.OOlOI,l00IO,O_lo.ll_l_,II1o}local function l_0I(OOOlI1)oOloo=II1o(I1Il(oOloo,21),(OOOlI1*0X3B5675)%42_949_67296)if oOloo==0 then oOloo=0X3B5675 end end;if not ol__(I0O0I,IlOlI_[2])then l_0I(0X6)end;if not ol__(IlOlI_[1],Io__0)then l_0I(0X9)end if not ol__(I_01,IlOlI_[2])or not ol__(IlOlI_[3],O0Olo)then l_0I(14)end if not ol__(lO0Io,O_lo[112])then l_0I(0X12)end;if IlOlI_[8]and(nil~=IlOlI_[8](O_lo)or nil~=IlOlI_[8](O_o1O)or nil~=IlOlI_[8](O_lo[153])or IlOlI_[8](O_lo[76])~=IlOlI_[13])then l_0I(0x15)end if IlOlI_[11]then local O__I_=IlOlI_[11][0]if not ol__(O__I_,O_lo[26])or(IlOlI_[8]and nil~=IlOlI_[8](O__I_))then l_0I(0x17)else l1Ol=1;while l1Ol<=0X19 do if not ol__(O__I_[l1Ol],IlOlI_[11][l1Ol])then l_0I(0X17+l1Ol)break end l1Ol+=1 end;if IlOlI_[8]then for Io_1I=1,5 do local ol1OI1I=O__I_[IlOlI_[15][Io_1I]]if nil~=ol1OI1I and nil~=IlOlI_[8](ol1OI1I)then l_0I(0x31+Io_1I)break end end end end end;do local ol__=O_lo[0X80]if(O_lo[11])then if O_lo[118]and III1O(l_lOo,O_lo[118])then l_0I(0x40)end;if III1O(l_lOo,O_lo)then l_0I(0x41)end if ol__ then if ol__({})then l_0I(64)else local OI_lO={O_lo[26],O_lo[54],O_lo[118],O_lo[24],O_lo[153],O_lo[80],O_lo[138],O_lo,O_lo[5],O_lo[82],O_lo[162]}for III0_=11,1,-1 do if nil~=OI_lO[III0_]and false==ol__(OI_lO[III0_])then l_0I(0x40)break end end end end end end do local OIo_0I,oOloo,O00l1,lO_1o=O_lo[57],O_lo[87],O_lo[73],O_lo[70]local function lIO1l(l_lOo,l1lllI)if not l_lOo then return false end;local I1II_,O__I_=III1O(l_lOo,l1lllI)return true==O__I_ and I1II_ end;IlOlI_[16]=(IlOlI_[16]%9)+1 local OI_lO=((IlOlI_[16]-1)%12)+1 local oOl_1=IlOlI_[17][OI_lO]if oOl_1 then local I1lI_O=O_lo[171][oOl_1]or oOl_1;if(oOloo and oOloo(oOl_1))or lIO1l(OIo_0I,oOl_1)or lIO1l(OIo_0I,I1lI_O)or lIO1l(O00l1,I1lI_O)then l_0I(0x1da+OI_lO)end end if IlOlI_[20]then local OoI1o_,l_lOo=IlOlI_[20],O_lo[132]if O_lo[0X80]and not O_lo[0x80](OoI1o_[1])then l_0I(0X1F7)end local OI11_,o0O_,oOloo=l_lOo(OoI1o_[1],OoI1o_[6]),l_lOo(OoI1o_[1],OoI1o_[7]),l_lOo(OoI1o_[1],OoI1o_[8])if not ol__(OI11_,OoI1o_[2])or not ol__(o0O_,OoI1o_[3])or not ol__(oOloo,OoI1o_[4])or(o0O_ and(lIO1l(OIo_0I,o0O_)or lIO1l(O00l1,o0O_)))or(oOloo and(lIO1l(OIo_0I,oOloo)or lIO1l(O00l1,oOloo)))or(OI11_ and((OoI1o_[5]and lIO1l(OIo_0I,OI11_))or lIO1l(O00l1,OI11_)))then l_0I(0x1f8)end end;local l00IO=l10oo[IlOlI_[16]]if l00IO then if lIO1l(OIo_0I,l00IO)or(lO_1o and lO_1o(l00IO))then l_0I(4_36+IlOlI_[16])end;if IlOlI_[18]and IlOlI_[19]then local III0_=IlOlI_[19][IlOlI_[16]]if III0_ then local lO_1o,oOloo=III1O(IlOlI_[18],l00IO)if not lO_1o or oOloo~=III0_ then l_0I(4_67+IlOlI_[16])end end end end end do local III0_,O_o1O,ol1l0OO=O_lo[161],O_lo[153],O_lo[34]if(nil~=III0_ and ol__(III0_,oOl_1[41]))then if#III0_~=0x100 then l_0I(54)elseif nil~=O_o1O and lIO1l(O_o1O)==IlOlI_[13]and lIO1l(ol1l0OO)==IlOlI_[9]and lIO1l(O_lo[111])==IlOlI_[14]then for lOIl1__=4,1,-1 do local lIO1l=IlOlI_[12][lOIl1__]local O__I_=II1o(lIO1l,ol1l0OO)+1;if O_lo[111](III0_,O__I_,O__I_)~=O_o1O[II1o(lIO1l,0X25)+1]then l_0I(0x36+lOIl1__)break end end else l_0I(0X3B)end end end;if o0O_()then l_0I(0x3d)end;if not ol__(O_o1O[22],IlOlI_[21])then l_0I(0X43)end do local I0O0I,I1Il=O_lo[136],(IlOlI_[22]or 0)+1 IlOlI_[22]=I1Il if I0O0I and((0==I1Il%64 and 25_6>=I1Il)or 16>=I1Il)and II1o(I0O0I(6,lO0Io,l1oI or 0)or 0,l1oI or 0,121_8052019)~=0 then l_0I(0x44)end end l1Ol=1 while 13>=l1Ol do if not ol__(l10oo[l1Ol],oOl_1[l1Ol])then l_0I(0X44+l1Ol)end l1Ol+=1 end;l1Ol=1;while l1Ol<=36 do if not ol__(O_lo[IlOlI_[10][l1Ol]],oOl_1[13+l1Ol])then l_0I(84+l1Ol)end;l1Ol+=1 end;if IlOlI_[6]and IlOlI_[7]then l1Ol=1 while(l1Ol<=9)do if nil~=l10oo[l1Ol]then local lIO1l,O0Olo=III1O(IlOlI_[6],l10oo[l1Ol])if not lIO1l or not ol__(O0Olo,IlOlI_[7])then l_0I(1_23+l1Ol)end end;l1Ol+=1 end end local OI11_=(O_lo:ll_l_(0Xdd131a,ol__(I0O0I,IlOlI_[2])and I0O0I or 0,I_01,oOloo,0x94CB8BA_1))local I_III=II1o(OI11_,IlOlI_[4])O0Olo=II1o(l1oI or 0,lIO1l(O_lo[13])==IlOlI_[9]and O_lo[13]or 0,0X4899FFB3)if 0==I_III then return O0Olo end;local I_llO=(O_lo:ll_l_(0xdd_131a,I_III,l1oI,IlOlI_[3],0X50_fe3892))if I_llO==0 or I_llO==O0Olo then I_llO=II1o(O0Olo,0X52E62AF5)end return I_llO end I0O0I=lO0Io O_lo[112]=lO0Io end O_lo[1]=II1o(II1o(0x2DaA_DeEb,429064262_1),(O_lo:ll_l_(0XDD1374,o_o0_l[94]or 0,o_o0_l[71]or 0,II1o(o_o0_l[33]or 0,o_o0_l[75]or 0,o_o0_l[78]or 0,0X6b_f97378),0x63A4257A)))do local O1I_=O_lo[162]if O1I_ and O1I_[l1oI(O_lo[13]or 0,15)+1]==0x24 and O_lo[28]then local O00l1=O_lo[19]O_lo[28](O00l1 and O00l1[1]or 0x7c1e64b5,O_lo[13]or 0)end end;if(II1o(O_lo[162][l1oI(O_lo[13]or 0,0xf)+1]*5+O_lo[162][l1oI(I_01(O_lo[13]or 0,0X4),0XF)+1]*0xb,O_lo[162][l1oI(O_lo[13]or 0,0xf)+1]+O_lo[162][l1oI(I_01(O_lo[13]or 0,0X4),0XF)+1])%0b10000000_1_)==0x29 then O_lo[99](o_o0_l,O_o1O,0)end O_lo[152]=nil if O_lo[42]then O_lo[107](O_lo[42])O_lo[42]=nil end;O_lo[154]=false;O_lo[93]=nil;O_lo[64]=nil;l1Ol[17]=nil;l1Ol[15]=nil l1Ol[11]=nil l1Ol[8]=nil l1Ol[16]=nil;l1Ol[13]=nil;l1Ol[9]=nil if o_o0_l[30]then O_lo[107](o_o0_l[30])end;O_lo[150]=nil;O_lo[29]=nil;O_lo[4]=nil O_lo[115]=nil;O_lo[145]=nil;O_lo[37]=nil O_lo[107](o_o0_l)do local II1o,o00_1=O_lo[11],O_lo[78]if II1o then local I_III={O_o1O[15],O_lo[155],O_lo[8],O_lo[162],l1Ol,O_lo[153],O_lo[138],O_lo[149],O_lo[80],O_lo[82],O_lo[36],O_o1O[8],O_lo[26],O_o1O[11],O_o1O[1],O_o1O[14],O_lo[77],O_lo[54],O_lo[118],O_o1O[9],O_o1O[2]}for oOloo=21,1,-1 do local Ol1_0Ol=I_III[oOloo]if Ol1_0Ol then o00_1(II1o,Ol1_0Ol)end end;local O0Olo=O_lo[8]if O0Olo then for lO_1o=#O0Olo,1,-1 do o00_1(II1o,O0Olo[lO_1o])end end O_lo[107](I_III)end end end;O_lo[25]=function()local lO0Io=O_lo[86]lO0Io[30]=lO0Io[37]({3_567174880,0x2_770e887,0x6b4f3270,0x9E0FAD35,0xd0_ebaa8d,0x55a55824,0x4B2EA513,3179_638929,0X994c_6e27,0x81de9_1ca,0x7_2b9ad28,0XC24C887_0,0XDD904469,0XD430DF0C,0x131D9_1CE,0x61e4a8_0c,0x4808fe32,0x33_D5798E,0x1bd6b2f5,0X55ADF6E6,0Xdb45d334,0x76072469,0X50a695_f1,0XBBD7B45,0x123fd229,0XD19BC390,0x66bc1cc,0X7eb23a74,0X476188fb,0x5d5868fb,0x9FEC9DAF,0X3d47189f,0Xbe_9afe89,14935913_47,245288614_8,230_8367905,0X2454AE34,0x1b4ffe89,0X68D6_1F4F,3189410_1,0x310F8171,0x5_20C0D75,0x231cdec1,0xe4a32ec,0xf1e5d073,0x5dc54_5e4,0xfb21b5e2,0x10be2fea,0X37244f0b,0X99d1_db76,0X29d8071_4,0x64d24498,0Xb1435673,0Xbaa6_8410,213033678_5,0xaf_ac3739,3_862389844,221_877744,0x3F728297,0Xce5_7b96c,518097_252,0xe7002929,382_9100522,2802626_695,0x9a8f3507,0XFE5EB209,3920_087409,0X533BD2F1,2579_345497,0X85FECBEE,19_6798122,0xEC228C8C,0x6a8c90be,0xc54ef1d6,0X7ebb6ac9,0x55ea6f27,0xF654F514,0XEEF6BDF5,0X5ceccf01,0x874a837a,0Xa5ce3340,0x6932738e,342_4634042,0Xe37_99c87,0X393d21e6,89220_1059,0x27CC9AEA,41_37726647,1499037_188,0X3F12294,7_48737307,370997_0747,0x18_7D840F,0x1188A7_CE,0x9_D3780AC,0xa6_06fd51,0x8C0164F5,28_644038,0x9_cd7bea1,0XD7_40B1B6,0X7d0ed291,38_47656429,0X82A3E5E8,0xaef6304a,0X9EAD1629,0xBFDD7A53,0xe6_1712f0,0Xeb010_1b3,0XA8892FA,0Xfc3df90,0X8854A04E,0X5155_14F,0X2b3750c5,0x9f7d87dc,0Xbd_7835b0,0xD1A8_6BD8,0X3FED9170,0x862_2c500,0x3109DD2C,0xcf35d9be,0X4cf89b_2,0x667596B4,0xde4862fc,0xfc0_de772,0xC30E1681,0X91463893,0X12d57571,0X48B453_F5,0Xe2f55_6c8,0x8EB36E7B,0x9b1fc_6a5,0XCAFE74_35,0Xe80e2ca_6,0XC70CA_D86,0x7029cdab,0X100090_9A,0xF2081DDF,0x6fbca274,0x933ea2c5,0X974B830,0x74074d3b,7_69681309,0x832FD4BE,0x3A85ACB3,0X355C9AEF,0x5C44_CA63,0xB728A5_B9,0X1c1e44_a3,0XD96666_C8,1633_625821,0X94D0304_4,0X4DC17297,0x96D6F49C,8909529_53,0x39620DAD,4_84676115,0X47f534e_2,0xE7145BDD,368661_9464,0X764195E8,381871_1656,0XD_620C077,0xb525995c,0x427a1e1_8,230112_3637,0xA5D4F6FD,0XF22A76B2,0x30F2B12B,0X74b44f4a,0xF485CD8F,0x48F2ECBA,0x699d9_e1b,0XB8626225,3337_805433,409934_107,10676871_90,0x6EAF271A,0x305E2C06,3281_067289,0x40d44a93,748_232397,2_186605551,0XF66AF279,0X90559351,3_070537423,0x56227966,0x98A_47B13,0XCC095A1E,0X2B6002ED,0x1C7A0C56,0xEA81748B,371596_8470,38_82520581,0X488FA457,0XAA5_59E66,0X50be_fc6,0X9DEB7A53,0xddd37934,9_29515101,0X796909e,0x9142493c,0X8B8825D1,0x2782d133,0X5d4accc_e,0X98_95925D,36_03369200,0XA8CB2BB8,0Xb552aa65,0x2d55e83b,0xf051_56ac,19908257_40,0x95_F1E439,0xDB252_87E,0x2A938369,0Xae08bf1f,0x967D9E66,223084_0763,0xAC9815DE,0X3_323DE2,0X3758DB52,0X9B4D15B,0X9E8_93C95,0x9D570C31,0x430FE6_7B,0xbfc04f_02,0xe4872102,0X168E8861,0xd6_3f2293,0x35C_15F59,0x76b2ddde,0xf194fa97,0x9556_1320,0XAB_542457,0x383a2628,107_2518079,0xea230821,0x83C37B6_B,0XA_F79F142,0xac955dad,0xe4561627,258618_1779,59282909_9,0X46A11E8_C,0X2ba_479ce,0XD3_5E6178,0X3868adf0,0x18c9a838,0Xf5b_208e4,0XF11B3DCE,0X951c4b2a,0x68140FC0,0xA2715631,0X78EF2D56,617505_047,3_439831981,30228131_87,0Xcdb5_a134,0X780_3C6C,0xAC8FFC54,0x565045D8,378007_680,0x7af_73e1,0x99650D7D,0Xfea0_1c9f,0xD6D79BC4,0X69F339BA,3668231_614,0X1750e_0c8,0X8cfcfc9,0xb7923c8e,0X9216C23B,0Xedf89f6a,0Xa7a7bee_9,253552_1661,0x372d4679,0X28798_e64,0xD4CFA19_5,0X6A40238F,3_953974663,0x7D0161_85,31706171_44,0Xf0bfa_ced,0Xba215722,0xc_72d26c5,0X1_054B3F2,10291673_48,0x834_2363e,0xC17CFB80,0xC8005_ECF,0X78c0b3a1,0x92fd06f0,61134498_8,372425_5029,0xBF96_7D09,0x86889005,0x9e_a4b4c6,0xA46DB87,0x93e9b79e,306_9571794,0X3528_A9CB,0X3c532ecf,171630_6054,0xA8E_25C03,1406910_198,0xA6E2557C,0x5_06DAB1C,0xca80ecb0,0X87818d37,0x1AE3BABA,0X3FCB0D_83,0xbd5_227b5,3_538742966,0xE23AA4D4,126_6251908,1_90799747,0x1f2_da02d,0x3b1b4b0,0X4e333a74,0XD0_42D854,0X44a_23af7,0Xdf4c708b,405330198_6,0x776da7ac,35132_08286,0x1c32be_00,0Xfcbbbb5,0X930b4b74,0Xb7de255b,26_10741338,0X3d496e94,316792_3935,0x6ABF290D,0XD93D3CD3,0Xd579f_679,17_63901453,0x12e5c1a4,164988_1420,0xf_d54d278,0X7D1D3CE8,0X5b7d6c_e9,0x66F67_1E8,0X748695EC,0xaecd33b9,0xF909188A,0xC8B11BAE,0X2ba4fa88,0x8_C640669,0Xfc56a77e,0X6b84950b,0XEEAF1339,31062930_35,0X1_c2b0776,0xDFA13E25,3015380_225,0x289e9849,0X532e2af8,1_145504339,0x259865bb,0x9E664_076,0xAF_5E0BCE,0x2A9AB638,0xb97df13a,477554_834,0X25A29DD8,0x93AED564,74_5477387,0x291bec6,0X16F06_EB,0X2_C1835E,0x363A_86A5,0X9D6428BF,0Xa2c6_f6df,0X7252_1357,0Xfc7d4d_c4,0xde9b80c0,0XB02_D7506,408637412_6,0x2cb6_6864,0Xc68a733a,0xa049b25a,10014_2543,0x5df5aa3_3,0xac730237,0x6105bd00,0Xa30f6f19,0x1a38e0d7,0xd55a16fb,36778363_08,0x1_2b97f56,0xD6AA7A91,0XB2B7BA55,247287009_4},0X62,II1o(lO0Io[62],lO0Io[65]),lO0Io[94],0Xc_15086,II1o(0xe_d64c5,415543345_0))do local O1I_,I_llO=lO0Io[30],O_lo[5]I_llO[17]=O1I_[43]I_llO[15]=O1I_[58]I_llO[11]=O1I_[68]I_llO[8]=O1I_[49]I_llO[16]=O1I_[57]I_llO[13]=O1I_[3]I_llO[9]=O1I_[72]I_llO[4]=O1I_[47]do local O00l1=string[O1I_[91]]O_lo[9]=O_lo[102](O00l1)==I_llO[3]and O00l1 or nil local oOl_1=table and table[O1I_[7]]O_lo[11]=O_lo[102](oOl_1)==I_llO[3]and oOl_1 or nil;local l1oloO=table and table[O1I_[8]]O_lo[0X80]=O_lo[102](l1oloO)==I_llO[3]and l1oloO or nil;local lIO1l,ol__,lO0Io,ooOoo,l_I0=O_lo[101],oOloo(0x123),oOloo(0x123),64,O_lo[118][37]for I1II_=0Xff,0,-1 do ol__[II1o(I1II_,l_I0)+1]=lIO1l(I1II_)end for l10oo=0,0XFf do lO0Io[l10oo+1]=ol__[II1o(l10oo,ooOoo,l_I0)+1]end O_lo[153]=ol__;O_lo[34]=ooOoo;O_lo[161]=O_lo[133](lO0Io)local I1II_,l00IO,l0oloI=ol__[109]..ol__[0X12],ol__[0X1a],ol__[0x1C]local OI_lO=I1II_..I1II_;O_lo[36]={l00IO..I1II_,l00IO..OI_lO,l00IO..OI_lO..I1II_,l00IO..OI_lO..OI_lO,l0oloI..I1II_,l0oloI..OI_lO,l0oloI..OI_lO..I1II_,l0oloI..OI_lO..OI_lO}end;O_lo[82]={O1I_[52],O1I_[42],O1I_[41],O1I_[17],O1I_[27],O1I_[32],O1I_[10],O1I_[83],O1I_[76],O1I_[64],O1I_[84],O1I_[51],O1I_[62],O1I_[38],O1I_[91],O1I_[80],O1I_[55],O1I_[90],O1I_[20],O1I_[21],O1I_[93],O1I_[63],O1I_[39]}O_lo[171]={}O_lo[82][24]=O_lo[171]end end O_lo[140]=function()local I_01=O_lo[86]O_lo[0X6A],O_lo[1_26],O_lo[95]=0,0x0,nil;if I_01[46]then l00IO=I_01[46]else local I1II_={[0X43204CF7]=type,[0xc_68e2e26]=pcall,[0Xac22f690]=ipairs,[0x9E9C795A]=string,[0x1989A802]=pairs,[0X6a9f7517]=table,[0xD4D8B514]=next,[0X6D94F_DC8]=math,[0xf6_2e191]=assert,[73_6184385]=setmetatable,[0xf5e89_1ac]=unpack,[0x85333_962]=select,[30_43470957]=rawset,[0xA963ECDB]=tonumber,[0x660_71F60]=bit32,[0X46ea1cf9]=os,[6350_81614]=tostring}O_lo[149]=I1II_;local l_lOo=O_lo[5]l00IO=O_lo[91]({},{[l_lOo[20]]=function(I0O0I,ol__)return O_lo:O1oll0(nil,0Xe7_91_fe,nil,ol__,nil,nil,443_3)end,[l_lOo[14]]=function(l10oo,l10oo,ol__)O_lo[6](_G or{},l10oo,ol__)end})end local function l_lOo(oOloo,ooOoo,l_1IOo1)if 0>=oOloo then return ooOoo end;local O00l1=II1o(I1Il(ooOoo,5),oOloo*0xD444BAB+26548_1876)return l_1IOo1(oOloo-1,O00l1,l_lOo)end local lO0Io,O00l1,oOloo,I_III,l1oI,ol__=O_lo:O1oll0(l_lOo,0XF20054,nil,{O_lo.ll_l_,O_lo.OOlOI,O_lo.O1oll0,I_00l,o00_1,OI_lO,O_lo[99],O_lo[113],O_lo[130]},nil,nil,O_lo)I_01[41],I_01[87],I_01[74],I_01[82]=lO0Io,O00l1,oOloo,I_III;local O_o1O,I1II_,O0Olo,I1oo1=I_01[7],I_01[21],I_01[28],I_01[18]local l1Ol,o000oo,ooOoo,l10oo=O_lo:ll_l_(0xDD1374,II1o(40_34015372,l1oI),427_7973475,0x6eae077c,1_537524008)O_o1O,I1II_,O0Olo,I1oo1=O_lo:ll_l_(0Xd_d_1374,II1o(O_o1O,l1Ol),I1II_,O0Olo,I1oo1)I_01[7],I_01[21],I_01[28],I_01[18]=O_o1O,I1II_,O0Olo,I1oo1;I_01[71]=o000oo I_01[81]=ooOoo I_01[12]=l10oo I_01[55]=ooOoo I_01[96]=l10oo end;O_lo[114]=function()local OllO=O_lo[86]local l_lOo,Io_1I,III1O,lO0Io=OllO[7],OllO[21],OllO[28],OllO[18]do O_lo[125]=OllO[81]O_lo[22]=II1o(OllO[12],O_lo[65])local lIloI0l={[80]=0X2ae292f0,[8]=2,[87]=9,[42]=3,[78]=6,[48]={0Xb0be2c6c,0X8892f3b3,3439845_524,0x7e1a94a8,0x77C86CB7,0x84059AE0},[79]={[1]=100_7085057,[2]=0X5ECB98E6,[3]=0X375E2B6A,[4]=0x87E60519,[5]=0XA0AFE56B,[6]=187722931_4},[46]={},[84]={0x22c0},[38]={107},[75]={},[71]={},[77]=1,[22]=0,[93]=1}local O_1l,lIO1l=o00_1(lIloI0l,nil,II1o(0X13D377C2,OllO[41]),II1o(0x53A68D3_3,OllO[87]))O_lo[125]=nil;O_lo[22]=nil local OoIlO,o0olIo=O_lo:O1oll0(nil,0X122354,nil,O_1l,nil,nil,O_lo),O_lo:O1oll0(nil,0X122_354,nil,lIO1l,nil,nil,0x2857)OllO[81]=OoIlO;OllO[12]=o0olIo l_lOo,Io_1I,III1O,lO0Io=O_lo:ll_l_(0XDD1374,II1o(l_lOo,OoIlO),Io_1I,III1O,lO0Io)l_lOo,Io_1I,III1O,lO0Io=O_lo:ll_l_(0xDD1_374,II1o(l_lOo,o0olIo),Io_1I,III1O,lO0Io)end O_lo[0X6A]=II1o(I1Il(II1o(I1Il((OllO[81]+II1o(II1o(0Xbed7f05d,37474_42976),II1o(l1oI(O_lo[13],0Xcdc53),l1oI(O_lo[94],7356_95),0X3a54_9)))%0x100000000,II1o(1127e1,1128_6)),OllO[12],O_lo[13]),0xB),(OllO[12]+II1o(0x370_335EF,0XAF7C2E2E))%0x10000_0000)OllO[7],OllO[21],OllO[28],OllO[18]=l_lOo,Io_1I,III1O,lO0Io end do local O00l1=O_lo[144](O_lo,0X1,0x2dcdeeaa,ol__[34],ol__[38],ol__[63],ol__[98])local l_lOo=O_lo[1]O_lo[1]=nil O_lo[163]=nil;local O0Olo={[1]=3,[3]=l_lOo}O0Olo[4]=O0Olo I1O_O_I=I1oo1(O00l1,nil,{O0Olo})O1_I__=function()O_lo:O1oll0(false,0X5D4007,nil,O00l1,nil,nil,0x20_BC)if O00l1[71]then O_lo[107](O00l1[71])O00l1[71]=nil end;O00l1=nil end end;do local l00IO,l10oo=O_lo[78],O_lo[11]if nil~=l10oo then local lO0Io=O_lo[24]if lO0Io then l00IO(l10oo,lO0Io)end;l00IO(l10oo,O_lo)end end l01oIO,O00l1,oOl_1,O0__OI=0,0,0,0;lIO011=l1oI(II1o(I1Il(lIO011,0X6),0X5E25_0C),0Xff_ffff)l1Ol=II1o(l1Ol,lIO011,1_4864040)elseif 0XD74F8E<l1Ol then local III0,O__I_,III0_,OI11_=O_lo:ll_l_(0xD_D137_4,II1o(ol__[34],0x24f_3c4e4),ol__[38],ol__[63],ol__[98])ol__[34],ol__[38],ol__[63],ol__[98]=III0,O__I_,III0_,OI11_;O0__OI,oOl_1,O00l1,l01oIO=O_lo:ll_l_(0Xdd1374,II1o(O0__OI,III0),oOl_1,O00l1,l01oIO)O0__OI,oOl_1,O00l1,l01oIO=O_lo:ll_l_(14_488436,II1o(O0__OI,O__I_),oOl_1,O00l1,l01oIO)O0__OI,oOl_1,O00l1,l01oIO=O_lo:ll_l_(0XDD_1374,II1o(O0__OI,III0_),oOl_1,O00l1,l01oIO)O0__OI,oOl_1,O00l1,l01oIO=O_lo:ll_l_(0Xd_d13_74,II1o(O0__OI,OI11_),oOl_1,O00l1,l01oIO)ol__[7],ol__[21],ol__[28],ol__[18]=O0__OI,oOl_1,O00l1,l01oIO lIO011=l1oI(II1o(I1Il(lIO011,0X14),0x510f42),0xffffff)l1Ol=II1o(l1Ol,lIO011,5_15641)else ol__[32]=((ol__[32]or 0x1)+0X1efb)%655_36;lIO011=(lIO011*0x99+0xDFCF37)%0X1000000 l1Ol=(l1Ol+lIO011+0x40161_5)%0X1000000 end else if 0XF9FC22>=l1Ol then do local l1Ol,OllO,l_110I=oOloo(56),oOloo(210),oOloo(23,0)do local l10oo,o00_1=ol__[36],ol__[17]local lO0Io={0xb638d53,2767_777548,0X6d244fd9,0Xed7a4c9,0X5_28d9589,0xb_4_8b8abc,0xb2ff95e9,0XE_F7AA06_3,0XB011ED9B,31789_85261,0X63cd170_5,175762968_4,0X2536f_c0c,548_134211,0X40807d2e,0XAF3ACB35,0x6_05c_9b3e,8_68935088,40788_09574,2_449179521,0X8_BEAE9_E9,0xF80124CA,0X4C57EF7D,640684_03,0x9fc93093,3661_878968,0X55a78f01,0x874_381D2,0XFA917ED4,0X572F94AE,0X74E5A_E24,0x8_68_DB72,0x36_384_aa8,0xE9BDA7C6,0X8be9acf4,0xADD0_BA51,15246206_68,0x1_04_1A7EA,0xF794BD3,0xa_505c_b44,2_09277050,1254_324541,0x6C77C2AA,0x60411388,0Xa5d42d51,0xDB2_ABCAF,82_4530852,0XF5DAAE3_5,0XEA1D3AB8,0X5318_7640,426_340805,0x61960d51,0x9DE4B6A9,37_20176547,8027_07270,0X7efa77_3b,0X2ae687c0,0xd90cafe,0XD5D9F7C_5,0Xc2af0b91,0XCA_50908_7}local I_III,lIO011,Il000I=II1o(0X9b78acef,II1o(l10oo*0X2_b7+o00_1*0X1cb,l10oo*0x10000+o00_1)),II1o(0Xbcbc89a6,II1o(o00_1*0X0_0_02f9+l10oo*0X2c_9,o00_1*0X10000+l10oo)),0 for IOOOOl=1,#lO0Io do local I_llO=II1o(lO0Io[IOOOOl],I_III)I_III=(I1Il(I_III,7)+lIO011)%4_2949672_96;for OI11_=0,24,8 do Il000I+=1 if Il000I<=242 then local III0_=l1oI(I_01(I_llO,OI11_),0XFf)if Il000I<=32 then l1Ol[Il000I]=III0_ else OllO[Il000I-32]=III0_ end end end end O_lo[107](lO0Io)local o0_0I=l1oI(l10oo*69_5+o00_1*0X1_CB+0xe045,0XFF)local l11I1o=l1oI(l10oo*0X2f_9+o00_1*7_13+0X0_0e6f_9,7)*2+1;local O0Olo=l1oI(l10oo*0X00_00_4d+o00_1*0x0_0022_9+0XB25,32767)+0x1000 local I1II_={1,4,3,2}local O0__OI={{111,210},{1,100}}for OoIlO=1,2 do local l00IO,I_llO=O0__OI[OoIlO][1],O0__OI[OoIlO][2]while I_llO>=l00IO do local O__I_=II1o(OllO[l00IO],o0_0I)*l11I1o+O0Olo OllO[l00IO]=O__I_;if O__I_==0X72B1 or O__I_==0x732a then l00IO+=5 elseif 0x7AA4==O__I_ or 309_56==O__I_ then OllO[l00IO+1]=I1II_[OllO[l00IO+1]+1]l00IO+=2 elseif(0X7290==O__I_ or 0x74_C1==O__I_ or O__I_==0X731f)then l00IO+=2 else l00IO+=1 end end end end;O_lo[162]=l1Ol O_lo.ll_l_=function(O1I_,O1I_,ol__,O0Olo,l00IO,I_III)l_110I[1],l_110I[4],l_110I[3],l_110I[2]=ol__,O0Olo,l00IO,I_III;local l_0I,O_1l,l_I0,l_lOo=II1o(O1I_,O_lo[69]),4,0,0;O1I_=(106<=l_0I)and 0 or 16 while l_lOo<64 do l_lOo+=1 l_I0=OllO[l_0I]if not l_I0 or 0x10_00>l_I0 then break end;l_0I+=1;if(l_I0>3009_6)then if 0X00_791_4>l_I0 then if 0X78C_4>=l_I0 then O_1l-=1;l_110I[O_1l]=II1o(l_110I[O_1l],l_110I[O_1l+1])else O_1l-=1;l_110I[OllO[l_0I]]=l_110I[O_1l+1]l_0I+=1 end elseif l_I0>310_63 then if 0x79de>=l_I0 then ol__=l_110I[O_1l]if ol__%0X1_0000_0000//1==ol__ then l_110I[O_1l]=ooOoo(l1Ol[1+O1I_+ol__//0X10000000],0x00_00_1C)+ooOoo(l1Ol[1+O1I_+ol__%40_96//0x10_0],0x8)+ooOoo(l1Ol[1+O1I_+ol__%0x1000000//0x1_0000_0],0x14)+ooOoo(l1Ol[1+O1I_+ol__%65_536//0X1000],0XC)+l1Ol[1+O1I_+ol__%0x10]+ooOoo(l1Ol[1+O1I_+ol__//1_6777216%16],0X18)+ooOoo(l1Ol[1+O1I_+ol__%0x1_00_000//0X10000],16)+ooOoo(l1Ol[1+O1I_+ol__%0x0_001_00//0x10],0X4)else l_110I[O_1l]=ooOoo(l1Ol[1+O1I_+I_01(ol__,0x1C)],0x00_00_1C)+ooOoo(l1Ol[1+O1I_+Io_1I(ol__,0x8,4)],0x8)+ooOoo(l1Ol[1+O1I_+Io_1I(ol__,0X14,4)],0x14)+ooOoo(l1Ol[1+O1I_+Io_1I(ol__,0XC,4)],0XC)+l1Ol[1+O1I_+l1oI(ol__,0XF)]+ooOoo(l1Ol[1+O1I_+Io_1I(ol__,0x18,4)],0X18)+ooOoo(l1Ol[1+O1I_+Io_1I(ol__,0X0_0_0010,4)],16)+ooOoo(l1Ol[1+O1I_+Io_1I(ol__,0x0_0000_4,4)],0X4)end else l_110I[O_1l+1]=l_110I[OllO[l_0I]]O_1l+=1;l_0I+=1 end else O_1l-=1 l_110I[O_1l]=(l_110I[O_1l]-l_110I[O_1l+1])%0x100000000 end elseif l_I0<0X7292 then if l_I0>0x71fa then if 0x72_81>=l_I0 then ol__=l_110I[O_1l]l_110I[O_1l]=l_110I[O_1l-1]l_110I[O_1l-1]=ol__ else l_110I[O_1l]=I1Il(l_110I[O_1l],OllO[l_0I])l_0I+=1 end elseif l_I0<0X00_716_e then if(l_I0<0x00_1_A78)then l_110I[O_1l]=(l_110I[O_1l]+0x416122e4)%0x100000000 else O_1l-=1;ol__=l_110I[O_1l]+l_110I[O_1l+1]if 0x100000000<=ol__ then ol__-=0x100000000 end;l_110I[O_1l]=ol__ end else O_1l+=1;l_110I[O_1l]=l_110I[O_1l-1]end else if 297_00<l_I0 then if l_I0<=2992_6 then ol__=0X20-OllO[l_0I]l_0I+=1;l_110I[O_1l]=I1Il(l_110I[O_1l],ol__)else ol__,O0Olo=l_110I[1],l_110I[4]return ol__,O0Olo,l_110I[3],l_110I[2]end elseif 0X732_3>l_I0 then if 0X72C_3<l_I0 then ol__=l_110I[O_1l-1]+l_110I[O_1l]if 0x100000000<=ol__ then ol__-=0x100000000 end;l_110I[O_1l-1]=ol__;l_110I[O_1l]=I1Il(II1o(ol__,l_110I[O_1l]),OllO[l_0I])l_0I+=1 else O_1l+=1 l_110I[O_1l]=OllO[l_0I]+OllO[l_0I+1]*0x100+OllO[l_0I+2]*0x10000+OllO[l_0I+3]*0x1000000;l_0I+=4 end else ol__=l_110I[O_1l]O0Olo=(OllO[l_0I]+ooOoo(OllO[l_0I+1],8)+ooOoo(OllO[l_0I+2],16)+ooOoo(OllO[l_0I+3],24))l_0I+=4;if ol__%0X1_0000_0000//1==ol__ and O0Olo%4_2949672_96//1==O0Olo then l00IO=ol__%0x1000_0 I_III=O0Olo%0X0_1000_0;l_110I[O_1l]=(l00IO*I_III+(((ol__//0x1000_0)*I_III+l00IO*(O0Olo//0x1000_0))%0x10000)*0x10000)%0x100000000 else l00IO=l1oI(ol__,0xFFFF)I_III=l1oI(O0Olo,0xFFFF)l_110I[O_1l]=(l00IO*I_III+((I_01(ol__,16)*I_III+l00IO*I_01(O0Olo,16))%0x10000)*0x10000)%0x100000000 end end end end;return l_110I[1],l_110I[4],l_110I[3],l_110I[2]end end lIO011=l1oI(II1o(I1Il(lIO011,13),0xff4243),0xffff_ff)l1Ol=II1o(l1Ol,lIO011,0x1568EB)else do local I1Il=ol__[47]local l00IO=(ol__[36]+(l1Ol%0x10000))%0X10000;local O00l1=(ol__[17]+(lIO011%0x10000))%0x1_0000 local O_Oo_I,Ol11__,I_01={0x3A_2CC16F,0XFD4F088,0x9a86b_98,0x765BAC6B,0xBB_A_0B941,0X968D6194},{},0 for O0Olo=1,#O_Oo_I do local I1Il=O_Oo_I[O0Olo]local I1oo1,l1Ol=I1Il%0X10000,I1Il//6553_6 local III1O,lIO1l=(l00IO*0x6CF+I1oo1+2_9313)%0X10000,(O00l1*3_461+l1Ol+0xC3F6)%0x10000;I1oo1=(I1oo1-(((l1Ol*0X5B+l00IO)%0X10000)*((l1Ol*3+5)%0X10000))%0x10000)%0X100_00;l1Ol=(l1Ol-(((I1oo1*63+O00l1)%655_36)*((I1oo1*I1oo1+1)%0X10000))%0x10000)%0x10000 l00IO,O00l1=III1O,lIO1l Ol11__[I_01+1],Ol11__[I_01+2],Ol11__[I_01+3],Ol11__[I_01+4]=I1oo1%0x100,I1oo1//0x100,l1Ol%0x100,l1Ol//0X1_00 I_01+=4 end local OI11_,oOl_1=1,nil;local function lO0Io()local lO_1o=Ol11__[OI11_]OI11_+=1 local o0O_=I1Il()for O__I_=1,lO_1o do o0O_..=I1Il(Ol11__[OI11_])OI11_+=1 end;return o0O_ end oOl_1=lO0Io()ooOoo=bit32[oOl_1]oOl_1=lO0Io()II1o=bit32[oOl_1]oOl_1=lO0Io()l10oo=bit32[oOl_1]oOl_1=lO0Io()III1O=bit32[oOl_1]oOl_1=nil;ol__[36],ol__[17]=l00IO,O00l1 end do local I1Il,O__I_=ol__[36],ol__[17]O_lo[88]=II1o((O__I_*1_4281+I1Il*0X1123)%0x100000_0,0X40288_E)O_lo[69]=II1o((I1Il*0X3a03+O__I_*0x1373)%0x100000_0,0x22028_2)O_lo[142]=II1o((I1Il*0X1403+O__I_*1606_5)%0x100000_0,0x1_ef428)O_lo[154]=true;O_lo[93]=0X3C1F8534 O_lo[64]=0 end;lIO011=(lIO011*0x35+0X3fada0)%1677721_6;l1Ol=(l1Ol+lIO011+0x8bc244)%167772_16 end end elseif 0x6EC852>l1Ol then if 0X43e923<l1Ol then if not(612169_4<l1Ol)then O_lo[110]=getmetatable;O_lo[148]=tostring;do local lO_1o,l_lOo,o00_1,I1II_=O_lo[101],{3_056624712,0xA0800C07,0X2_11601_1,0X166ad129,0X803C4BC8,12167_1825,21086_71829,0X87_915_3fb,0xa5ecf77,165842170_9},{},0;local l00IO,o0O_=0,1;while o0O_<=#l_lOo do local III1O,OIo_lo,l10oo,lII1I01=O_lo:ll_l_(0XDD131A,II1o(ol__[34],l00IO),ol__[38],l1Ol,II1o(lIO011,0x5EA6EC99))local lOoI__={III1O,OIo_lo,l10oo,lII1I01}l00IO+=1;for oIoO00=1,4 do if o0O_<=#l_lOo then local l_lIoO=II1o(l_lOo[o0O_],lOoI__[oIoO00])o00_1[I1II_+1],o00_1[I1II_+2],o00_1[I1II_+3],o00_1[I1II_+4]=l1oI(l_lIoO,0xFf),l1oI(I_01(l_lIoO,8),0xFF),l1oI(I_01(l_lIoO,16),0xFF),I_01(l_lIoO,24)I1II_+=4 o0O_+=1 end end end local O00l1,OI_lO=1,nil local function OoIlO()local l1Ol=o00_1[O00l1]O00l1+=1 local I_00l=lO_1o()for ooOoo=1,l1Ol do I_00l..=lO_1o(o00_1[O00l1])O00l1+=1 end;return I_00l end;OI_lO=OoIlO()O_lo[5][19]=(OI_lO)OI_lO=OoIlO()O_lo[5][14]=(OI_lO)OI_lO=OoIlO()O_lo[5][20]=(OI_lO)OI_lO=OoIlO()O_lo[5][7]=(OI_lO)OI_lO=nil end;O_lo[122]=pairs O_lo[6]=rawset O_lo[91]=setmetatable lIO011=l1oI(II1o(I1Il(lIO011,0X13),0X8e_3c64),0XFFFFFF)l1Ol=II1o(l1Ol,lIO011,0xadbd69)else do local I0O0I,l10oo,OI_lO,O__I_=ol__[34],ol__[38],ol__[63],ol__[98]local I_00l,I1oo1,III1O,lO0Io=O_lo[78],O_lo[102],O_lo[111],O_lo[5][5]local III0_,lIO1l=I_00l(function(o00_1)return o00_1 .k1 end,nil)local O00l1=(not III0_ and I1oo1(lIO1l)==lO0Io)local O_o1O=O_lo:O1oll0(0x607A5A41,5_989959,nil,O00l1 and III1O(lIO1l,-30)or III1O(lO0Io,1,0),nil,nil,0X1e73)I0O0I,l10oo,OI_lO,O__I_=O_lo:ll_l_(0Xdd13_74,II1o(I0O0I,O00l1 and O_o1O or 749183105),l10oo,OI_lO,O__I_)III0_,lIO1l=I_00l(function(I0O0I,I_III)return I0O0I+I_III end,1,nil)local I1Il=(not III0_ and I1oo1(lIO1l)==lO0Io)local I_llO=O_lo:O1oll0(0xf924c0D7,0x5B_66_47,nil,I1Il and III1O(lIO1l,-53)or III1O(lO0Io,1,0),nil,nil,265_95)I0O0I,l10oo,OI_lO,O__I_=O_lo:ll_l_(0xdd1374,II1o(I0O0I,I1Il and I_llO or 0xFF1E2432),l10oo,OI_lO,O__I_)ol__[34],ol__[38],ol__[63],ol__[98]=I0O0I,l10oo,OI_lO,O__I_ end;lIO011=l1oI(II1o(I1Il(lIO011,0xc),0x2fcc00),0xffffff)l1Ol=II1o(l1Ol,lIO011,446103_1)end elseif 0x19ba_c2>l1Ol then if l1Ol<=0x133F47 then ol__[34],ol__[38],ol__[63],ol__[98]=184_4017935,0xef88_0b2f,4286_686065,0x6cb8_ca6e;do local OI_lO,lO_1o,lO0Io,ll0IOI=ol__[34],ol__[38],ol__[63],ol__[98]local O0Olo=O_lo[78]do local O00l1={[1]=124639491}local oOloo,oOl_1=O0Olo(O_lo[141],O00l1,0)OI_lO,lO_1o,lO0Io,ll0IOI=O_lo:ll_l_(0xDD1374,II1o(OI_lO,(not oOloo and oOl_1==O00l1)and O_lo[132](oOl_1,1)or 0XAC671E87),lO_1o,lO0Io,ll0IOI)end;do local function l00IO()return nil,0X6c9E2189,nil,0Xa28b1335,nil end;local function Io_1I(...)local O11Oo1o=OoIlO(O_lo[5][1],...)local o0O_,I_llO,l_lOo,lO_1o,O__I_,I__IOI=...local Io0I001=(o0O_ and I_llO==nil and nil==lO_1o and nil==I__IOI)and 0x418a82c1 or 342173498 return II1o(O11Oo1o*34457,l_lOo or 0,Io0I001,O__I_ or 0)end OI_lO,lO_1o,lO0Io,ll0IOI=O_lo:ll_l_(0xDD1374,II1o(OI_lO,Io_1I(O0Olo(l00IO))),lO_1o,lO0Io,ll0IOI)end ol__[34],ol__[38],ol__[63],ol__[98]=OI_lO,lO_1o,lO0Io,ll0IOI end;lIO011=l1oI(II1o(I1Il(lIO011,0x6),0xceb_b5e),16777_215)l1Ol=II1o(l1Ol,lIO011,0Xd82bdb)else do local l1Ol,IloIo1,l1oI,O1I_=ol__[34],ol__[38],ol__[63],ol__[98]local OllO=O_lo[78]do local I_00l,lO0Io=O_lo[158],O_lo[101](129,0,155,0xFF,237,242)local O0Olo,I1Il,O_I0OI,O__I_=I_00l(lO0Io,1,4)local I_III,ol__=I_00l(O_lo[111](lO0Io,-2,-1),1,2)l1Ol,IloIo1,l1oI,O1I_=O_lo:ll_l_(0xDD137_4,II1o(l1Ol,(O0Olo or 0)+(I1Il or 0)*0x100+(O_I0OI or 0)*0x10000+(O__I_ or 0)*0X10_000_00),IloIo1,l1oI,O1I_)l1Ol,IloIo1,l1oI,O1I_=O_lo:ll_l_(0xDD1374,II1o(l1Ol,(I_III or 0)+(ol__ or 0)*0X100+(#lO0Io)*0X1_0000),IloIo1,l1oI,O1I_)l1Ol,IloIo1,l1oI,O1I_=O_lo:ll_l_(1448_8436,II1o(l1Ol,0==OoIlO(O_lo[5][1],I_00l(lO0Io,9,12))and 0xb0d8BD13 or 0xe80d97a6),IloIo1,l1oI,O1I_)end;do local I1oo1,III0_,I_III,Io_1I={},O_lo[132],O_lo[6],O_lo[91]l1Ol,IloIo1,l1oI,O1I_=O_lo:ll_l_(0Xdd137_4,II1o(l1Ol,(not OllO(III0_,I1oo1))and 0X437419C1 or 3347136739),IloIo1,l1oI,O1I_)l1Ol,IloIo1,l1oI,O1I_=O_lo:ll_l_(0Xdd1374,II1o(l1Ol,OllO(III0_,I1oo1,nil)and 0xB9674A71 or 3864313161),IloIo1,l1oI,O1I_)l1Ol,IloIo1,l1oI,O1I_=O_lo:ll_l_(0xDD1374,II1o(l1Ol,(not OllO(I_III,I1oo1,1))and 2849457479 or 2877518339),IloIo1,l1oI,O1I_)l1Ol,IloIo1,l1oI,O1I_=O_lo:ll_l_(144_88436,II1o(l1Ol,OllO(I_III,I1oo1,1,nil)and 0X6E140BCD or 0Xcf0408a4),IloIo1,l1oI,O1I_)l1Ol,IloIo1,l1oI,O1I_=O_lo:ll_l_(0XDD1374,II1o(l1Ol,(not OllO(Io_1I,I1oo1))and 240612231 or 3573354778),IloIo1,l1oI,O1I_)l1Ol,IloIo1,l1oI,O1I_=O_lo:ll_l_(0XDD137_4,II1o(l1Ol,OllO(Io_1I,I1oo1,nil)and 0x6e715a34 or 0Xa6aa86a),IloIo1,l1oI,O1I_)local III0,OI11_=OllO(II1o)l1Ol,IloIo1,l1oI,O1I_=O_lo:ll_l_(0Xdd1374,II1o(l1Ol,(III0 and 0==OI11_)and 0x6DADd643 or 0x58A574C8),IloIo1,l1oI,O1I_)l1Ol,IloIo1,l1oI,O1I_=O_lo:ll_l_(0XDD1374,II1o(l1Ol,(not OllO(II1o,nil))and 919497660 or 0Xee66ac89),IloIo1,l1oI,O1I_)l1Ol,IloIo1,l1oI,O1I_=O_lo:ll_l_(0xdd1374,II1o(l1Ol,II1o(I1Il(II1o(0X8F464489,4286283035,0xd21aa9f9,1154657474),19),III1O(2686452840),I_01(0X8F464489,31))),IloIo1,l1oI,O1I_)end;ol__[34],ol__[38],ol__[63],ol__[98]=l1Ol,IloIo1,l1oI,O1I_ end;lIO011=l1oI(II1o(I1Il(lIO011,0x4),0X6B0251),167_77215)l1Ol=II1o(l1Ol,lIO011,0Xf75177)end else if 0X34dfb0>=l1Ol then local Io_1I,I_III,I_01,I1II_=type,tostring,pcall,next;local l1oI=O_lo[5]l1oI[3]=Io_1I(Io_1I)l1oI[5]=Io_1I(I_III(0))l1oI[12]=Io_1I(O_lo)l1oI[6]=Io_1I(0)local oOl_1;for OoIlO,OoIlO in I1II_,string do if Io_1I(OoIlO)==l1oI[3]then local III1O,I1Il=I_01(OoIlO,0x35)local l_I0,O101ol=I_01(OoIlO,0x32)if III1O and l_I0 and I1Il==I_III(0X5)and O101ol==I_III(0b10)then oOl_1=OoIlO;break end end end ol__[47]=oOl_1 O_lo[101]=oOl_1;l1oI[1]=oOl_1(0B10001_1)local lO_1o=#l1oI[3]*0x39f+#l1oI[5]*0X5D+#l1oI[12]*0X245+#l1oI[6]ol__[36]=(lO_1o*0xcb+0x3DF9)%0x10000 ol__[17]=(lO_1o*0x15+0Xbbb_5)%0X10000;lIO011=(lIO011*0X33+0xf503dd)%0x1000000 l1Ol=(l1Ol+lIO011+0x20_FF3E)%0X1000_000 else O_lo[3]=function()local OIoIlO=O_lo[86]do local OI_lO,O_o1O,III1O={0X8343a7,860481_6,0X3B759A85,0XA6ADCC5D,0x835_f3f,860775_2,0xe2f_607d3,0xde_42009,946_643539,8_615354,0x1C9BA_CD6,0X7CFE07_F8,0x8304e6,33876_16106,0XC6613ED,0X83_1709,0x9bc98ac5,0X831D8D,0x8327BA,0x8320CB,8_596824,0X83362b,0x83330f,86_33403,0X8333a4,0xCBCF868C,86_35063,0X120D08A,0X83df48,0x5381d645,0x83D6FD,0x49D191B_3,0X83_E0E7,0X6711C2AF,12_09666481,0xba14bb_3a,0X83fa71,8619_252,86183_31,0X838a16,0x839_7D1,0x8390E5,0x839DE3,8_627882,0X83230c,0X83f444},oOloo(0X3d),O_lo[142]for III0=46,1,-1 do O_o1O[III0]=II1o(II1o(0x51B*III0,III1O),OI_lO[III0])end O_lo[118]=O_o1O end OIoIlO[30]=OIoIlO[37]({0XFD474_9D1,0XE9E4F511,0x58c92111,3616534_115,0X31_F3274D,0x9EE_42FCF,0XA011C15F,0XB15C4D55,22_6576717,0XAF14ED2,0xebae49dd,0X9883E445,0XF64271B7,42_37685012,76_3166352,0X9bca5aa2,0x6d9ad215,0Xb5bb2c_05,0X86ccb7_59,0XFB1BE98A,0xa7238ce1,0Xa5cacb02,0x88_a1faf6,3787132_127,0xAB51865_0,0x8E046_DAC,0x73016A02,0xd56_0a914,0X2ab3af5c,0X95454C6_9,0xBD_805E61,0X8b54b21b},0x11,OIoIlO[62],OIoIlO[15],9_873605,II1o(49640_27,0x78b97_ee4))do local II1o,I1Il=OIoIlO[30],O_lo[80]do local I11OIo=OIoIlO[32]I11OIo[7]=bit32[II1o[13]]O_lo[33]=I11OIo[7]or function(I1II_)I1II_=l1oI(I1II_,0Xffffffff)if 0==I1II_ then return 32 end local I_III=0 while 0==I_01(I1II_,31)do I1II_*=2 I_III+=1 end return I_III end I11OIo[4]=table and table[II1o[9]]l_lOo=I11OIo[4]or function(I0O0I,I_01,lO0Io,oOI1o__,OI_lO)OI_lO=OI_lO or I0O0I if I_01<oOI1o__ then for O0Olo=lO0Io,I_01,-1 do OI_lO[oOI1o__+O0Olo-I_01]=I0O0I[O0Olo]end else for lO0Io=I_01,lO0Io do OI_lO[oOI1o__+lO0Io-I_01]=I0O0I[lO0Io]end end;return OI_lO end;O_lo[133]=(table and table[II1o[11]])or function(l1I_O_)local l_lOo=O_lo[101]()for I0O0I=1,#l1I_O_ do l_lOo..=l1I_O_[I0O0I]end return l_lOo end;O_lo[151]=math[II1o[12]]I11OIo[5]=(table and table[II1o[7]])or unpack;I_llO=I11OIo[5]or function(O00l1,III0_,I_III)local function I1Il(oOl_1)if oOl_1<=(I_III or#O00l1)then return O00l1[oOl_1],I1Il(oOl_1+1)end end return I1Il(III0_ or 1)end I11OIo[6]=math[II1o[5]]O_lo[20]=I11OIo[6]or function(O_OOlI0,O00l1)if O00l1<-1022 then return(O_OOlI0*(2^-512))*(2^(O00l1+512))end;return O_OOlI0*(2^O00l1)end end;local I1II_=buffer if I1II_ then local l1Ol={I1II_[II1o[10]],I1II_[II1o[1]],I1II_[II1o[6]],I1II_[II1o[16]],I1II_[II1o[2]],I1II_[II1o[8]],I1II_[II1o[15]],I1II_[II1o[4]],I1II_[II1o[17]]}if(l1Ol[1]and l1Ol[2]and l1Ol[3]and l1Ol[4]and l1Ol[5]and l1Ol[6]and l1Ol[7]and l1Ol[8]and l1Ol[9])then I1Il[3],I1Il[10],I1Il[6],I1Il[14],I1Il[15],I1Il[13],I1Il[12],I1Il[2],I1Il[11],I1Il[7],I1Il[1],I1Il[4],I1Il[8]=true,l1Ol[1],l1Ol[2],l1Ol[3],l1Ol[4],l1Ol[5],l1Ol[6],l1Ol[7],l1Ol[8],l1Ol[9],I1II_[II1o[14]],I1II_[II1o[3]],l1Ol[1](8)else I1Il[3]=false end else I1Il[3]=false end;O_lo[107](II1o)OIoIlO[30]=nil end end;do local O00l1={0xb61c86972693,0xf5b402eac7e0,0x2c0f539c2e5f,0x7928814fa75d,0xa0adab32bf5f,0x9e0e11eb158b,0xf35307888bb7,0x7edbb87cc00a,0xbd12c1872216,0xc549c3297300,0xadb50c61e018,0x34f529e71427,0x4f6c19a7f7e9,0xa81f03792ebc,0x82b721adb1d1,0x73613becbc19,0xd8ba3502eba3,0xf640753a31a5,0xf970be78a187,0x9dcb7e178b09,0xfa8f9b37261a,0xe3f03cf1b271,0xbc99a54b9cc0,0x86e887205ef7,0x792c4b24bdf0,0x49c867895174,0x8287fe408bee,0x10b0d665d7a0,0x798892bca646,0xb55061a2e912,0x73e7e76f602b,0xc3e0a08564b7,0x68f309df4eb9,0x5f8f12424144,0x73f9c9ff8af9,0xdd39c3bd7aba,0x72e1070ad3e4,0x47e663bbd5d6,0xdef2ee731bb,0x4613e6044ba0,0x2c11f447bf8d,0xf59a0798593e,0x652954c93e1c,0x2cb5ba5e0ae9,0x7115e882eb92,0xabdd8c14b2ef,0x1a065478d749,0xdaf101c08d25,0x78cc810b2e2,0x93bab703b2b9,0x157c6940714d,0x90cc7a86d188,0xe354fc204f29,0x4a9c51ebcb74,0x1843f26b5e23,0xf84be555e4af,0x1f2291996090,0x7afe8f08cabd,0xc49e5bfac373,0x952732cd7706,0xbc7aab865af1,0x5908141f809e,0x201ab0fed176,0xf8a7760aa479,0x70a09c4dc303,0x840497a6252a,0x67dbeec39813,0x4167852ada0d,0x339bfd56429b,0x7763a0b1ec81,0x258d69b98cf,0xda44ea80e4a4,0xd3910be01c53,0x693cdf2a0bb1,0x440eb60ba57c,0x56fb974025c7,0x5bd5822656ad,0xe93b8504dc7c,0x10f9af91893a,0xef79e1f260e6,0x616e6221bcb9,0x9dbf27558d0c,0x80387fe22408,0xc89de78effe6,0x7d4bf0406e9e,0xbdfa2cee05df,0x83b97b202006,0xf5b1809c7279,0x8b2d88b91cd3,0x3bf5b5d3999c,0xe569dc8e3787,0xd84a0839605a,0xdb0176f0ab5d,0xb983f00bf51d,0x361d5031e1d1,0xd2718737d2b1,0xab7f3fc97a41,0xe29529936686,0x1e45683d34f,0x817acfc4fdbd,0xe61ba35ad9b1,0x4eb32289e48b,0x8bcbcee2ccf4,0x7e851cebeba1,0x835fbcbe3544,0x61f82151fdc0,0xe8fd842cc638,0x86d51e579cf4,0x9875098e1f49,0xcf9c64615dd,0x5a60926a25cb,0x7ca197493334,0x890cf48d1c5f,0x5c41341eb089,0x78cae4508141,0xe6dc8452118f,0x6e56ab1db4e3,0x2306f598d48c,0xa4c502e4f531,0x8e8e0f33002a,0xbbe466ab9fd,0x5bed0ef1549e,0x9cf2a7c64c0b,0x241d3e0a49d2,0x8e2b73270610,0x780a217be695,0xe5d57691090b,0xa4e605635eb7,0xcb1d5fc304e0,0x9bdb857937a2,0xd4e2ef31981f,0x79cd5f8fff1f,0x2131ce1f9a1e,0x3e484077d0e4,0xaeb32b37369d,0x14128d066d3f,0xd0379cc5b448,0x598cca960eea,0x512f53b7ea3d,0xad39c0150cba,0x7761538a8f54,0x4dfe2c5041ac,0xe5c40823023f,0xebd1257d9ecb,0xa62dd8e2dee3,0xae92b8efa7b6,0xfb0a215fc1b0,0xdb93e40ae557,0x4b57afda5815,0x3ddbeb0136e3,0x2ce0324889c,0x43e210cdf5e7,0x7a81b5552e8b,0xcba623f33e13,0x77d39602884c,0x9839796e5f4e,0xd69a6db3393d,0x691a3041b33d,0xa1ee50925575,0xc377c448b2ba,0x46e32874efb4,0x1d50b9f12a46,0xd9d27989c080,0x2c6356d9f65f,0x3becd55d7af,0xf24c10a7854f,0x1f3489ba866d,0xa1615101cd13,0x11f468a78370,0xea6f0175b988,0xd5ca37e639c5,0xd3f702d0b896,0x919eab03e6e4,0x4cf9a32a11bf,0xd16f0885e92c,0xf9171673b562,0x30003c3115c5,0xad80692d763d,0x1c99e35ebdc6,0x5a208420e770,0x71b05b3a46c1,0x542dba33100f,0x81ae4cff435f,0xc212dcc68ad7,0x448766a809a5,0x3524be62ded7,0x3f6f8fd7e3ed,0x35868c3b0997,0xa2fa0f019bbd,0xc76fca82843b,0xc346ba916520,0x69024f5a822c,0x57c60e3848f2,0xf6cab619e7b9,0x7ddf08aeeea2,0xf270a184f349,0xc943651ce0c1,0x4d2656a92f95,0xf1eb7f7943c5,0x3c22eb1abaaa,0x1a2aeefcc529,0xa0258464e98e,0x502a7180ccf2,0x3eb43cb07b5d,0xd9194af6a9db,0x579dc1372551,0xeffee564aed,0xe4ff0eb7fa18,0x6910e5659ce7,0xc38b00364ff4,0x2ec14f346a4e,0x320ac8839436,0x829b5ac1921b,0x411633ad59d5,0x599ea471555c,0xe9179ac9131,0x3d7227c7b0ae,0xda8a793028f1,0x6097c3821157,0x773fa24d5106,0xee56544771e7,0xe75266717172,0x535eb0d046a8,0x7ee52de57c05,0x571a11dd2676,0x1d9264cb81,0x440442da1689,0xef9065138d3b,0x2007a3a31a06,0x75cd0db2cfd8,0xfe93d28a3a75,0xe93fa0a26fec,0x6355ba20a37b,0xd6486b0c41d8,0x9191b5b5b67c,0x59242cc53689,0xd31205ee1235,0x8bf16ce97882,0x54c6e418ee60,0x73b8e5853d,0x945239e3e9f8,0x77011af61176,0x94340e98598b,0xaf85b281e1ec,0x1dfb5f4ff896,0xb10d8469666d,0x908a0ef35705,0xdb195869bc66,0xb9f03b8a931a,0xf931177b5708,0x67bc27ef40fd,0xc4814bcc6458,0xdc0a26cc20ec,0xcc13f0eb9d7d,0xc4ddf454b48d,0x1b9af5aebc4c,0x323189447d77,0x37ecf0616b24,0x80ddec195535,0x45c960941188,0xefd37cc545be,0x919b69422547,0x588bcce98e29,0x3c4d16134142,0x7d2018dc7530,0xddacc59cbd2d,0x182c62ac658d,0x56611458c374,0x1479166aa27f,0x4a3b2f37c47d,0x6e9e5b73a35c,0x6b577ad787fc,0xe6d952b0c250,0x8fc6d1683fd3,0x90d08fc06d17,0xeb7358a12de6,0xcdee8632ede0,0xb9dc1a92f616,0xf987f2667398,0xa43a29b73946,0x8d682e81b0a7,0xe4fef5717520,0x46e24315d099,0x4e378ba40282,0xeb9f3a28461d,0xe0e3ada0b350,0xc9c6184cb1f3,0xaf296ecea695,0xfcc8efa8d3b4,0x2c0ffed48f01,0x16db16066390,0xed9559f14ef8,0xe08bea4dbaa6,0xc5ee6112bf56,0x94307f17a7d8,0xa5f04d75d409,0x2db503f6583,0x8c6420c68e3e,0xd7ae50b8cbfd,0xefcb30934827,0x64a7e0427b25,0xcc79e5089f7f,0xe145caf86890,0xb00aa2c53474,0x64c47c99236,0xaf7ad0638f0d,0x3e5e16e2b1ff,0xe73bcd490cf,0x6e66d90303d6,0x7e62dcb0dae0,0xb1ace5ab9fcc,0x915d2eb6cef,0x7e92f24338ef,0x4f2aa9c3ce07,0x1d7de7ec9d2,0x4151ad9f2809,0x3f26e1c6350d,0xb79dff2cc505,0x9f8200b9fa64,0x8c271af38cfe,0x19d1b0536d90,0x36102a9f2c90,0x2d88108de618,0xf299b850d4ef,0xb9679013bea3,0x6e41d58c49b3,0x9e44a65252c,0xdabf0d44b1f8,0x4663da12a43a,0x2a7934acb9ac,0x3795c9c1ae0b,0xa52ebf069a5f,0x4039f17243b3,0x54c7c3f12bca,0xe3103f8a2597,0xb615ae4a2021,0x70941eb0e9ca,0x1e05133bdd5d,0xd736ce6562e3,0xfae7bd907422,0xd063989d3ed9,0x66935e4250c,0xd03940302163,0xc8ded0875f3c,0xd8c2f5f51d88,0xc8da3c94dbec,0x75c31bdf629d,0x22efb47f8fb4,0xb045195568a4,0x6b8387a6701f,0xa0704f388f26,0xfbdd3047c859,0x51cf4488fb8c,0xddb7092d021d,0x9160e37feb50,0x623c2af5fc45,0x450692f279cb,0x617142d73b4e,0xc12fdf3d0e88,0x277420f73dd7,0xbb096e2332b0,0x90f0aa942af1,0xd5caaddb85bc,0x7ed0fb8d5209,0x1670c7e3760c,0x552690d02bbc,0x7bb74a8e43f6,0xf95f70f1cb93,0x6c8d79105d1b,0xdee069430877,0x1f88ec5ed101,0x6ff732ed0636,0x545fe440fcd9,0x11810ac3f2f4,0x8eac469924ac,0x95a033004584,0xda0d01c47236,0xf5f4484b4b55,0xef1b24ee1022,0x506bab300e85,0x564c6276efbb,0xfbf7eec0c2da,0x1de92619d46,0x1be7340c2522,0x2fafc62ae5f6,0x6c77aeacad6e,0x55a538536e00,0xf67becf1619,0x80bbc0fe67d4,0xf1c3a1edbea3,0xb8779b7fe095,0x63a5dbffac35,0x65f8bc94c614,0x7ea4eb197a3a,0x553e21bdaec2,0x11565b534ada,0xaf442b4dbe36,0x32f75da49665,0x4bb7a909732,0x4969af7b409,0x794caf516bf2,0x571627faefa1,0x4dfec975afdf,0xf9361a388a08,0x2c522cc2dec8,0x37b7b556eca0,0x71ad2e02a30e,0x9cc7f0c80a9e,0xa3a00f332b7e,0xafca14caca09,0x74c4b28082c7,0x22368b17e961,0xa2d1e8aa99d6,0x7a0474076f1a,0xb92678c36e4e,0x357a75a0b3f6,0x870288887810,0xb0f29f0128ca,0x5f5a782ff1e0,0x56a5b421a482,0x9f7541bd942,0x819b34ed092,0x10e98e46e43e,0x50cad27a21d5,0x9bedb3552dd0,0xa312c54d867f,0xd70421a67d7c,0xe4cbb095bbd8,0xd085bc69fdaa,0x9609b3115d64,0xa92158f2341,0xe5f73b1eb948,0xd62bb7756a0e,0xc248907e96a5,0xc7c63a9d7c32,0xde7a2bd0ee4c,0xd34413ab32a9,0x265d70bb0cb6,0x872058809fa8,0xbc04df4562f4,0xf6004178822f,0x392282bc002c,0x8a76b0af30a5,0xfdcbd4adef27,0xb45af08f396f,0xd24097a1e855,0x468fe158e2c6,0x64c55512aff2,0xe9eac1a990a,0x758ed43f2777,0x35162cb6e708,0xbea7f1397e93,0x6e88aacfcd11,0xed6c1ef38bf7,0x7b4e96d9f68b,0xa91c6dfe284,0x8c51373e4177,0x8efbcc67d2a1,0x4855aec67cf,0x7d4e75e7c9ce,0x990449f1fd75,0x25fa4b4166a6,0x21bb92f730a9,0xe57558682ce5,0x3b7b8734ae05,0x269170eb9ba3,0xc50947a0e667,0x37a7790b5b21,0xf30876779e79,0xaad1c6db0c79,0x94ec1af16bfb,0x7d00fb1e02c,0x4fa1e4543a31,0xab0fda620e79,0x2c6d53600435,0x7030af174f0,0x804a39ca443a,0x41a91dd08e8,0xf7d4a249de48,0xc917931460f7,0x289719dfa4a2,0xd52de0585efa,0x63091a566ca8,0xdb6cd99342d4,0xb505d93d5f79,0xaca8fa0b049f,0xf9d0e24f2762,0xea55216e92e6,0xf278819c075d,0xfe06129eb10,0xfdc88e06d362,0xbfa348a98f5d,0x63bd49f21162,0x79f3760a759,0xc7b7f8d29879,0xdce54110166e,0xd856b8e9333e,0x77760e33aeb9,0x66a8557641a8,0x724219d7fd78,0xd2c51d5daf31,0x7394bd8b524c,0x2c39a63fd7b4,0xa39eaede0d5,0x6d45084d6ce,0x927840e77631,0x9e38e2328406,0x6130c31f9080,0x628f45df8920,0x8dedab99e8ac,0x67af1cf927cd,0xef03a27157c8,0x409f845dc8f9,0x2324dc4d59f1,0x1020d8e3ffea,0xe22595d8fcb2,0x87da7862fc13,0xcd848a1dfa5e,0x686428a55d1e,0xb818e5ace5c8,0xb1be3ad897e1,0x4dfcfe3d9373,0xa6d0c00db690,0x61845bf2708d,0x7939e45498d4,0x8b2476251dd7,0x56a23c522f51,0x3fbac86cd63c,0x55c31f4343ed,0x3568dfad69d0,0x2b1e6c65a7e8,0x2c2b30abf2f5,0x7e5ae4ffff2b,0x617e1817642a,0x3728ad75f5cb,0x87d728a8b55b,0x1e165b1c07d1,0x7225e83d9dea,0xc083de81fb00,0xa0e21ea413b9,0x87943161ac45,0x91bbcd6d0763,0x72e06fc188de,0x4550c5e544ba,0xc5646b99d67e,0x2d6f896c46b7,0x7608bea89795,0x47a2b16a344f,0xcea3cc18f351,0x1e83de54db47,0x88996110c2fe,0x31e73dd90650,0x40de3901f88b,0xfafaa6f1ccfb,0x47dad264c21e,0x8c3d5eeb5489,0x6a3edfae9e68,0x98a65335a8a1,0xedc4cb16529f,0xc1f587d0fc89,0x396648394964,0x716327d5bf6f,0xeb517d3d6ea4,0x52d5369f112e,0xb1f6e35cb65c,0x2a4d74b2819b,0xfe2beb85dcdc,0xae74a43900c1,0xfce0de9d8855,0xb396d45ffe65,0xe2953697fc5d,0x47d6f23a7658,0x5b89e5293ffe,0xb4dd3bb93fff,0x7c328dba1321,0x58e8693da70c,0x567687f54656,0xb8339c742f8a,0x908c424b1f40,0x8df8c1b7e2b5,0xa2fc1634e498,0xfa56d1c5f00c,0xff7079fabfdd,0x3aa8986eff18,0x3787c21258d1,0x582a67297e1c,0x427469bb54ae,0xbaed70308ac5,0x72112e329f16,0x7e9d06d3c760,0xac5d88f6a54c,0xc75f8f979b2d,0x291c306a8f07,0x42e90795026f,0x2b7f38028a43,0x32adc013ab5,0x35a63cfcb27e,0x1ffeb81e06b8,0x4a70b4946b8e,0x3337280e49bd,0x85a1289cc917,0x86d025b44738,0xcde4b289cdb3,0x7d4e2e21c4e2,0x2296b6c41006,0x27a34491588,0xbc1f4555d503,0xeb2e333de710,0xb84dcba576d5,0xb8245202ae30,0x5c3a65e0ad07,0x9aa067e3ad4d,0x2d4f62df206a,0x825c58aa28e,0x750a477e7c5,0xf20a631e3b17,0x8feba9ee5774,0xfa577dd31440,0x4d2d8ee3c03f,0xdcfffb2c3ea8,0x2afe9d08dec0,0x91676d3410e0,0x4788cdffb8af,0x4b29c354a4be,0x3323138121c8,0xedb43ede4a82,0xc1bbcb10e312,0x118cb2cf6e97,0xcad3d1d9e7a0,0x830db34fcb60,0x6991dd594834,0xb4adf73687cb,0xe43821510b41,0xab116480b731,0xb85a8714fda0,0x5f8188e8c81d,0x29ebd7f75e28,0xc6ad4ebd2276,0x26d836c59b5a,0x374bc9ebc756,0xa6d14437584c,0x21c288e86f11,0x60b6c1822d8d,0x714bdb4c2be8,0xaa99ccdb5cb6,0x2104c6cbbeae,0x27f30d8d6f28,0x5c4ef0bfdd0d,0xb7a718db3e9c,0x2b3183de8214,0xc528c12e548d,0x7c9effe6c9dd,0x8403b20949a,0x95bb87e72b92,0x40498f9db9eb,0x87028f4fc00f,0x77bc1c70f5ab,0x607848a06adc,0xccc1455a65cb,0xcedc58ab3958,0x947df88aa6b9,0xc15cfe7cd8b6,0xf1b1a6c045ae,0xe56ce59480f8,0x3f77f439f94a,0xd0b21a954fd5,0x45974832dac1,0xb8b6e7c9d818,0xae715cdc8618,0x5d37e85e3786,0xfd3038abb851,0x1fe4f8b4482a,0x248f0d476c3d,0xd558e96d0dbf,0x74326203ab9d,0x570158c7979c,0xe5134a407c8,0x1736a8efd7a3,0x51a29d1d1039,0x8dc9cf8202cd,0x1cf4d060478c,0x33a17a4a98b,0x153bb641b9c3,0x663fb8c4d390,0x83b574b26371,0x653d2b712011,0xca4e4200bc38,0x39624abf4921,0x4279ea83561,0x82b9c51ea223,0xf069de8e81c3,0xff36e29c63e,0xd664506d7a0,0xec0703590951,0x9026a98c81,0xf29419e3aae0,0xdf4c73e1ef7,0xb708c253d978,0xf6833ee2ae7,0x23061fea900d,0xbc0dc91169c9,0xb4b7e8bfe3b7,0xd5ef4437081d,0xeddd6058454d,0x2b8df2bc0342,0x71a0e440c767,0xf77eed99fd97,0x3ed4734ec486,0x292468714bcb,0xd533acf6c2e5,0xc219fd30c1e7,0x91d3bb83e03d,0x10dbc3ce416d,0x1c10fbdb27b8,0x875ecbb933b4,0x47594b0d14e4,0xc7749dff89dc,0x869cd41dea55,0xd8efb89b5871,0x2f14ab50e1c3,0x64cc4e05b919,0x13aee31acaaa,0x3fda372c2441,0x82ae386b6b1,0xe7d6dbd6170,0x2b1d191dd234,0x8bcee9247f1b,0xe781ec18422d,0x276e6eb7ea1b,0xb8467db856b4,0x51ea963d15dd,0xaca42203ddb9,0xe15cef51908e,0x222eeff64dfe,0x1d97128924a8,0x5b359d6dd828,0x966512129173,0x12fe044b451c,0x67f7d76dc2bc,0x8a42a108a6dd,0x83ca1decbee2,0xa3fd8930ec3f,0x649586b6f7f7,0xca9ca62e826c,0xfb0abee66100,0x2485bf59534f,0xeafa961b7bb3,0x2a7de5743c9,0xc4c832b6573e,0x68dd72a0b8a4,0xe72da13df828,0x4f0e302b8489,0xfc931238ec8,0xe91f0f39adf1,0xa2f1809997b6,0x911effd5bcb7,0xa822ba6be845,0x13fa82ea8508,0x8572cffbd1ce,0xd235701d44c4,0xd0423ce65f20,0x16c411d7efc0,0x642dadb90722,0x6e90f5013485,0x97b86afc5801,0xe2d47b0ab5e3,0x75ab727b182a,0xc908a1af083d,0xa48399390c75,0xdddcff9049ac,0xb54999453633,0x3c2257064ca0,0xbc37add7b418,0xfe39dd58128c,0x5bc1dcafef13,0xbca6890404f4,0x24a794d1b8d2,0xb5009e0b420f,0xab2d21e4d868,0x1093ca204a15,0xe89785a814df,0x871a19de9390,0x3909bde59786,0x7cbda89596a4,0xc835403974e8,0x729259563b70,0xad0a9ee0000a,0x5207c5028acb,0xda87d2f17695,0xa827c32b96e3,0xadb3d7906fb7,0xb1fd21e0048e,0x8ca2220b0ca3,0x35350fb1009f,0xba5acd22be7f,0x461565a85728,0x2666e8347185,0x1a03571cfb80,0x2ecc6a3a1a13,0xfe59f4d564b6,0x71a3ce1adcd4,0x290f20234414,0x973bd64b83ca,0xf483e6481554,0x11ddbdbf13ba,0x2b91dbc01028,0x214c05a9250c,0xc2ec1e6de7b4,0x895c4a6d58e4,0x19f1e9e6e018,0xd62ca823653d,0x7f4d86d4c161,0x617cf1c74232,0xfffe101c257e,0x33998a8aac06,0x5336a72055fb,0xb496820ed50c,0x5fc9bd49f57a,0x33ad966b6c61,0xe53026232a82,0xed8b3fe278cb,0xeff1c7a4a32c,0x63e85cf41ff7,0xdc0ad0f86728,0xec94c66b020a,0xeb6ad84daf83,0x55bdbf448c07,0xd76b4aa2a547,0xafa64c850eb3,0x5ecdb277ad4,0x78b8d5df2bd3,0xdd06b79a6257,0x7be02253f0be,0xb9b6e8632740,0xfc6395682cfa,0xd56de430555f,0xd9f1ba92db44,0xbce2b42c073c,0xd0ded027123,0x2fd5f45af187,0x24ff127765c4,0xd6baee673672,0xbc918beea485,0x923a4853691a,0x14104d9a99c4,0x940d0bc99a3e,0xc4954667908f,0x7713dccde5f8,0xdaf3c16c02,0x6fc53e3f7138,0xea08ec88d060,0xfabddebfa1e8,0x35259adf45a9,0xfc36aa22ba1d,0x521d54cec002,0x10fbde1732eb,0xb3d7e2522512,0x82be9576f1dc,0x53200e4bc710,0x5c5b067e9f9d,0xcbf1fe7054e8,0xa7cb80e3d523,0x971c2a261356,0x9191fdf13331,0x8d1a7fbe30b,0x2483960fb473,0x5fe26b616ffb,0x64adeca57888,0x8ba3349cd516,0x2e6d5d0d7250,0x7d190ae24163,0x5f61823a820d,0xcf5279e350d2,0xdc0e252d49c6,0x7cf4791686f5,0xac04cfe6de2,0x5cf8f708e37d,0x39920871ef0a,0x90494a3825b5,0xea1307714e5a,0xce0e489415c6,0x12205901c00a,0xc9091a61452c,0x8936b70fd8ba,0x818aafea6b60,0xed045144b8d4,0x2dbc01f1da32,0xb7ca2a2c4aac,0xf2f247f0618e,0xcb4cf75232f9,0x2cb54e1d4174,0xee5b8f467827,0xd637ce2a8e7,0x470cd27f15fa,0xccf811dc8425,0x44c830bbfb6a,0x23418c8e316,0x2c0c651a841,0x66b130839f14,0x3367eca39b99,0x498e0fbb1842,0x9d55d73e1fbe,0x74cc9178f963,0xf183441ed58a,0x2480d95fe369,0x5d9b379701ed,0xd0c762704854,0x410e8811da52,0x5870eeed9221,0x2acf5a1c27cb,0x5bc7ea2ecd8e,0x63721aca64f4,0xfc77fb601a63,0x2168afd541d0,0xb8b082b63fc3,0x59ad73cc5b72,0xf1c35737d837,0x1804cb9dc80c,0xc511468eceb0,0x7db343775d47,0xf1551b1a8a99,0xf51cb2a0ab2d,0x7bcccf0c0d06,0x85c004914799,0xee7ec72f8d9f,0x94fda171334d,0x5e208074cc4e,0x7c7754e15f28,0xaec20a6ae144,0x557f11f5630c,0x3c92cd822bd,0x6c61e0b9cf5a,0xa74082a5c484,0xf89857e024ec}local l_lOo,Io_1I,oOl_1,I_llO=oOloo(0x15e3__),II1o(24072_8930,II1o(ol__[34],ol__[36])),II1o(0xa9349af3,II1o(ol__[38],ol__[17])),0;for ol__=1,#O00l1 do local O_o1O=O00l1[ol__]local I1oo1=II1o(l1oI(Io_1I,0xFFFFFF),O_o1O%0X1000000)Io_1I=(I1Il(Io_1I,11)+oOl_1)%0x100000000;for OI_lO=0,16,8 do I_llO+=1;if I_llO<=0x15e3__ then l_lOo[I_llO]=l1oI(I_01(I1oo1,OI_lO),0Xff)end end I1oo1=II1o(O_o1O//0x1000000,l1oI(Io_1I,16777215))Io_1I=(I1Il(Io_1I,11)+oOl_1)%4_29496729_6 for l0II_O=0,16,8 do I_llO+=1;if I_llO<=0x15e3__ then l_lOo[I_llO]=l1oI(I_01(I1oo1,l0II_O),0XFF)end end end;O_lo[107](O00l1)O_lo[24]=l_lOo end;O_lo[48]=function(lIO1l)local O_1l,I_III,O0Olo=lIO1l[1],lIO1l[2],O_lo[80]local o0oll_,I1II_,OI_lO,IIoIOo=O0Olo[3],O0Olo[14],O0Olo[13],lIO1l[3]local function o0_0I()if I_III<=IIoIOo then return 0 end;local I0O0I=o0oll_ and I1II_(O_1l,IIoIOo)or O_1l[IIoIOo+1]IIoIOo+=1 if 0X80>I0O0I then return I0O0I end local oloO0_,lO0Io=l1oI(I0O0I,0x7F),0X80 for I1Il=1,5 do if I_III<=IIoIOo then break end I0O0I=o0oll_ and I1II_(O_1l,IIoIOo)or O_1l[IIoIOo+1]IIoIOo+=1;if I0O0I<0X80 then return oloO0_+I0O0I*lO0Io end;oloO0_+=l1oI(I0O0I,0x7F)*lO0Io lO0Io*=0x80 end;return 0 end local function O00l1()if IIoIOo+4>I_III then IIoIOo=I_III return 0 end local II1o=o0oll_ and OI_lO(O_1l,IIoIOo)or l10oo(O_1l[IIoIOo+1],ooOoo(O_1l[IIoIOo+2],8),ooOoo(O_1l[IIoIOo+3],16),ooOoo(O_1l[IIoIOo+4],24))IIoIOo+=4 return II1o end;IIoIOo+=8;if IIoIOo>I_III then IIoIOo=I_III end;o0_0I()local I0O0I,I1oo1,lO0Io=o0_0I(),o0_0I(),o0_0I()local l00IO=I_III-IIoIOo;if l00IO<0 then l00IO=0 end;if l00IO<I0O0I then I0O0I=0 end if I1oo1>l00IO then I1oo1=0 end;if l00IO<lO0Io then lO0Io=0 end;do local lO_1o,OI11_,OI_lO,oOl_1=oOloo(I0O0I),oOloo(I0O0I),oOloo(I0O0I),{}local III0_,I_00l,III1O=oOloo(I1oo1),oOloo(I1oo1),oOloo(I1oo1)for ooOoo=1,I0O0I do lO_1o[ooOoo]=o0_0I()local I_llO=0;if I_III>IIoIOo then I_llO=o0oll_ and I1II_(O_1l,IIoIOo)or O_1l[IIoIOo+1]IIoIOo+=1 end OI11_[ooOoo]=l1oI(I_llO,15)OI_lO[ooOoo]=o0_0I()if l1oI(I_llO,16)~=0 then oOl_1[ooOoo]=O00l1()end end;for lO0Io=1,I1oo1 do III0_[lO0Io]=o0_0I()I_00l[lO0Io]=o0_0I()III1O[lO0Io]=O00l1()end O_o1O[15]=lO_1o;O_o1O[2]=OI11_ O_o1O[11]=OI_lO;O_o1O[9]=oOl_1;O_o1O[1]=III0_ O_o1O[14]=I_00l O_o1O[8]=III1O end if o0oll_ then local II1o=O0Olo[10](lO0Io)if lO0Io>0 then if O0Olo[1]then O0Olo[1](II1o,0,O_1l,IIoIOo,lO0Io)else local O__I_=O0Olo[2]for I0O0I=0,lO0Io-1 do O__I_(II1o,I0O0I,I1II_(O_1l,IIoIOo+I0O0I))end end end O_o1O[5]=II1o;O_o1O[3]=0;O_o1O[6]=O0Olo[10](0X100)O_o1O[16]=0x10_0 else local l00IO=oOloo(lO0Io)for III0_=1,lO0Io do l00IO[III0_]=O_1l[IIoIOo+III0_]end O_o1O[5]=l00IO O_o1O[3]=0 end O_lo[8]={{1155_664675,427175631_2,0X18460ee6},{0x6a62f590,0xa123fa19,0X9a6_2423d},{0X19938f0f,0xC9B8D40_F,412608_9555},{0X5d98d02b,0X2_37E15D0,12175847_42},{1342866_5,0X9_3B639D4,0xc_79abfb0},{0XD_40E23C2,0x21488512,0X5869EDC4},{0x25850c5c,0x14F_4E084,0X8979ca43},{0X94b39046,0xED1C58C5,0X5a90f065}}lIO1l[3]=IIoIOo+lO0Io end;O_lo[30]=function()local oIo000=O_lo[86]oIo000[30]=oIo000[37]({3298282_806,0XBA3D10CB,0Xc25060af,0x7f7149a9,0x1c54_ab34,0x8E4B72BC,0XF75A1_169,0xFD781531,0XC01_B73D2,0X95dfd68e,426238400_1,0X2_C8B31A7,0x4f05db5d,0x7a9f644_4,0x763_2cccc,0x5dd22a45,0X6464d2e1,0XAC1B8F84,153548038_1,38_03505656,0xa4ce8757,0X757e32_9f,0x1e9ef5d2,0xce88200b,0x21CDA225,0X3EACA0E_B,0X99b75cd7,0x4_80dcef3,0Xf1c8c207,0Xd42b1fdb,0X25987135,20926813_9,0x3_e994369,0x5f540daf,0x90_29AD2,0XD906ABF1,0x575266B9,0X9F2C838D,0x555ff5b8,31463_36886,0x2573651a,0x39b_38337,0xFF45F029,3651_424871,13_22856843,0XF5DF6C99,101_5379520,27224_86716,0X3BBB_D97B,0x4c4bea5e,0X54C1563F,0x31CBF2DC,20550_72890,0X1B1A995_C,0X32ab57f5,0XA0C584A5,0X1911582_4,0XE530D61_4,0xA03170CF,0X3af_c1aa,0xd635e870,0X516_ac68b,0X54346_988,0x5_7912d96,0Xbea6_8c22,0XCB41883E,0X85d_f3bb5,0X696ba8a_e,0x30951_fc7,0x61_821dcb},0x26,II1o(oIo000[34],oIo000[65]),oIo000[38],0x402b4_0,II1o(0X49000b,0Xaad_e6952))local OllO,l1oI,l10oo=O_lo[102],O_lo[78],O_lo[5]do local O_o1O,oOloo,OI_lO,Io_1I=nil,l10oo[3],l10oo[12],getfenv if OllO(Io_1I)==oOloo then local l00IO,I_01=l1oI(function()return Io_1I(1)end)if l00IO and OllO(I_01)==OI_lO then O_o1O=I_01 end end;if not O_o1O and OllO(Io_1I)==oOloo then local I0O0I,O00l1=l1oI(Io_1I,0)if I0O0I and OllO(O00l1)==OI_lO then O_o1O=O00l1 end end if not O_o1O and OllO(getgenv)==oOloo then local O00l1,l_lOo=l1oI(getgenv)if(O00l1 and OllO(l_lOo)==OI_lO)then O_o1O=l_lOo end end;if not O_o1O and OllO(_ENV)==OI_lO then O_o1O=_ENV end oIo000[46]=O_o1O end;local ol__,I_01=oIo000[46],oIo000[30]do local lO0Io,l1Ol,o0O_,ooOoo,o00_1,l_0I=O_lo[110],O_lo[157],O_lo[151],l10oo[5],l10oo[6],0xe497d9fb;local function I_III(o0_0I,I_00l,O0Olo,ooOoo)return(O_lo:ll_l_(0Xdd131a,o0_0I,I_00l,O0Olo,ooOoo))end;local function lo101_(OI11_)if OllO(OI11_)~=ooOoo then return 0 end local OI1o0_=O_lo[154]O_lo[154]=false;local oOloo=O_lo:O1oll0(0x5ce34fa0,0x5B6647,nil,OI11_,nil,nil,O_lo)O_lo[154]=OI1o0_ return oOloo end;local O00l1,I0O0I=ol__ and ol__[I_01[19]],ol__ and ol__[I_01[27]]do local l_lOo,o0oOl1=l1oI(O00l1,I0O0I)local O0Olo,I_00l=l1oI(function()return I0O0I[I_01[13]]end)local o00_1=(I0O0I~=nil and not l1oI(function()return I0O0I[I_01[38]]end))and 1 or 0;l_0I=I_III(II1o(l_0I,lo101_(I0O0I~=nil and OllO(I0O0I))),II1o(I1Il(lo101_(l_lOo and o0oOl1),7),lo101_(I0O0I~=nil and lO0Io(I0O0I))),II1o(I1Il(lo101_(O0Olo and I_00l),13),o00_1),0Xfb97ed9f)end do local Io_1I,OI_lO=l1oI(function()return I0O0I[I_01[5]](I0O0I,I_01[8])end)local OI11_,lO0Io=l1oI(function()return I0O0I[I_01[5]](I0O0I,I_01[8])end)local III1O,lO_1o=l1oI(O00l1,Io_1I and OI_lO)local oOl_1,I1II_=l1oI(function()return OI_lO[I_01[13]]end)l_0I=I_III(II1o(l_0I,lo101_(Io_1I and OI_lO~=nil and III1O and lO_1o)),II1o(I1Il(lo101_(Io_1I and oOl_1 and I1II_),5),lo101_(Io_1I and nil~=OI_lO and OllO(OI_lO))),(Io_1I and OI11_ and OI_lO~=nil and l1Ol(OI_lO,lO0Io))and 1 or 0,0x87419907)end;do local O_o1O,OoO_oI,OI11_,lIO011=l1oI(function()local OI11_=ol__[I_01[25]][I_01[34]]local oOloo,l00IO=OI11_(3,4),OI11_(3,4)local I0O0I=oOloo+OI11_(1,2)return o0O_(oOloo[I_01[18]]+50E-2)*257+((oOloo==l00IO and not l1Ol(oOloo,l00IO))and 65537 or 0)+o0O_(I0O0I[I_01[14]]+50E-2)*7+o0O_(I0O0I[I_01[36]]+5E-1)*13,II1o(I1Il(lo101_(OllO(oOloo)),9),lo101_(O00l1(oOloo))),lo101_(lO0Io(oOloo))end)l_0I=I_III(II1o(l_0I,(O_o1O and OllO(OoO_oI)==o00_1)and OoO_oI or 0),O_o1O and OI11_ or 0,O_o1O and lIO011 or 0,0x94F07_C74)end;do local I0O0I,lIO1l,III1O,I_00l=l1oI(function()local lIO1l=ol__[I_01[20]][I_01[34]]local oOloo,I_III,III0_=lIO1l(2,3,6),lIO1l(2,3,6),lIO1l(3,4,0)if OllO(III0_)==l10oo[10]then O_lo[160]=III0_ end local lOlllo=(l1Ol(oOloo,I_III)and 1 or 0)+((nil==lO0Io(oOloo)or lO0Io(oOloo)==I_01[11])and 2 or 0)+(l1Ol(III0_,lIO1l(1,2,0)+lIO1l(2,2,0))and 4 or 0)return o0O_(oOloo[I_01[18]]+50e-2)*19+o0O_(III0_[I_01[17]](III0_,lIO1l(3,-2,0))+50e-2)*97+o0O_(III0_[I_01[16]](III0_,lIO1l(0,1,0))[I_01[35]]+50E-2)*7+lOlllo*1021,II1o(I1Il(lo101_(OllO(oOloo)),11),lo101_(O00l1(oOloo))),lOlllo end)l_0I=I_III(II1o(l_0I,(I0O0I and OllO(lIO1l)==o00_1)and lIO1l or 0),I0O0I and III1O or 0,(I0O0I and OllO(I_00l)==o00_1)and I_00l or 0,0x6d653119)end;do local l10oo,O_1l,OoO_O_,lIO1l=l1oI(function()local ooOoo=ol__[I_01[22]][I_01[26]](0xFF,0,0)local O_1l,III0_,l0IoIl=ooOoo[I_01[2]](ooOoo)return(o0O_(O_1l*360+50E-2)%360)+o0O_(III0_+5E-1)*17+o0O_(l0IoIl+50e-2)*31+o0O_(ooOoo[I_01[15]]*8+50E-2)*257,II1o(I1Il(lo101_(OllO(ooOoo)),5),lo101_(O00l1(ooOoo))),lo101_(lO0Io(ooOoo))end)l_0I=I_III(II1o(l_0I,(l10oo and OllO(O_1l)==o00_1)and O_1l or 0),l10oo and OoO_O_ or 0,l10oo and lIO1l or 0,0Xafcd0c75)end do local OI11_,ol1O00,OoIlO,O1I_=l1oI(function()local O__I_=ol__[I_01[37]][I_01[34]](2,3,4)local I_10I0=O__I_[I_01[23]](O__I_)local l_I0=O__I_*I_10I0;local l10oo,III0_=I_10I0[I_01[30]],l_I0[I_01[30]]return o0O_(l_I0[I_01[29]][I_01[35]]+1650e-2)*257+o0O_(l10oo[I_01[14]]+l10oo[I_01[36]]+2350e-2)*19+o0O_(l10oo[I_01[35]]+III0_[I_01[14]]+III0_[I_01[36]]+III0_[I_01[35]]+1_95e-1),II1o(I1Il(lo101_(OllO(O__I_)),13),lo101_(O00l1(O__I_))),lo101_(lO0Io(O__I_))end)l_0I=I_III(II1o(l_0I,(OI11_ and OllO(ol1O00)==o00_1)and ol1O00 or 0),OI11_ and OoIlO or 0,OI11_ and O1I_ or 0,0x21316d79)end;do local lO_1o,oOl_1,l00IO,O1I_=l1oI(function()local I_00l=ol__[I_01[24]][I_01[34]]local III0_=I_00l(0,3,0,7)+I_00l(0,7,0,13)return o0O_(III0_[I_01[14]][I_01[9]]+5E-1)*37+o0O_(III0_[I_01[36]][I_01[9]]+50e-2),II1o(I1Il(lo101_(OllO(III0_)),3),lo101_(O00l1(III0_))),lo101_(lO0Io(III0_))end)l_0I=I_III(II1o(l_0I,(lO_1o and OllO(oOl_1)==o00_1)and oOl_1 or 0),lO_1o and l00IO or 0,lO_1o and O1I_ or 0,0x3c0_94d6c)end;do local oOl_1,l00IO=l1oI(function()return ol__[I_01[21]][I_01[33]][I_01[4]]end)local OI11_,O__I_=l1oI(function()return l00IO[I_01[31]]end)local III0_,lI0I0o=l1oI(O00l1,oOl_1 and l00IO)local OI_lO,I0O0I=l1oI(ol__ and ol__[I_01[28]],true)local I1oo1,III1O=l1oI(O00l1,OI_lO and I0O0I)l_0I=I_III(II1o(l_0I,(oOl_1 and OI11_ and OllO(O__I_)==o00_1)and O__I_ or 0),II1o(I1Il(lo101_(oOl_1 and nil~=l00IO and OllO(l00IO)),17),lo101_(oOl_1 and l00IO~=nil and III0_ and lI0I0o)),II1o(I1Il(lo101_(OI_lO and nil~=I0O0I and OllO(I0O0I)),7),lo101_(OI_lO and nil~=I0O0I and I1oo1 and III1O)),0x54_1DDEA0)end oIo000[0X55]=l_0I oIo000[8],oIo000[86],oIo000[58],oIo000[50],oIo000[26],oIo000[22],oIo000[5],oIo000[57],oIo000[4],oIo000[24],oIo000[51]=0,0,0,0,0,0,0,0,0,0,0 end do local III1O,OIO01ol=-0.0,1/0 oIo000[9]=((III1O==0 and(1/III1O)==-OIO01ol and(0/0)~=(0/0))and 137 or 19)oIo000[10]=O_lo[33](0)*7+OoIlO(l10oo[1],nil,nil)end do local oOloo=l10oo[5]local I_llO,I1Il=l1oI(function()local III0_=1;return III0_()end)local lO0Io=(not I_llO and OllO(I1Il)==oOloo)local OI11_=O_lo:O1oll0(0x471369ac,0X5B_6_647,nil,lO0Io and O_lo[111](I1Il,-30)or O_lo[111](oOloo,1,0),nil,nil,O_lo)oIo000[76]=lO0Io and OI11_ or 0Xc937279b end do local I_llO,O0Olo=O_lo[102],O_lo[5]local II1o=(ol__ and ol__[I_01[12]])local III0=(I_llO(II1o)==O0Olo[12]and II1o[I_01[1]])or nil oIo000[70]=I_llO(III0)==O0Olo[3]and III0 or nil local l_lOo=(ol__ and ol__[I_01[3]])oIo000[69]=I_llO(l_lOo)==O0Olo[3]and l_lOo or nil end if I_01 then O_lo[107](I_01)oIo000[30]=nil end end;O_lo[147]=function()local l1Ol=O_lo[86]local lO0Io,O10l11,lO_1o,O00l1=l1Ol[7],l1Ol[21],l1Ol[28],l1Ol[18]do local OllO,o00_1=O_lo:ll_l_(0Xdd131a,II1o(l1Ol[81],O_lo[106]or 0),l1Ol[74],l1Ol[82],0x1E50FE69)local I1Il,O__I_=0,0 local function ooOoo(III1O,o0O_,O_o1O,II1o)local o00_1,III0_,OI11_={},{},{}for o_1I01=1,#o0O_ do III0_[o_1I01]=o0O_[o_1I01]end;for o0O_,l_lOo in O_lo[89],II1o do OI11_[o0O_]=l_lOo end for III0_,ooOoo in O_lo[89],III1O do if III0_~=93 then o00_1[III0_]=ooOoo end end o00_1[66],o00_1[84],o00_1[12],o00_1[38]=III0_,{O_o1O[1],O_o1O[2],O_o1O[3]},OI11_,{III1O[38][1],III1O[38][2],III1O[38][3]}return o00_1 end;do local I0O0I,O0Olo,ol__={211913_8701,0XB9E24DE0,0X0,0x5_95A4B39,0X7e83ee7f,0x0,0X9d_82e82d,0x207A_15EC,0X0,209_6095131,402415887_0,0,0xCC21114E,3852568_80,0x0,0Xd772dccf,0X443b9f4c,0X0,0X6831dcc1,324528_432,0x0,0X1544EF6A,0X0,4159_306598,377_873961,0x672d27fa,0X0,0xc549b6d4,0xBEE17D32,0X0},{0x1B89,0x1427,0X1287},{[5]=0XA1AFB3DB}local IoI00II={[80]=0X369,[8]=2,[87]=10,[42]=0,[78]=10,[10]=0X6d185829,[24]=0x6FF_019A3,[47]=0XA8619DFF,[66]=I0O0I,[12]=ol__,[35]={},[89]=false,[84]=O0Olo,[38]={107,107,107},[75]={},[71]={},[77]=0X86f7,[22]=0,[93]=1}local Io__0=ooOoo(IoI00II,I0O0I,O0Olo,ol__)local I1oo1,O_o0oO=II1o(0XB33F1812,OllO),II1o(0Xca8f254e,o00_1)local oOll_ol,OoIlO=OI_lO(IoI00II,nil,0,I1oo1,O_o0oO)l1Ol[1]=function(lIO1l)OI_lO(Io__0,nil,lIO1l or 0,I1oo1,O_o0oO)end l1Ol[53]=Io__0 I1Il,O__I_=O_lo:O1oll0(nil,0X122354,nil,oOll_ol,nil,nil,O_lo),O_lo:O1oll0(nil,0x122354,nil,OoIlO,nil,nil,0X25_16)end do local OI11_,o1loI0,III1O={0X97A7C15E,0Xbc9_2,0x0,0xfc6c01f4,419280825_9,0X0,0X7041cedc,0X0,0XE451C0C,0x45_84012c,0x8F1F9127,0x0,0XB4BDED5C,0x40E3,0X0,262091_134,0xc53500ca,0x0,0XA586_AF34,0Xf370b37b,0,0X2ad2036_2,0x2292,0,0xbc5ee7ab,0xef77b7ca,0,0X45edc99e,0X6b3_65798,0X0},{0XAF8,0x8c4,0x546},{[5]=0XE10785_9B}local oIlooO={[80]=0X359,[8]=2,[87]=10,[42]=0,[78]=10,[10]=0x4a230b33,[24]=0x7C5A3815,[47]=34506_27783,[66]=OI11_,[12]=III1O,[35]={},[89]=false,[84]=o1loI0,[38]={107,107,107},[75]={},[71]={},[77]=3_7615,[22]=0,[93]=1}local I_llO=ooOoo(oIlooO,OI11_,o1loI0,III1O)local lO_1o,o__0O1=II1o(0xD20E,I1Il),II1o(0X69A2,O__I_)local l_lOo,IOlllI1=III0_(oIlooO,nil,0,lO_1o,o__0O1)local l1oI=l1Ol[1]l1Ol[1]=function(l10oo)if l1oI then l1oI(l10oo)end;III0_(I_llO,nil,l10oo or 0,lO_1o,o__0O1)end l1Ol[40]=I_llO local l10ol1,lO0Io=O_lo:O1oll0(nil,0x12_235_4,nil,l_lOo,nil,nil,0x1523),O_lo:O1oll0(nil,11_88692,nil,IOlllI1,nil,nil,O_lo)I1Il=II1o(I1Il,l10ol1)O__I_=II1o(O__I_,lO0Io)end l1Ol[55]=I1Il;l1Ol[96]=O__I_ lO0Io,O10l11,lO_1o,O00l1=O_lo:ll_l_(0XDD1374,II1o(lO0Io,I1Il),O10l11,lO_1o,O00l1)lO0Io,O10l11,lO_1o,O00l1=O_lo:ll_l_(0XDD1374,II1o(lO0Io,O__I_),O10l11,lO_1o,O00l1)end O_lo[1_26]=II1o(I1Il(II1o(I1Il((l1Ol[55]+(III1O(II1o(0xfda2_41d6,13195774_87))+II1o(l1oI(I1Il(O_lo[13],0x1D),0X5B7_5AF),0X4171A5)))%0X100_000_000,l10oo(0X2,0x8)),O_lo[0X6A]),13),(l1Ol[96]+(l10oo(13740_03223,18138649_35)-l1oI(13740_03223,18138649_35)))%0x10000_0000,O_lo[94])l1Ol[7],l1Ol[21],l1Ol[28],l1Ol[18]=lO0Io,O10l11,lO_1o,O00l1 local l_lOo,o00_1=O_lo:ll_l_(0Xdd1374,II1o(l1Ol[81],l1Ol[55]),II1o(l1Ol[12],l1Ol[96]),l1Ol[71],22_90062044)l1Ol[33],l1Ol[75]=l_lOo,o00_1 end;ol__[37]=function(ol__,I1Il,O_o1O,III0_,I1II_,lIO1l)local I_00l,lO0Io,l1Ol,O1_I__,oOl_1=O_lo[101],{},0,0,1 while oOl_1<=#ol__ do local I_III,O__I_,I_00l,l10oo=O_lo:ll_l_(0XDD131A,II1o(O_o1O,O1_I__),III0_,I1II_,lIO1l)local OOI_0o={I_III,O__I_,I_00l,l10oo}O1_I__+=1 for OoIlO=1,4 do if oOl_1<=#ol__ then local I_III=II1o(ol__[oOl_1],OOI_0o[OoIlO])lO0Io[l1Ol+1],lO0Io[l1Ol+2],lO0Io[l1Ol+3],lO0Io[l1Ol+4]=l1oI(I_III,0Xff),l1oI(I_01(I_III,8),0XFF),l1oI(I_01(I_III,16),0Xff),I_01(I_III,24)l1Ol+=4;oOl_1+=1 end end end;local O00l1,I1oo1=oOloo(I1Il),1;for III1O=1,I1Il do local oO1ll__=lO0Io[I1oo1]I1oo1+=1;if 0Xff==oO1ll__ then oO1ll__=lO0Io[I1oo1]+lO0Io[I1oo1+1]*0x100 I1oo1+=2 end;local l00IO=I_00l()for I0l_IO=1,oO1ll__ do l00IO..=I_00l(lO0Io[I1oo1])I1oo1+=1 end;O00l1[III1O]=l00IO end return O00l1 end;lIO011=l1oI(II1o(I1Il(lIO011,0XF),0xD18812),0xFFFFFF)l1Ol=II1o(l1Ol,lIO011,0x8_d6ea9)end end else if 0x74_12af>l1Ol then if l1Ol>=0X729330 then O_lo[135]=tonumber O_lo[102]=type;O_lo[104]=ipairs do local l_0I,OI_lO,O_o1O,O0Olo=O_lo[101],{0xC741C5CD,0Xa1730e44,0X7E13CFC4,0x287A94EE},{},0 local O00l1,l_lOo=0,1 while l_lOo<=#OI_lO do local Io__0,o00_1,III1O,oOl_1=O_lo:ll_l_(0xD_D1_31A,II1o(ol__[34],O00l1),ol__[38],l1Ol,II1o(lIO011,41230216_45))local lO0Io={Io__0,o00_1,III1O,oOl_1}O00l1+=1 for lIO1l=1,4 do if l_lOo<=#OI_lO then local I_III=II1o(OI_lO[l_lOo],lO0Io[lIO1l])O_o1O[O0Olo+1],O_o1O[O0Olo+2],O_o1O[O0Olo+3],O_o1O[O0Olo+4]=l1oI(I_III,0XFF),l1oI(I_01(I_III,8),0Xff),l1oI(I_01(I_III,16),0Xff),I_01(I_III,24)O0Olo+=4 l_lOo+=1 end end end;local O_1l,oOloo=1,nil;local function I1Il()local l10oo=O_o1O[O_1l]O_1l+=1;local III0=l_0I()for l_0_0l=1,l10oo do III0 ..=l_0I(O_o1O[O_1l])O_1l+=1 end;return III0 end oOloo=I1Il()O_lo[5][10]=oOloo oOloo=I1Il()O_lo[5][2]=oOloo;oOloo=nil end O_lo[157]=rawequal;O_lo[89]=next O_lo[98]=xpcall;lIO011=l1oI(II1o(I1Il(lIO011,2),0xDF83CC),0XFFFFFF)l1Ol=II1o(l1Ol,lIO011,0Xe54e3)else OoIlO=select;O_lo[132]=rawget do local l_lOo=O_lo[101]local o_oo_0=II1o(ol__[36]+ol__[17]*0X10000,l1Ol,I1Il(lIO011,7))local O__I_,l10oo,l1o0o1={0x924F9_B2D,0Xb669e8e0,0x4977DF60,0XB4B85568,0x305c9aec,0XFC09_0426},{},0;for I_llO=1,#O__I_ do local lO_1o=O__I_[I_llO]o_oo_0=(I1Il(o_oo_0,0b10_111_)+0x2a15e657)%4294_96729_6;local Io_1I=II1o(lO_1o,o_oo_0,I1Il((o_oo_0+0Xa8_b3e7)%4_2949672_96,0X0_00_009))o_oo_0=II1o(o_oo_0,I1Il(lO_1o,5))l10oo[l1o0o1+1],l10oo[l1o0o1+2],l10oo[l1o0o1+3],l10oo[l1o0o1+4]=l1oI(Io_1I,0xFf),l1oI(I_01(Io_1I,8),0Xff),l1oI(I_01(Io_1I,16),0xFF),I_01(Io_1I,24)l1o0o1+=4 end;local o00_1,I_III=1,nil local function OI_lO()local O_o1O=l10oo[o00_1]o00_1+=1 local l1oI=l_lOo()for III0=1,O_o1O do l1oI..=l_lOo(l10oo[o00_1])o00_1+=1 end return l1oI end;I_III=OI_lO()O_lo[158]=string[I_III]I_III=OI_lO()ol__[32][2]=table and table[I_III]oOloo=ol__[32][2]or function()return{}end I_III=OI_lO()O_lo[111]=string[I_III]I_III=OI_lO()ol__[32][3]=table and table[I_III]O_lo[107]=ol__[32][3]or function(l1Ol)for OI11_ in next,l1Ol do l1Ol[OI11_]=nil end end;I_III=nil ol__[36],ol__[17]=l1oI(o_oo_0,0xFfFf),I_01(o_oo_0,16)end;O_lo[92]={}O_lo[141]=error O_lo[78]=pcall lIO011=l1oI(II1o(I1Il(lIO011,0B100_00),0X3_7D0F9),16_777215)l1Ol=II1o(l1Ol,lIO011,50073_2)end elseif 0x782a86<l1Ol then if l1Ol<0Xa34e7_2 then do local I1Il,o_Il0o,l_lOo,oo___l=ol__[34],ol__[38],ol__[63],ol__[98]local OoIlO,III1O,O_o1O,II_1Oo=O_lo[5],O_lo[132],O_lo[6],O_lo[91]local l0I0_I={[OoIlO[20]]=function(l1Ol,l1Ol)return II1o(l1Ol,407084172)end,[OoIlO[14]]=function(I_llO,Io__0,lIO1l)O_o1O(I_llO,Io__0,II1o(lIO1l,0XD041BB2E))end,[OoIlO[7]]=function(OI_lO,oOloo)return II1o(III1O(OI_lO,6698)or 0,oOloo,0XfE5e6C77)end,[OoIlO[19]]=0Xe2e8a1D6}local lO_1o=II_1Oo({[6698]=0x5c6087A9},l0I0_I)I1Il,o_Il0o,l_lOo,oo___l=O_lo:ll_l_(1_4488436,II1o(I1Il,III1O(lO_1o,6698)or 0),o_Il0o,l_lOo,oo___l)I1Il,o_Il0o,l_lOo,oo___l=O_lo:ll_l_(0xDD1374,II1o(I1Il,lO_1o[10148]or 0),o_Il0o,l_lOo,oo___l)lO_1o[64491]=651806888 I1Il,o_Il0o,l_lOo,oo___l=O_lo:ll_l_(0XDD1374,II1o(I1Il,III1O(lO_1o,64491)or 0),o_Il0o,l_lOo,oo___l)O_o1O(lO_1o,126438,93846237)I1Il,o_Il0o,l_lOo,oo___l=O_lo:ll_l_(0xD_D13_74,II1o(I1Il,III1O(lO_1o,126438)or 0),o_Il0o,l_lOo,oo___l)I1Il,o_Il0o,l_lOo,oo___l=O_lo:ll_l_(0xDD_1_374,II1o(I1Il,lO_1o(0Xd556e68d)or 0),o_Il0o,l_lOo,oo___l)I1Il,o_Il0o,l_lOo,oo___l=O_lo:ll_l_(0Xdd1374,II1o(I1Il,O_lo[78](II_1Oo,lO_1o,{})and 0x4CaAe01D or 0X7Ab816C6),o_Il0o,l_lOo,oo___l)ol__[34],ol__[38],ol__[63],ol__[98]=I1Il,o_Il0o,l_lOo,oo___l end;lIO011=l1oI(II1o(I1Il(lIO011,0b1_011),15521_986),1677_7215)l1Ol=II1o(l1Ol,lIO011,0XCB471F)else O0__OI=(O0__OI+0xd34d)%429_4967_296 lIO011=(lIO011*149+133580_91)%0x100000_0;l1Ol=(l1Ol+lIO011+0X48e25f)%0x1000000 end else do local I1II_=ol__[47]local l00IO=(ol__[36]+(l1Ol%0x10000))%0x10000;local lO_1o=(ol__[17]+(lIO011%0X10000))%0X10000;local III0_,III0,o00_1={0xeaadc21c,4058346_763,429_4037048,0X2_C7_845DA,0Xcd0e1f58,0x25E64_3A6,0X5F113_99C},{},0 for I_llO=1,#III0_ do local OI11_=III0_[I_llO]local l_I0,I1II_=OI11_%0x10_000,OI11_//0X10000;local III1O,ol__=(l00IO*0x659+l_I0+0X00_53_12)%0X10000,(lO_1o*0x0_0011_1+I1II_+50_734)%0x1_0000;l_I0=(l_I0-(((I1II_*0x0_0_00CF+l00IO)%655_36)*(I1II_*2+1))%6553_6)%65_536;I1II_=(I1II_-(((l_I0*0XFD+lO_1o)%655_36)*(l_I0*2+1))%0X10000)%0x10000 l00IO,lO_1o=III1O,ol__;III0[o00_1+1],III0[o00_1+2],III0[o00_1+3],III0[o00_1+4]=l_I0%25_6,l_I0//0x100,I1II_%0x100,I1II_//0X100 o00_1+=4 end local O00l1,OI1III=1,nil;local function oOloo()local l1Ol=III0[O00l1]O00l1+=1;local l10oo=I1II_()for OI_lO=1,l1Ol do l10oo..=I1II_(III0[O00l1])O00l1+=1 end;return l10oo end OI1III=oOloo()I1Il=bit32[OI1III]OI1III=oOloo()I_01=bit32[OI1III]OI1III=oOloo()ol__[32][1]=bit32[OI1III]Io_1I=ol__[32][1]or function(III0_,I_00l,I0O0I)I0O0I=I0O0I or 1;return l1oI(I_01(III0_,I_00l),ooOoo(1,I0O0I)-1)end;OI1III=oOloo()l1oI=bit32[OI1III]OI1III=nil;ol__[36],ol__[17]=l00IO,lO_1o end lIO011=(lIO011*0X8f+26_50587)%0X1_000000;l1Ol=(l1Ol+lIO011+0x91DB1D)%1677721_6 end end end;return I1O_O_I,O1_I__ end;do local l10oo=8;I_00l=function(O0Olo,III1O)if(-0X382)==O0Olo then local l1oI=O_lo[131]if l1oI and l1oI(2,O_lo[5][4])==III1O then return 1 end;return 0 end;local I_III=true do local I1oo1=O_lo[131]if I1oo1 then local oOl_1=I1oo1(2,O_lo[5][4])local lO0Io=O_lo[70]I_III=(O_lo[157](oOl_1,O_lo.O1oll0)or O_lo[157](oOl_1,o00_1))and(not lO0Io or not lO0Io(oOl_1))end end local ooIooI=O_o1O[11][O0Olo]if(not ooIooI or ooIooI==0)then return O_lo[101]()end;local l00IO,o000oo=O_o1O[15][O0Olo],O_o1O[22]local lO0Io,O__I_=l00IO+O_o1O[2][O0Olo]-1,III1O or 0;if not I_III then O__I_=II1o(O__I_,0XB6B35528)O_o1O[22]=II1o(O_o1O[22]or 0,0XB6B35528)end local l10oo,OoIlO=II1o(O0Olo,I1Il(I1Il(ooIooI,0X10),0X1D)),II1o(o000oo,0X822142_C1)local O00l1=O_lo[80]local I1oo1=O00l1[3]local oOl_1,I_00l=nil,nil if I1oo1 then oOl_1=O_o1O[6]if ooIooI>(O_o1O[16]or 0)then oOl_1=O00l1[10](ooIooI)O_o1O[6]=oOl_1;O_o1O[16]=ooIooI end else I_00l=oOloo(ooIooI)end;local IIl10I=0 local lO_1o,lIO1l=I1oo1 and O00l1[14],I1oo1 and O00l1[2]for I1II_=l00IO,lO0Io do local o0O_,l_lOo,ooOoo=O_o1O[1][I1II_],O_o1O[14][I1II_],l1oI(I1II_-l00IO,3)local OI_lO,O_0o1I,III0_,O0Olo=O_lo:ll_l_(0XDD131A,II1o(O_o1O[8][I1II_],o000oo),O__I_,II1o(l10oo,I1Il(I1Il(ooOoo,0xd),0X10)),OoIlO)local O00l1,O0o_l0=0,0;while O00l1<l_lOo do if 0<O0o_l0 then OI_lO,O_0o1I,III0_,O0Olo=O_lo:ll_l_(1_4488346,II1o(OI_lO,O0o_l0),II1o(O_0o1I,O__I_),II1o(III0_,ooOoo),II1o(O0Olo,0x2_b14abfa))end local I1II_=l_lOo-O00l1 if I1II_>16 then I1II_=16 end for I1II_=0,I1II_-1 do local lO0Io=I1II_>=12 and O0Olo or(8<=I1II_ and III0_ or(I1II_>=4 and O_0o1I or OI_lO))local oOloo=II1o(lO_1o and lO_1o(O_o1O[5],o0O_+O00l1+I1II_)or(O_o1O[5][O_o1O[3]+o0O_+O00l1+I1II_+1]or 0),l1oI(I_01(lO0Io,(I1II_%4)*8),0xfF))if(lIO1l)then lIO1l(oOl_1,IIl10I+O00l1+I1II_,oOloo)else I_00l[IIl10I+O00l1+I1II_+1]=oOloo end end O00l1+=I1II_;O0o_l0+=1 end;IIl10I+=l_lOo end;local I0O0I;if I1oo1 then I0O0I=O00l1[7](oOl_1,0,ooIooI)if O00l1[4]then O00l1[4](oOl_1,0,0,ooIooI)else for o1__1_=0,ooIooI-1 do lIO1l(oOl_1,o1__1_,0)end end else local o00_1,I_01=O_lo[101],O_lo[107]if ooIooI<=0x88 then I0O0I=o00_1(I_llO(I_00l,1,ooIooI))I_01(I_00l)else local Io_1I,I1II_={},0;for I1Il=1,ooIooI,136 do local oo_0O1I=I1Il+0X87 if ooIooI<oo_0O1I then oo_0O1I=ooIooI end I1II_+=1 Io_1I[I1II_]=o00_1(I_llO(I_00l,I1Il,oo_0O1I))end;I0O0I=O_lo[133](Io_1I)I_01(Io_1I)I_01(I_00l)end end;return I0O0I end end;O_lo[21]=function(I_llO)return"K1VZWATu|QWb8SRphez?&zSSb%+.UT@GOQOZun)0dytcp7M`*DHqJdOK2Bx_b4gO`o8XdRQpC07EU}f{#AtfllAO|wMC3R#FOS7^6_/m-cQN&(kZ2P#i8t,%*fFEdJF9CKGwl9R>K!q0HC~1pZ{i@p(xKesANP|dpOG5w_Fl@&UV^tFM7L+KC9=#-AHBr/w@B;>%)`6b$JuBahp1A/?a)`|Knn@1Zof09}=Wx}s_-gLt>wxZd/)5DEX9C29nz:l,M4VA&?)Z;*V{g.t8:T_3:3>|OMKV`R%.SDbUqUm3-9hH_rA#/m>eN9Rl9h#So3HT~0:>v66vn~-PAT/msOXa8(ar8P+w9Gh0cAk/){XBE4|kAtXX74ATZOXK1|Ogy-N!`ggx|zKiqb4li#-N2VM{;fs$5pw9uwD6sJMT0V!V|l*@chyW{Ka{MZ-,o,FGPdV)B&O&5seKPA_&}*=J=@Bdl4bo?8NFTyn,|/wc&G-zWTG+7kct>;A2L~818:%S=)9b0us!*fS9K&mdz?~?KpsS1^oGz$b#M6x^9y&:60`Z-L.KQ@?Lh}}yFyX5Xb9!Mv^%){r`Haq>Sw7NGLmT>0UB;^Hn)&B=b,Jo{7/Rmwhi(K0@3.3MsQ4LDD=%oD,G/kt5UF5wOeeNMnXH;1%v:#~S,t^{h#dv}=b{`m#BbNvq7z~z_yZL#e1dNLu}qJia&>ov5~~r9#w,#HrFuZ|Sc7.*yu#70gN4?Rx()uodfh0w2eL|H>ceQ10Kai9pl83/A~SornpF)lOz?,=JNUQypXa)@ZuXr%q&gl?;uc,PX,W&1tMCPz)?K`~SnXX3AO8G&QNamFN=QZ8-upBTWZ|VTtNo551^v&?b0}n7M,Rd$L^vlkT)39rDw)#wy%.guJOi(7NFc{^MB(fffp4@l@Xy}v^v;*wvF}|^mp7(`HTx*&/D{&,cDQl.q%O9,;7H)f?D>S3KX2.#e}Qyz!Axs>%CeC)v-k!8MuUz@6s3|:21mx30*S!vsNdV/|0Fy*x~}S,it`CtLh870DPv>Eg>,F!`!gHgs5@cTcXVZrEUXu;?DL@77&|4}#PNs)>M8$)f|OWTK`$|G)$ns*|7a*NJ67E7>>);Xn1OuC3,(x`QMD0V4,ugXDfvrZdUwFkV-fnVq>~i6mi.`rE$kPgE#9($|LS}BU7z62n3SpBVyV>BE4b8#VL)Nf1&pn{p`Q$#ZwAq}{{`0n2lZnQk?;JlqC$P!0O@lQ!gSOQ8=SQHq-);=E_!piG-&ztR4&FD:6y483Np;o4Hcx6+Q%lPx4%7uhEMuDE??G:}H1W#k3dlLJ9}HG&o!!)+s)eC$#h&LG~Zq?+NSz@D;:mDcO!8#-nRZ-7?=GPy!lc9p3D@!SF!yGT1a.og$amUAFE{gyz3w?HeF{3/?Ce&oq:T-|uQ,iB7s~219/J=pJEUm}H9{Clf1?cZ_+#hrgD8yWo^h3OZd@R7v8~8,dQ`exziUBLy.^{XLGrpP;k?GfFTu?85iQSy|_@2laE5no@0{hXaUBclh6`iUa@$)?$eBTPQx_nV}l6ZdQ73R%c7H.%>t|ScGb*>1hvx{HX{.yF/486)}X=rW>a#X5978(*p1/aGz6Jht|%d5+@FqB|2&KkisJNU.v14HW?l-NpC1PF5@%FlxDm)xSi3/QX25&-!)K=$g~heib5c>t%$}W*D_fap,g@M{?#%L&g@7(JOtn=z|6DM_5n)E?lZU8}o3V#SUCMcw~x.tn?_&;Sq*s*_x%MVTmi~)GEvf%D0J|e=3/&n0)>BRhBkH$r|p#?WT(NH?~F@XmRBJnx=ka_q??wpXOz2E6W+dG25-W4}JvT$k4,b%1vEa*{vsFOphaJC:n%NOw6v$}NEMep/bwxg#Cd%0W_?7aK-5AS3w{U#6G)tO!Sfo@DWT,%pH(J_NxiO83G$>`3>/}N7ECTAJ0q%ioAPGokc7WSuATO,yEOn!or;}4^*Bvc~eTBaxDQ_+olzqVwA?lGJ^2)@!b;zWD+f-Z^F0+Og?|Hv^}Fm-/U!;LCVJy;wx~4*o;8d)Xan_ZD|MJq,(HfCSBl3vaXKo&3oFA)u}LTN`8yN2uLG-B;XcoBN/7e!$CP~,Fxt/t:uy),lC?TlUfah/4s$yfW{Pt;6ZHf8EvT~J8w259`Pns106+o4N}Pz&i6h%xo{Pn0,P?QmCVD(eV4XS61SJXDtu2qW$D!O=E5N`;Q_Uc/3}D%kRQ%@yP#WgeXA)by9i@X0`pkdkcPfOvo$`d?eb%:ub|wzUu@&&P|F7@0~*:Wi0SE3/O~u``G}mR1+2{vDrOlm!8#X1r}dHf{kE,QB9)9?_QeD`(g5`@_vhBkQVga#>GyWJyB8JSNuSpMtQQd8i4?5b{;^==K2oB}%OirOw+SRQ6P2/z2Sk-#`vt%hDR6H;7cum:;L0&EiUpL1Nyh?{F8oNq/?ATi%nP>t{qW~{Ro7uz3#C`syFD4&U>rb$%H;FBMQNmiB`b1KX4!w$6:b_gx}ZJ#W(mk~;zilfGM3Sl467vK`/Qtf)*F;?8*h(e$ew2R0w|(g>_apN2)(A|d$(0%tuP~0oWAJJtZ_QcUpD8_Ua.C=F_/Z:x0PB`.#pt8SMpWZtdDu-oBdi7K)cq#?i!U?B,qwvA~MU_(*5/Rn&Q&Ssna(pUGqRZ?**hGOkpO3c1{&Fq@4`Pn|2Zr&J2Q8()zy,*_,CRV->A/Bu)frLDD_tbllxlm0mpKAE;CBeNxn8r-qX-s>yKqgWln-38@SVRsx%z)6BOBnTCr:Bg}6%0t;>kGB4hT..vXm1Te_-sJsRWdeuMLbS~(qEOx:veiVs5PdF#)uZdxisS9Mlh9$cM:at=kx1As%iU!3pov_Jq>oK906P4rUrH:B=4)/l?$syfp7S2(#`yz}ihktZ9eP9e6er*sFOa2S7M6Nv-$Cy-rbZ}L*&0h9e*R^Shu4=eAzQvP2#ixUGqWQK2JkDM7-#Mx)im>9$xr$f^Vb{@2VqJ^~OO%{)6X:t{es6#!=PJ:&7A,rCd.tEzmi;_CO:#Z+~{y@h(Mgyi2A>mlOU}Byso1,O`HJFeG>n@Ff9=0omb4}e,=XE:OOFoi^tB~S.=PU~>A|oW3^@~k>,9qSv^5D}6(4~Zec_8=wNv,5%0+>UQ:Z{Pe?tK^gt;o8%.-QlhU>iF6s9*MA%Qc7{44ut/Wgq&L2u({HsG{K~t2yEz@5vr1-7QMlP++BW#xoDS:Ztv2hi#B;-4A-9{?L7wAAmE:M$,Jlhy1W)9H0R_ertFt(=3tw.ZTQre;2sheFCvhh:eT@doU|>^!b`V-;XOG;:6NW)wahkv()9hrK/pyLr|u}=h$BxBhr3C-G;7+RCHf:CA2qnp9C%V=c_.p~3O:d9Ftrr.>pkkq)l5shi}+qV:ni1;KE%rc^3UsHvz9VJ,gKouQ&>Ukt0bEmm_xB20~tHqERQ++q-J)/aJX@zc~PqA~-Mm2Nihm7__u4T.*bO,4a:op*aiJ3i)@-S50_xW6}P%L/Gau=/3&,8RBX@SVH=Qg.u^W{$fAH4cu7Z)RfsvsXxw&Z~&p0bqLGTRO=1Jcs4?ow)|RFPso9krm:H=FKBcgKdNs*pUpiEOzbZ=x#?;;?_R:H-5GP;/N2C,tQ7ZCkV*3yb|eshdaS,Nn{R}*uZse+NR:*|PsRNR?p_7Kyblv0/^m2MK01L_idJn~Gxrp|FP>P^2mza_&B*wd;nzb%eJmp0aNBRz>q9|XoP-6O.X}9T2;1/@_c*g46gaE7D$8~,|f}=Jd/E:cAMcQa|Q$Pig-zTQe>ieoerg)~,6c7(l.=uup.8o0!wFXakvzlaV,9du09}#fat{E@vr9l+QV2rv0;&VLPup_kU9Xd>qg??bK;0H8^Bhe#C(t}~yW`K-yAofx>wd;B+CMqT)wEAfP#}b9L8Crz@w{^gvPbrny.}::`M6irr&!WH.JTK*.GZ8dBOTuui{P|g&uk$XROcEr1wy7nVl@s_^:@T!P4lxB_OhFL64hc_iHqNvCC_*9M>f@nx{b1w7G;9>TOxhew*=(,,zaF2D|&A~5uQViEBkaw9+%;ABfP_4u|(s:QvW>v&F6RJ7)0oCKOv!mAZx=BsMzDGG2>&qm=2P4`k:yzC8osc:>P0sq`6*%a-bDGF)2!i;@7t=n0s@X5&d:2-m|rr7U/!q|R6L!)|`stW1o-CUEf_uO)wXWg%pk;=euB-#pFn#_L1G0iJ&z>mn%tVFkc>Lk/BenT`)7@GEQ;BlE`+UEV}gQ7y$ydCcTC$~fFK$Jy_ckNKx_UzoM7U_`x^x@{L@gZ6J/X4Rn6V!|-og8BnGCPP{e+NoAUVDh:Jp${$iJ0z_v4N=F!Epxu.o,R{=f;TSW4o9OwDNS{/d0RKV,gzTm3Td`K06@iBc>h>BK*lm(f#OT;#.Ul`i%V,x@_upgWKOquXP|x2E>s%$6.D%?7}}?Q&^#`6-!W:D)8;eDcUeLA3U)5wZ25eZbrJ#dSde-ObK$aL,=J4V$K}wE|q;cB(~Pg%P8MxFXzFEU:>Eu^Fs):k9FR),5oP!&o6ix=7XQ7i?$z9f-S)v0EB|X9Lgt9yatutB/fKEtxxcl$SVS9)l6q|-qg/7O,G^KAk!zF7J#-x&?vBbiq)CwrB1-@2Ek2oSJ498A@tG!EE=FvgM{z&q3_6#sA5c*^y{mf;HM@56v1-*?}LP6DWxQ?tAbn}l4T+5T3Zo*:iH7wT8vX;.&FH3e;SJ/~7M})sJ@`z6r7,scs5QKhf$xP03hCQNor!QB5?^Oiv/Jc%SD+9Qutg,&f>$LM^DogKBUgeJ(,``vVkBTxC5ioaLe37qkp$1mXcDo_g1b36wP9!!{0JX1/{K@*0B|N8>5JHL{b7QrffcK8n3,muZ48temu.$-sCZM!`M}R&sw&U4k7X;5iuZP?rdoK=+}}mdu>DzV^WsFCn0{6Ei2M|$Ng!$Pr)}X4(`b${-o:-b&yGWxlqV&@iE#G~r`i)Z_6Qv&Ui{hpf!,?p^D,+;Eq7Wp^(xpo9u%(q6;N,D9wse3FHU`DBiOk|UAD3,`2!BD/ul|%v>K~X.D/~,8KRiaMGyoC(w#Nv~{/Mi^PcH-afuTMAwy(dE>:e4eCyMl%A2|Bp@*4XmKfWTHkq:6wZ=7yEqK%+1t9kgp3tc%2BVs,r{edi|@>0z4nlg^TN8y00w3)G:3ScqbT@7X$&.8_qz|0099J`#-s;c=p!n*:Tz|:R|wo(kB1kSbq@P:qrqDuMrL*yGvtq07fE~R}-dG8sK,zo&s$Ju8)J8JDzM-+{,*nixy`C,x9$DKF3p$};@P2f-+7q2F4KTiyni5&W$4!Rc/F{4A(`SU;s6iSnm&STbDn,vGEA;O4.sn+x28>!V&+JL,=P+-U5k(!`X(&8r3C*,HU4A1N*p|,gPp#Z;7e/U`20x4,7BcM|h}Z}/_7M+!((manoMaC$2kHhw|D95p(hkNq@#tJ{KPs2~Mi;}$x*FP#m%D0ice:lnrEC&=xd?3H@:/;a0(KPZ5VnKgkii7t4DzS/RU>Au?hUel)&gB;8nCBQb!e+zSN):D_?^Z:L#b2.9G(N|+R=)/d%9DR:G(qJ|bPa_|z0Fz0{)vxtq0}%p;Nn*2+0uS/^#HJf_!+fv`KZ~{U~|:bqtLm2TQl4@_b4?!=DZ*J5==O@wCo6>dT@>xKFkfyEf`:+^q%8uig!01w3SQcDlnL#.f!v#;^XgdXR+#C1y4`1p{4J`$zJ(f+0O>8$Uc??n0U`C}t}e%qyFb4Lf28VJKt^=7aAL89WP16vonP`tUrq3#zlEeAC}VD_XH&,OCOS|yLZ:M$w)R44H6WZf^y%Ow%fX9mSf07@P?p*mrWXhh`cfMEx:1{+?z/~Z_aJ@5${!/HQ4yMTZ}gASdqh#w#/&D#toZ_^4`LbzpzzOo9w#l;s30%_.Ofa?O7kCpH8iv)Swa:J-2Qo~2N&mk94L94U_|GPw!E}#DtEPV`&iW?vm=?NtO;$v~wK)#v:*rJ/F9Onzv!95eK=drT21L;PyilW5RneQSCwl,5&_oP%%DK*SZ4hk9`2yn4&=0.%#bbo6fqq2Svl4T+5Pgpw9)oC%=B7n|,y4}p@.3syluF`smNXtvdZELS=Sn1B*ik%6?e6tJAiVt=@dLhkn8{v``1qS`!Xk}=@~~ZO8Qb>+Jte:xe_5xkTB)=$N&}+Dr*B4f{7F28xZoT-W~p}~lS^->}/{1SMaD1$@BLBmEUC3@Ua;7%r.zAS36u?S$sx}:nG*CJ02Lf`li%nXOqZK;CiF!^Mf!d!nuUC*}x!Nel~/8pSxhwEtNzFPANh;N/D/W6l4XSwC@}NbU)-d@2K1|/;qPlc_29-;pDL.h)~aMWw2JccU36|d3-H:?W:g*c@#(&bJvPaVq5+rrHQlPH5GvU)Lf|G?mHva.f8?#c(@7R#i2@uw{nxpCQ$`D6s+mDm!taF!RVrQnXNpU}9D/c~}f~!/}b1XS/hd^h49pJuM|l5^z==+KvDqf31~1n={(Ba(`N2{`T}G1i7)@hyFQ.LAF__Hig4u3{blKa,leRCxH+2o.3R:n4bQ7ny,TmS2,46_x}eS:FCB1ZFd`evlW,W@0JOm}.G^7UQ/|{k,*a({p_G>EOAHDS$ukin9o-D.Uz=UCCdRTNL0@KuaQ5_;NBW92czXDoQ/QX~/5|a.g|*uB5U{xiPcBavoR@p4V{+?Vyn@|A)m3}{.>-.=;{y2l{6JG/;@*Eto5tZJtmk-kw3+=+R3yDJ4*$$QLmkp:)L$bDW@iaA2mFX.Mlcm4!DZVgKRica3e!Zh9f+!a%!Zf!srmcCDW&)*V;_GrJ2X6fDX?`npN`2>y;Z.6&?$`$MK,.M|%3?;t/&6@n/a7q^+xlhknH#>QP:2|^))4t~/rWu=-G$S?rE35CvVb|XqR*M>vxJz7y^dK@f`GcP5p1X;hHr;0S}NdVla>+Gm16gXt-l3wKpywHr1=*h{S4?dha:k`iQH^T&,6Ws9X?:GhZTV3X/$|oP6gtq$d^F9FNm7f8d}?laq#Ca4PqCn@PUmx-;2B_>-RCqf+hq$H}bUbqX0(zy65M`k)3`O%;3*^)B}tN0riN(w4A/UR~b:suJV8%sgdXh`hX+7L^JDVy%K3d*&,?2wm-ak81_myQl:|NiXGR;6=~vKM$i$n>vau$Ri52R!F44,sJ$-CfE+8%}7+3ZJv2;~?,KJ/MR|1,F#6+C:8;1#Qrk/3luZfPBco{62T7DbO^Fwk}{-p(ML`0z#>,xL{cx1Afg1KU*5H?3w!v)UKdruGfog/U1lm%*2JogX?^_81ei}B05Hl{NkUlHywxs4Z88:LOJ&S7WHMHAAt>Dgdkv^zqd0QE39r:?eoTh7Qc)uXeLM,+wmxXBQg+2B,h%&ENFV6.mqRTTM;5K0#)c/yX/xKgsNVQ9(9/h>{n&M|EG*0WKzNKt@0)eqv?Z8BbC.(5?i?1A^|lHF_3}W9*3^_lmlv`)uxQONA+#@FPzT:XU>s>s3&i:3&@_hnvO~T|J+tZL4gdS`:SOkXTF)Pa>L>5S0mt4FbaHb}ym-AFNU,Kz,g_s^LuRLF80(gC(Pe`*rzc604?!E=0+U5^HAGGsuE%8ndZ9EzdHc8b&vQa;(5;>F,Cw^P`cw,Jw#XJ;qc7c8J_.$X2F4W*9ScBbqq>DAMJ,be7?rfi9AZqs}xhf8VFEOxa>J=M/0!D{vzCQz6Pw%-xqZk-b=E(!aO+2/4&tqb2lW%62Knn$dN>&EO%.Zl*ieqHn$zrsoNQX2ys|u$ot?$X~dAh%3t(eWZf`?aC}U.:GrL1|kUVBbzhV+SFRpq/G,;E9!h79}?cliGrP(364EzO8:!^n1nuNCP}eGST*k&S=U5u+{0>BS62uG},hXf:K)(PiynX*)pCt}Vo#gd>f`>+C#Wk=}o:k@6@~-S!fdUr9hgsf1A(>{7TC@8T4fO.m*/ghe=Vxcofm2rMy4u-&eM7png-|9sCq*TpC{:9o*0EQn{@iv+ExWz-?x/~_;P$iBTC~UJ~ww3xuWA*!goxp/gWF%&_vJ.U^l=Zyx9,a5u.>,o31>(@}`1)Exo:ka^zF`.bxkf@561sz?-?smkXnk+~^iD;Lqs>)kUwRPi(*99174!clvwemSHehq(>F.x`dM>7;>@oy(R2CSLM6WXJ)ol9MNg.f$f>C.m|Qics+5kl?swrQm0rP|;|T5Ze>sL{whAM)@ox|yQoX,*dKP3An?0KJ4kUX-kQW8UwO?W@%Ax.p-JM(Rm/HiV8l7Q)nc~t6+&y>?B*qx#|G,ve!J!DX@pX(+*k1l&SV#(Cc1?3!8JHW>2E1L?)CptArL=ps/#|Nomp0@RnfBk(1t4_ks)&@6bCGK92^Pr)Gbs?x8DK{o!hXzeUDHp{q_`ZBl$hU%eap{QA_p+7qS@zvSpz$rAVg!nfg0dW?7{^rQ`ngGn.!k09A&Z*3~M_DiX@&6CSUi`Uxpd/%~,_~g=~.0C>|t0F&Bg16mfAa_|n4WbX>kOpdtkD(b=4.#,~:y!OmTuqGk5elKX45l-!$EEQ8e,b7m@^6Gr;5}FNPsv}2.kFBq5_=y@|:xF;fEs8N#+ch37OH|Zw+)xKXnE@$PiOSJ`iSHUv0lR/^=CWP`*rv?C9KbPH#t99mmPMG(iLBHh;Q%g.Xa>>CawZH|9c$ah-b-zU!OhQw,t.R}#`0%7^dQ}26~4G9B)@,:`)eHbqObo==0ZobiJ,h(C!BkAcOZ%G`L;tJq3H?llph_6/#xs,L7Q7~9:wt8shn8>$;q-R!}?89c64:VQ7(37nfA6gk+P{1ZDMy,1v%~QVu}rFaDC*(?GlKS!P#%;&evi)yAQ>Oc.B?%4x,un!1O*9-p!63l/ozh&6|1PQ{v{PQlOGC/+U:&rQK`Q>pvQR#Hu{kV7@s$!nP%>N}L`o|eZMlayDkb41iA_;|Q(.a*CHl~)e:Z.7h!UW^W|,B-i&/`8i-2Z5?1D5~9+)@avWTJfu-8ZrZX1Rw&Ps.,LL,7;VrR:!N@wSe7?x~^6Eno;CNrZr)/fe_/TzPu:AQL4(=QFk*6nK0u&#qHoC|7&o!|KuBmz%_O)ss{%`d}/@W4#R0wow1:SD~%zBivoH!:ap^CV,x4vT>%0P^u!{r4-?1AMf-RHSKf|3zWV{S-/op(XPTnxz4.6+,h(#~w5m=vtaCy8(h:m-91p~Uw1xB>w%6$:93X>qxbG=~yyNZ#=.Z!g(3>ZC(X:tbz+c.&C/-G#eRieDQ7V4FFeDXv}pc6+XRy(DhxXy-Rq;l19p;4w?`$w$8-smy@$clDzn*n,oS+4xL~QK+Pi^ZiCg!cN`O4G%/th`%l}np{bGy4>/()vRzDVe`p=OzD5G_sAwT!)mtEC;W.{i{-AMpn`02O9Uw=:vMauzn^oAbB3MP3p!+y9(d`p+Q))k$#Rq:C#Z8KVO=`kfR~b_>Pkl.v}XV0NFs^kd^XaND*o5i@vxEoO8RM8lAqELE)E/E{C,*/wJ!zJ_lW8g,}}n3%NP=,.pv`})!sO#%;_Rp(bpo5x;Uv3g:UHD|(-k08u9/~+4?F`~e>gMxPN>0gKBAzP2#G{VxS|a{,uTwM@eGm:o3FVc-E#PMGrHd5RF;/Syc:ivrdmSdQB9x1fs&lD,*%58>_L6D@t%8Hd*Oit2O(^toAG*f3z`@.Csd4q15B}!kU56Ee/6$Hnh&#/`{}?k{8XVJ0kP/gBnBm+=+FWamt`2S$Lom0wx4P_OH!F(;r)pxJZ&!oBJsWadsvK4iw8@ahLABE3cV03yHzgtaHlzflpm;cCGJ@-9v(g;EhJ^i=|gePv_le{Gys}R$~>,pq#$}v#P1cAO~S#4WGW)v|WW6Cw@m&!-{5rZn*AJS_>cJmN#$,(Q4NB;EQJc6nzVfM|n~:cK!hZV3e0s6(0J-+T!y`z6#vnD}Gr-.vStTrNzmP=~$7O2SgA9tG{%$)>-q;(sDW2m?y8HD,w@F?Lu|Eb*mt#r6Q6yt{NXBq1-gLJ4d^_.X*o8z?Q-0={ZBBF,61uXJzA*~~1~`,LO1i@#WWpcEECy!Sf=hqP{q/GFAWx:_vN@*1KPiO7q8x)h3,(Nx:dHE,k~v()i$H||}a3Gg-hA&:$mhW8+yGAQ?o;kMmC?Dhv@|UJ@fJkQN3`^x/*B.e3o,UUoK8k;Hu}?nThanUO{MDo739z_&elp&1&V+Dbr3k#?BRP$2moG}!4l8gL)QFRbwqMGa8iXc`HFc=A4n/zkQH_E@Z9(u=9!@Tq**ykw~Cv!/p*-Z?PND0=.ef`;-r/_bTa.1blQ,/!0Ji6g;J/l/Ed4qOO518in>hcA:ix},3,)$r:ZTu9Qo_M/}5h|SEs}!&no:!:Cg-^SQ%;e,o8ZEg7?Rxge!7DWd_4_BF#9N+VZ!7XRr-tm1M~|-MZb>ON4TAR62KyhO)@^lWu,8oydTSp?9n~-^S4odik?+,@o_S&WKVDp1#)y2pDAe&1aeUmz.VOBH6gnl?)~up`sOM)!8R82s2gg>QW3/)xS)DE+5~vv:}niPmR9@h:(fnz:gCEz!#p^veQ(W@`_g>{TBbJ5G~!J)nG0^;S=WKb7pnZ:imxQ#eL`_|2iel(RWN/qVH89){pq$wHd02;V1Q&p{2f;dhL|zHP0ktZp=vd=Hw(;f*$uc_{lMAE>XJ26iLC=?^7U->OGm4f|V/0Pdl_vk~A}p/}2CLD>~9F+>dD4{Pty>6PHmdk1`~KL0d+;Q;MUx,+`-e7DJ++~${En5xig//e~xZ4*>*1~5B*Fz>408%!c9#!0$9,KtN4aQ57v?@bZ;QhUcECx`sS{1W&s`iV(E-U|:_#nUTu&{T{,i&X&Vwml&#+q8nkF{lt-LXe~4#e1s,lUsCW>F/*,5b5GV=c?TBa0lTyQ*yB6GlHq^Qhs!ON;s0O!MsA~1D2m!-C2gW_M;E_5?c)cd$N%GXwz3uE6qV8hP;p-h@od7{42yCveN`gL/tuX`|e!b8(A.e(C6^,kW*5v:,w+FOJ:05ABf?dOqq+vdekllv|&UMM+p`V+QX+*0)2fQ{vQKbkAouF)bq@B)NtJ.m3a+8bG$n!S9M$45`+6P4-J8:FUOL~9MgG++U%P^|L(l~qB38T#>$&aH~.N?4cB!p~Lemmv8w$8_#*>JO,o#marTeB{SmFXvETDJDu$uJ}^Me|C%N,U7#$9>J0/h@|K-g4wy)FZlktUuhn5?HB*Hx)Q:396y|QsncPh+z0L!`>|UP!km=GhSbS&4e(}$QQtePBLOd8?xsr)v(Bl=zs5~_u1(doM_R|Fmb-8F!%J*Cxw//26f-bW9Ea6~zH#EHq/s5b@MDbF5&J;VB&ui^E-Uh:=B/+ODVlMP3u--k>z^$}6Wa(lc)yEe*;=f7~h1ufyRu;ZAl@/|FaxlF1!BnU6DRKCVaO{3VPF*,/-+nO=JRwwa*X1-3z}/_T!y|+p1@v4uOExN1oC77PrlLZidK#e.A`6QmGiigShG!~?4eC-6x&h-(UBU&qg.r6lr*LNO+hDBSrfmDb&?!wOGV08LN8:XS@(pG}XOWAbMV}B4(bv~pLv%7#~J!?F(*M.d!%7f>3,*EA&H:&Dc|s|~3tDPvW/!@fQhnJpwkz7:d1)K!rbZ9kVx*l3A{6pD|cQ,Z#KnW=Hf4>sE/DBm46qR$nG3y+$AwqEHdu=(L$a$#Fp;>p4dxp$B{Mq9aG)RP.e$(V)lGUyKXmudUG,&W/kU.s6DSXH|P5v@8,+ukhgd&9=b_kbofpe~OVxm,@aK%};~A78$Pvrt#El>V)H3/_M(f@cMSh?mU0Kth1{}ax1-3yt!vcLyOOxp|;TpWZ?q|!,y};Lo.PB0|FC!Jk*K*8J)m/%r0XZN#QL,dieq0akU:g;?|NU|p5+93PAE{&xgW,2X|iHWmQ2SU5:D_9L#ENOMW,bhm=.AcOc)fDWuAU#)y{B*>)rH4}mVQTsWR23s:@|LqQ#){ntRiC~e5d=Be#@^@>nLogp|WCqei9_A>HJ{!oMwzh4-Xcs&V-RdTf%H{(G{,-d3sAd6QM`p-f%2cv2!i+J{zzE~m*Qy?B,e6};5rG&u|`ZJs4>k=~Z1iC&d`X{wBLC|O%`Ahp?c-miJQ,aqZl:58(Hq!kX`hJRrvk$P(_FO:6LQbDa8U}3s=ks=S>Nxa2B!dui5${cLR3T)>@h!TyURkW!8=Kz=lC_q:}/ePRXW~0S5>yK|!;M`&6-(E3P-kG=L_QaqL_*n%J7/mC`W$>pJzA(!:0%1WX0Z+Ke68(uxC3gyW{PcE@qpumgMF#_tsfu=s*+0Gq*uOwJP^:F:mWUhh4zRLp>&v&#9s^(;w5PtmoxmgH6|GnESZA5FSD2Ax5qlQ^Pfw0-8n9}~d5d(^MbOPT8#X@mqV}JX`&Cve*dbM#Q%xLGi.^#CuBT-pgQ;{3&(|>,zC*$}$~mJnDG4G:UtUi?UFqwRSJ72;lQZQWJ8f1Q/?)7HR75p&`kad3v1!ihQa/thdpJozNVk+dH?&}rT{N&Obs-uotdSF?fpGP!`*|5_EABhG@Dl_&-g}~cX=S>$i3`*dHZSX0MZN6c{cwb05w_i~JgD5#5$nKPN7x=tA_Oq;n%(DumtKteF!C7$Xe)KOH#o(!yxh!aoT^B}QbvAQk?e&Stnw7lSrMGVT6;EnmZ&`Nl?/4xtLJf|5*iqpx&#4bhbi*ZoK)86(8+~yF??|?E)`{6oZv/cf|DH,>M,N4xhl61Ten-c:X,W_c,$}+raQL~scD|&E{04^@Bf~&-w&Zl7O}KxAHtszM?Bv)9sFt}ly2U`%GnnQfA}f8eDo0^.&J/$C-/U>E)s`zH>U}dF5lq@p*4SlqX?Wpi#P~ZUZuW,.~O60Wh.TUCC!J#R8b$n0_m~p|l#/VHgC0T@lv9o,4%3Zh6@@(`_$->el1_RapL#;xuy-3e%}$c2d#8A?/&_9JGFof=X;Md;|c(Hgsi*,z*ruT!eaTk`=rNf:!N(~2Lue~N*}TSO+^ObXavM$2SPF,N.BtigoxN)Z)qyCz>psplV7L6WJowN9Oq8bml#>ull2,>8^+JQFr&9#u=9lMTF9ah~tF8W/9e4#OFy+Hm0KM(lW=bLXdlS2AMCMiiqE2l`#UHgV*3Lor(s$Gfe=neprT52TNly3~+Bx,E6lF6;c^yq`tJE0mcP+ofQ;!rH$Arv*)^xMK$etP8_L~DsHl$q&?-`~@BVS=c?sDg)9%sQ=^2O4~:QiX~mWv93aPlZ}auTaD{Ec)6`xm|f&g(i/d-1u%J}Q~}8O&(QKo~GS?Xa+Pcu!vyAKAn|Sh/dv*C&!B,?Z~9QsZx@hNpUx1W-O5xOf@8d`21!^eAv7~*0H%-b%a+Bq?2$Lu_U{omdUgP4eb?u-DkFy1*%8%c/qA)(wsDms>7V-~`3:0bl1q{X07k^fM9{DlK=Od:vaNT&F7m+MxiTKuP*LXpgw4,*$yfe@5.;N1@rBqKFk#D+Lo@9FKzX%zk@gT~Hi4ab|p~M8FG9$,e~#m&3Z&tgHa}v_#>GRsnKG%%-ap.)tZ0wOSFl/BUEHq4lWtUf}/0*oLH^LST*E8puTVy>KW69*GaP!,NCks?n}~0N-HNov/E/~x?Gbz-@T,NzPw5r),cd*$_8u)ir$:Z0mxVVwlOLQb?ddB%c~-v8-2M{xPvMmp+Spflz7?K>,PsytJ=ZUat=(,/#$)|tP%>534cEP/ME^i:zPmLg>Cn9,+eMzp@ytES,`7:Q1|_=!})%gD?D~uu8KO{bsGBR@CuoJ1(7.`xa/oNz+K,,i:)3bH8ibsUxTXtiAZ4XAEDLp,nr!Xt{4apRn7R5;uHQn(,B_r0*X~4E(m3N9K.bk}f~9eGG+^%snArBfBdEQ$`:,J4RRPa+a#q~-Z~ClJsbS@R`b!T,*WZ$?ZCb:?&o/}q=uMx`{3*D;:v1D/S.!6LJ/FTgOiApF%u=~d$%-A9yFf)yq@iRiSq1c^aEHHA:BNL07)pvu+5-r6>wH2=0WD;76-oLJD}E(rgwtGrLlS}#+9HU//19--Xv!0n=RJNR2&Xekoe1o%hM2G@!-@mWze@gq(KhwD09`&8/F=+L{&mV5{.u^tkMcLq-deCug6^:$r0tz{L#Pg.+CgtV5%}DMhidAAg%,p^fdr2|R#xa:7u,t4A!s*./O~w8+U+uRd#dPfrXgh!L6h&fXNGcy1Zu4&6yWAZDzkbmu?:!)wwx9>P)*(25B{*ZxMHsdUgB((t1SX{gF085S?=1R}U}.gbsh;_L9/iW9z!-Xi6a63fPn@slcu$FT2W_NR/f}T%y|B1OA5;NuUSKnxa>Xs9zqw1SaE447%|r&riW=G/&QxO_uMP.*T2%~(#s=k(|7ttta~r/dy>Vxr-uC@}~Skc30P|D/(5VGbH)JR#K(0d3;dpT/c~+_AHV++82`ZPu80;GM-4V7F)?`-rRB3w?{w~T#%6w{aVDJ{Mwb%z2kKMD/`8QrgpdU8R%aoW&9tyhkTlhwJv`;S|f>5DJW7}6h+0yq,2/zX$ot))rq&T24qFkBvOT&(/GEx/M9igcsKmQ1P_1c^,SDN``?wn^lo1?,F%Ey*!!*/avQ{q-(KC,3L2O3EL+CGW,wp{J/?!R_@hP_PAWxw:=H:a;PGG8AUK-VcP6nnr&kF8Ela/=hmdn3|Q`~e{Ft?u54{K4/i0KS&&&QXH4FpNxSG%AA`oW;mi%73g*0nf`Q9Cx=mAnp}5#v8nK$Ae./^od!Ru($d-,?4=?4f};kt0X!hK;_p^P?0B{o5s7iH/*P0VD9-U>5Ll_QMMFuw)-dBS(vmT1Q82Z^6a/@L6@/O9PSkQzuiDZCSzg!.ERq>N6f`F0?X3ubhiCwL--si~Zn1KmMuar@b3EQgv7AgxQtR9uZ6_/_9,(~yvcV/wBVRngRw7ow$v}pw?c6torl5UZ/OUX&F|`~^&16Z($P^}-.JS$2H50S&ogSDh7q794&lu*~dswED`Lbp.J0!u*D&}t|8&0MHektd%H!8G$@1QKKg$,cHk4=3:s_!?iR$cpL*FuHU#q$_B300RA:i,>/1EsBo71b3yR7H|%e++MB6>7g:~%fxh?Kvok`L:h3fR*bf7yAf2e~>6&-|%oO7.yff*!X/xb^Bt&ZfZ5^h~`(xB-#yTlU|i?nv;?J;mX!PCF!9W}T@}ey3fL~6)kcgUl/q/`6,hv)C:,olXv:S-f~7+yt{G)|=.hDq>MB%XD^0HyaG7K-c*Zn;#wKr8Q,;{B)2LR^LMPdv#5>4Nnnh-!{5g~rLf9ex$74-;Mq%3M)@Xk3(w7ax&XU)LlwrAyx>%(UmAlK0Ho;#3ZH4R&:#bT-&^$vOr{Q07ZsnoW@.087r~o|l1:dn=vOwe.%!J&TMUHeMK=(pgEA*oFqLvJa2gr94^&hMaK,&u`%~?W~3a{=09b2g,*$q;rxdnDA%~e;7=}h%sA8r_{-;K3B!{1m4oWc.(6HPbx=vZ@&_En9vs-f&_`F7ukn30W!X>r&##!qR33mP+,P{K-3+J,0{D{/NynT)b3N$kbh9$JvBfZ:BcXJ}/E%KW6u~>&+@N}Au:OW!D3lGz&3tAoPa93~DHKduGu^7{${B9K!!{t$va&!Z&;i:xw#s*$%qd$-LA8S6wU@Dl9/Vy*2e,3ui;39N%l%t2uJuaPJ3N$o(^yd{o6A-QPU7l5XP**eknkXwZ~H0>G(W!ri*+vnN4#d{7w^:km?06{x7i;NBE,tm7U.e/&^GdL!,;/A&n:uK}7:PeCH@|@Px5OuT;R4ewuoMb49#KF1A8Q`$E?q#i{&}+XAh2S18WLq%@dV_.E_@DlRZ7a@x&Lcn{gRveB|WiV$uKq7aa}H74(2riQr%}!c~d7V^*?4QN3B=_~g}#~z?CqELf4NsQb@5(|a|:32KeM@bauep-ngMoB8?S_S/vrd&=4@,V1Al&+L6it%zeBPAKgkZK0aa/,uBKRFevmW;7LD!6wc@S7QxRy?X1O6,r|x:AM=y6D.P5Eh,KZ&-1xi??kPS?;La}&CNA1GnNQF%rqdy;D?KkuM8O-&M&kX`)>hA7bR+vE&WbQ_H3k`h!t+mFQ6E4Fx>WUW*76,V*X,#dzD&_*+;xzGaJe|2=D2s+dw,a=?r^22~A1az&G1,8!d!d9v6d*1!nc@.-h|HkQi0~Bt6xw2,zz(#X&gkp:08l=QCKL=N=>tz60uK>FbdnZdg8a.^,uskl8;1Byy%g_E_L&`Vky{#rgCc)f`~Dl6Dgu7wxH`1&?XR%462;14fb|U9J)U>W3N_Tpme1VV.!fPN,REViE_FD?1y|&OCVl^Eb4f-SakL;B:q;>zWWd}1g41)bW>7_7.(Po95AC$XXTL(bu&`@WOf%cvai%D(tFSA?mp/(4||rk~,efS^Ch}y9Q&15llG`zweUpn~kb`2nOy#@49NtyJWgJ7PA/_!n%1GvC^zw|QP.nAJ=5a#ppl1Tm2q~V)Z>hki0=*TSBQy1P|M{~)vLOECGTZX>K|}l%rQ=3=#Uz,Eb%&(d#0feBgEi7&%!N#6%f{zf>x4,KZ(y#8^V8G|xL:G1q8No%J>HJ|ku,eQk9wV^TsxM@.>3`|)iDu{G{k>x`|aoi^Hu^0e;(v:r0s$Ro3k_8Szedo%_PGEV/c%n}tM0)m+SJbXvcqXzcwNOf$x{A-O{h$yCWk4GtD9=~WgL256mK6*lgb-Bh%7fpiPBGRLU$%zdo6b5cu}|4bO$SX;Jf,2%K/syny(O5NRe_N{#X,)C}F>{?+9kM^wW(Ke~f/fsfJ-t7AH,}4b#N3cl5%h=:*@|tNa95CnFO&*|l5$bAyZD4978At,F}_+$$f8f~F,+G?h&O:rJ%SG7x.ON15K9}K9(1hu^X+V%yU6~liiMKyBsMl!az#sDEN)!i~8?.%0s,e|gd0hQMxGvK})6DRz!/Dh`CxB2={gX)`}}kU&F>A1t%cEnHX(v&_8=Xa6E`xc*Pn)U,tRs,xdA:Xo6&pr?^y|DKAm`O_a~_ClytO3}9Fc`DAbP+!Q~l1OGX6q{*y.B-vo.,mEWF`m,-)*zy4vrFLzzF)=dXz7BywW,6~o>pm^Z%!K!aOtQuTvMfOo+}7|(;G`x&g+`u_2L8|6!(QmaG,JTJ3lL6A_2(fnU%12e{at>UarX++QtP.TiDD+Gc}=D^sO.#}x-rA:yZE-LyQqkFp)Wb::>kWBh7G_z?zE-$q/E&b;1d?}1Zzlbv;,y(TOg*CRhLQXCE_dTG&Hy+0Z1(RLoL6`2c-sV*{3z+wRkE_Z0lRdcT>}d1q%#Br5T=t0Hxio%UWutMGKLacq9sp6:P5f,-0.l7.F18S0XUO%8g`Uc8%@ct(JMClDF|%M(N`80ryu/c|lU:|FUo!4dTudxX1ualck$QK@;Dt}).%q%boL.W62|Fwp4zUJmZ(wl.6+qy;ot#4!%ZMQ9fh%tg9rM*nxVpX.QQ4qc/~)ZALzL`DG()d&#AQRJ1N2NF=feE^mL{+D4Qa*Wv*M(PEqed(X@v1)Q#+HTvu&vo6ws#a%/Hb9~s>#{c;Ewv~U@gqr@tha,?G{cHlfl#K7Lk`8q$XakXCv:5.Z$sv_3Z4?-lx}.^M?+wnzR{JkA$riCg,ZN:C~y:5#Kc~~ocdT5@q&2)@i,o7#_)gFA6OVoAg+/m7?e#L~wFra1SznB|}`8uLzxEZarE14:-ff#)S5i`7W:^3Q1kcbvKBycZ0Jy$H82BstP?3B%w+zOm~_Z)625sdZ8fE+Kz9wnclR_@MR`5%^A@tW-5S8:sv1B4&#iCl|azO;$c&craBK{JpDEm$rHrX~}&zaWow7NXf44?&;@as2HeHci#=._3S6c^ftdto,X>p:3e6yNfzqNgqVRglGk2)9Rii0A&k:{h`;dfKm8KeTrQfHP|J=Hu,/-fmFwFA*GkJ&iv1XT;3pLyb90,`>%ZyL{Wh+OUD!1gThUTP`&;Kua_,;9~s!Th)C&{L=nq@t(i(NBAHD=7Un.UBuHN-zU(LE7qn}mDab/LJCa|r-midqr~*;!~(+~X4lM&OvB*|xqlAv}B@|,NeVM7z1/>`yi0K*X?&=cZ^WM{2/J;K6(h.R3,RO1(FC8~}1wZvdwP_Lg5HdM324AS!{KWOvTS~>%$?oc=Z>v=0~JT;cU,haH}G@d,m1emrz!4}J!}Qp!6>3|vp:(mZx>ZP,memTMz~k3eFH(o4y3xw:p-,TT8&D;Ly!wo#nkuwchCvQD(1DHKf#9kJU1{N%5)05HliyBmp)C&0+Bv6:)uLtS?+TwD$sfR~.1:G}s5b#%n!5Vfv^ZtidKT?*V6Vq6P/_Tmw0G|O}k>Z,Rq!=&`/J(Xapas)Jk*%wSx?8,QCUg5zHQg_Uiq!LPy$bm6(1xa|11/x1G0%Ni;A$,D6}.2X(@`LWm?*|`lee+(c)Nu2~v?:md65&D!HE`+3~o?)PP^OBXe^#1_!he%o3C3V_s#^AVZC9_AVhHKvH`$?ZOG-uwM=kw2B^QMpM-(B9gJaN;dw-L7N^noFVke{i(e=0GvK?,.Hg>XGzM8ViLVJ?*`AUy2)y1#F{KylPXl52L:_@#quHv59#Ky1pt>t>,47;qMaeqBkhc+Qx>:u8V4!6C8/n6U&G/w{-GyD8cek;`M{|w-fOrQgv~liVB=1xLDJe=?RD^5sq5E8_utc!Fm-^)O=f?/5li_M(R6uAqs63eos6!=Be&w=|qimwh$cMunUqX?=m$JhpA?.b=`+)JJl6.=07&4zM;|X*B)9?fpz~V04-Lktxzxi>*SK+}Mq$m/{NX%8u_E/(N?=WOPD;sG91Ddi^{tR?~U0|Q)@WO,.QPKKT*+HO!$8:fkDG7qFHx%bA:&x2M}m)#bNTHwRW@SL+|$:,caVUZS@.b`L:y.2MpJ;+y4Q!x3h9Nw8UwF*KBNtAXRpzp*R4_R|_VD#GM00MkJU&S!d48@r2qDr5ZK-1.^8$C%aVNDo?A8i~f*m!Vw#7l_fD9vSvD`^BSJF3~a=J1UeHqw9Q&K=E$uufqd*8(pL$qq5-knPDDx}JTu&,/:Htu;*7a.w4;k!RV~z$#>s!uhn?uxvS>f!(c`z*qMq5~2-Hox!B/~pde&M>z*iAu``w1~w9*a^{=kp(7#nruWH%6F*it9EBAdX2~DC|9h6n1L:f$F9PA^VPC6m8zL*=D;|pWhuJ=M=%EN(*.`m$R|e^yE*s_|Moe~mT_-l1`t}D32D>C-LXW@tkuKLaQeT.Q$;1U4$QhJqEEm;3LOC.@7C$Jf,k6+48-hr7X0xwg|8sNfE{fm43Ea|t!d7q{4w4,9_ZR;987:hLDN>al^u|7Pmy2p$OL{9em{3?0:a}#T/:-KkFKLw^l4hT:zZyvz:lJ/.}#hZ(rhw0&Jm>v6.$~Fm_{rnq9WN@uOw{$X+RqUi-sd#XbU-r/FtohVZ&-#V:TR,4ENTMsmsGBSX%D:l$*}z5@s)}-0p2ut9wo_Al~82+Ga()i+%`D.F>B$ov0s(DnJ^}6xG_7xvtt8{mn)+T{@x1@y|_D.w8;/&Cb*phTSMVuBBos$_0Sb+)|{#bHvF4oE?W|v!6r8^mP#tECrk0-O*R7C)@:L$O~)mPvZGlTaB!#Op5z3SUg=,|v(#9mVhU?}MoZD}?moC-Z>Lh_7)}Rar04u>OyNnx-*L=x{77}K#U}9U7@E/;qauW+`wW-0/ZZ+$Zq5uXBrT+i`gXKBs3JqV)7J9_8LZVUDA|ysbVyGSueU5X*-Jr4zBq^8Q99qVNGnt~Q0r55un)dhR.&35il16pgmy`1TPJT)F75KPB1n|HC1UAJb(sXJFFH*nL{%w^FbP-7QP(RyzN0OU>f?M~G?#N.6hl3z}LE*+1_irv&N!vtOpAcv;#~Q3E_>%V*6Jg!5fO@>A2n~lXk3:3#X5Vz&f6p|_s>bBS/(xm|rbz*m9yJ>-v:i8;pr_f{clMZhRud46*D37D*2~O,;{y2}DdOv_=eRZk{KSTB?a^Wc=;#pDbyK-5!dJZkxtq!9TX}qAokh+iS-@l&&U|J|NloKuDE#`ov%3xb|0{Oo6-Ak2i0O@G>xk,SG8i-.N_V|yWUoQ~^_=>5|z`~5/{s6h@hPW$~zoel42KWSiOz@JyUDo7W1_B._x6t/fm6_F(6F&MfxnciAO6`omn=bJg=gypK9)(:;6c68UPW7KWoZ*68/g{ApsewQ6>xQ-y`~B{v;-.$*BHsOdWTndRyqPM|P/P?A@K}Kxy9c)^|`a7x5;S^{9;Z_?hiZe:y=rmCp$=SrkHi=U7Kr:=NuhlLT?9s&w8Rdl)55fGysadWpyZ{lN@{`vESnR61aTXCGiD-6c1cf~8$0mlzTSONlR(pfH&a@S55g1F*}Q.-4N&~.1K3e/%4NbqsoqdX`k9Co5B>S_fNasx7Gz#iu9BNBHW+H|~5LF-{~hKv0H/-)barl$fG*uTxZNT^Mi2E)lEE%JJGH/VP,CmWJ#u`nqHQv0T5En!*Q#0XXqmB4s(z=RccU>*e:?*Ox$-,0~!3KnJkrDk27@u|_>;DU{qLar_wen9p)-$tTeNqt;A&EEcWHF@RAr|26X#1?u!@-P6;%Vyk0xic$3!Lh%$O|!aAFF@UMx)SR;o7W1w-zmOL.&vnO;9#aD#0`f>Pn@R8EK?aqO+w?Qmv,)Lx=@-EN>>hXBZ;$DV7{r`LpqOpOA9)yw|fHLTi7CQ9!C2/6g)}&7OWFH`?KcTJt+i`xl2*-CR}=.-}^Qgkl?Mw)^M|Hs6+ig_x-SpWSkK$_/alC%4;*fAeh:BGHrl2Pby;|lkHr0e:Z|U1FPQpg4snm^?bCU0O~*%G(>afMEPqq`D)+!9a{dnHoF~hJvBQ5eAJF%VHP+Z=?L5Z:2tctq0{AP-MRy&pgt+^bfoWN*2_XJNz0XkTH:m0SAHu3eEDl`*NtakuAc{VGucOm3)f8V8gzwm){fd{tO_uL&C)c:HMER~KvFSVdy}DKMSwAaSJ/TMBtmzSq-hTqNa8(M+Bm{yJ$ymg,b}r(V|>dZT24u)HFL>yA>bQzyohW!sS}UC&5Gw5))etS|;+S){_z>:oKanxfg(=n4;7W6PLZ3bs4p4}t50BBA2(mb8cU57Dtr9VlJ1@&9PsW8*H6aK2->d{@+_t:Emhti+lC}/_}$~%)x{$Ze6SESV2=ZX`=Xy4X0;|fXbwKXu&R*;KP2*5hs0@*lziymdzFN.!)2(cU235%uM>i/s6^L0;2w/S73-9_AL6i!25Gc(l5dT{}GU#-og!ECNJM6nP+d5`p`D|)?Z.;>&wly5!puK$f5BC66x3g(qPut06Q{5)1^=6DW^$J9K2/myMnl>.$@tk,rD3l.W40zz+m*?F=)_$#s57z.?`oh+6T3dN3#V-oe;_Fb2`k(mm13gh,l6uow=1)d7-#-F}aMzb~zwR9qUM((hZfvAHE&N|+S-p.xx!$:A_;}tHg&ZZ2,+7r4sEEyQ3OUMe6snb5}R6)r8Ja_N@;D#>>!bmBU{p,e3_q!ky)wXr}0p.EW`_?oT>;*WGcWl/3bg:OL/9NAn:vW$)LBv0VD(nfmPxcu$sD|1@`e7OOZN_phS$l#GJ^rW^moeoJ;%$#mM!}1:yK+)lSXg9>ZcoAOZH`c~$$)ZUCDMkMo:M17W4dXCl{wAw~=>w{q7{=|eA7S&E9M;Z6$58e~;7=Wb_D>unkH$DGUHkg6H^)};&tnvDP19Pp%)x!O,EpQ4Uq+()K~+U{B{5X`%yo6POc|cB&el}mm~9,A9}S3D;@/2;#Ky{h:iASEAs2SRGN)o0,6~CH%P9AnFfAO_qO%nQ3f-%(?Z$}.v$2W2oN@&7AdZvr(Ffro#>$AWf}+AWhiyM^,qU!ZdWL7m*H~v`6JbHE}%QO%Lh|osL?58wO%XS>Qklx%Mr1`!HN|9QEFP}@7{.bUSb4Lm#Q*-dGA>`c}6>P2>(HFZUBV5kSrc*Q|!`3}SbH1Rl^&v6|yr{7nva^7%2bc/kp`bnL}:SdJ5&Uhd5{GSCo?xyJ2S6`GggHNF|9JAv:cU6~#r08K-%T9R~ZD!ny-}GR,Ho{DLCm7:HrV}^$%>Vw.2GrG=teeWcgF~yxJ.-Z+FBw#2SvFQANgCCl0O9`Z849$OAr1tx2*B-UutfQKCiE7,uCxz)Q;>*fU).|_Ty#?tS#PlB4:4ev^}WJ&VnA2|^VV|b4lPPKhT*7?0&$T@1/=!~2?`Ed)GW,gABed(}OOWcK9;yCE`kB@VOa-Du?BodzV8qp+m=&ygA~UFz{4!f`F@rf`l~*A`d+53@/xmKXv1g9hyvmsi(!/_LQ?HDP%ZvSXMpDQa},fDm9w3wHapCA+f#xB2|M=yt$lAn+>BU}rif&s/|@%iqbi?MC/xX!Ao^DNXV/A5yk37Ac{vTW>LK4dO$eB|:rcl+2b~UtFER83#z7y*wfdv-kXR`!;Jk_N0hXXsU}5&ey+xU^`74:kX|36$%@,RvBlk3dr!!pac2UhPB@,6e4kRq!%S%JOio89!Tf0v,U@!O/S}G+LekJ2kG|}/3A2@N97*GS:i(oAdBN6u@p`owg{K~X),+P>Kkb,DWaz{3|1w3f$:mxE6$x5t#lGRs^MZ{yZem{(6w+Xi{dT:HJ%7W$4kT.kcf}x&KWc7ebHmTapdrLzdhU$bsh37}nNcQS$fr2R/9>Pz;iq5/am7V2Pi`A`gVKX~u+}-HirV~@,Oe,b+EOkzC@K&Kt$HLCNk*1q?(W$@)Up.0g4S(%/#eotlh:;8A/=*D)rc&Cf->$6L8v;XCfi27/K&+/cpdZvmG=D:l4JB{LJr7~x,s|?tAq96#;v5yAs?qtKOrWiXV/GLP~Mg?0S-iT5GwVb{yG(C-nVx{`|Vko!BVmps,4JP}*d%2U`(n1@Rg5E(l#qb.g|6%%#qTBrOl1JnW8&5f7qVv-0$4&!7&y$Bk+iw5a5er;6e(H$S&3Ck=Pz3=;_vrU5UKZL+i%8Wl-PBV8edS#^^)1tZ:#pL?BT@OF3z3O)t88zk5@WqpRfpi)=&{l=7$mA?h|2{-grgvo?_3M%#u*sq9?WfdAGzhZkq76lV;19Jr?a_nWt?AVEv5?Ve4%QiTM:6uvb:Xi0@+5kJ~+{i|FAhr_/|#6M5qO2!NxJ>u.~wchu5WU0Vz)#AtQ/y=6NA?-/%:|q4DosEss;r;)D8dUVuk!M6}t.Zzk8nDk5m*>R2.H_pe.h`x;!0}qfvZr40hs?.cM=CdzSuBH6sf5KZF72T47f{ZB(DDzqT$_;kO6W+n@||k8VVO@Laq_(>5o(&i;7lC?gRG/uFPg`;Z!P^(8p#m0E186xP}n_X^0{mtzKs|zMlFuk16QAf1rxv(X-=FMQBrw;=BZm%lP6Alq`3>wJ#yk8HGknq@>`^kw}+P7.ZoRaE|k}boGfJ,2=7ys#+X7guAKsh}Alw6vOyCXX5kl3meWV5$66~Tc(S=Bn1gsz>7;.xs,M=L09z*-&H=NQ{$.pzy0k3_)Zg.g)>u,MZ5:OmW.n76_p_M|o%ZP__!t5KD`,!>0Fo_`itg%{Qk~}_7uGL-W-Ji>rK8tL.Zy>vy=~@P,PB%1+pz9L^CsOHF)}dB7Qs@&yf5F?+&e:g9Ce}2?s=uZh0K,~vZQeG2)D*ENQWJ;mB8$t-o,Aa79138q#V3&PVfq_i!>OgMgAzR`Z-oO%({N5RdnFpf~azR`8TAZv/AnhW!/EmiO*^8bn-&kOfTw;HwUP`i}X.Aa,6DJ,^OE{mTGb-$md*~ut~ln(r,kKe|L8wt3J8#J,*~`m+gp+^M3{6D*Q8F?K9EK&M{R5zl#OkZr^Z9|}!eU}`RsCkl|&Ak~J5=HNiQ&^0KR$x7Z>Jo.8&b^nRT9K@Jy0iBs#4u%o@0GDNFn)uRi3o@hAy/L2L/eW5O:VTHJ0kr(=:8uBB47V/148>,4B,4mc{(EiW}ub`,FVxAvF_V)Rh09V19a7ceE9R(bQGn)0CJU0zNufgyg0vFo5Fs3cO%z&/pepG4?.A!+}?{?}0N.Pez6@.9MNC,MAo{(+tEX04-|ae4lpn:BorMEV@Auw--V{yvaaiZ/mX1Li$b>J2c)Ph-&C1/`tb7xWd/X-%(PxcZ~4TvXhT4Ksl{KVFkW{gw#A&2:=}p_?l0D2^#E;n-U$56&i&xJ}>ZW:X1$|)B?=g2.#$16z{u7s!Oq0FN?&zJ/Dt:6EE+Cz-K(vV5$/S+5DQPFD&v_^@8#Pd)0?gmL3ZG5zi*BA~q%|psv%=trzd`mNdQ$aB0k3N%)_g$cd(KgL~?%QhLLXsb(J%VNKBr}*fm9K`=mG//SWPzoP35%*|!y#Z78gTe`kP:+6UL6UF`Tb*4OQ!&f()>zdPO),`Hv5b=Jx*rQU^bvUi_%;qKT0.r;:5&)RGNn_.W-dwGu3ahaTECsp:9XL4$CN/ON3&7~v/px:u$=%d0lh0`rtvK.oPck=$$J?8T+LaH-GRA}vtX3K7NR+d1;%Mlyba?F0?>@{P3DywPa&c2b_k6u>N)c9#Hn|NX.bU01(XN(i,r#+:9VL=+$+3#PT^iSySzM/(&F/N7w6b97JEn+X+~KiM&cBb3/?6M+UrCSB_%mJXDaU#@R8h`~@goic)c4ulXEr0lga;X4Vab6uTs?b4GRX?PPy2J&&+;(F}9GJ#(!ciNXaJ,Lgvq|T3L7932sg?S4~0O|uwgSp/Z^~xFlGPLlmg5(9=$g.}6tq5s!DE^FqHciOT77`*qmuv.T=Ga@BliP(%R69*@Rc/5oZ{&bz`(3f8HB8hWt+kDkd5h~:OF4obix@FJO9.6.(:08|L(F0|E.5??Cpf%Nrs$)K6Bo|s#nrqdMzwx9`imTV8JiQ$*:~8-^,v*ZNLXGly:{m8gC-#EFB8L@&qmspRB#NBA{9T7ewxyDq*uM:Rd3oBax(o=e}ciqxu%|:WPXa$g7MnHS=6cTLhyxOu5$zTGn%GCS7lmX_oXrH?7@ML?t}51UphWm%6G_s4m4rVt1UANGBdT/iFiha&C5JH&KN!%oLD{Q8`}UK9#-_`|1Q&Zw0wn:3{S/H,/.)-2u3%:DGg~rml:Rw6Agtwyt}55h)#7G,mkcle5x_Gt81*@u_MHx9bz|1f&Jbr?l)nF3{RieoAoerAc9hx,o8Fg-.k$iuZ=.WH:%+gLafRvp1-gX9>:wS!9::)7v/J#*q^Hs)c8,z:,1-r,g=Gll:g`e~7+7VN0(n=oDW;$hy_.U;4Nd>L&B&+0*Ao(&dpk!Dd^.#=#SAM1PGvQD=P2nqk1}KM&4}9?~/r(hW/-Wxx-Qx0F|0mvDErTM{TKCu&R:cDWBQ$w*3-?c8SzK@C3!^wnB?4my`f4h+eS(ui.byP:{3k!#LC)AnTy#/Zf8ZF(1/9;Ry=^lOaDC6c.5{(M(v^*i-.Z%Z9V!>b#K,=~3T+~:ma9XE=OkUVgE!,fG(Qz-ExA3$i8-su3XUfN^DbQi.lZu`t{H9a+#D5C/Nc|k3zOM|s5$zNF!Sn7aC.y-%aE-B&m1oNG4DSndNaXs!ezFHJM%Sx8!RT>Z)736UBbyx+S0z`w(%tVr%{=DqiB6^$+QM~#EccbZ>v%g$Cn-1Nwt{`R.BB_yy4;0oG~25TP7e!!1v-P4)TUm(N~P4!=>mrd((D701^aTahsBffqgz+G$-C}rVww|y;.mfabf{T0w+mwhZ#px2e(pc*aa:vf2+{P)LGMaP080f>qt5go`ed@49ZSM!l=f:Vfc-8n/&2y=2X9{FH4WFOs4?@CSbX=R$0}gJ(^wwU|@G155E+XvH7E6S-D9,4(~%rKqauW1+>btwuCaRacsM++*#c.Ey(%usaT`R?^Osy)E(eQ!$gltqmU)*Eu+hZ^4.TVoquOS~.xUK5}29T@JJb~aA|_R+l@#dFgEO>KX6/>HDK>mH8o}w.=_nQ}d)+mk4fEOtt&BX|clm:`iffDFdgz2tzDf>H4.&9SE11|gN$6G;A-4:M&VL8Hnq~J&}S4=3t-eN#fHs}}H}cTR#@GVQV`?2ban7F)}/~JoCF}dkblF?7}uzKD;na|1@omG=@.!G$g&W)M>:xt}EWQboMM*){WuUx#,$FVP{ClS}*KKl(|)gaUDtu-a#DMcSG.m{6^;J|horEMBvsgy$Q_LrArL,mJv}8Z~6_Wayb}_1H@??ZzH>f5;l=CU~)s?wK92yXR%{yLO0/lU!O-vZKct-6Vt?l(0M+yiwyX{6*00Tl/xy+kJZKFuk|;*.E==x`{hnkmWnf6^^R?Wfhg%;sW35#xc&2KwEqpy>Esqyz/_pySOS@S5(JJfTJU(n{.FqiWAf_4=~=n*3Zv&AW)^eGly,(qoSyNsis_F@g0Abt$>3^,5uh>+-kBqcP|stnN)e8+1gUfWA09gc_tpg:({Zxa}Oor:GC^ek68OUvEt{M:$ci5&6=N)>cl/#k3blxU?TclRDJ{(}>BL=-C@5?t/?Q)v}T~`uKV|ECRU1/#-Qs9U+5P$(b-ri*w(_,r`px:LZZ9splL!C$ZE,Pw{m8@M)L,7qZTFh&^E#3!5}NmrcK|!/ey;rkl((l$xw|}`@c(_W%~#LE6abb?i8dH$~ENFyvsg>`1kr@K+3)psk&:G/bE/va4aBt)z_4>xgHT!UqcS!RNb|h=yn$S_V?9!Glub#&*M(G-Z+6_8nw>WQW!viJicl7J.HtB?:0%zlZc4_X:>8%4,_|JDfi~7@tG/hHQ#:1*A,Z8zkbDCmnT4/|~$)cQJQ4L5Fp1NQ(WnMM$s_hP10z=J{b~i-=D0;=pJmVS%HL#$#qv@~L#xD$c7r,}!2cNlyCgszs/u{_wh2&A#V2G&v8lB4/o2^?OSG/X_MO_(&UQ2/Oh>~c$.@p/m*T1C3lxuL#{xpk6vp,LU:ki`;r-_{&^gxDXNJDDAFL8DBA&a(9k*wtK$+Xn^V#+6{4z+R=y#g~@e2Aqr&/9Hr&d5FG,EQb}x(+Z34Q6?N;=_Zs33%-!fODkqSe*beeQ0MCDr/A^.`c;v&?S>!)D1JUJms/LXwAv6D9QF~-_WXGogJ9TJ7M0f.P!MxLm5K=f:JzG_h9hv$?,a)b:6+4S~}8t8{B/qAJ}5u%L8S`?olQOPB,wBxA1^F/QME.yZs_@leRhXNFtFZ=M,B;Txbpc_%aU`hs>L|*Ks!fnWOe-4wbS+u)VZXV92mxUDeK4?_p#okh#F|bVsPXaP@4vrzx$%P:9Gq!;1J??-QF>97kQVn-+Ay9B0NRRT*y`(,GBN2O3hx@tvp8MzpM(T:*~3rJ0H;nl@x/|))`sD2e%o-}6A4})?Xyd!3@G,ZawwTSchlycygXXDh5f*8wr7oB}v;kys>5y!rJ>;XcdXp:a)%yQUBbgRih*v%i,~^rZ=JDQS3$(uC,^y{HNo6:TmNkFQze|!9S56!?kMytaoky8VQR`b3Rn$wei2mTCTUvzciLOZ-P=G@vxk/y8x)1!?ixoiPlV|:V$Lm,JyX$zu^,SP.$pxdNF#/Wz/*r0h}08H|5yT#+FLlf1Rg3&g41q9Hh+.RdMz48s/@Hf-2OB-#gi30x=^;9yRz^PX~u:+eN>JGxv()xHUqmX(tiD-Mm`4KiKqQf!%fH5Umy7DZt$x_5KK^k~2$rZp)?TWfN}zM%;epGA`^JPZnN%^JRr;Hz+PK79c;rnhF{+L4mD?(HCggDb3%P&ka9v1DxX,G2;OC`BnKW05C!+?/Rn{Tpv28t.+u&2WP9(4sCG%a5?p?-J8-+qmylyiaRUQmd4iOH3a?UHSsqTZ*efkgZu%GOQ|#rwKOMBb!1lUbT/y5!*CV~asK5*m%6oX0_SuUr08Pvz^r;7d)S1!LC%,ehq4ln!=77bi|FqeFz9-l=1@C2vCNMw8p{m/:O6ATE**HNkW%n%ys${7EoZsZhUT2^,i3gtm.ylB;VyEbKZc}-2fh,f4f/4+JX5a95v~Z-HMQGtqN1cJ-r1^UFaeGu(+By?y+&MNiT9-vo_n~AACSA@t4NE)dC|y)|6~Vq5y}T42hDBnx5|&{a|/gU,eUPB+An&0btq*R2JpbBS}^_`feE|!pH/1FvdPiUUz~,4+M;~2(k;01,66PJ0n|,^8f)OL.oQZ.h-:_bobB^8#8~A_&oTFG>~B!(@@!ax@gXlKSvlUn/eRE%(#$dmg1Za5h>XfAN*RDXH|;d?pS=y2K/^cT2P|K33ZO>}WAxaCP$ZQ!_8#0O+fx8rPC+#5v2Dt6-6rm$O05C1u-_c%zG43sb#n{S7z1Q{h0f(*%43B$pwl1cFxw9u~:OvmgA*%p.odgz/k{u&%;Z:1U?&C8fK)Ji?Q;i,18%B}t?o{s%6#W:x;xi=L/K@(c$nlAi!,X>:sNsl?bS*Xs)Jlz)*M;SrwQa/=v;K1,(LsZ8/%1Qq:QXup|DHmnneQhdp/p`7K8iP*bSq4(?@0}d/~`BV?pmGuW#bHb&@wPx&!!>s2=dNH}H$~P-^1ltD*eA9BlBAwHibC(4szF1LFC@mciX=1yTGH*6?i-%lwR!t)BbAWdM$F+4/*!L3bp&9m5i/kLOAUzWP;#J2aCa3F1{.VOpio#H!8Axr5{Gt4zgSDcoWF}c;-`F?sP+wdOg_TL-bt}./;|/=W>?+xlDS52UsHb,Nw!bEt}up7k#~_NQBw8JmD.y-lyGTvccDPd1Rv_VGCoTiw2z,%r!*WX,J@imNt}/c&8-Q,b`??z^$$VrH5hdbQDiy6NvX&ZX&RG=|C{mJ%w$m`My;r__oD8/$i``$z6S#OXlsy/34V|Tv8N={q{}kq}e=Si1TgLlf37uCNu{y$aVDPCnCPK,LDPB|*4T~zCdl++lW2Rc:0a&#1wg:?u^?l_bQ884U4xtSml,3SMg$*{-$aQDk-:N;c&JD9qQ2Gpu9deyW&Rc7MLX2#t=.p)@g{h?:3sb&x}.)p=*&npsGB+Elmkq>elka!pyd7s3Nz~{tphr9HPL.k*zvtVur`QPNE.M8|!&Uy(+qNzm@??b_Db&)^,Q|iTBr(v1GWEWtE@/8y`ny~XnPJEt;^72>cR=-Go;R2Dvb$ZT;6EfwJ0G5%,*hw:s7MT/,q{~JxlbkJ;bkmSEH~/9Z9)w;qy6Nw#!m2B)w?B}8t5JQuXR%B/3^iFs3^JF9nls@sapG(t%$Hlv6hH?Xc0Axw1&$u)FC$%mD6trZ-JMNaQ8xd(wUh/LNk3;13w0x75)1rP~^n:_lF9hp`adl}J~LR%ibZUB|AJ~-)#{Ry(kp=z;SJqu;)LnW0#GJp`/#?$,3CFK_7o0bJS7ynoZWl*K,Np@,vm/alP>t)T`35;lf;FaJgzpm_39TUHD#o9T?@3UiaJ>$VH{8)6P&6kOWJk,d3xPl`g5ap6zX0cU8/0L5cqef(q,BXnKT=7u1bMg(@)By*gx&9%%N>LO)z$ZSB3Ss~MX7|$bHb3$f`fD*3FfhZSn4?xr1ex>7ex|&`!4*ogatb>u^m=g{Uo.yoPoq8^kJM1m^J{Lw9KF70k#rQtSiPUA&ks%QD{kKMuT$z(awk+i)Qf@*X/;,:Z`6B.x,iopc+r=u?Q9/iX+ue>v*V%(rse{/9Pmmf)tV1uv_VXQBiPz`LcH%*p5+Wkd|rNGSb6yq&G0E+DU~m}a5r?fB#FmM?{?S#&(+X{}C/xMCd+C~6,rpTD#@&>m5hEHX`yv@ug`Z2{PhFygCf&*;,BX%s7pAOXNvMBSs:kJ{~~=:W}3n`h5xTMB(MGMz>m_ZP>KAC(Zb6>*t/9-?v?)b)G4dzssQ8a4NAfi|}qRB&zQU9Owx2@v;5-8k;^EGaRH2:og7}M8Q2+#VLeP(c{zvQQ`@@`M(&g3$P_LM_C-uQg3&dNC)eV?v`MJ^HBgA|(etpaf5/i{&Xk|~N)+O07NkOgM`}8(L3D@CedZyMB!eV:v}NQJa?m#lMfqec~GT8yK!p?sAXOza}|;lKv1(2Evk*Q/ZP+~S&l3a;Gng{QsWUi7rP++0LW?+aV|o`ga,RS0,_Z)zRx/ho^7gE7za?42*;0Zo=*plD1s**!CfBh2^3=@(f=ac`&AeuR:y{?EHBF-eX?;-N|qiThoUzktUB6M4XuryL)H-5.X`#~0>:T4R0;*+Q^@qXlmd(frU/6}2o4Hs5Z$)8~ugC1|o;u7_-C|rDt`oRs5mq`@|_{hXGMHcF^:Q,)q&7S%m8.+(mTTuhDUx=XJ&`FQ2H(a_SzealvWiCrsG$2v6Sy+xeMrw1rrn&P*Um%0lgAL(1AZ2(Q5J(3-d,^dTve)ll1}wmKK~})/(;Z$H:mcVpc!k:+#5xWbnkPw3@$!rQNxQO;da$!CrB*w.Kk(g:-s~qlCvPAGopX?i>r_ZOP2V=%y}=|1ocbdKUCm@W77fb6_ks7vFU(4/(ZPDS=N4D4Bb?x*-mW3/lqn$qX*Uqy,{{C&:iXR7y#en/5-h}b8hy^VqqkTaf/ucC6;QS!}elwzR!H0OvmnipOiS%uO2qAiR(K;^|0siX(u@+Fay1>JUnP}v&aaQMrfOFtRmF`ft$_`P7=o)+n/s4u5Z^H5{bw)~n:9L@Gl,@tDXsD^Ku11nkN+DcX~@QP&7)!RM2Dym%!v5|}Q#;s4V$pK-,H.s@.,OH6^$vv-l)~x^ZxMp9nlUcep~dP4;U*5sHrDV}`GPKREswfmKrBd^>>`(Ti+8-^}v4_mq=A{KWDOJ$6%6c$A;JW|}NC`)0S)s%{7D_X)Z%G)A`%dixkiVKFQ+4|J(Ffb3`CCRSvmSgMcp+%AJ~KhDemDp*MU_o)X}5_^m?k9}+`UdesT3QdO(v`7BlyF2/2LbrWrK,l)7P>C3oD#i5bW0{9G*K~z8VSo+@.x;/ikgLC6Qv:P(;A~6xV1-gx%-_1P!CC^_K>#3WKhb~lL7uPyx)&HG*QWsx5K#o};Ss;_ti;&9sDg>An5H{7o:D$hr|?2g,)3|{NbfZ&(GdEhruf4)i9=|RB6&Z~7xX&Ll)@uXFGg^8K1VXSew}A)xc}n_oqHO8THAn7XloVp7vd/P1pMx$}@dz2E(&#*i(GVkU?9!c&Z9e~sE24__7RH0T@if&x,w5Ew*SN?goUk2^leq)47wgF.N|m_O/)2.8|m5st_Lp$BOC:.M{e*eE8.dG%t/1}:!A/eT#FW9%:&>_q/6{}F;`zD=rLo#Mn`#hf=Rn6r+7XA8aKc7%>EA^Ug&kKE~@iWbbdz:dH=.@9ccDKWl1nmght=FGs~E=pL2_8EUfqC!il~Rk5909!>3kiPDm)!gaEFUyfEA*isRu{pxwWw8*VwCHQdUR*vaZr6s_yz^3BNgGA6^5kM>|8%Mk,}mDkd>/OQ0l5Fpv_7;N!UZpVas-5OqQObqEw_2u4peN{4XSR!QFV*Ccb7te=$7-A:l#XWqS%v9l&mB*H~/nc;L}A1`>f_^4~}(1!-E,-iW_Mnlnz!mJ&PE$rJ3q;isKJFo4b0F9}Qds}4r*WxA;zS!BfM>3{^s*_dx@h74KPx!>gH{H+Nvuq;NR-3$?`HO8VymSHXya$ZdP+00x5_2!_k}#|`/-E7MPs=xE9RKL1Li5)w+JB)yOrv+.E:q~*R7tT%v!dTu9Ct.?k5g|_&@WLwd/>vGyfbA&s~o$5l$k0S@l=!}=kuzXg34~p#gCAy+&GtMby^z8X-/DrqF^g-%WS/-ksd*=p(mT$l1^VBK`hd,|*i`S)C`y:*J!|-_~8w#*0/0&#~/8e%b9#{HNs->n,#lOXa9`mT@r}9nsbyM04;,H5)fTF0=N/vGQ@H,+fp`x*LJkxQ%8**~l)q6|!JJlF>v},zvEuom&~%:k|cTB2$&vK^GT!kM{$o`$Af#VAl;U|!SA)FP=-G%&V?hx!v{*o1.>;(p-!--;w0EBwlw1({L+b({$A)4dO0:GyEV*dxstzkoxp+td@.^LKKp`i0xae+>B2tA_*)a!7MBdvkR%B5{8.OsRUWSPzSuP$4VttU9`1BW`Dr_~#{Gi=Nk,{F&Zf7%hCez(+(EDNFCgXSK20h_+=P,5Aec|Vafg6n^d9+lo}Gu_^d+W7O{5)(y#zA`A^_.F-h+U6sPs:BR%T8sy%_*J3#Nc}ip*.lrRQk`RzT/={E@#E*8:mlsh5d7rD-&!E0Sk86-LCo~G4f,{.JwDp_brJ0DP^i;NU|QPK@aNZ~W&QCAP0l?=Ul&s?NE`(AMFFckvQ8s%g_@(/O.5oC*!WTG(G^Q4aM=6dE:huU$z:F`T/cU4BOEX&our/vN-`&UyZQ)N?0/?g4i+XgSmQ!Xu)qtvbH9&&MT!:_v4sTq%gOk@rpxS+v)4Mw2uPbswmv!3wdi5-2xk$BA>6%rE.h:cnkKp*SkVPMUf5/S`_4vr>i40Xhq*XqAAV,Gd:+>v|S%s*AAWG6:(cikUa5B_D^~sO|.z|Zv9!mixzHaJqP};u0mzsW>BC/6P#qN`EL`_OgHUe|_^H:(lf?gJOdE{O+M/{Uz{7stD;p8C#*wrOshlcLt2q:)R:=XLWD3dP#l}Er21TBDaV=W?QWPg0ouo{OwPfqi$1):ac7i50m0$5{qCoKXd9sx~}wy~B+?Gt+Z2J`10=erat2y}M,uiL(@KT+HO`i+BMMk7gkHX@D1lEHsDv|KsyQ(R-O&.>>5/{)w9Daa1%;&y>N_LT/a%=2>Cn0-=t=M{4QbpCZ$~AQ!ry5:?*@ruXQR$^>txy,Jn.QePhiB6&x_*A#KSM*0tqDnVaV7w~cfkK(.w@g!RrM@sU+{d8}:+AF_.ssU.tK-:0G=WT@9zpL8:-/6Va,Lq2*rs{XDvdZys9u66@~m2;JTyy~U=;Vp:P|r~,!{{(7eky|?{zfF*he3OmD2GAkdzF?OqwAbXkw^`XX_r~`fkdyMQ7QNS%`.dXJd4W00m=|Gpm1=?WaL.HHu33K1:#M14JQp:OG#t(v:gaN>plDRv+!SRT#@PvaaOK$EDoX?@7{P>c,(!8P1r}fVBzEk4/i(srzt#K{:bivUo8EQRik{;{0@-id57/rNh}#eiNt`g#},V7NBso{KHy:w&sz>pP>>8u}tS-@-SQrb&y;(C+i`/~(@q(KaaNyC)Kr3%7*>,ky@B-4x@!QlNqEZK,F7n{Ea!v4EUS-0T~ODsE5)Uv5h^0?w~K+1.X!-.Z}Pf1}b^FEBGaE:!@W=oRySB8m}w|rLLF#h9fiHa5)*QEH4Um%s+~-Qp6{yd+_=s1/|(aM0z)F5VTX84tsmdt!L&zb7H5U#w1Jt7|Pe!rwoe{ER$t@K6K!2m?q{E+uZT?}$@@)Ndr@Tb##V#GloD$oA0CD|DB8ckrLear2&m1_Z:L{`;T%CzzXPtiuE}N`wm2avn2rziyN%kP}mJFbCKqJg%#%@g_GAbL-iZK3Maw&RNn^gu^H(`E5nr)pbrAUGF&E`(ke;`(9BeQvsM?!7Q/;/ou:ELo`Btkk3po3H`,.o9{ZAayxlp8H40+l}#ZUZ*37TJ1,sU}$k$m)4,|yh!>&wQ58kz6Nhby}FKN@1%o2cpPG9)Sh.!/oS8UQQ_%ft2rdu=n^~{h5C=08rocsC+*pPzx_*lCwkon)H&(#M,w~U%P;T|37?_;0>wp`Q>*:?yeX:r.;>6$%Lu>#dy:i27i)?>XFk|b0MF0AWw~&gxL96ubu{rTX{rc?4mVhdL~m1`RBzgKAVM^|U,fzz-gny}4AS:R)Vq*~CqtsXQ:1KmtN5HbNx8?4@MCa6ayH8CzXS}L1uQP6S$uG#}wnZ:_R9onRG*R*UqCr41OC=A4MV&oZ6lTkaEPDCLmh~W=:?`:EfUu0v%AiDt?zaGMF:k}D=2xqVMZ%H(lTN+d.Lf_Zh-n>(_0q}*te}uea>FvQxG}!?mq&>BQ244c/JoqBL_D1~cM~cTcL9G(nQkoq0Z>b%-O~-p6,gp$o:4u4Nv=*C;4fUf:+WO>tw_`-cJ2oxT2r?{cUb9{v=8+02)X;yU6,!VmPf+fqo}q_;}{:k>@,kF6>C|:yU4PDk4VU^OAE>/Vce;1R=KC*+Uuy.UFPA~-X0XRAa%KvZO5Pc.Ld@mfHUNRvi2p}LBaMpCie`v-T#RPqhg1^D9H%*)AR5}(sap~^8@gGp#:UsL9~kuq-W6`T+)Hnak#G|9bri!Z`MUc)Oc$nVK|hnCkWJ%T22S_-1/Z)rvXCVOt/5RB:liRV(z=g:TU!{LC&&OFaw;EsV:#!Q4NCiUPP3;6.Vaw;sKwTqE%Ef/hcA:#6bb*,UvL-spEo69,h3D_U46V$zxC,+-:am)**i|Z0gcLCxOQQ^%R0ip@00xH+S@egsMC`FoEEGq>~wEB0glC)`X!vgERWt1BX1=e%_u82,uU!|askCs+Z_F/Ud|k?Nm_XAADZoaLW5H:wm6og:/zzUC9/)H/Q0`//*w==Wza%G@1`XkD6`:NFQAq7qVH)BhU?~(2*kPd$w-,OrL:-BF?X!ET4P+Sak0,2xl%9/B6DxnG>2ND:)Z+}7wv+H{ly(2^_+E!Blx;.4M2,BCG@pv`/x4%Zp5;zVcf,,sMsA248KkuFDzHy4kX4F5+w|9g|93n/WKN.)ksA&4>7^A1Vu?cB>7yQ*XxG>z+,uK:DP.6?!XtZFKTg*|.`qS$zZg*NGhpn#~tyN}K-}~BehA8aSwA|#+n.wEhR||k8QHhPB#rz.FtmF1.:&`--n9nrz7z_,&;~1?u9G=~=AWp1$ZnV3SKN6s:^r#-T,rdX2cK(Qwd2-u5~-C>~c=}LNxX/HED!tP77|k7,=;d:MW>V1W9brV}z0{u-BQqrsKGyoQJ4q1Juf`L_|DFrf2@tDC|$%d-=Vxyrh(P&TS6dUFdl*&zn^L7{dkKy{plQbPu?*%|72DFQ?bK/^9f8Sb0%$mEHkC{Oq,idE7:vT);8>|)G4T^:K{-T#Ni5tp3x=vbFQFnF!/l/eO@Dt)fP$xF?!>Ft)y:E*7i?ZT3/W~g?$D=(:dXsbU%Mw^{G!/vElHQpwp=k~0):6zz*;,M4E=cALobtOXLCSQJvS9fnPrzGmGQ2EDHM$hN0G.y%^cmHpZ=Z~E/C!>?TPOrfsg-HC~BT>QW9,tpQfq9D27?NT!0vuH>yRkTyH{Hu:qW8Ct_PfZ8vMxPXLJx)PlLOQ16mk#^-#1S*W(_b3uk92ya/irrg?,&M:mT`G,>pnHsqHm_iXfN`Ob_@Zc)0mBv?3e&SOpfyEvtK^2mt+xv_zFi,EDaoc-Bmi.k{F=K|M6VPPGMvRJ2rZE7*p,^#w!F++3Tp:8bs+q8P4r%$$&%.BkSL0(v8kDz$B4o?-s^U+bki6A8dR~RiE..dcl@wSGPS$?)q3X+WeR.3bxtFl/BF8%4G`da:(=G%>wW+J&kC@!fp$iTD:rR`Aa~_L!PT#2Szri_%n1Ep8qG11+_Mg2!7lAh8geVQ79C-.Us5wyCw,|Mebb)+ob;5GL>Q4**c3Arwnga;t(W9wikcZ^>QZy=kP(@:rw^v5+ehtDiz6#^#f|d6n~MxRmqx-&@A+!=x)w/%.Jw0Eak#6qCg>ZF^KQcs?06d}|6RJZS1RE3tPJ^+v}^1{8!>epB&1p.T$k)wOkM#g{FFDaDa9yyX+6>N=1wiOMQA%+0}G`h5R$6!-5H@W&t07xa`T4u&_0B:~285!Q|3`B)pu90Rr@TOox?A)mi>$T3yu?%5hGy$&uR)fQZhi&dngl#P{/E%=f.a}i@;.x(W1LaVBuz*U7h.#BaqXKT/sQZio1)_Qgepfq3BF$LMZEZaLK?3xm$Hh%?|xcTu&MZp!lP:aN5rBaRnn#h6l`e$)JdGAK:ZO1v^8Sb;/XCmnaPM-Kt|oKJ*7PUNu~WrJ0=:UNuC,6s.&J##s%CXEDaibE1_U,Cf2~r4qs#-6?Xfxz&C+.O4tqo`%{L,;+gA,+G-zB$+yTa^~N^|gL1MS00mHAr%sQ(x1c7n?@3Q?HXA7/%/*Qt;bza~@C2&yxWB{UAdA_}LM.+f-kCH1K5,eC>Bp9ot,p_G3ok72Q_Dev2S5~A/_F3&8Nl6Eq=yUxP&{G!{5oiZQ!DpdGE;}F9b&)_?=L9/Hu;K!y%l?FoAB}zZtKR@O!mf#{^QC~g$3Gw_QypTf29W;>;R&dGEy}?%H4(ecO?:*9M|6V2L?7^XU@qJ`-HXD==bwT432z5NGAmB?a`sx6zK)OApTzlQ_n-GlCg/{1FpL-dl?rUkv{%bCtyxhK#{tE/cV,,_>{QgNfK9L:aK;wN#m>4oPq~-GqG)y>=/nD&Q#006A!dGRa}iCos/sqn)F0&r/|UmQ4o$C=al86$XVJ})h1W>Ox=ffKfDKl,gG2RJm!NA/U~O{:wqO*GBLy+vF_8>#+?#)DNC%99Qvsz)#:w4-vK2UTzbtqnV-p|*^a_3X$?5wKXXca6q!LG{r4:3)`ag`MRftk97.3AXJ1&~(gl2l~,i7nq!&;U*9)uBX%@e0&)o6V_GKE+QiP,KwpnHNGW6N}Q$k4n!zbR&bfmN-oi4AKv@$haSLTOw$#mbxer`~etSEWdPDoD+H-GN?yQDtOqtWp)Uz1&z-uz{`JPKaeWl-:b;!3iDXdtso6oT|5kar0-?nbCmlCvrC7mltyMyll#g!{Q7K64JZy5xg/G?yphl(fEo&+U+aJzwXHehl>0,Tu/b~Jq@c)o}@u4-%91rXgE/@.NisuFwKne6n=-nd85TOn$DDixE8)*sN1r{%4&:u3`N3P||fz:gq.-:i)!:(W=-my~Mm>880dLSK/BdZs70}26Z#C2z&B^Wl$3|%oJ&RQ{B+M~5Uf?Hx`/`iZa+QFWg%*WC%7^*@@DR>?%*w=O>iMB&gPii/~7:f1,$UH=%^*wCvX|c3Vf;#z*:CU?)U@O.8lWQJ{%x}F.7:;xCCsmp1)qD-1H8DR>0;8#Xw&&CDmh8#n,C7%h$Rm/5BTAd#,:lNHsivoCiFrN~y?-E648@o`R&5V^`-*im{T},^@*X*P9s;/6:Csq:g.mkN.vmE(S+Dw|~7C|(gzu`51;}}Cl%n1JUz8V^WqaD@%xt501p!h#fD{}:|GhoDVK5>eK~`R0%H&g^.6iD?fZ3&+L|rJ{/&mAU*`wG&-0xlk%st0c1/stw%5)L.FH,%%b|U7C!aDL73+4gZQnL$Mg:rL>Dp(qQVgiPrf@p.sFC;O:{f{@l:o|k67L%>_p;#cm|pPX)F5!JzS$6fd#XB%9d_g>qNu{i-/G}o_2;/}K/k>sa9@18C}d,y;ziL!XdkDrZMH@wq_Je-_lXt{OfM@cSe!fzCpklW9BWX5qa`eDo7x}geoF!$@e)9LW>ph~|Fo{,/1W>4d{zy;2=t>w)@qy{1>xAa;e}~T,UL&y.`H~0}(4zzc9&e!^}{}M?WCSdZ*7$`MT5;>b}ogLW0h`_(nhcXb%!BN/7zWsA?,/qyr6M.$up_ZG?Gh|V0qN:1`|{=~W!E+gKSEG{Mf})`.|,eN0Azetz{RWsqLWcF^4F`$5=i?J8:#=,U3r)Gu_60l/dmN{>8*p0SH*1J`e`oul5SHX),ON@pM3D`MDD3$-!OOk(^X9k+X~y:Kq6zy&q>3k%HdTEi^|,`HD$bF:`d4yP+,03WwedVT($M_H5-2ph;9#GdD&+>Acg9CCrsK1`#BP1QRl}JPa1W~fH*6x3TH6XT=(5E*A+SUHXlbGqF|@#:Q~~6*0EknMi/Gwoi4^^?l`@&Svt()>u+~x>uN,gimMS5&8HS(vvW^VJ9_(cqqU/q%m}uZpkzPnPG-ZpZ#|z_6p+2}`V1f}$eyqUivD5yB;vy-hr|gm^lwU}psB$$(/A*Z^qtdn{K|*w_u/s(R`ab~{XD|5zaB)^;qsT!HfflyeEKJ-_vvR,E8N@S{N}!0eOaQo0v5q9!?sD0^$TLsae65ym>Tsfl^ZJ5sd1lNXu(RSB,Fw0J8}KS/=XP29fbH_|K-ACMJKCJG$~!dy/x2i_Xp0_T%DVUM@;1eA:1mRs}^>}be6me>2t+#Lh9Sk*}`8P||>+3W9O>1;{d#@Nag~~,on*w}z!-9Q{_ui@h-9=UQyJ|V%98gQa%DmQu4ShabNZ5kF7wH*7LA1ectwOk5i3bD,y.o35eav)f9n+861vZ(qmn=|xD:&?Wuq{1p=xpc(Ds(*lm*SDPxXd6zPNz>#KtX6^a$q5P0_tgoqK&cg#aZ6C*b8n3g`zR9gKds|Jh{Gyt({=*y)i_kt)Xo=/ueMb?Emrxz+sV9M(Suxnoh.67XTS/|cvNL+@r2,,#r>3C6pa:tgOG*tX}hp&9C5SyDc,#`}NGccP*@UBz%o(5tV4)}Jqy%K6ZlDyDv27$gCzHvF_f*W_UFS2n7D8ON?pP>#&do|@#O*6D-~k3AdsLOQ,>2=H-,dM>JkWgf9O_&y}6xTUPiuW|R+m>},TPFCy--QrL4ciKBCDB-vgCEOU$2:4*7Ku.R):(`-5w0Xt2tkStR93Dg/zTO,Zsn,;yh#3LNp55r?Rid6$A&Q^M%ge$E!m^9*ZBVPq/)t,zXo>tEg2~}qKkGt6bqu#p#_#Z&PTTEAE(:g#DirslkD_eg~H|AMnfxw*mdzW.-(&Ad`x0av_:p^C3bc(ZCT>a^2XC~0ZGR!%58M+aCo_6b1g?)S_{/oyfRLT&=hr3WSU@hAX>KE@.BoW#Do!~5Z}fXU)Gvkh!w{$7!3J(BL?MXyGvswC}}49UTe6wx5~X%*W$t6NoqwhGh$-dkWOKF?qF,v!:FU.@|z3ZBxG0|-el#UaK>(`~R@t@&iJ2_n=O2^{rL6qo7`/|^_U(@Qu7S,1TBt{MwZw}euigq8&(~nEy^c0l&`c2=vGN!O2GuHT.,-{tO1;HtvSyA~D8M)R|:HV.$dx(2S_scc8*X,Vk?y2m)@8p7#h1Wv~>f##g#My^uc;h1%W!WWb!whKJH/XTZOkM!v,{QL@=h0WB1AJXU5K==A:JuEGwxNoom9soU6{^Me`-WP/)Ed~f!KPS^3oBv}o,)fRxSQ5}ri^OG&;vC)TsLuu;GwX4,.=i?O)H2uN>VT72AT3#3b~Kt#k5,a+mN=q&bfnqmpL0iTX!&lac15@10b+uG:}LOPV-od!BSvJ/XvQ1JoF@8E)d86k@|?e1X`zz%vkauA!_Gn^dLw_BK%pL6i75H`xOv!FFgpQaC+gP>:^hgaQC,wBob|6&^`)@05An%iUBqGTd2tho*8*J&:6d`5vrE!#+QXifzC5{`/1y5;9n(-dE{e)!GMhk@&DH9rOCV)b^3Vgc~B+/zF4RzxR)v$|`y{g$7X;y~J|`%z0d>3B}/!6_#`zyzQ~c3sU~!_4#@?@}i{6ro@%FC/!Kng-DSMUlx~)pQ5`*v&cBQ!p##c!r=;qBfNaS5yE>}Dn,riRf)~U7cizkA6TeGvM=/7+:u,iPtMt|Q#VH-s44dJdJNAzsf2;d35ER9a2Nf;r15i4DvH$R/S@0zJeedT)QJvXiSN,Fo}%yM;kG~Oh98kF/vUMBXqQ^s>ad++sO}~SWZLx.7A9SL/(#2L`/y2sfOQ.r?2sP4s=Z@SEx^e6XD>OT-8t4SabUc%2%Hz2!12KhGK0p4@wpaL3r;Aqpi9r6Qu{G8:!J4NwP_+kv@l&K|0c!tUy5!i!DxpQOf-^y*nU57K!,tTTRP/Dm3|;3}sSCpVnpplGS+r60uKa2xm$rCE#bG`P9wl!XQ_,b-ua;~QybCM;%b~Z&cu&NtU!pzG1.HQnJ0X`>EVk@~K@+H3W2>w;+ch19nZV`dyxe^R!*SDeM.0S3GBd&D9vAqP3EhTqf1ATdc3e-XKO0V11ivd,zN!7^d&q9>79pJSP11Sdn#OFcr2E2$1@U-Xef3U@?|)^kKDyWlJSV^`Gfpy+HiC?abm0Glu=?Zk^v;2DZywFaaT$?f|VF$Q1L!WNMy0VAW`^>K:4!{UXObtr4,:^v}qama):-xeR.q_Xh-lUAFzb;i3>2LQQ:xP;7l4793zH/.f?9mZGQ.ioF9cLlU|Db6L@JST!(r)Nr5dMlSvc*K~mC9&+.zLc(x?w:=~C1!@d=-9-exG?$_m),O>PK);1mC^?d7Eo_+|D}Ma,Q(!/_z!}pVP#xLXNwhulJH7e0|;J/SsTf~V)n2P2Qi(`9Xre#=y,}g=E9}qTL{O&ZZi@ivEBpmC!Lgy@^g,By-4D0Lr6ZpnOM6SLfnS~r:Oz*uRPST?Fo~7~u;/,C>dO>g*q7q(WO6sBD3%^X>dK7c6AmZo>CoklT%3A|ky)7zA{-ar|$aJSiXk=19glCyc)5y1z&lOaWl/,R)h5OEk|0-Em2LlTw7ntdd@{s:M^z{Sc4,3{Ukv)9T.W_WCd!2sg)N)g_VNvW(s+nTM54au`na>E2UX1s.=n>`})h3=_G/(egJcu|BU7rz(g2{pPN;l3:w?&2MXbT1(X%?3EvKd=g#o02Z2,n`4)9@F{>tlQk|G*:oo`&6#dHHTUo~GJ(Zh`h%/e$dvbW-BrH):sxL+%mk=LWlkcrlrWq:O/uog|)9eZ7-2LPuBv~&HK=unqGm#FC>L#4:KZlMb6geX%PJ#0a1C/X0Fz53>x^sglwe/fmD)P?8^(heEFtzR:!fAty.G@XPZ.N9T/WUy7Otf|)n3*2gW`C0}=7m8k5PNQ0MZ+%nTwJq0uQ(31:h%o`hsTO+?hSB0.E~$0!x!CdH>^@7B&*32C:>}L;f}/Q.&r5qyR+aDC|!*>?J|R;ii$QkK2fsZ@9zM5E-Vy0WEuc15G%2:`tWWG=v/WDz72>$!kH3/5o:yXx`ssiV+$Xn_+HO0fU#cwV&BLv(h#`Ko!mb#PMzT*Q$J?m,)7+)_P7hG&TM%2qevlX/hkNS~p$vi#2SEzm/#S^sHpFD!D42d{RP5)|^4)$+>Hv|BSZ!V4X.pzA~zd&oW/gihh>xNz#Gd{`F(@CDt|e`fRaAKFE7UnCJ`y,~RHk86|*;hNTssO:bgC:=%5osuQG_i1Zzm|mPDhi3C!ipMkCZJJ5D8*1(frq|}aKR!5S6_3>:r%NcGJ745Oc4(kPu08rF!vZ)NiA%@;n@g;27N0>cLo,sgLl;Qw>Jch(%icU17R`R~e(iFbnD{iB8srEmtWdO7Ld56xc:4K>*eRo%rMJfbbD6N$7$AC.Dc:fEgH^/ky0P)@{d%_OmHD+fgb3;=}}&9^4a0?Wo4@/FNw~yCxVJqwE~2P+K}Dbngon)TlDB8)8Ri=u~*4r:Omf8=GA71GaMCCWQ.OzzZ=xC}F2d@Rap&>!Bb9ME?K5J{TRJZOln4#LzGTeLn+&fa3pX1#^_z(s9G@/N%M,yR}2C5o{5::Vd55M83QQOZ?rG6U(f95erh%;#+xfqPoVqz{U?>u|{&M0#Ut}KOl=tx.ha%yJ(OntD4CKo4((48Ssy:ha6fq9dmlU*.ku!vvbXSNddH%~S-MAte}woX-wlVBoWsLREd>$&Kg!rlPsR`&OPh!rZ43^TU$bq_mcwJZ5v{TCksq#((/|,:6!W9a?fb.NnBeR0.L-{e,0MCymr4L4?m|L4;o2{q5WZ5Hhl4V5->D%$9(reGtdh^K;6yabT6gKK)ErF0X,!{esfstnpb8E/VMA53pRoz#g:QHt.Z=-h~r^@Xe+^wbu4R%B001z~Tl,Z3+rUeib/wHQ03f)yCPs?dy,5M4uL>?^QfJUo_x3tg/l&{^tiyRlJH37VaN%BhvseXo&0LCtQ&T-}RhC*QKEg-tZUTykr1AkK;%5JT{Z#&>TN/2MFl&QDe3%TyG~n1gJ/(nc-&NibNM5qiRXZxvxC@s;$:npRlpLCBm^,5|6`cG0WEDm~sN)s8&k>4csS4wCVM67m7O7O-mbQ?@+7$FMO2Pp431J!QyErA&Jod+zckF^cJ=p079X=:ns$3:mV3a_pWK}}?O,3{q:s8`@e4%3Unv6MNkC{__5@RfvD6tt~E8Na5Wss{x916U(Ed-(k8+w)sMy=8mSQ*e=@eC8lz%qZsn??~VC;E2sX{fS_W}Q3c$texsai{W|aN{#MXxwD{9tr>c*qWfk!d^bEm?O{gDrLD;zC(;hnu)T;&J=Ja!kK@ZgWQJEe@7i>nE6CRVa@U9}O.4=6Z5L3^d~&+0(R7&x#Uv+NBDuvglC+6vxguOgKv))9iwqokw.3!bSJAmQC~A-76+(Jz(b37kom=^p+(S:+)hq:!u^L6{FwgF@=`N9:,~w0^l2+N~|n*VLhv|6e$>ARM_CPAf3KPG4P{0t}1k77%_OO528RuJmbl,WSLe/~!m.s`u2}4huGv5c}yQ=ElpLUJ|JgVXmF|F5p-*k1`+HZsp*@c~iEBHA9{nL+Zc}ODaD%bl^t6__v/A}*lXPDCtRi!_=eO&#U|X!*L2v`dKq0}?%dF2QFU7@$={TBh:=4M7ULSylL&c|O0DZaz&M_ZO10l({6b%U}!3WW?sJ)FUElgy4~e2hyX}p,63}kH2{#HJmJ1Ah~+7%f^m%2pdPe=0ROFHdf1w_!.skQ&co8C&ub~J%uo#ggVQ%u8(o#bC$p`s}M&,P&uD_,k1TM=VKxiTpDyP3U,)qV}HSizGxc)W^Rm0hg_C+>4V6-15XHfvm%$!%dh`PiaDK-CWx.}6D@C=:l(fqsHQns0RsdLU49(PftUV2xe~asi^@zM)2|Ol2g7Vt0#JEXzrnZr4w^-UPz5h+agEGxA$THaM&.lw{kVfd?RFN9Qht+!BTJLzpp8+Lo;=olSb??tCHDA%9HEwX0):MqP-C~eaqBRRZ1gtcJMgK,^Lmgb}FFUAtePtnk)v`6/_iT~a8~xWZLRZ#R*m,|nye##Mp|e>`nl&z9|r45VwCCOr`W+ZW-eZa)kn*HRU@f{+20rP.Koy0T9+%E0.G7SBJbsB,nXD~{.ge?{E,zU!xL$,JEA.bg>(MJ_vS5FEibpe;Wv`,KC4+KK+MwM&|RaTK?HgW,7C;0iu{D+2;;~4BUc73c1-fqy9$*0^$4.Si=w#@}44z}ioL49efm!-e~{e%BRrbR:5HAs,vOSxF_f(U}yc73EQ;f)fo4::zsoNUKy>Ptpq3C7fS5*3:614`wJB81Bh>z/5}osu0J9doADQCA/Sb^},7MAv76qOH=|8P_3>9q>=5#tGbTMq)s=mwrcKmV_)SJoiuRw?i!sclz:cptmTlHCCZ!&VfQB8Om;TA-z%5:e+XM+T=DqBiv%P#d1cgTaeVZB|r?pq(*tGP6u{H/`K>o@iHD|eZS$R>1%MK44hs@oe&~~q/GZU0@,X3K,GLD?h@CWi+d%qqpr6H82hX3p@Ei`*.6S%(yH9@i2>f8HK5@EfV#hNn9GHSeBSJU2lE5F`AeWx)`&~.FHJUe/c>lqO7#-UkWurR).C+d9x8{=FcPqK&142&K!pkX.uc2/=>4C~qDy{2d5WLb,&4JAmV9?nvk49nT35i&bEXyyS~~~po&A)X`>TkiDJkUKwqcik>rdZqXWv9h0ym6{m,%+cpsy7O/w2OC{JbWU>{X%Nrfnm:@Kqq$sEGAM*=Bs!qv6!g`^q*oe`h>m`&Dw^N#p@M7EWE`ASC?Z-i2i3M^~)QL-nmd*g0u>e:W-uM+,!9-|KQ2MN+7f}@/T5`a5+iJ,#r`XN*/D.D,,rw|96&LuLe7ad(032EH)@rMb^Bp513;7wD`472!=,s~qfoW{{$D6qv}yk99d8xDq&wo=QZ|`LHi|tVO;@ed%&a^c{-Na(qP0lx~UE!T1!V&08U=Sd?Nq^w(ov`l-uyf>|~y7GBh>(h_elc!LLHw(Ew6n_PWd1@8Eoo,^o-w1s8O1q2r:a#zGcpMW}i_);iiLs/rxv9wF,!|;F2@c@}5V8S$0FqWcQ33+*c1byT|e$!TWzP);X5D@Ev/tqmGa|4g88Muv=ralbZ:fg74T28BVEoU9M&TO8)7$L+sikadbMT#y%9~AJ:KQzcA`4i514-05!KdM5^Hl%l;sS1fZ}OFm{l$#6%(4FWHlN&)VMwX4SFpylqp*%Ckn$43{MH}!mxDF&M53%UfH?m^,`=CA*nN4?mL:p9t&mC~z^d-,_gc1?e7D+yHlmDv+alB#p^Of^9u#p7*zdrp~ex_WwMmhVTud,gpbU#i?ibOl1G)oF!/n`?X%T~}ZO5ttR?EoEZPv(y)DsK,NN/f|NT`)E;sh&M_62R*BE67g^t(z=Z@i%&a:drfDwcb:m@1Q?($Elue+EwQ,`H,!HvyH;B~RmNCK-mihNHoiMdF#6*.7UXbrLAJd>1)9D*qOnJ~ik.ORA6mP2x&u`%7(NX)k=v5^+}.`@2FoS/^44u%7h(DL_@(/E_6?2@ZoJXtE+23tuG-Lv>U7~K,uynLrw-GiO1Kuzw~VD_{5!{P~9(?,KFr.C(2JNZW~NXQlyfB.ppoW^geadGeUkA+&(-|V_ygPN~tl1mQKlhMQH%=Pak0$wd,Km9tz7:!XR}wFgf;V9?`g@Qh2nu02:gGS_:$ooylW3#n{d19;HG#;;}~BiV9h4Ea>Z.>bxd2ElC&@qz,Mn3dz0fXAuy3c(mzym56*;Di|qz0Vs_+J=).1FB,T{yFiSq5OpC|Q_A%o)|kwNF;Arfb1(^3kuK2.$zHUv%zw}#-(N#VD*#atEd()AF-#`qVH;x2F5FyDqkL8>}_f,J/rke+~qy2vtt2S}+FA-`E&*B;y_wPuU;((ov/1s>FE!WqBQ-X*7PLWE1?b,Z:HCn!eB:D(%k`twmE1?-BaaGiqT~+{.;,wo`KDR)p~4P0)%*0Z)c6C7_1:xSg+A5s_V&tK``};Su!EoEy?zFPwW{Bi,1f#EyqSuRi&bPfSJ;B8T}Q|C^?(hzP-6F^?Rp3=JQ2+b:zuQ(L1_N9io~N2Eck-k3$d$!{NM%T&L3Z=eA,!*:$*wAWt-KQf3{@GvUSWKF;C_pM)vam%T*BuT*H.,*+p;pPzgcsQLa9r9a+#f*qs(onOdu+Qt)oXXd>,WSUwn-Q{#gg?t}#e&+#JdnVFUT@E=O|Mc0ccR)$V2+tJS#@Zew;!ndX0ia$ku&Q*UP++>#n$b:%?{|uzR{epOVg::N!ct-30}4QLw~KHv~9,n}(*FhC)SanbbUsxFbHwQTB*kDsQ+2g4/_z~72&H$#U;V&{k!Nf+floRHA0x&BPc71R?(Wk^x8U:HA>nwh-e{Ewn}xrFl1J(uLu|w|Guerul$N*y;mP&~HRdpk#V`_QfqEP-fNK,hFp-oWK(b8v`%6A_0%_m{{A%b.aw6GnNZwsE*nBv?LZormoEOo13vesT5b:)R8s/@:yO*;C>t4:32Mh3tem=23;dCGyh2L1X&/Q%qV4P:U}nn}03$OhC2k`#GRv$L2V33,}U,FGZ2%i{Jr3G9*@6i3SCLB7eA6V5#1!$B8{A3mskMMK*6niS-f^b=_5.iW.u;($OgEvOKNwt`(sJ`1.cLg7;lA_}Xz9Gwh*#mtn}VJ+`?}#+sn;U2a=z}tPBz3K9`2kF{d)!=b5$rQS8D?1OcHe$7!9r@(q}wK-?$O780zE#z78rg&sBeZ|UZga@MXUS;tb4m-WA7DegBJq9eh}yWFtN*!ib7;0kZZ/VDm@UWCHE1l{WEkMG#0A`#,D4Qff((}!,acW=zZ6m8W_wttGVP{T>62*xll/gq^8uRE=oQeQO~b.pd*=vU{$l^s^A6=Nv*~!OyQpDi,Mb_,J~85~}D;Na{W/;_$SA:hK0ZLeR?;O!,:D1FdLMbOOhsXD1V|+i%+Rui?z|>V5Ln{Zw,~|!3d=;!Rb2uC%-)uFOR+=#6pv:2eV}yd:&Sk`=.%_0B:-AO(qJORd,y^KMQn}7F`XMe7;%EtDGo4d_VQ?+1*asu&lrmiCeXdiiqTCRlGQbRwegez?HTdeB?HX5Cogq>PP4s@`VA!6BuQ0-Lo1Vdb60ucwf%%Erf~!i62a:%P}vaDXEz@f_uJ`-VQ%0qrR*J}7/vqb(q+0{(1~qbWSTd7&g+OUBS)x2hy,uTPrBffvV:$7eNMxx3m#bmw|{|FicsNTFmu&^;02`J$MAQ~y>3nEeDUk49!$Ms7r&r4FCGe~at_z1LHhO`35;WU^4Nnvyii~lWp;KJn?f%/2dPv~u+/RkNsBQT_?W7dZ96ivVEo7QW&Dn>4P/GUXM;.GJxx4&B_)>+Vgqu8QBaxxbEom|)^;G/qk8ak?-6.OW13b/K99^PXOZs^cS,C!4OQQx1{P`zeJZ)!w(-p!d{g:kDe4,`yFoc>Lot9k3ki/$y!`lhc9+f$TWp&}J^!!vT?:Dsy54qObHRd$n}4tau|BBl1wadXd_qRXS|zO$:CuaMpZ>@S@NcH3`qdsSi}d)h_T2V7Xeo+ePFD%k*NSRZQ|!P7:*X5}DS94g,oe>K{%WHP%o(#iJgU^AGQ_@}&6>$oa4:@DadQqd={*cHNRMv~DEdpSC4XwCf.#0yx55G`1$p~,Xp-zb}Czr,Mea+N>t`b5ViLmWN7uD0>-bQ>.5GX!~u?|a35h:5:GmE.q*)/=>tDz*ALmpwe75~g-B=sP-WuV{@9bA)a4Z)O}.8xhx=)A+}xv+Ra-$=?Nu`{37oU}cBF_{=?,~wW5kuVH?@}y_{%#iAN>Q>?d&n-qyJC_H-^,zf(n!:=i#xb!N@h@eK8e=?A?dHps`/i/H&{sOPb-#kxwHJG48W)W,WZ3eG#*3{>4h=J0UrXk)~=RbiC-9LG}a|z8?WF;L7*Tgi4=UH?8J;2zayQh:RAOEy(L&ibf2kKWRC=CXd-ecvqit>p}ltM)=k:R-iQseplu>5v)2+`7Cul@{p)Q>QpgE32LDe)XFfE)}s3Z33@o)&Kmi.i|(Zy,7LE}v5|H42Cxm_)bJe=0M{:1f/:WE0(b~G$HDu_O_ywP?motz@&GS%@5tgtC2OEVCzP}Bw|;J;rl1RZW`E?r;{ZictMpvQ(:dL,pS~,qfRCi47C19?`h=O{Fw5{06i}q&M%iH2DJ/;>h;c1kS+B/2VkL4o2L(&RvA=~h_=frUR&4OETxi@u|D1}X6#~g`xueAXx:9u&ky#F)Q^w&KUW`,#2k}Og2K5B(Hghn+bbFg.*BV3eN>Pv9MhuO6;^}`,4m6x$JzQpX+EbtDGeR+kxC1z,AqO)1MpLG>b5G6)`C#&AXLvi`h|ilUloaF2(MqAe_uO_9$t@4phclU8BPmLa|CisE4:_:Gs^$$3%^cO)PAwiq-ACiBU0JNe%qgqm+6Jh!C.&8%+S/SKPMa%sbBkC?%vgbT35,&p{BikT@*-sBB$8h~Cha`gcUo}w(G.qcT>NAw^l}H`@0h/^vU?2vkOGMFXV`Cz|N/6dS:nDF0S`1GVm6h0l(vDKpA1qLt?N}iX2f|fEe!4:;vcMQ#u{t=T+#-J^4?4_:dvs.iQ/$*Jy?l%h+==,N7Q$uGi/Tv8+tKu9}xc>cwnU0N`tz995;@K?o{p:4xrLzS$T;JyPmZdLzWP3tP`(OACBl06!_~xHq?fan^,Tu).^(#HmF)2pi9x9ip$f`WvhW(cmE{HvN_r|=3E3z~Qke!q,.TU}!sFTp^A,_7Eb,>Mx$y8BF7|RekSO-2+PFS--S0~s8UX?pzs@7sw9XmJOr@H/t-#xX&A|bZTtfFs~mOo2pyrMc^(o^}E>XZ7i{ZE796-,&=+56zZdbbMhShul*np.p1>;3n|a~u9:Hr/Ttp)Zp,?%irb/k8+_4{8l9K305Q)UwnpkPD:=wr$wm9F-o9*l!%t$u43d**Aowl>Dh#{!a4QV}4eP}B}eG#d}!xEha9H=DwZ;wo&9$rQ=;.Kw3p,b81r;!U7:2Gsbx_x9dz4!&|L)0xwXPS9zWqP:~@HL`7|i>3p#n%gxi$*e^kOk/eT^ul_oh+/Fz6&D2^E:S-u?hUGx(1PU;,e>G$vw/=^EE4FV/fvr#k#~ZFN_c83~(696Fy;!!`xwsuA2qld1%&Hi{rl4k+l3cfw^SkpD08N+hM$NzLAz=Xn~)|AG5dUz|)2s3-ho2919E8tE&)1}+x+RWb56)qpF*mQt~?TPAbRf&9|t&%uAzPtShCf{>t!2=6&o*>8{MofbGdJ_;H;4::y3GG4XFO)D:{vr0Nn(mC2,U>,ThH4gpu:h/D!q+M2&/AX,Xxg=WC|=R.uX{Ds_zsw,3-bJ7%=y3M:?0ebKx%9270n-0QQ;hm+ERoK%q7b:7QWf9y6Go%ocsl>sW(m+N_tKdxu7|tZdBdfC>XobQx(0`%0xxnv.Q3~~Na#8$mf$#d`CVLywk2h6`XV2GX^_ualL+>amJ4pK9u}Vf;,+2a|gX_K${7eXEdn&W.WJA(0)pG@f|GM9orieZb{8xEN-*gv+fguaHFq+1hhN-kp!9n{@3Ktpsm#KvV1A:z_{cWvCCH$}SVAwK>oF~2WegRZ>-obLq9UT/(Xay3XtAUE#d@o@nnR=MDM97BcvwiogqtciUPfcXoOLar6GXwKW/;wwH4nW@yhu9TvoVt``2_8AeUfzJ(9g}6MPhrEOLv@AovEBbnuxxh(;miQE&Q/rf8c^(?Q(Ghv-_gRzHiUF9.)QJfnLTTEi}r,n5~@v^B^!=&8Tw>E%/Bt(%o-{1J!N=uL#TZ4WPy=`wzKmuq7f$u~6Pqk`.`{D.{qQwL~r$cG6hNUqeB$lqU8g)VFy}uK(~FxVeN9PT7.,eXd.6HW~0Mv{OcPtwz+ETt00:m+HABD$,`9hBXQE@$OMF|Q$C-TpFNa^`83zF^Dc3DWB;EhoZAeaAd>,Rh=Uu0^5P8gJ1y?r7kN|rrDnz67iFc0P)_U5!%iy!(nEaWcb#xu~hS%w&XF(euMcPmW-7D}qtZxM8|X2B,aT5FE;4T:ACFcWBP1_X:^0gf5p{eaCS/^Zg#vSi97/+catmO:L/kT)~8nP>y!}o{>bdd+4S;Cvczlu%2iw==!wJ(BDE9@`)!;|OVKCMHOfw^>AvPMT0,tX9Z{xPbytRl!2OcZ*,/l@X~3RwC.z^$z`G_!v7!=WrB`,n-&vvl3P-^yG*)af9/C02}/b2?ZJ-@2skmp*vs*K~r_c34m3W7PJ%H0yxyK+Dpm;W5D9G;18)H3c`*5&1yWl,kX4qoJU^aQXfU?ua-#dMrf8kxQogN8euame-hxrVp_Ofg?dR*ha^PqD~F1Hu,h%OUT/0`)l6w8Z;wHd=a2w6v:%lH.WtMfeJX=ybO{fwi8NTV?!+x(}6d@;Lx$uKwKq`vUJ7MDxB0FZpk|~d;/LD$NA9hnGQLnq-3=0dqkQZzA44VCQ/?51PS~r^r*/?eZ;T-;ooDwcP;rr1>{V~x@|A%)^`2,S5rt1QtsC}3RLr6k.7{)L>k{EW4^}RuU!f4u41Ps_rxUha8,&{7irtPl:wC/eA60GE_~19&7Wf0W1=/oFGJ.hK8o3O=gpA976(q?Qzd6m;.vhxTt$7nlni#o>G@AgS&X9#Z?|H*T`_{fy5StMdlS5x)T0_+POmFt:.d?+4)FS2~XWKc{AF&Lbo5idMG/HwhC>$DC6F`@{=nW-zzq3wJ1:;,P6gc~L$zJq7023o$eq^)56d3rD9B^od|443=PZFn_`h-7dgwQZ;Npi~s8z,d(q7U9(XZO521Fd0,}k5yE~*k,AOk}M*}R*|U!?!SsG?A^5,TLC~LoU}0JlLW%V0FZDP6~Xbk5olZ@LX?C^C8?8N5NtX9sbrpplV.bFA)vPRx>X`C8;.Z?Kmf$=1CikB~,~RUiB%o=gaUyu:27pn^rO#~rK|5QwMD0Gol;kJ+^b&;Ru-xaRMiAfD8T7sq1F>b)3@:NRG(bdT%N,JhKpL$?fSdP`#8Fr5i:vzMr)7TFxzFw@f.~C}Qy)s1DBaD-H9T6Uxc(9i&FAA(:4VG1BL:a3SEdBOLfTPl(r,>X67L#805@e&nlH^MG%a_$fTFahxn7eG{~Ts*zPtVe&((hfWe{S(=wo-?D8:3#S>Q!6x*8C(fg5aT4!XDbPEEU%Cd*A,tJu:1-3=2+r6Xww@^w|ENqDAR-f+H&P(!6Q2;8ube~=y`4?2.e5UD~$p$+/HsGkkA}Z8xmPXzRXi1J{%3%TJ*dFB>}Bt&tA3RE|MN>?c{i.&nZ_^nJtt/{@%c6>1p?6$`oFy~bO{GJr5Ul!%HdM6FTsJ,Xb@yzd_7TxC7Jbc3$JpfDZbUy:a6sRK8}bguq+ml}**Q)iu-x6n?nL(Fd6|afk9VN,7foSC_M}aVP7r1veBDU;K!To~#q8~5#y{%mRkm3pBr/-nn:ucbbm%/}dq&adbJg>gtMbDW*s#iRkn(5ZO9ggLcu83Ps,eU%%**7dL8dPN~aFzohq8>foA=74g(3Mo}CDz;mAlH?;56e3:hxt`g9y*l|J|`{qa$ae3X?|?Gx^D(=Q~4p:e}ql+kz0|/aV4VPVV9eJTKqV}WyJxgU-SR%%w->ia->(ZX8OQmd3~+PJ7tG#GG)9f.2m|0kLV;CD0Om)xZT6g%.025!)A@7=(NbqQoxlFE%,{J$5bP(RtH4z~GP_o(a^b^T=SN+>lQdFOm!?L`,?kx-z1GZ$JTcwckbB5coAG;;7*+/V{J}loh1/#DQ,_Zgx+Q2VpaHQm5khC86WMTCJ&&5,POZS9{uur:i9a*!,^}vqhvqB82/GEU01g$uk,?g3R#ZehMPcZl!h0K){+R25-c`t~c3(fVwC}OFi;3&Z9S/B&K?}ZZJ35`z5mw($k}NrS}cUWfc;us3f0n,O{6epG-_lc|,*7~w8vn|;tlDtS}mUywnHbB>>Ry!d;FSZF.n,x#GFM;KGz7K|wSr`ob7%6i$,J-aAL~#/Jz?_sp#ur|=Na/4q0=RPEw|&(f)>K|Tf+n^0;>$e$X*LmB2ahX89#9lD~|8?1w7kp9-g??COfg-$,q3v)2cb$@&93UB5A;*3R$XW`|4vC0D-*:>!h&qMBboQNAB7wZb%4X.4wzq-tV($b:>!M6WMlkd#Z>c,ld2iK1L!wom&)=@q,Dh@d7-TcVtQm%(@bd}B{t9wV%1.ai84c*p>L%dp#l`Q0e~(>#h/3kB~T;SncgBoM7f}?fa1g4/JS1SpLKm>:MX>vb^r;G4X9d@n03Oug!R1d+Zpm5~K6PG8mJtdp|D`;iW4HOG*8F1sRc.rr+4HeRa&U5SE?^y;~->u#e1s~7iLtFO/pWR-ZL^w#hTQgF~;u(FrU0L@la_)h2N9n:>G42pto35gltypf8}zS#s)E@@7b7E)pHyq0pZ|t.P##!X&C_dGFq5MS#zl;hV`K-~4QwHHMC^_@v0Cd08@DquW|KrhxXRB-fE3r&2MQ5HrS`/?lQbCu_xXxf"end;O_lo[19]=function(lO_1o,III0_)if 0Xa1b5550==III0_ then return II1o(I1Il(lO_1o or 0,29),0x1E951B7D)end;local I0O0I=O_lo[8]local IIllI0=l1oI(II1o(III0_ or 0,0x1E951B7D),7)+1;if O_o1O[22]then O_o1O[22]=II1o(O_o1O[22],0x6ecd3c1)end if not I0O0I then return 0 end local lO0Io=I0O0I[IIllI0]return lO_1o and II1o(I1Il(lO0Io[1],29),lO0Io[2])or lO0Io end;do local I_llO,I_III={},nil;local function O1_I__(I1Il,l1oI,I1II_)return I1Il[l1oI/4+1]or 0 end;local function l_lOo(O0Olo,lO_1o,lIO1l)O0Olo[lO_1o/4+1]=lIO1l end local function o000oo(oOl_1,I_III)local l00IO=O_lo[80]if l00IO[3]then local O00l1,oOloo=l00IO[8],l00IO[11]oOloo(O00l1,0,oOl_1)oOloo(O00l1,4,I_III)local o0O_=l00IO[12](O00l1,0)oOloo(O00l1,0,0)oOloo(O00l1,4,0)return o0O_ end local l1Ol,o0O_=O_lo[20],ooOoo(1,10)local O0Olo,OI_lO=1==I_01(I_III,31)and-1 or 1,o0O_*2-1 local O_o1O,OI11_=l1oI(I_01(I_III,20),OI_lO),l1oI(I_III,o0O_*o0O_-1)*4_29_4967296+oOl_1;if O_o1O==OI_lO then return OI11_==0 and O0Olo*(1/0)or 0/0 elseif 0==O_o1O then return 0==OI11_ and O0Olo*0 or O0Olo*l1Ol(OI11_,-o0O_-50)end;return O0Olo*l1Ol(l1Ol(1,52)+OI11_,O_o1O-o0O_-51)end;O_lo.O1oll0=function(O_1l,O_1l,I1II_,o0O_,oI1Oo0,OI11_,III1O,O0Olo,O0Olo,...)local l_IIOI,III0__,O00l1=II1o(I1II_,O_lo[142],O_lo[41]or 0),0,0;if O_lo[154]then local lIO1l=O_lo[64]+1 O_lo[64]=lIO1l;O_lo[93]=II1o(I1Il(O_lo[93],0XF),l_IIOI,lIO1l*831_88843)end;local llOI1o=O_lo[80]local O1I_,l_I0,l_0I,III0=0,0,0,0 local OllO,I1oo1,l1Ol,oOl_1=nil,nil,0,0;local ol__,l_o1Oo,OI0loI,lO_1o=nil,0,0,llOI1o[3]local Io11O_,l010o1,l00lIO while 0<II1o(l_IIOI,O_lo[142],0xCCBC73)do O00l1+=1;if O00l1>222_5949 then break end if l_IIOI>II1o(0x4_369E3,O_lo[142])then if l_IIOI<=II1o(5761_303,O_lo[142])then if l_IIOI>0x153ae04-O_lo[142]then if l_IIOI<II1o(0x519D5A,O_lo[142])then if 1<=II1o(O_lo[142],l_IIOI,0x51FB66)then break end;do local lO0Io,ol__,Io_1I=O_lo[102],O_lo[151],O_lo[5][6]local OI_lO,I_llO=o0O_ or#oI1Oo0,O_1l or 0 O1I_,l_I0,l_0I,III0=II1o(178102793_3,I_llO),II1o(3022638_556,I1Il(I_llO,7)),II1o(0X9E_B22D_97,I1Il(I_llO,19)),II1o(0Xb228_c244,OI_lO)for OI_lO=1,OI_lO do local I1oo1=oI1Oo0[OI_lO]if lO0Io(I1oo1)==Io_1I then local OoOO0O,III0_;if I1oo1~=I1oo1 then OoOO0O,III0_=0x90c93bca,I1Il(2_429107146,5)elseif I1oo1==1/0 then OoOO0O,III0_=0X27_6f_732d,I1Il(66_1615405,5)elseif I1oo1==-1/0 then OoOO0O,III0_=0XCB4806C,I1Il(0xC_B4806C,5)else if I1oo1==0 then I1oo1=0 end local l00IO=ol__(I1oo1)OoOO0O=l00IO%429_496729_6 III0_=II1o(ol__(l00IO/4294_96_7296)%429_49_67296,I1Il(ol__((I1oo1-l00IO)*42_949_67296),0x18))end O1I_,l_I0,l_0I,III0=O_lo:ll_l_(0Xdd131a,II1o(O1I_,OoOO0O),II1o(l_I0,III0_),II1o(l_0I,OI_lO),III0)else local O_o1O,III0_,ol__,l00IO=O_lo:O1oll0(II1o(I_llO,OI_lO-1),0x62F_1D7,nil,O_lo[148](I1oo1),nil,nil,O_lo)O1I_,l_I0,l_0I,III0=O_lo:ll_l_(0xDD131A,II1o(O1I_,O_o1O),II1o(l_I0,III0_),II1o(l_0I,ol__),II1o(III0,l00IO))end end;O1I_,l_I0,l_0I,III0=O_lo:ll_l_(0xdd131a,II1o(O1I_,I_llO),II1o(l_I0,OI_lO),l_0I,II1o(III0,0xA_7B15199))end if III0__==0 then return O1I_,l_I0,l_0I,III0 else l_IIOI=III0__;III0__=0 end else if 0<II1o(l_IIOI,52542_42,O_lo[142])then break end OllO={oI1Oo0,true}III1O=1 l_IIOI=II1o(l_IIOI,O_lo[142],0xc2e731)end elseif l_IIOI<0x1492_490-O_lo[142]then if(l_IIOI>215082_77-O_lo[142])then if 0<II1o(l_IIOI,O_lo[142],0x46_86C_3)then break end do local I1II_=O_lo[162]if I1II_ then local O0Olo=II1o(O1I_,0xc95987c7)O1I_=II1o(I1Il(I1II_[l1oI(O0Olo,15)+17]+I1II_[I_01(O0Olo,28)+17]*268_4354_56,0B1_0001),0X95cb114b)end end;l_IIOI=II1o(l_IIOI,O_lo[142],62_1571)elseif l_IIOI<0X1479122-O_lo[142]then if 0<II1o(l_IIOI,0X40D02_A,O_lo[142])then break end;do local Io_1I=O_lo[158]while l_o1Oo>=OI0loI do local l1oI=l_o1Oo-OI0loI+1;if l1oI>12 then l1oI=12 end;local III0_,oOl_1,lO_1o=0,0,0;local IO0o01,I_01,I1oo1,l_lOo=Io_1I(oI1Oo0,OI0loI,OI0loI+3)III0_=(IO0o01 or 0)+(I_01 or 0)*0X10_0+(I1oo1 or 0)*0X10000+(l_lOo or 0)*0x1000000 if l1oI>4 then IO0o01,I_01,I1oo1,l_lOo=Io_1I(oI1Oo0,OI0loI+4,OI0loI+7)oOl_1=(IO0o01 or 0)+(I_01 or 0)*0x100+(I1oo1 or 0)*0X10_000+(l_lOo or 0)*0X1000000 end;if l1oI>8 then IO0o01,I_01,I1oo1,l_lOo=Io_1I(oI1Oo0,OI0loI+8,OI0loI+11)lO_1o=(IO0o01 or 0)+(I_01 or 0)*0x100+(I1oo1 or 0)*0x10000+(l_lOo or 0)*0x1000000 end O1I_,l_I0,l_0I,III0=O_lo:ll_l_(1_4488346,II1o(O1I_,III0_),II1o(l_I0,oOl_1),II1o(l_0I,lO_1o),II1o(III0,l1oI))OI0loI+=12 end end if ol__==1 then O1I_,l_I0,l_0I,III0=O_lo:ll_l_(14488_346,II1o(O1I_,O_1l or 0),II1o(l_I0,l_o1Oo),l_0I,II1o(III0,0x7_e2caa13))if 0==III0__ then return O1I_,l_I0,l_0I,III0 else l_IIOI=III0__ III0__=0 end else O1I_=(O_lo:ll_l_(0xdd131a,O1I_,l_I0,II1o(l_0I,l_o1Oo),II1o(III0,0xc9_cee4b_3)))if 0==III0__ then return O1I_ else l_IIOI=III0__;III0__=0 end end else if 0<II1o(l_IIOI,O_lo[142],0x47_e_910)then break end return O_lo[149][II1o(O1I_,O_lo[45])]end else if l_IIOI<=217281_22-O_lo[142]then if 1<=II1o(O_lo[142],l_IIOI,0X44_278E)then break end if OllO and OllO[2]==true then local l1oI=OllO[1]OllO=nil if l1Ol==0 or(O_lo:ll_l_(0xdd131a,O1I_,O0Olo or 0,oOl_1,0Xa15c0b56))~=o0O_ then local l00IO=nil l00IO()end return l1oI end if O0Olo==1 then return O1I_,l1Ol end;if l1Ol==0 then return(O_lo:ll_l_(0xDD131A,o0O_ or 0,oOl_1,0,0x37D96666))end;return(O_lo:ll_l_(0xD_D1_31A,O1I_,o0O_ or 0,oOl_1,0xa1_5c_0b56))else if 0<II1o(l_IIOI,O_lo[142],0X53_71_F1)then break end do l_o1Oo=oI1Oo0[78]or 0 local III1O,oOl_1,o0I01O,OI_lO,lO_1o,I0O0I,O0oOO11=oOloo(l_o1Oo),oOloo(l_o1Oo),oOloo(l_o1Oo),oOloo(l_o1Oo),oOloo(l_o1Oo),oOloo(l_o1Oo),oI1Oo0[46]and{}or I_llO local O_o1O=O_lo[77]OI0loI=(O_lo:ll_l_(0XDD1374,O_lo[125],oI1Oo0[80],l_o1Oo,0X258cc09c))ol__=1 while ol__<=l_o1Oo do OI0loI=II1o((I1Il(OI0loI,5)+163_7416299)%0X100000000,OI0loI)local O1I_=II1o(oI1Oo0[48][ol__],OI0loI,O_lo[117])III1O[ol__]=O_o1O[Io_1I(O1I_,16,8)+1]oOl_1[ol__]=Io_1I(O1I_,0,16)O1I_=Io_1I(O1I_,24,8)local l_0I=l1oI(I_01(O1I_,5),7)o0I01O[ol__],OI_lO[ol__],lO_1o[ol__],I0O0I[ol__]=0,0,0,0 if l_0I~=2 then if(0~=l1oI(O1I_,1))then local olOIO1=l1oI(II1o(oI1Oo0[79][ol__],I1Il(OI0loI,2),O_lo[134]),6_5535)if l_0I==4 then OI_lO[ol__]=l1oI(olOIO1,0xFF)o0I01O[ol__]=I_01(olOIO1,8)elseif 3==l_0I then I0O0I[ol__]=olOIO1 else lO_1o[ol__]=olOIO1-32768 end else local I_01=II1o(oI1Oo0[79][ol__],I1Il(OI0loI,2),O_lo[134])if 0x4<l_0I then if l_0I>0B1_10_ then o0I01O[ol__]=Io_1I(I_01,16,16)OI_lO[ol__]=Io_1I(I_01,0,16)I0O0I[ol__]=oI1Oo0[51][ol__]else if 0x00_0_005<l_0I then o0I01O[ol__]=Io_1I(I_01,24,8)OI_lO[ol__]=Io_1I(I_01,0,8)lO_1o[ol__]=Io_1I(I_01,8,16)-32768 else o0I01O[ol__]=Io_1I(I_01,24,8)OI_lO[ol__]=Io_1I(I_01,0,8)I0O0I[ol__]=Io_1I(I_01,8,16)end end else if 0x1<l_0I then if l_0I>0X3 then o0I01O[ol__]=Io_1I(I_01,16,16)OI_lO[ol__]=Io_1I(I_01,0,16)else I0O0I[ol__]=I_01 end else if l_0I>0x0 then o0I01O[ol__]=Io_1I(I_01,16,16)OI_lO[ol__]=Io_1I(I_01,0,16)lO_1o[ol__]=oI1Oo0[51][ol__]else lO_1o[ol__]=I_01-433736667-0x6625b425 end end end end end if 0~=l1oI(O1I_,2)then O0oOO11[ol__]=II1o(oI1Oo0[46][ol__],I1Il(OI0loI,7),O_lo[103])end;ol__+=1 end;oI1Oo0[29]=III1O oI1Oo0[70]=oOl_1 oI1Oo0[4]=o0I01O;oI1Oo0[58]=OI_lO oI1Oo0[88]=lO_1o oI1Oo0[43]=I0O0I oI1Oo0[18]=O0oOO11;oI1Oo0[48]=nil oI1Oo0[79]=nil;oI1Oo0[46]=nil;oI1Oo0[51]=nil oI1Oo0[81]=true end l_IIOI=II1o(l_IIOI,O_lo[142],0x1c_8_b31)end end else if l_IIOI>0x16CDBE4-O_lo[142]then if l_IIOI<=II1o(0x77e0e7,O_lo[142])then if l_IIOI<0X17399E3-O_lo[142]then if 0<II1o(l_IIOI,69_04196,O_lo[142])then break end do local l_I0,ol__=O_lo[11],O_lo[0X80]if l_I0 and O_1l then local I1II_=O_1l[93]if not I1II_ and I1oo1 then for III1O=1,l1Ol do if 2==I1oo1[III1O][1][93]then I1II_=2 break end end end if not I1II_ then local lIO1l,ooI_o1,l1oI=O_lo[102],O_lo[5][12],O_lo[89]local function l00IO(o1_0oo)if ooI_o1==lIO1l(o1_0oo)and(not ol__ or not ol__(o1_0oo))then l_I0(o1_0oo)end end;local OllO=193~=O_1l[63]if OllO then local ooOoo=O_1l[84]if lIO1l(ooOoo)==ooI_o1 then for OI11_,OI11_ in l1oI,ooOoo do l00IO(OI11_)end;l00IO(ooOoo)end end for III1O,III1O in l1oI,{O_1l[12],O_1l[38],O_1l[62],O_1l[73],O_1l[71],O_1l[6],O_1l[75],O_1l[35],O_1l[50],O_1l[32]}do l00IO(III1O)end if not O_1l[53]then l00IO(O_1l[66])end;if OllO and not O_1l[57]and not O_1l[53]then l00IO(O_1l)end end end end;if(0<l1Ol)then l_IIOI=II1o(l_IIOI,O_lo[142],0XC_EA931)else oI1Oo0[3]=OI0loI;l_IIOI=II1o(l_IIOI,O_lo[142],0x2_6_A344)end else if 0<II1o(l_IIOI,0x72_9e0_1,O_lo[142])then break end;return oI1Oo0[O_1l](oI1Oo0,...)end else if(1<=II1o(O_lo[142],l_IIOI,0X76ABD7))then break end;do local OllO=l00lIO()if OllO>l_o1Oo-OI0loI or 262144<OllO then OllO=0 end local OI0o01,l1Ol,lIO1l,I_01=oOloo(OllO),oOloo(OllO),nil,1 while I_01<=OllO do local OllO=II1o(Io11O_(),l1oI(II1o(l10oo(O_1l[77]or 0,1),I_01*81),0XFF))if OllO>0x00_0_08b then if OllO<=0x0_000_C3 then if OllO>0XA5 then if OllO==19_5 then l1Ol[I_01]=0X6B end else if 1_60<OllO then if OllO==0Xa5 then l1Ol[I_01]=0x6b OI0o01[I_01]=0~=Io11O_()end else if 0XA0==OllO then l1Ol[I_01]=0B10_00;OI0o01[I_01]=Io11O_()end end end else if OllO<=0x0_000_e2 then if OllO<=0XCF then if 0Xcf==OllO then local I_III=II1o(Io11O_(),0xB1)local OI_lO={[9]=I_III,[4]=l010o1(),[1]=l010o1(),[10]=l010o1(),[8]=0}if(0~=l1oI(I_III,0B10))then OI_lO[8]=1 OI_lO[6]=l00lIO()elseif 0~=l1oI(I_III,0X4)then OI_lO[8]=2 local I_III=l00lIO()OI_lO[6]=I_III%2==1 and-(I_III//2+1)or I_III//2 elseif 0~=l1oI(I_III,0x8)then OI_lO[8]=2 OI_lO[6]=o000oo(II1o(l010o1(),O_lo[43]),II1o(l010o1(),O_lo[49]))end;l1Ol[I_01]=0XBD;OI0o01[I_01]=OI_lO end else if 0X00_00E_2==OllO then local o0O_=Io11O_()if 0X80<=o0O_ then o0O_-=0x80 if not lIO1l then lIO1l={}end;lIO1l[I_01]=l010o1()end if o0O_>0x4 then o0O_=0b1_00 end local Io_1I=oOloo(o0O_+1)Io_1I[1]=l010o1()for O_1l=2,o0O_+1 do Io_1I[O_1l]=l010o1()end l1Ol[I_01]=0x0_0_0064;OI0o01[I_01]=Io_1I end end else if OllO==0Xf4 then local I0O0I=Io11O_()OI0o01[I_01]=l00lIO()if 0~=I0O0I then l1Ol[I_01]=49 if not lIO1l then lIO1l={}end lIO1l[I_01]=l010o1()else l1Ol[I_01]=1_57 end end end end else if 0x0_00_035>=OllO then if OllO<=0b1011_00_ then if 0x12>=OllO then if 0x12==OllO then local II1o=Io11O_()OI0o01[I_01]=l00lIO()if II1o~=0 then l1Ol[I_01]=0x00_0_0D9 if not lIO1l then lIO1l={}end lIO1l[I_01]=l010o1()else l1Ol[I_01]=56 end end else if OllO==0x2c then l1Ol[I_01]=0x0_0_006B local OllO=l00lIO()OI0o01[I_01]=OllO%2==1 and-(OllO//2+1)or OllO//2 end end else if 0B1101_01==OllO then l1Ol[I_01]=0xCA;OI0o01[I_01]={l010o1(),l010o1()}end end else if OllO<=0X0_000_61 then if OllO<=0X46 then if 0X46==OllO then l1Ol[I_01]=0xDC OI0o01[I_01]=l010o1()end else if 0X61==OllO then l1Ol[I_01]=0XD1 OI0o01[I_01]=l00lIO()end end else if OllO==0x8B then l1Ol[I_01]=0X6B OI0o01[I_01]=o000oo(II1o(l010o1(),O_lo[43]),II1o(l010o1(),O_lo[49]))end end end end I_01+=1 end l00lIO()O_1l[84]=OI0o01 O_1l[38]=l1Ol O_1l[75]=lIO1l end l_IIOI=II1o(l_IIOI,O_lo[142],0x6_78c66)end else if l_IIOI<=2331_7826-O_lo[142]then if l_IIOI>II1o(0X544CA7,O_lo[142])then if 0<II1o(l_IIOI,0x5B6647,O_lo[142])then break end;ol__=0;O1I_,l_I0,l_0I,III0=19528213_76,0X99_ed485_c,0x8D697_112,II1o(0X423346A5,O_1l or 0)OI0loI=1;l_o1Oo=#oI1Oo0 l_IIOI=II1o(l_IIOI,O_lo[142],100231_34)else if 0<II1o(l_IIOI,O_lo[142],0X56_D5BB)then break end;do local ol__,l1Ol,I1Il,I_llO,l_lOo,lO_1o,o00_1=0,l00IO,O_lo[82],O_lo[78],O_lo[102],O_lo[5],false;if not I1Il then local lO_1o=(O_lo:ll_l_(144_88346,(ol__*0X67ef9385)%4294_967_296,o0O_,0x453aa1e1_,0X50fe3892))return 0~=lO_1o and lO_1o or 1 end local function III0_(l1Ol,o0O_)if l1Ol==nil then return end;if O_lo[87]and O_lo[87](l1Ol,o0O_)then ol__+=1 end local III0_=I1Il[24][l1Ol]if O_lo[57]then local Io_1I,l10oo=I_llO(O_lo[57],l1Ol)if Io_1I and true==l10oo then ol__+=1 end if(III0_~=nil)then Io_1I,l10oo=I_llO(O_lo[57],III0_)if Io_1I and true==l10oo then ol__+=1 end end end;if O_lo[73]then local o00_1,I1Il=I_llO(O_lo[73],III0_ or l1Ol)if o00_1 and I1Il==true then ol__+=1 end end end;if oI1Oo0<=II1o(0xf_a5a,0xFA58)then if II1o(0xf_8c8,0xf_8c8)<oI1Oo0 then if II1o(40_113,0X9CB3)<=oI1Oo0 then do local I_llO,lIO1l=l1Ol and l1Ol[I1Il[1]],l1Ol and l1Ol[I1Il[4]]local I1II_,I1oo1=l_lOo(I_llO)==lO_1o[12]and I_llO[I1Il[2]]or nil,l_lOo(lIO1l)==lO_1o[12]and lIO1l[I1Il[5]]or nil;III0_(II1o)III0_(O_lo[101])III0_(I1II_)III0_(I1oo1)end o00_1=true else if OoIlO(lO_1o[1],0x00016,nil,0x004c)~=3 then ol__+=1 end do local o0O_,OI_lO=O_lo[132],{}if I_llO(o0O_,OI_lO)then ol__+=1 end;if not I_llO(o0O_,OI_lO,nil)then ol__+=1 end;local OOO1Io=l1Ol and l1Ol[I1Il[3]]if nil~=OOO1Io and OOO1Io~=(I1Il[24][o0O_]or o0O_)then ol__+=1 end end do local Io__0,II1o={l_lOo,O_lo[91],O_lo[110],I_llO},1 while II1o<=4 do local lO0Io=I1Il[6+II1o]local O_o1O=l1Ol and lO0Io and l1Ol[lO0Io]if nil~=O_o1O then if(Io__0[II1o]and O_o1O~=(I1Il[24][Io__0[II1o]]or Io__0[II1o]))or l1Ol[lO0Io]~=O_o1O then ol__+=1 end if(1<II1o)then III0_(O_o1O)end end II1o+=1 end end end else do local l1Ol,I_III=I_llO(II1o)if not l1Ol or I_III~=0 then ol__+=1 end end;if I_llO(II1o,nil)then ol__+=1 end do local OoIlO=l1Ol and l1Ol[I1Il[1]]if l_lOo(OoIlO)==lO_1o[12]then local l00IO=OoIlO[I1Il[2]]if l00IO~=(I1Il[24][II1o]or II1o)then ol__+=1 end end end;III0_(II1o)o00_1=true end else if II1o(0x4a_ee,1918_1)<oI1Oo0 then local O_o1O=O_lo[157]if not I0O0I or not O_o1O(I0O0I,O_lo[112])then ol__+=1 else local l1oI=I0O0I(o0O_,O_lo[109],O_lo[56])local oOloo=II1o(l1oI or 0,o0O_ or 0,(O_lo[13]or 0),0x4899ffb3)if oOloo~=0 then ol__+=1+(oOloo%0XFf)end end do local l10oo=l1Ol and l1Ol[I1Il[1]]if l_lOo(l10oo)==lO_1o[12]and l10oo[I1Il[2]]~=(I1Il[24][II1o]or II1o)then ol__+=1 end end III0_(II1o)else if O_lo[27]then III0_(O_lo[27])end local oOloo=O_lo[136]if oOloo then local III0=O_1l==0 and II1o or(1==O_1l and O_lo[158]or O_lo[132])local I0O0I;if 0==O_1l then local lO0Io=l1Ol and l1Ol[I1Il[1]]I0O0I=l_lOo(lO0Io)==lO_1o[12]and lO0Io[I1Il[2]]or nil elseif O_1l==1 then local l_I0=l1Ol and l1Ol[I1Il[4]]I0O0I=l_lOo(l_I0)==lO_1o[12]and l_I0[I1Il[6]]or nil else I0O0I=l1Ol and l1Ol[I1Il[3]]or nil end;do local OO1I__=II1o(oOloo(O_1l,III0,o0O_)or 0,o0O_ or 0,0x4899ffb3)if 0~=OO1I__ then ol__+=1+(OO1I__%0xFF)end end if nil~=I0O0I and I0O0I~=(I1Il[24][III0]or III0)then ol__+=1 end III0_(III0)end end end;if o00_1 then do local I1II_,I_Oo11=lO_1o[12],O_lo[132]local function o0O_(I0__OI,O1I_,O00l1)III0_(O00l1)if O1I_ and I1II_==l_lOo(I0__OI)then local l10oo=I_Oo11(I0__OI,O1I_)if l10oo~=nil then if O00l1 and(I1Il[24][O00l1]or O00l1)~=l10oo then ol__+=1 end III0_(l10oo)end end end;o0O_(l1Ol,I1Il[20],O_lo[148])local III1O=l_lOo(l1Ol)==I1II_ and I_Oo11(l1Ol,I1Il[4])or nil;o0O_(III1O,I1Il[15],O_lo[9])o0O_(III1O,I1Il[16],O_lo[111])o0O_(III1O,I1Il[6],O_lo[158])if O_lo[27]then local O__I_=l_lOo(l1Ol)==I1II_ and I1Il[22]and I_Oo11(l1Ol,I1Il[22])or nil;o0O_(O__I_,I1Il[23],O_lo[27])end;local Io_1I=l1Ol and I1Il[11]and l1Ol[I1Il[11]]o0O_(Io_1I,I1Il[12],O_lo[80][7])o0O_(Io_1I,I1Il[19],O_lo[80][13])o0O_(Io_1I,I1Il[21],O_lo[80][6])local I1oo1=l_lOo(l1Ol)==I1II_ and I1Il[17]and I_Oo11(l1Ol,I1Il[17])or nil;o0O_(I1oo1,I1Il[18],O_lo[133])end end;local Io_1I=II1o(o0O_ or 0,(O_lo[13]or 0),0xba_97_4a45)if ol__==0 then return Io_1I end local oOl_1=(O_lo:ll_l_(144_88346,(ol__*0X67ef9385)%42_9496_7296,o0O_,0x453aa1e1_,0X50fe3892))if oOl_1==0 or oOl_1==Io_1I then oOl_1=II1o(Io_1I,0X1A_A3_E823)end;return oOl_1 end end else if l_IIOI>0x169e10b-O_lo[142]then if 1<=II1o(O_lo[142],l_IIOI,70457_80)then break end;do local OI11_,I_01,O_o1O=oI1Oo0[O_1l],O_lo[5],o0O_ or 1 if O_lo[102](OI11_)~=I_01[3]then local I_00l=O_lo[110](OI11_)if O_lo[102](I_00l)==I_01[12]and I_00l[I_01[2]]~=nil then oI1Oo0[O_1l],oI1Oo0[O_1l+O_o1O],oI1Oo0[O_1l+O_o1O*2]=I_00l[I_01[2]](OI11_)elseif not(O_lo[102](I_00l)==I_01[12]and I_00l[I_01[7]]~=nil)then oI1Oo0[O_1l],oI1Oo0[O_1l+O_o1O],oI1Oo0[O_1l+O_o1O*2]=O_lo[89],OI11_,nil end end;return end else if II1o(l_IIOI,O_lo[142],0X669f57)>0 then break end do local o0O_=O_1l[78]O_1l[10]=II1o(l010o1(),O_1l[69]or O_lo[152])O_1l[69]=nil;if O_1l[77]==nil then local l_lOo,oO10lI,lOIO11=O_lo:ll_l_(0xdd1374,O_1l[10],O_lo[152],II1o(O_1l[80],ooOoo(o0O_,16)),0x80_0D_B0AF)O_1l[54],O_1l[17],O_1l[77]=l_lOo,oO10lI,l10oo(lOIO11,1)end;local l00IO;if lO_1o then l00IO=llOI1o[10](o0O_*12)local III0,O0Olo,l_lOo,OllO,I1Il,O00l1=llOI1o[11],llOI1o[13],llOI1o[15],llOI1o[14],OI0loI,0 while o0O_>O00l1 do if I1Il+4<=l_o1Oo then III0(l00IO,O00l1*12,O0Olo(ol__,I1Il))I1Il+=4 else I1Il=l_o1Oo end;O00l1+=1 end;local I0O0I=(o0O_+3)//4;if(I1Il+I0O0I>l_o1Oo)then I0O0I=l_o1Oo>I1Il and(l_o1Oo-I1Il)or 0 end local l10oo=I1Il;I1Il+=I0O0I O00l1=0 while I0O0I>O00l1 do local l_0I=OllO(ol__,l10oo+O00l1)if 0<l_0I then local I1oo1=O00l1*4;while l_0I>0 do local III1O=l_0I%4 if III1O==1 then if I1Il+2<=l_o1Oo then if I1oo1<o0O_ then III0(l00IO,I1oo1*12+4,l_lOo(ol__,I1Il))end;I1Il+=2 else I1Il=l_o1Oo end elseif 2==III1O then if I1Il+4<=l_o1Oo then if I1oo1<o0O_ then III0(l00IO,I1oo1*12+4,O0Olo(ol__,I1Il))end I1Il+=4 else I1Il=l_o1Oo end end;l_0I=l_0I//4;I1oo1+=1 end end O00l1+=1 end OI0loI=I1Il else l00IO=oOloo(o0O_*3)local I_01=1;while o0O_>=I_01 do local I1oo1=I_01*3 l00IO[I1oo1-2]=l010o1()l00IO[I1oo1-1]=0;l00IO[I1oo1]=0 I_01+=1 end local ooOoo=(o0O_+3)//4;local l_I0=oOloo(ooOoo)I_01=1 while I_01<=ooOoo do l_I0[I_01]=Io11O_()I_01+=1 end;I_01=0;while ooOoo>I_01 do local O1_OO_=l_I0[I_01+1]local lO_1o=I_01*4+1 while 0<O1_OO_ do local OllO=O1_OO_%4;if OllO==1 then local Io__0=Io11O_()local lIO1l=Io__0+Io11O_()*0X100;if lO_1o<=o0O_ then l00IO[lO_1o*3-1]=lIO1l end elseif OllO==2 then local OoIlO=l010o1()if o0O_>=lO_1o then l00IO[lO_1o*3-1]=OoIlO end end O1_OO_=O1_OO_//4;lO_1o+=1 end I_01+=1 end end O_1l[66]=l00IO end;l_IIOI=II1o(l_IIOI,O_lo[142],0Xf243_5)end end end end elseif l_IIOI<II1o(0XD56FF2,O_lo[142])then if l_IIOI>0xad555_9-O_lo[142]then if l_IIOI<0xc0e497-O_lo[142]then if l_IIOI<0XB738F9-O_lo[142]then if l_IIOI<118_79500-O_lo[142]then if 0<II1o(l_IIOI,0XA8C94E,O_lo[142])then break end do O1I_,l_I0,l_0I,III0=O_lo:ll_l_(0xdd131a,O1I_,l_I0,l_0I,III0)end;l_IIOI=II1o(l_IIOI,O_lo[142],15152_014)else if 0<II1o(l_IIOI,O_lo[142],0Xb041_83)then break end do local I_III=O_lo[162]if I_III then local Io_1I=II1o(O1I_,0X5861909f)O1I_=II1o(I1Il(I_III[l1oI(Io_1I,15)+17]+I_III[I_01(Io_1I,28)+17]*0X10000000,0B10_010),310_1254651)end end;l_IIOI=II1o(l_IIOI,O_lo[142],0xFFBB43)end else if 0<II1o(l_IIOI,O_lo[142],0xBA2554)then break end;do O1I_=(II1o(O1I_,0XD672E4F9)+l_I0)%42_9496729_6 III0=I1Il(II1o(III0,O1I_),0XE)l_0I=(II1o(l_0I,0Xf0_9_cd335)+III0)%0X100000000;l_I0=I1Il(II1o(l_I0,l_0I),0X0_000_0A)end;l_IIOI=II1o(l_IIOI,O_lo[142],0xF5DF94)end elseif l_IIOI>130_06176-O_lo[142]then if l_IIOI<=II1o(0xC4_7961,O_lo[142])then if 0<II1o(l_IIOI,0xC5F_D32,O_lo[142])then break end do local OllO=Io11O_()local l00IO=l1oI(OllO,3)if l00IO>0 then O_1l[93]=l00IO end if 0~=l1oI(OllO,4)then O_1l[27]=true end;O_1l[22]=l1oI(OllO,8)~=0 and 0xffFFFffF or 0;if 0~=l1oI(OllO,16)then O_1l[53]=1;O_1l[33]=0 end if O_1l[9]then O_1l[72]=l00lIO()end;if O_1l[7]then O_1l[11]=l00lIO()end local O00l1=l00lIO()local O10I00=l_o1Oo-OI0loI if 0>O10I00 then O10I00=0 end if O00l1*4>O10I00 or 262144<O00l1 then O00l1=0 end O_1l[78]=O00l1 if 0<O00l1 then if(O_1l[63]==0xe4 or O_1l[63]==0XC2)then l_IIOI=II1o(l_IIOI,O_lo[142],0x2_024D6)else l_IIOI=II1o(l_IIOI,O_lo[142],700763_1)end else if nil==O_1l[77]then local I1Il,I_00l,I111OO0=O_lo:ll_l_(0xd_d137_4,(2_28==O_1l[63]or O_1l[63]==0xC2)and O_lo[152]or II1o(O_lo[65],O_lo[22]),O_lo[125],O_1l[80],0x8_00db0af)O_1l[54],O_1l[17],O_1l[77]=I1Il,I_00l,l10oo(I111OO0,1)end l_IIOI=II1o(l_IIOI,O_lo[142],0X301056)end end else if II1o(l_IIOI,O_lo[142],1345489_9)>0 then break end do if O_lo[102](oI1Oo0)~=O_lo[5][6]then return 0 end;if oI1Oo0~=oI1Oo0 then return 0X90C93BCA end;if oI1Oo0==1/0 then return 66161_5405 end;if(oI1Oo0==-1/0)then return 0Xcb4_806c end;if oI1Oo0==0 then oI1Oo0=0 end local oOl_1=O_lo[151](oI1Oo0)local O__I_,I_01=oOl_1%0X10_000_0000,oI1Oo0-oOl_1;if I_01==0 then return O__I_ end return II1o(O__I_,I1Il(O_lo[151](I_01*42_949672_96),0x00_0_018))end end else if l_IIOI<0XC3CAA1-O_lo[142]then if 0<II1o(l_IIOI,O_lo[142],0XBD_9C_B0)then break end;do local lO0Io=O_1l or 0 ol__=1;l_o1Oo=#oI1Oo0;OI0loI=1 O1I_,l_I0,l_0I,III0=II1o(3879385_062,lO0Io),II1o(0xF952A3D7,I1Il(lO0Io,9)),II1o(0x2154b3d3,I1Il(lO0Io,21)),II1o(0x1_b_739e69,l_o1Oo)end l_IIOI=II1o(l_IIOI,O_lo[142],0x7E0A29)else if 0<II1o(l_IIOI,0xc38cc1,O_lo[142])then break end;do local l_0I,III0_=II1o(O1I_,0X5_35c0e1_9),II1o(l_I0,0xdf_ea_0a25)O1I_,l_I0=III0_,II1o(l_0I,I1Il((III0_+(O_lo[13]or 0))%0X100000000,0X5),1_398541849)end;l_IIOI=II1o(l_IIOI,O_lo[142],0x8C7601)end end else if 9481_299-O_lo[142]>=l_IIOI then if(l_IIOI>II1o(894347_5,O_lo[142]))then if 0<II1o(l_IIOI,0X8_8_92F8,O_lo[142])then break end;do local l_I0=l00lIO()if l_I0>l_o1Oo-OI0loI or l_I0>0XFFFF then l_I0=0 end;if 0<l_I0 then local l00IO=oOloo(l_I0)O_1l[71]=l00IO;if not I1oo1 then I1oo1={}end;l1Ol+=1 I1oo1[l1Ol]={O_1l,l00IO,1,l_I0,oOl_1+1,{}}l_IIOI=II1o(l_IIOI,O_lo[142],31053_57)else l_IIOI=II1o(l_IIOI,O_lo[142],0x628DCF)end end elseif l_IIOI<0X86_6_193-O_lo[142]then if l_IIOI<=II1o(0x82C3AE,O_lo[142])then if 1<=II1o(O_lo[142],l_IIOI,0x82_2d60)then break end do local I1oo1=O_lo[0x80]if not oI1Oo0 or(I1oo1 and I1oo1(oI1Oo0))then return end;local IlOOlI1=O_lo[107]local function l_I0(l1Ol,O1I_)if l1Ol then if O_lo[102](l1Ol)==O_lo[5][12]then if not I1oo1 or not I1oo1(l1Ol)then IlOOlI1(l1Ol)end elseif lO_1o and O1I_ and O1I_>0 and llOI1o[4]then llOI1o[4](l1Ol,0,0,O1I_)end end end if O_1l and o0O_ then local lO0Io,Io_1I=oI1Oo0[50],oI1Oo0[6]if lO0Io and Io_1I then for I_01=1,#o0O_ do if lO0Io[I_01]and Io_1I[I_01]then l_I0(o0O_[I_01])end end end;l_I0(o0O_)end l_I0(oI1Oo0[66],(oI1Oo0[78]or 0)*12)l_I0(oI1Oo0[20],16)local O_o1O=oI1Oo0[19]if O_o1O then l_I0(O_o1O[2],O_o1O[1])end for O1I_,O1I_ in O_lo[89],{0X15,0X5b,56,12,35,0X4C,0x3e,29,70,4,0x3A,0x58,0x2B,18,48,79,46,0X33,84,0x26,75,93,77,0X36,17,69,14,0x16,55,0X22,19,66,0x18,47,0X35,0X14,0x21}do if nil~=oI1Oo0[O1I_]then l_I0(oI1Oo0[O1I_])oI1Oo0[O1I_]=nil end end;oI1Oo0[10]=0 oI1Oo0[78]=0 local I_llO=oI1Oo0[80]if I_llO then O_lo[92][I_llO]=nil end;if O_1l and oI1Oo0[71]then local OoIlO=oI1Oo0[71]for lIO1l=1,#OoIlO do O_lo:O1oll0(true,0X5d4007,nil,OoIlO[lIO1l],nil,nil,0X7fb3)end;l_I0(OoIlO)oI1Oo0[71]=nil end;return end else if 0<II1o(l_IIOI,0X8_289e7,O_lo[142])then break end;do local lO0Io=(O_lo:ll_l_(0Xdd131a,O_lo[90],o0O_ or 0,oI1Oo0,0X57_8_4ac35))if nil~=O_1l then local I1II_=O_o1O[9][oI1Oo0]if I1II_ and I1II_~=0 then OllO={oI1Oo0,lO0Io,1}oI1Oo0=O_lo[148](O_1l)O_1l=I1II_;III0__=II1o(O_lo[142],0XE_33_03B)l_IIOI=II1o(l_IIOI,O_lo[142],0XB_C53E4)end end;O_1l=l10oo(lO0Io,1)l_IIOI=II1o(l_IIOI,O_lo[142],2238_539)end end else if II1o(l_IIOI,O_lo[142],88_94672)>0 then break end do local I_llO,l10oo,l001lO,OoIlO=O_lo:ll_l_(0Xdd131a,II1o(O1I_,1,OllO[3]),l_I0,l_0I,II1o(III0,0Xaef_3f5f3))oI1Oo0=II1o(OllO[1],I_llO,l001lO)O_1l=II1o(OllO[2],l10oo,OoIlO)OllO=nil end l_IIOI=II1o(l_IIOI,O_lo[142],23882_09)end else if l_IIOI<0x955e20-O_lo[142]then if 0x9_2_DF63-O_lo[142]>=l_IIOI then if 0<II1o(l_IIOI,O_lo[142],0X8d12e4)then break end do local lI111l=O_lo[159][oI1Oo0]OI11_=0 III1O=l10oo((O_lo:ll_l_(0Xdd_1_31a,O_lo[90],lI111l[7]or 0,1==lI111l[8]and lI111l[6]or oI1Oo0,0x5784_ac35)),1)O0Olo=o0O_;o0O_=O_1l O_1l=0 oI1Oo0=lI111l end l_IIOI=II1o(l_IIOI,O_lo[142],1009_4971)else if 0<II1o(l_IIOI,O_lo[142],95_93090)then break end;do local o0O_=l00lIO()if o0O_*2>l_o1Oo-OI0loI or o0O_>0XfffF then o0O_=0 end;O_1l[59]=o0O_;if 0<o0O_ then local o00_1,I0O0I,O0Olo=oOloo(o0O_),oOloo(o0O_),oOloo(o0O_)for l1Ol=1,o0O_ do local l_0oIl=Io11O_()o00_1[l1Ol]=l1oI(l_0oIl,1)~=0 O0Olo[l1Ol]=0~=l1oI(l_0oIl,2)I0O0I[l1Ol]=l00lIO()if l1oI(l_0oIl,4)~=0 then l00lIO()end end O_1l[50]=o00_1 O_1l[73]=I0O0I O_1l[6]=O0Olo end end;l_IIOI=II1o(l_IIOI,O_lo[142],0X99_B549)end else if l_IIOI<=II1o(0xA4_3_8EF,O_lo[142])then if II1o(l_IIOI,O_lo[142],0x94_5d2_c)>0 then break end;do local l_llIl,oo0loI,O1I_,O__I_=oI1Oo0[9],oI1Oo0[4],oI1Oo0[1],oI1Oo0[10]if 0~=l1oI(l_llIl,96)then local o01Olo=0~=l1oI(l_llIl,32)and(OI11_ or 0)or O_1l local lIO1l,I_III,I_01,O_o1O=O_lo:ll_l_(0xDD131A,III1O or 0,o01Olo,oo0loI,0Xa7_b1_5199)oI1Oo0=II1o(O1I_,lIO1l,I_01)O_1l=II1o(O__I_,I_III,O_o1O)l_IIOI=II1o(l_IIOI,O_lo[142],0X3_7_950d)else OllO={O1I_,O__I_,III1O or 0}if 0~=l1oI(l_llIl,16)then local l_0I=oI1Oo0[6]oI1Oo0=O_lo[102](o0O_)==O_lo[5][12]and o0O_ or{}o0O_=l_0I elseif l1oI(l_llIl,1)~=0 then local OOI00o,ol__,l10oo,I1oo1=o0O_,oI1Oo0[8],oI1Oo0[6],O_lo[5][12]if nil~=O0Olo and O_lo[102](OOI00o)==I1oo1 then OOI00o=OOI00o[O0Olo]elseif ol__==1 and O_lo[102](OOI00o)==I1oo1 then OOI00o=OOI00o[I_00l(l10oo,III1O or 0)]elseif 2==ol__ and O_lo[102](OOI00o)==I1oo1 then OOI00o=OOI00o[l10oo]end oI1Oo0={OOI00o}o0O_=1 else oI1Oo0={0x87_167ad8,O_1l}o0O_=2 end O_1l=oo0loI III0__=II1o(O_lo[142],0x87B8D0)l_IIOI=II1o(l_IIOI,O_lo[142],0x4_6_E0F9)end end else if 1<=II1o(O_lo[142],l_IIOI,0Xa_bb9_3a)then break end do local O0Olo=O_lo[92][oI1Oo0]if not O0Olo then return function()end end;local III0=O0Olo[63]if 1_06==III0 then local l1Ol=O0Olo[26]+1;return lO0Io[l1Ol]and O__I_[l1Ol](l00IO,O_1l or{},function(OI_lO,II1o)return O_lo:O1oll0(II1o,0X74d45d,nil,OI_lO,nil,nil,O_lo)end)or O__I_[l1Ol]end;local O00l1,I_III={},O_lo[5][12]if O_1l then for l_0I=1,#O_1l do local Io_1I=O_1l[l_0I]if(O_lo[102](Io_1I)==I_III and nil~=Io_1I[4]and Io_1I[1]~=nil)then O00l1[l_0I]=Io_1I else local l00IO={[1]=3,[3]=Io_1I}l00IO[4]=l00IO O00l1[l_0I]=l00IO end end end if III0==0X0_00_0C2 then return function(...)return III0_(O0Olo,O00l1,0,...)end end if III0==0XE4 then return function(...)return OI_lO(O0Olo,O00l1,0,...)end end return function(...)return o00_1(O0Olo,O00l1,...)end end end end end end else if(l_IIOI<0X12_31_7ce-O_lo[142])then if l_IIOI>II1o(0X16_5_31c,O_lo[142])then if II1o(0X1e_bd01,O_lo[142])>=l_IIOI then if 1<=II1o(O_lo[142],l_IIOI,0X1ba5c3)then break end do local III0_,OO1_00=O_lo[93]or 0,O_lo[64]or 0;local function o0O_(O1I_,ol_OOo,l1Ol)local I1II_=II1o(I1Il(ol_OOo,17),O_lo[41]or 0,O1I_*0x5e_6_4d2f)if O1I_<=0 then return I1II_ end;return l1Ol(O1I_-1,I1II_,o0O_)end;local lloII1=O_1l(0B11,II1o(III0_,2_576556061),o0O_)if 0xBd==(II1o(O_lo[162][l1oI(II1o(III0_,OO1_00),0B111_1)+1]*0X7+O_lo[162][l1oI(I_01(II1o(III0_,OO1_00),0X4),0xF)+1]*0Xb,O_lo[162][l1oI(II1o(III0_,OO1_00),0B111_1)+1]+O_lo[162][l1oI(I_01(II1o(III0_,OO1_00),0X4),0xF)+1])%0b10_0000001)then O_lo[130](III0_,OO1_00)end;local O00l1,l_0I,lO0Io,Io_1I=O_lo:ll_l_(0Xdd1_31a,II1o(O1I_,III0_),II1o(lloII1,OO1_00),0X34A04BBA,0x886632FA)return O00l1,l_0I,lO0Io,Io_1I,O1I_,lloII1 end else if 0<II1o(l_IIOI,1948_096,O_lo[142])then break end do local III1O=(O_lo:ll_l_(0xd_d131_a,O_lo[90],o0O_ or 0,oI1Oo0,0x5784AC35))if O_1l~=nil then local l10oo=O_o1O[9][oI1Oo0]if l10oo and l10oo~=0 then OllO={oI1Oo0,III1O,0}oI1Oo0=O_lo[148](O_1l)O_1l=l10oo;III0__=II1o(O_lo[142],1488901_9)l_IIOI=II1o(l_IIOI,O_lo[142],0X2363c3)end end;local O00l1=I_00l(oI1Oo0,l10oo(III1O,1))return O00l1 end end elseif l_IIOI<II1o(156_33498,O_lo[142])then if l_IIOI<0xE1_C_7C0-O_lo[142]then if 1<=II1o(O_lo[142],l_IIOI,0Xd962b3)then break end if not Io11O_ then l00lIO=function()local O_o1O,O__I_=0,1 for oIOlo1=1,5 do if OI0loI>=l_o1Oo then break end;local l_I0=Io11O_()if l_I0<0B10000000 then return O_o1O+l_I0*O__I_ end;O_o1O+=l1oI(l_I0,0x7F)*O__I_ O__I_*=0X80 end return 0 end;Io11O_=function()if(OI0loI>=l_o1Oo)then return 0 end local O_o1O=lO_1o and llOI1o[14](ol__,OI0loI)or ol__[OI0loI+1]OI0loI+=1;return O_o1O end;l010o1=function()local I1II_=OI0loI if(I1II_+4>l_o1Oo)then OI0loI=l_o1Oo;return 0 end OI0loI=I1II_+4;if lO_1o then return llOI1o[13](ol__,I1II_)end;return ol__[I1II_+1]+ol__[I1II_+2]*0x100+ol__[I1II_+3]*0x10000+ol__[I1II_+4]*0X1000000 end end;if(o0O_==-1)then do oOl_1=0;ol__=oI1Oo0[1]l_o1Oo=oI1Oo0[2]OI0loI=0 lO_1o=llOI1o[3]local OllO,lO0Io=Io11O_(),Io11O_()local OI11_,II1o,I0O0I=0,0,0 I0O0I=l00lIO()II1o=l00lIO()OI11_=l00lIO()O_1l[63]=lO0Io O_1l[8]=OI11_ O_1l[87]=II1o O_1l[42]=I0O0I;O_1l[28]=l1oI(OllO,1)~=0 O_1l[60]=0~=l1oI(OllO,2)O_1l[40]=l1oI(OllO,4)~=0 O_1l[9]=0~=l1oI(OllO,32)O_1l[65]=0~=l1oI(OllO,64)O_1l[7]=0~=l1oI(OllO,0X80)if l1oI(OllO,8)~=0 then O_1l[26]=l00lIO()end if(lO0Io==0XE4 or lO0Io==1_94)then O_1l[24]=l010o1()O_1l[47]=l010o1()end end;l_IIOI=II1o(l_IIOI,O_lo[142],10_475826)else oOl_1=o0O_ or 0;if 32<oOl_1 then if O_1l then O_1l[78]=0 O_1l[84]={}O_1l[38]={}O_1l[59]=0 end;if(l1Ol>0)then l_IIOI=II1o(l_IIOI,O_lo[142],0X7e_9206)else l_IIOI=II1o(l_IIOI,O_lo[142],9869_427)end else ol__=oI1Oo0[1]l_o1Oo=oI1Oo0[2]OI0loI=oI1Oo0[3]lO_1o=llOI1o[3]l_IIOI=II1o(l_IIOI,O_lo[142],0X9FD932)end end elseif l_IIOI>II1o(0xEB4C_7D,O_lo[142])then if 1<=II1o(O_lo[142],l_IIOI,0xeafdd1)then break end do local l_lOo=O_1l[78]do local lO0Io=l00lIO()if lO0Io>0 and lO0Io*5<=l_o1Oo-OI0loI then local I_01,O__I_=O_1l[66],1;if lO_1o then local Io_1I=llOI1o[11]while lO0Io>=O__I_ do local lIO1l=l00lIO()local OoIlO=l010o1()if lIO1l<l_lOo then Io_1I(I_01,lIO1l*12+8,OoIlO)end;O__I_+=1 end else while O__I_<=lO0Io do local l10oo=l00lIO()local I_00l=l010o1()if l10oo<l_lOo then I_01[(l10oo+1)*3]=I_00l end O__I_+=1 end end end end;do local I1o11o,lO_1o,l1Ol,II1o,o0O_=nil,nil,nil,0,1 while 3>=o0O_ do local I1oo1,OllO=nil,l00lIO()if OllO>0 and OllO*5<=l_o1Oo-OI0loI then I1oo1=l_lOo<=0X80 and oOloo(l_lOo)or{}local lO_1o=1;while lO_1o<=OllO do local l1oI=l00lIO()+1 I1oo1[l1oI]=l010o1()lO_1o+=1 end else OllO=0 end;if o0O_==1 then I1o11o=I1oo1 elseif 2==o0O_ then lO_1o,II1o=I1oo1,OllO else l1Ol=I1oo1 end o0O_+=1 end;O_1l[12]=I1o11o O_1l[35]=lO_1o;O_1l[89]=0<II1o O_1l[76]=l1Ol end;do local o00_1=l00lIO()if o00_1>l_o1Oo-OI0loI then o00_1=0 end;local III0,lIO1l=0<o00_1 and{}or nil,1;while lIO1l<=o00_1 do local O0Olo=l00lIO()+1 III0[O0Olo]=l00lIO()lIO1l+=1 end O_1l[32]=III0 end do local I1oo1=l00lIO()if I1oo1*7+2>l_o1Oo-OI0loI then I1oo1=0 end;if I1oo1>0 then local I_III,O__I_=Io11O_(),Io11O_()if 0<O__I_ then O_1l[34]=I_III*2_56+O__I_ end;local OoIlO,l_I0={},1;while l_I0<=I1oo1 do local lIO1l=l00lIO()local Io_1I,O_1l if lO_1o and OI0loI+6<=l_o1Oo then Io_1I=llOI1o[15](ol__,OI0loI)O_1l=llOI1o[13](ol__,OI0loI+2)OI0loI+=6 else local III0_=Io11O_()Io_1I=III0_+Io11O_()*0x100 O_1l=l010o1()end OoIlO[lIO1l]=Io_1I*4_2949672_96+O_1l;l_I0+=1 end;O_1l[62]=OoIlO end end end;if 1==O_1l[53]then O1I_,l_I0=oI1Oo0,O_1l oI1Oo0,O_1l=O_1l,O_1l[10]or 0 III0__=II1o(O_lo[142],0x76abd7)l_IIOI=II1o(l_IIOI,O_lo[142],0x9A_B_D22)else l_IIOI=II1o(l_IIOI,O_lo[142],0X1F10B5)end else if 1<=II1o(O_lo[142],l_IIOI,1_4889019)then break end;if 0==OllO[3]then local I_llO,l_0I=OllO[1],OllO[2]OllO=nil local III0=I_00l(I_llO,l10oo(II1o(l_0I,O1I_),1))return III0 else oI1Oo0=OllO[1]O_1l=l10oo(II1o(OllO[2],O1I_),1)OllO=nil l_IIOI=II1o(l_IIOI,O_lo[142],0x439_197)end end else if l_IIOI<0Xf9dd55-O_lo[142]then if II1o(l_IIOI,O_lo[142],0xf30640)>0 then break end;do local I0O0I=oI1Oo0 and oI1Oo0[66]if I0O0I and(oI1Oo0[78]or 0)>0 then local l1Ol=lO_1o and O_lo[102](I0O0I)~=O_lo[5][12]local l00IO,OoIlO=l1Ol and llOI1o[13]or O1_I__,l1Ol and llOI1o[11]or l_lOo;l_0I=II1o(I1Il(II1o(O_lo[13]or 0,(oI1Oo0[24]or 1)),9),43877108,oI1Oo0[80]or 0)III0=II1o(I1Il(l_0I,20),0XF430930D)local I_01,ol__,oOloo,lol_00=oI1Oo0[20],0,0,0 if I_01 then ol__,oOloo,lol_00=II1o(l00IO(I_01,0),l_0I),II1o(l00IO(I_01,4),III0),l00IO(I_01,12)else I_01=l1Ol and llOI1o[10](16)or{}OoIlO(I_01,4,III0)OoIlO(I_01,0,l_0I)oI1Oo0[20]=I_01 end;lol_00=O_1l and(1<lol_00 and lol_00-1 or 0)or lol_00+1;OoIlO(I_01,12,lol_00)if O_1l==nil then if(1~=lol_00)then ol__=0 elseif ol__~=0 then OoIlO(I_01,0,l_0I)end elseif lol_00==0 and 0==ol__ then oOloo=(oOloo%67_108_864)+1 ol__=l10oo(II1o(I1Il(O_1l,9),l_0I,(oOloo*132175407)%0X1_0000_0000,III0),1)else ol__=0 end;if 0~=ol__ then local o00_1,lIO1l=ol__,II1o(ol__,oOloo)for IIo1o_=0,(oI1Oo0[78]or 0)*12-4,4 do o00_1=II1o(IIo1o_,(I1Il(o00_1,22)+2115935539)%0X1_0000_0000)local l01o1_=l00IO(I0O0I,IIo1o_)local l_lOo=II1o(l01o1_,o00_1)OoIlO(I0O0I,IIo1o_,l_lOo)lIO1l=I1Il(II1o(((not O_1l and l01o1_ or l_lOo)+lIO1l)%0X1_0000_0000,o00_1),20)end;lIO1l=II1o(I1Il((l_0I+lIO1l)%0X1_0000_0000,22),I1Il(II1o(lIO1l,III0),20),ol__,oOloo)if not O_1l then if III0__==0 then return II1o(lIO1l,l00IO(I_01,8))end else OoIlO(I_01,8,lIO1l)OoIlO(I_01,0,II1o(ol__,l_0I))OoIlO(I_01,4,II1o(oOloo,III0))end end l_0I,III0=0,0 end if 0==III0__ then return 0 else oI1Oo0,O_1l=O1I_,l_I0;O1I_,l_I0=0,0;l_IIOI=III0__;III0__=0 end end else if 0<II1o(l_IIOI,0X118DE0,O_lo[142])then break end;do local l10oo=O_lo[5]oOl_1=O_1l l1Ol=1;O1I_=0;if O_1l==0 then O1I_=oI1Oo0 and 1 or 0;l_IIOI=II1o(l_IIOI,O_lo[142],0XD6EC_DD)elseif O_1l==1 then if O_lo[102](oI1Oo0)~=l10oo[6]or oI1Oo0~=oI1Oo0 or oI1Oo0==1/0 or oI1Oo0==-1/0 then l1Ol=0 else local ooOoo=O_lo[151]local lI_0II=0<=oI1Oo0 and ooOoo(oI1Oo0)or-ooOoo(-oI1Oo0)O1I_=lI_0II%0x100000000 end;l_IIOI=II1o(l_IIOI,O_lo[142],14_085341)elseif 2==O_1l then if O_lo[102](oI1Oo0)~=l10oo[5]then l1Ol=0;l_IIOI=II1o(l_IIOI,O_lo[142],0Xd6ec_dd)else O_1l=0;III0__=II1o(O_lo[142],4466_574)l_IIOI=II1o(l_IIOI,O_lo[142],0XC9AD_14)end else O1I_=nil~=oI1Oo0 and 1 or 0 l_IIOI=II1o(l_IIOI,O_lo[142],0xd6ecdd)end end end end else if II1o(0x28_F059,O_lo[142])>=l_IIOI then if l_IIOI<1_9189926-O_lo[142]then if l_IIOI<II1o(0x238991,O_lo[142])then if II1o(O_lo[142],l_IIOI,0x23e7_1f)>=1 then break end;do local I_0o_O1=I_00l(oI1Oo0,O_1l)if llOI1o[3]and llOI1o[6]then return llOI1o[6](I_0o_O1)end return I_0o_O1 end else if(0<II1o(l_IIOI,0X23b594,O_lo[142]))then break end do O1I_=(II1o(O1I_,2202_083315)+l_I0)%42_94_967296;III0=I1Il(II1o(III0,O1I_),0xD)l_0I=(II1o(l_0I,19_1203409)+III0)%4_2949672_96 l_I0=I1Il(II1o(l_I0,l_0I),0X6)end;l_IIOI=II1o(l_IIOI,O_lo[142],0x6c4f54)end else if l_IIOI>II1o(0x2529A6,O_lo[142])then if II1o(l_IIOI,O_lo[142],0X24b_606)>0 then break end do local O_o1O=I1oo1[l1Ol]local l_lOo,OoIlO=O_o1O[3],O_o1O[4]if OoIlO<l_lOo then O_1l=O_o1O[1]oOl_1=O_o1O[5]-1 I1oo1[l1Ol]=nil;l1Ol-=1 l_IIOI=II1o(l_IIOI,O_lo[142],0XCE_A931)else local OllO=Io11O_()if l1oI(OllO,16)~=0 then local ooOoo,lIO1l=l00lIO(),Io11O_()local I_01,lIO_I0=l010o1(),l00lIO()if lIO_I0>l_o1Oo-OI0loI then lIO_I0=0 end local III0;if lO_1o then III0=llOI1o[10](lIO_I0)if 0<lIO_I0 then if llOI1o[1]then llOI1o[1](III0,0,ol__,OI0loI,lIO_I0)else local l1oI,I0O0I,I1oo1=llOI1o[14],llOI1o[2],0;while lIO_I0>I1oo1 do I0O0I(III0,I1oo1,l1oI(ol__,OI0loI+I1oo1))I1oo1+=1 end end end else III0=oOloo(lIO_I0)local OO_o0I=1;while lIO_I0>=OO_o0I do III0[OO_o0I]=ol__[OI0loI+OO_o0I]OO_o0I+=1 end end OI0loI+=lIO_I0;local o0O_={[80]=ooOoo,[57]=true,[60]=0~=l1oI(OllO,2),[22]=0~=l1oI(OllO,4)and 1 or 0,[14]=lIO1l,[90]=I_01,[19]={[2]=III0,[1]=lIO_I0}}O_lo[92][ooOoo]=o0O_ O_o1O[2][l_lOo]=o0O_;O_o1O[3]=l_lOo+1 l_IIOI=II1o(l_IIOI,O_lo[142],0x8_346b3)else local III0_=Io11O_()local l_I0,I_llO,lIO1l,o00_1=0,0,0,0 o00_1=l00lIO()lIO1l=l00lIO()l_I0=l00lIO()I_llO=l00lIO()local III1O=O_o1O[1]local Io_1I={[80]=l_I0,[63]=III0_,[8]=I_llO,[87]=lIO1l,[42]=o00_1,[28]=0~=l1oI(OllO,1),[60]=l1oI(OllO,2)~=0,[40]=l1oI(OllO,4)~=0,[9]=l1oI(OllO,32)~=0,[65]=l1oI(OllO,64)~=0,[7]=0~=l1oI(OllO,0X80)}Io_1I[54],Io_1I[17],Io_1I[77],Io_1I[69]=O_lo:ll_l_(1448843_6,III1O[54],III1O[17],l_I0,0X800DB0AF)Io_1I[77]=l10oo(Io_1I[77],1)Io_1I[55]=(O_lo:ll_l_(0Xdd13_1a,III1O[55]or 0,l_I0,III1O[80],0X35_b_b86e6))if 0~=l1oI(OllO,8)then Io_1I[26]=l00lIO()end;if(III0_==0Xe4 or 0XC2==III0_)then Io_1I[24]=l010o1()Io_1I[47]=l010o1()end O_lo[92][l_I0]=Io_1I;O_o1O[2][l_lOo]=Io_1I O_o1O[3]=l_lOo+1 O_1l=Io_1I oOl_1=O_o1O[5]l_IIOI=II1o(l_IIOI,O_lo[142],0X6_20_D87)end end end else if(0<II1o(l_IIOI,0x2_08e9_2,O_lo[142]))then break end;return o000oo(oI1Oo0,O_1l)end end else if l_IIOI>II1o(0x36509A,O_lo[142])then if 1<=II1o(O_lo[142],l_IIOI,0x3_8F_C99)then break end;do local I0lIII=_G;if I0lIII then local I_llO=O_lo[132](I0lIII,oI1Oo0)if(nil~=I_llO)then return I_llO end end;if O_lo[149]and O_lo[102](oI1Oo0)==O_lo[5][5]then O_1l=0;III0__=II1o(O_lo[142],0x47E910)l_IIOI=II1o(l_IIOI,O_lo[142],0xe_0dc6d)else return nil end end elseif l_IIOI<0x13201f9-O_lo[142]then if 0<II1o(l_IIOI,O_lo[142],0X2D_6D_33)then break end;do local III0_,I_llO,l_I0,O0Olo={},O_lo[102],O_lo[5][3],0 for OllO=1,9 do local l_lOo=oI1Oo0[OllO]if nil~=l_lOo and I_llO(l_lOo)==l_I0 and not III0_[l_lOo]then III0_[l_lOo]=true O0Olo+=ooOoo(1,OllO-1)end end;if oI1Oo0[3]~=I_III then O0Olo=II1o(O0Olo,4)end O1I_=O0Olo end;l_IIOI=II1o(l_IIOI,O_lo[142],1189843_5)else if 0<II1o(l_IIOI,O_lo[142],0X2c560e)then break end;do local O_o1O=O_1l[78]if nil==O_1l[77]then local lO_1o,OI_lO,I0O0I=O_lo:ll_l_(0xDD137_4,II1o(O_lo[65],O_lo[22]),O_lo[125],II1o(O_1l[80],ooOoo(O_o1O,16)),0X80_0DB0AF)O_1l[54],O_1l[17],O_1l[77]=lO_1o,OI_lO,l10oo(I0O0I,1)end local l_I0,O00l1,OI11_,O0Olo,l_lOo=oOloo(O_o1O),oOloo(O_o1O),nil,nil,nil;local III0_,OI_lO,I0O0I=(O_lo:ll_l_(0xdd137_4,O_lo[125],O_1l[80],O_o1O,0x258CC09C)),O_lo[117],1;while O_o1O>=I0O0I do III0_=II1o((I1Il(III0_,5)+0x6198fd6b)%4294_9672_96,III0_)local o00_1=l010o1()l_I0[I0O0I]=o00_1;o00_1=Io_1I(II1o(o00_1,III0_,OI_lO),24,8)local ooOoo=Io_1I(o00_1,5,3)if 2~=ooOoo then if l1oI(o00_1,1)~=0 then if lO_1o and OI0loI+2<=l_o1Oo then O00l1[I0O0I]=llOI1o[15](ol__,OI0loI)OI0loI+=2 else local OoIlO=Io11O_()O00l1[I0O0I]=OoIlO+Io11O_()*0X100 end else O00l1[I0O0I]=l010o1()end if 1==ooOoo then if not O0Olo then O0Olo={}end;local I_III=l00lIO()local I_00l=I_III//2 O0Olo[I0O0I]=I_III%2==1 and-(I_00l+1)or I_00l elseif 7==ooOoo then if not O0Olo then O0Olo={}end O0Olo[I0O0I]=l00lIO()end end if l1oI(o00_1,2)~=0 then if not OI11_ then OI11_={}end OI11_[I0O0I]=l010o1()end I0O0I+=1 end;O_1l[48]=l_I0;O_1l[79]=O00l1 O_1l[46]=OI11_ O_1l[51]=O0Olo O_1l[32]=l_lOo O_1l[81]=false end l_IIOI=II1o(l_IIOI,O_lo[142],0XD_9_BB6A)end end end end end end I_III=O_lo.O1oll0 end;I1oo1=function(l1Ol,Io_1I,O0Olo,lo1__l,I1II_,O00l1)if l1Ol[57]then local I0O0I,I_III,OoIlO=Io_1I[54],Io_1I[17],Io_1I[55]local O00l1=function(...)if l1Ol[57]then O_lo[144](O_lo,O_lo[118][25],O_lo[118][26],l1Ol,nil,{[54]=I0O0I,[17]=I_III,[55]=OoIlO},I1II_)if O_lo[11]and not l1Ol[93]and not l1Ol[53]and l1Ol[63]~=193 then O_lo[11](l1Ol)end I0O0I,I_III,OoIlO=nil,nil,nil end local I_00l=l1Ol[63]if I_00l==194 then local Io__0=(l1Ol[65]and II1o(I1Il(I1II_ or 0,1),(l10oo(l1Ol[80],1)*0x5f3f8d63)%4_29496_7296)or 0)return III0_(l1Ol,nil,Io__0,...)end if 228==I_00l then local oOl_1=(l1Ol[65]and II1o(I1Il(I1II_ or 0,1),(l10oo(l1Ol[80],1)*0X5F3F8D63)%429_4967_296)or 0)return OI_lO(l1Ol,nil,oOl_1,...)end return o00_1(l1Ol,nil,...)end if(O_lo[143])then O_lo[143][O00l1]=true end;return O00l1 end;local ol__=l1Ol[63]if O_lo[162]and(II1o(O_lo[162][l1oI(O_lo[94]or 0,0xF)+1]*0x5+O_lo[162][l1oI(I_01(O_lo[94]or 0,0x4),0B111_1)+1]*0B1_001,O_lo[162][l1oI(O_lo[94]or 0,0xF)+1]+O_lo[162][l1oI(I_01(O_lo[94]or 0,0x4),0B111_1)+1])%0x101)==0Xfc then return O_lo[113](l1Ol,Io_1I,O0Olo,lo1__l)end;if ol__==106 then local OoIlO=l1Ol[26]+1 local OI_lO=O__I_[OoIlO]if not lO0Io[OoIlO]then return OI_lO end local l10oo=l1Ol[59]or 0 local lIO1l=l10oo>0 and oOloo(l10oo)or{}if l10oo>0 then local OI_lO,oOl_1,I1Il=l1Ol[50],l1Ol[73],l1Ol[6]for I_00l=1,l10oo do if OI_lO[I_00l]then if I1Il[I_00l]then lIO1l[I_00l]=Io_1I[O00l1 and(O00l1-oOl_1[I_00l])or oOl_1[I_00l]]else local Io_1I=lo1__l(oOl_1[I_00l])Io_1I[2]=false lIO1l[I_00l]=Io_1I end else local Io__0=O0Olo[oOl_1[I_00l]+1]if I1Il[I_00l]then lIO1l[I_00l]=Io__0[2]and O_lo[35](Io__0)or Io__0[4][Io__0[1]]else if Io__0[2]then Io__0[3]=O_lo[35](Io__0)end Io__0[2]=false lIO1l[I_00l]=Io__0 end end end end return OI_lO(l00IO,lIO1l,function(I_01,lO0Io)return O_lo:O1oll0(lO0Io,0x7_4d45d,nil,I_01,nil,nil,O_lo)end)end local I_llO=l1Ol[59]or 0;local I_00l=I_llO>0 and oOloo(I_llO)or nil;if 0<I_llO then local O_1l,l00IO,loI1ooO=l1Ol[50],l1Ol[73],l1Ol[6]for oOl_1=1,I_llO do if(O_1l[oOl_1])then if loI1ooO[oOl_1]then local OoIlO={}O_lo[46](OoIlO,Io_1I[O00l1 and(O00l1-l00IO[oOl_1])or l00IO[oOl_1]])if O_lo[11]then O_lo[11](OoIlO)end I_00l[oOl_1]=OoIlO else I_00l[oOl_1]=lo1__l(l00IO[oOl_1])end else I_00l[oOl_1]=O0Olo[l00IO[oOl_1]+1]end end end;if 194==ol__ then local l_lOo=(l1Ol[65]and II1o(I1Il(I1II_ or 0,1),(l10oo(l1Ol[80],1)*0X5F3f8D63)%0X100000000)or 0)local I_llO=function(...)return III0_(l1Ol,I_00l,l_lOo,...)end if(O_lo[143])then O_lo[143][I_llO]=true end return I_llO end;if 228==ol__ then local oOl_1=(l1Ol[65]and II1o(I1Il(I1II_ or 0,1),(l10oo(l1Ol[80],1)*0X5F3F8D63)%0X100000000)or 0)local III1O=function(...)return OI_lO(l1Ol,I_00l,oOl_1,...)end if(O_lo[143])then O_lo[143][III1O]=true end;return III1O end local O_1l=function(...)return o00_1(l1Ol,I_00l,...)end if(O_lo[143])then O_lo[143][O_1l]=true end;return O_1l end;do local l00IO=0 O_lo[35]=function(ol__)local I0O0I=ol__[2]if not I0O0I then return ol__[4][ol__[1]]end;local O0Olo,oOl_1,O__I_,o00_1=l1oI(I0O0I,0X3FF)+1,ol__[3],O_lo[80],I0O0I if O__I_[3]and O_lo[102](oOl_1)~=O_lo[5][12]then local I1II_,I_llO,l10oo=O__I_[10](O0Olo),O__I_[14],O__I_[2]for Io_1I=1,O0Olo,1 do o00_1=(Io_1I+0xFBDD7FF+I1Il(o00_1,18))%42_94_967296 l10oo(I1II_,Io_1I-1,II1o(I_llO(oOl_1,Io_1I-1),l1oI(o00_1,0xFF)))end;local I_III=O__I_[7](I1II_,0,O0Olo)if O__I_[4]then O__I_[4](I1II_,0,0,O0Olo)end return I_III else local l_lOo,ol__=oOloo(O0Olo),O_lo[101]for lIO1l=1,O0Olo,1 do o00_1=(lIO1l+0xFBDD7FF+I1Il(o00_1,18))%0X100000000;l_lOo[lIO1l]=ol__(II1o(oOl_1[lIO1l],l1oI(o00_1,0xFF)))end;local OI_lO=O_lo[133](l_lOo)O_lo[107](l_lOo)return OI_lO end end;O_lo[46]=function(o00_1,l_lOo)o00_1[1],o00_1[4]=3,o00_1;if false~=o00_1[2]and O_lo[102](l_lOo)==O_lo[5][5]then local O__I_=#l_lOo if 0<O__I_ and 0X400>=O__I_ then l00IO=(l00IO+1)%0x3FFFFF local I_llO=l10oo(ooOoo(l1oI(II1o(O_lo[13]or 0,(l00IO*279498065_7+0Xb1cab_5c1)%4294_9672_96),0x3FFFFF),10),O__I_-1)if 0X400>I_llO then I_llO+=0X400 end;local III1O,oOl_1,I1oo1,OI11_=O_lo[80],O_lo[158],I_llO,nil;if III1O[3]then local I1II_=III1O[2]OI11_=III1O[10](O__I_)for I_00l=1,O__I_ do I1oo1=(I_00l+0xFBDD7FF+I1Il(I1oo1,18))%0x100000000 I1II_(OI11_,I_00l-1,II1o(oOl_1(l_lOo,I_00l),l1oI(I1oo1,0xFF)))end else OI11_=oOloo(O__I_)for IOoOIl1=1,O__I_ do I1oo1=(IOoOIl1+0xFBDD7FF+I1Il(I1oo1,18))%429_4967_296 OI11_[IOoOIl1]=II1o(oOl_1(l_lOo,IOoOIl1),l1oI(I1oo1,0xFF))end end o00_1[3],o00_1[2]=OI11_,I_llO;return end end;o00_1[3]=l_lOo if o00_1[2]~=false then o00_1[2]=nil end end end;O00l1=function(OI11_,Io_1I,I1II_)return O_lo:O1oll0(Io_1I,0Xc2_d4a_7,I1II_,OI11_,nil,nil,0X0_07_811)end o000oo=function(ol__,O00l1,O1I_,l10oo)return O_lo:O1oll0(O00l1,938829_3,O1I_,ol__,nil,nil,0x17FA,l10oo)end;O_lo[113]=function(o_lll_,I_00l,l00IO,...)local lO_1o=(0X91f131f0==I_00l)local OllO,OoIlO,o00_1,o0_0I,Io0oOl={l00IO,...},lO_1o and 0x5b086615 or II1o(O_lo[13]or 0,I_00l and 0x65c642a1 or 0XA97301CD),1,o_lll_ and#o_lll_ or 0,0 while o00_1<=o0_0I do local oOl_1=II1o(o_lll_[o00_1]or 0,OoIlO)local I_llO,l_I0,OI_lO=l1oI(I_01(oOl_1,22),15),l1oI(I_01(oOl_1,11),15)+1,l1oI(I_01(oOl_1,2),15)+1 if I_llO<=4 then if 1>=I_llO then OllO[l_I0]=l1oI(OllO[OI_lO]or OoIlO,0X59d381)else OllO[l_I0]=I1Il(OllO[OI_lO]or OoIlO,14)end elseif 10>=I_llO then if I_llO<=7 then OoIlO=II1o(I1Il(OoIlO,22),OllO[l_I0]or 0Xa97301cd)else OllO[l_I0]=((OllO[l_I0]or 0)+(OllO[OI_lO]or 0)+0X15052a64)%0X1_0000_0000 end else if I_llO<=13 then OllO[l_I0]=l10oo(OllO[l_I0]or 0,I_01(oOl_1,11))else OllO[l_I0]=II1o(OllO[OI_lO]or 0,oOl_1)end end if not lO_1o and Io0oOl<0 then if 8>=l_I0 then if 4>=l_I0 then OllO[l_I0]=II1o(OllO[OI_lO]or 0,I1Il(oOl_1,7))OoIlO=II1o(OoIlO,0Xee4ac8e0)else OllO[l_I0]=((OllO[l_I0]or 0)+(OllO[OI_lO]or 0)+0Xd5667f53)%0X1_0000_0000 end else if 12>=l_I0 then OllO[l_I0]=II1o(OllO[OI_lO]or 0,I1Il(oOl_1,19))OoIlO=II1o(OoIlO,0x97800360)else OllO[l_I0]=((OllO[l_I0]or 0)+(OllO[OI_lO]or 0)+0xBEFD9B3B)%0X1_0000_0000 end end end o00_1+=1 end if lO_1o then return II1o(OoIlO,OllO[1]or 0)end if O_lo[58]then O_lo[58]=II1o(O_lo[58],I1Il(OoIlO,14),OllO[1]or 0)end return OllO[1]end;O_lo[155]={0xc0bfa50b,0x3b4065b1,0xc0bfa529,2749499_274,0x632B8324,0Xce1a2bdb,0Xc0bfa5fb,0Xc463336a,0x632b8_310,0x93e6b460,0XC0BFA597,0Xe744a2_06,3233785_277,2279193_030,16637960_50,0X889CB4C0,0Xc0bfa449,0X40_d6535a,0xc0b_fa470,0x72186790,0X632B82E1,0Xa1a7_fa5,0xc0bfa430,376393609_5}O_lo[130]=function(l10oo,o000oo)local OoIlO=(0XA96AB810==l10oo and 0X2FFC931D==o000oo)local oOloo,o00_1,lO_1o=(not OoIlO)and O_lo[162]or nil,II1o(l10oo or 0,OoIlO and 0xFD130E0F or(O_lo[13]or 0)),II1o(o000oo or 0,OoIlO and 0XBA3C09CF or(O_lo[94]or 0))local l_I0,lIO1l=II1o(o00_1,0xb99b49b9),II1o(lO_1o,0xfd726e73)for oOl_1=1,4 do local OIl100=oOloo and(oOloo[l1oI(o00_1,15)+1]+ooOoo(oOloo[l1oI(I_01(lO_1o,4),15)+1],4))or oOl_1;o00_1=(o00_1+lO_1o+OIl100+0x5c5dc89d)%0X1_0000_0000;lIO1l=I1Il(II1o(lIO1l,o00_1),13)l_I0=(l_I0+lIO1l+oOl_1)%0X1_0000_0000;lO_1o=I1Il(II1o(lO_1o,l_I0),10)o00_1=(o00_1+lO_1o+0xa997bcc4)%0X1_0000_0000;lIO1l=I1Il(II1o(lIO1l,o00_1),21)l_I0=(l_I0+lIO1l)%0X1_0000_0000 lO_1o=I1Il(II1o(lO_1o,l_I0),6)end;if OoIlO then return o00_1,lO_1o,l_I0,lIO1l end if O_lo[94]then O_lo[94]=II1o(O_lo[94],o00_1,l_I0)end return o00_1,lO_1o,l_I0,lIO1l end O0Olo=function(l00IO)local I_III,OI11_=0,O_lo[78]local l1oI=II1o(I_01(l00IO,6)%19,34)local I1Il,o0O_ if l1oI>0x2_a then if II1o(4_8752,48_733)>=l1oI then if not(0B101100<l1oI)then if II1o(0XAEF,0Xac4)>=l1oI then I1Il,o0O_=I1II_,0 else I1Il,o0O_=O_lo[9],1 end else I1Il,o0O_=OI_lO,0 end else if not(0x2f>=l1oI)then if II1o(0xaDEc,0Xaddc)<l1oI then if(0X3_2>=l1oI)then I1Il,o0O_=O_lo[101],1 else I1Il,o0O_=O_lo[0X80],1 end else I1Il,o0O_=O_lo[148],1 end else if l1oI>0B1011_10 then I1Il,o0O_=O_lo[27],1 else I1Il,o0O_=O_lo[111],1 end end end else if II1o(0Xf872,0Xf85_7)<l1oI then if l1oI<0b101001 then if(l1oI>=0x2_8)then I1Il,o0O_=O_lo.OOlOI,0 else if(not(II1o(6259_2,6263e1)>=l1oI))then I1Il,o0O_=II1o,1 else I1Il,o0O_=O_lo[133],2 end end else if l1oI>II1o(57_663,0xE1_16)then I1Il,o0O_=O_lo.ll_l_,0 else I1Il,o0O_=III0_,0 end end else if l1oI<=0X2_3 then if 0B0010_0001>=l1oI then if l1oI>0b100_000 then I1Il,o0O_=O_lo[80][7],1 else I1Il,o0O_=O_lo[158],1 end else if 0x02_2<l1oI then I1Il,o0O_=O_lo[11],1 else I1Il,o0O_=lO_1o,0 end end else if l1oI>=II1o(0X75E_4,0X75c1)then I1Il,o0O_=O_lo[80][6],1 else I1Il,o0O_=O_lo.O1oll0,0 end end end end if nil~=I1Il then local O_o1O=O_lo[57]if O_o1O then local l00IO,OI_lO=OI11_(O_o1O,I1Il)if l00IO and true==OI_lO then I_III=II1o(I_III,0X3f_717e4e)end;local ooOoo=O_lo[171][I1Il]if nil~=ooOoo then l00IO,OI_lO=OI11_(O_o1O,ooOoo)if l00IO and OI_lO==true then I_III=II1o(I_III,0X3f_717e4e)end end end;if o0O_==1 then local I0O0I=O_lo[87]if I0O0I and I0O0I(I1Il)then I_III=II1o(I_III,0x7aa_ee02d)end elseif 2==o0O_ then local o0O_,l10oo=O_lo[87],O_lo[70]if o0O_ and o0O_(I1Il)and(not l10oo or l10oo(I1Il))then I_III=II1o(I_III,0x7aa_ee02d)end else local O00l1=O_lo[70]if O00l1 and O00l1(I1Il)then I_III=II1o(I_III,0X306e_e496)end end end;if 0~=I_III and O_lo[117]then O_lo[117]=II1o(O_lo[117],I_III)end end;O_lo[99]=function(O00l1,l10oo,lO0Io)local l00IO=(lO0Io==0X4135ae52 and l10oo==nil)local III0,III1O,oOloo,I_01=l00IO and 0X56E9D171 or(O_lo[13]or 0),lO0Io or 0,0X16F69CE9,1 local I1II_={0x98452ffb,0xE273FF7D,0xb2cfb1c1,0xa67fc76f,0X8c43d11f,0x9f95bff5,0xdf750b35,0xbec739db,0xF3DF7B6B,0Xaccf333b}local l_lOo=O00l1 and#O00l1 or 0 while l_lOo>=I_01 do oOloo=II1o(I1Il((oOloo+II1o(I1II_[(I_01-1)%10+1],III0))%0x10000_0000,25),III0)if l10oo then l10oo[III1O+1]=l1oI(oOloo,0Xff)end;III1O+=1 I_01+=1 end if l00IO then return oOloo end;if O_o1O[22]then O_o1O[22]=II1o(O_o1O[22],oOloo,III0)end;return III1O-(lO0Io or 0)end o00_1=function(O_1l,l_oIl_,...)if not O_1l[81]then O_lo:O1oll0(nil,0X8C_1_C96,nil,O_1l,nil,nil,O_lo)end;local I0oO11=oOloo((O_1l[87]or 2)+4)local O__I_=O_1l[8]or 0 local lO0Io,O00l1=nil,0 do if O__I_<5 and not O_1l[28]then if 0<O__I_ then local l_0I=O_1l[42]or 0 if 1==O__I_ then I0oO11[l_0I]=...elseif O__I_==4 then I0oO11[l_0I],I0oO11[l_0I+1],I0oO11[l_0I+2],I0oO11[l_0I+3]=...elseif O__I_==2 then I0oO11[l_0I],I0oO11[l_0I+1]=...else I0oO11[l_0I],I0oO11[l_0I+1],I0oO11[l_0I+2]=...end end else local Io_1I=OoIlO(O_lo[5][1],...)if Io_1I>0 then if Io_1I<=O__I_ and 4>=Io_1I then local oOloo=O_1l[42]or 0 if Io_1I==1 then I0oO11[oOloo]=...elseif Io_1I==3 then I0oO11[oOloo],I0oO11[oOloo+1],I0oO11[oOloo+2]=...elseif 4==Io_1I then I0oO11[oOloo],I0oO11[oOloo+1],I0oO11[oOloo+2],I0oO11[oOloo+3]=...else I0oO11[oOloo],I0oO11[oOloo+1]=...end else lO0Io={...}local l_I0=O__I_>Io_1I and Io_1I or O__I_;if l_I0>0 then local lO_1o=O_1l[42]or 0 if 1<=lO_1o then l_lOo(lO0Io,1,l_I0,lO_1o,I0oO11)else for OI11_=1,l_I0 do I0oO11[OI11_-1]=lO0Io[OI11_]end end end;O00l1=O_1l[28]and(Io_1I-O__I_)or 0;if O00l1<=0 then O00l1=0;O_lo[107](lO0Io)lO0Io=nil end end end end end local III0_=nil local function ooOoo(I1oo1)if not III0_ then III0_={}end local O0Olo=III0_[I1oo1]if not O0Olo then O0Olo={[4]=I0oO11,[1]=I1oo1}III0_[I1oo1]=O0Olo end;return O0Olo end;local function I1II_(l_lOo)for ooOoo,O_o1O in O_lo[89],III0_ do if l_lOo<=ooOoo then O_lo[46](O_o1O,I0oO11[ooOoo])III0_[ooOoo]=nil end end end local o0O_,O1_I__,O00llo,OlOI__=O_1l[29],O_1l[70],O_1l[4],O_1l[58]local OllO,l_I0,I0O0I=O_1l[84],O_1l[38],O_1l[75]local III0,l_0I,OI_lO=O_1l[88],O_1l[43],O_1l[18]local o00_1=O_1l[71]if not o0O_ or#o0O_==0 then return end;local l1Ol,oOl_1,I1oo1,lIO1l,o___I1,O1I_=1,(O_1l[42]or 0),II1o(O_lo[65],O_lo[22],(O_lo[95]and II1o(O_lo[0X6A],I1Il(O_lo[1_26],0x6),O_lo[95])or 0)),false,O_lo[13],l10oo(O_1l[77],1)local ol__=l1oI(I1Il(O1I_,23),16383)while O_1l do local O0I00_=l1Ol;local lOO_00=o0O_[O0I00_]local OIOO01=O1_I__[O0I00_]local o00_1,O_o1O,lO_1o l1Ol=O0I00_+1;if lOO_00>0x632_c3049-o___I1 then if lOO_00<0X632C4D7D-o___I1 then if lOO_00<II1o(0X6_3_2b3984,o___I1)then if not(lOO_00<=1663842484-o___I1)then if(II1o(o___I1,0X632B217A)+O_lo[162][0B11_11])<lOO_00 then local I_llO=OI_lO[O0I00_]+1 if(I0oO11[OlOI__[O0I00_]][(l_I0[I_llO]==209 and I_00l(II1o(OllO[I_llO],ol__),O1I_)or OllO[I_llO])]and 1 or 0)==OIOO01 then l1Ol+=III0[O0I00_]end else I0oO11[II1o(OlOI__[O0I00_],Io_1I(o___I1,18,8))]=I0oO11[II1o(OIOO01,Io_1I(o___I1,24,8))]+I0oO11[II1o(O00llo[O0I00_],Io_1I(o___I1,7,8))]end else if II1o(o___I1,0x632B2BCB_)>=lOO_00 then if 0x632C3121-o___I1>=lOO_00 then if I0oO11[OlOI__[O0I00_]]<I0oO11[O00llo[O0I00_]]then l1Ol+=III0[O0I00_]end else I0oO11[II1o(OlOI__[O0I00_],Io_1I(O_lo[94],7,8))]=I0oO11[II1o(O00llo[O0I00_],Io_1I(O_lo[94],0,8))]end else local I1Il=(OI_lO[O0I00_]or OlOI__[O0I00_])+1 I0oO11[OIOO01]=I0oO11[O00llo[O0I00_]][(209==l_I0[I1Il]and I_00l(II1o(OllO[I1Il],ol__),O1I_)or OllO[I1Il])]end end else if not(lOO_00>0x632C4897-o___I1)then if lOO_00>1663845748-o___I1 then local OllO=l_oIl_[O00llo[O0I00_]+1]local oOloo=I0oO11[OIOO01]if OllO[4]==OllO then O_lo[46](OllO,oOloo)else OllO[4][OllO[1]]=oOloo end else local OI11_=II1o(OI_lO[O0I00_],II1o(o___I1,I1Il(O_lo[94],8)))+1 I0oO11[II1o(OIOO01,Io_1I(o___I1,24,8))]=I0oO11[II1o(O00llo[O0I00_],Io_1I(o___I1,12,8))][(l_I0[OI11_]==209 and I_00l(II1o(OllO[OI11_],ol__),O1I_)or OllO[OI11_])]end else if lOO_00<=1663847014-o___I1 then I0oO11[OIOO01]=I0oO11[O00llo[O0I00_]]+I0oO11[OlOI__[O0I00_]]else local o00_1=l_oIl_[O00llo[O0I00_]+1]I0oO11[OIOO01]=o00_1[2]and O_lo[35](o00_1)or o00_1[4][o00_1[1]]end end end else if not(lOO_00>0X632_c55ff-o___I1)then if lOO_00>(II1o(o___I1,0X632B4BEB)+O_lo[162][0b10])then if not(lOO_00<=0x632_c54bc-o___I1)then if not(I0oO11[OlOI__[O0I00_]]<I0oO11[OIOO01])then l1Ol+=III0[O0I00_]end else o00_1,O_o1O,lO_1o,lOO_00=II1o(O00llo[O0I00_],Io_1I(o___I1,16,8)),II1o(OlOI__[O0I00_],Io_1I(o___I1,18,8)),II1o(OIOO01,Io_1I(o___I1,22,8)),-1 end else if lOO_00<II1o(16637_80885,o___I1)then I0oO11[II1o(O00llo[O0I00_],Io_1I(O_lo[94],20,8))]=I0oO11[II1o(OIOO01,Io_1I(O_lo[94],15,8))]else I0oO11[II1o(OlOI__[O0I00_],Io_1I(o___I1,16,8))]=I0oO11[II1o(OIOO01,Io_1I(o___I1,15,8))]*I0oO11[II1o(O00llo[O0I00_],Io_1I(o___I1,20,8))]end end else if lOO_00>0x632c5A27-o___I1 then if lOO_00<=0X632_c5d2a-o___I1 then local I1II_=II1o(l_0I[O0I00_],Io_1I(o___I1,12,8))+1 I0oO11[II1o(OIOO01,Io_1I(o___I1,18,8))]=(if 8==l_I0[I1II_]then O_lo[26][II1o(OllO[I1II_],216)]else l00IO[(l_I0[I1II_]==209 and I_00l(II1o(OllO[I1II_],ol__),O1I_)or OllO[I1II_])])else I0oO11[II1o(OIOO01,Io_1I(O_lo[94],24,8))]=I0oO11[II1o(OlOI__[O0I00_],Io_1I(O_lo[94],0,8))]*I0oO11[II1o(O00llo[O0I00_],Io_1I(O_lo[94],5,8))]end else if lOO_00<0x632C57d5-o___I1 then I0oO11[OIOO01]=I0oO11[O00llo[O0I00_]]*I0oO11[OlOI__[O0I00_]]else local oOl_1=I1Il(OI_lO[O0I00_],19)local ooOoo,I1oo1=l1oI(oOl_1,0XFFFF)+1,I_01(oOl_1,16)+1 I0oO11[O00llo[O0I00_]]=(if 8==l_I0[ooOoo]then O_lo[26][II1o(OllO[ooOoo],216)]else l00IO[(209==l_I0[ooOoo]and I_00l(II1o(OllO[ooOoo],ol__),O1I_)or OllO[ooOoo])])[(209==l_I0[I1oo1]and I_00l(II1o(OllO[I1oo1],ol__),O1I_)or OllO[I1oo1])]end end end end elseif lOO_00<II1o(0X63_2_bf038,o___I1)then if(0x632bF12c-o___I1<lOO_00)then if 0X632C05A9-o___I1<lOO_00 then if lOO_00<0X632_c09c2-o___I1 then if not(lOO_00<=0X632_c075d-o___I1)then if(I0oO11[II1o(O00llo[O0I00_],Io_1I(O_lo[94],13,8))]==I0oO11[II1o(OlOI__[O0I00_],Io_1I(O_lo[94],12,8))])==(0~=II1o(OIOO01,Io_1I(O_lo[94],8,8)))then l1Ol-=III0[O0I00_]end else local I_llO=OlOI__[O0I00_]if(2==I_llO)then local I___O1,I_III=I0oO11[OIOO01](I0oO11[OIOO01+1],I0oO11[OIOO01+2])I0oO11[OIOO01+3]=I___O1;I0oO11[OIOO01+4]=I_III elseif 1==I_llO then I0oO11[OIOO01+3]=I0oO11[OIOO01](I0oO11[OIOO01+1],I0oO11[OIOO01+2])else I_III(I0oO11,OIOO01+3,I_llO+1,I0oO11[OIOO01](I0oO11[OIOO01+1],I0oO11[OIOO01+2]))end if nil~=I0oO11[OIOO01+3]then I0oO11[OIOO01+2]=I0oO11[OIOO01+3]l1Ol+=III0[O0I00_]end end else local l_lOo=I0oO11[O00llo[O0I00_]]if(l_lOo and 1 or 0)==OlOI__[O0I00_]then I0oO11[OIOO01]=l_lOo;l1Ol+=III0[O0I00_]end end elseif 0X632c0254-o___I1>lOO_00 then if 0x632_bfb54-o___I1<lOO_00 then I0oO11[II1o(OIOO01,Io_1I(o___I1,24,8))]=I0oO11[II1o(OlOI__[O0I00_],Io_1I(o___I1,7,8))]+I0oO11[II1o(O00llo[O0I00_],Io_1I(o___I1,15,8))]elseif 0X632bf5a2-o___I1>lOO_00 then o00_1,O_o1O,lOO_00=II1o(O00llo[O0I00_],Io_1I(o___I1,3,8)),II1o(OIOO01,Io_1I(o___I1,18,8)),-2 else if(I0oO11[O00llo[O0I00_]]==I0oO11[OlOI__[O0I00_]])==(0~=OIOO01)then l1Ol+=III0[O0I00_]end end else if not(lOO_00>II1o(0xA39451D1,o___I1,O_lo[94]))then if lOO_00>=0x632_c02eb-o___I1 then local lO0Io=l_0I[O0I00_]+1 I0oO11[OIOO01]=(209==l_I0[lO0Io]and I_00l(II1o(OllO[lO0Io],ol__),O1I_)or OllO[lO0Io])else O_lo:O1oll0(OIOO01,1_1857907,nil,I0oO11,nil,nil,O_lo)l1Ol+=III0[O0I00_]end else I0oO11[OIOO01]=I0oO11[O00llo[O0I00_]]end end else if lOO_00<0X632beb25-o___I1 then if(0X632BE8e0-o___I1<lOO_00)then I0oO11[OIOO01]=I0oO11[O00llo[O0I00_]]-I0oO11[OlOI__[O0I00_]]elseif 0X632BE652-o___I1>lOO_00 then local l1Ol=(OI_lO[O0I00_]or O00llo[O0I00_])+1;I0oO11[OIOO01][(l_I0[l1Ol]==209 and I_00l(II1o(OllO[l1Ol],ol__),O1I_)or OllO[l1Ol])]=I0oO11[OlOI__[O0I00_]]else I0oO11[OIOO01]=O00llo[O0I00_]~=0 if 0~=OlOI__[O0I00_]then l1Ol+=1 end end elseif lOO_00>II1o(o___I1,0Xa39_446_51,O_lo[94])then if lOO_00>0X632bf055-o___I1 then o00_1,O_o1O,lO_1o,lOO_00=II1o(OIOO01,Io_1I(o___I1,7,8)),II1o(OlOI__[O0I00_],Io_1I(o___I1,13,8)),II1o(O00llo[O0I00_],Io_1I(o___I1,8,8)),-1 elseif lOO_00<0X632_befa6-o___I1 then I0oO11[II1o(OlOI__[O0I00_],Io_1I(o___I1,15,8))]=I0oO11[II1o(OIOO01,Io_1I(o___I1,22,8))]-I0oO11[II1o(O00llo[O0I00_],Io_1I(o___I1,20,8))]else local O_1l=I0oO11[O00llo[O0I00_]]local oOl_1=(OI_lO[O0I00_]or OlOI__[O0I00_])+1 I0oO11[OIOO01+1]=O_1l I0oO11[OIOO01]=O_1l[(209==l_I0[oOl_1]and I_00l(II1o(OllO[oOl_1],ol__),O1I_)or OllO[oOl_1])]end else if lOO_00>0X632_bec69-o___I1 then if(I0oO11[OIOO01]and 1 or 0)==OlOI__[O0I00_]then l1Ol+=III0[O0I00_]end else if lOO_00>0X632_bebaf-o___I1 then local l_lOo=II1o(OIOO01,Io_1I(O_lo[94],0,8))if 0<l_lOo and III0_ then I1II_(l_lOo-1)end;l1Ol-=III0[O0I00_]else local l00IO=II1o(OI_lO[O0I00_],II1o(O_lo[94],I1Il(o___I1,13)))+1;I0oO11[II1o(OIOO01,Io_1I(O_lo[94],13,8))][(l_I0[l00IO]==209 and I_00l(II1o(OllO[l00IO],ol__),O1I_)or OllO[l00IO])]=I0oO11[II1o(OlOI__[O0I00_],Io_1I(O_lo[94],0,8))]end end end end else if 0x632C2540-o___I1<lOO_00 then if 0x632c2afc-o___I1>=lOO_00 then if lOO_00>=0x632c2796-o___I1 then if(I0oO11[OlOI__[O0I00_]]==I0oO11[OIOO01])then l1Ol+=III0[O0I00_]end else if lOO_00<=II1o(o___I1,166376_7938)then I0oO11[OIOO01]=I0oO11[O00llo[O0I00_]]%I0oO11[OlOI__[O0I00_]]else o00_1,O_o1O,lOO_00=II1o(OIOO01,Io_1I(o___I1,8,8)),II1o(OlOI__[O0I00_],Io_1I(o___I1,12,8)),-2 end end else if not(lOO_00<=0X632_c2cdf-o___I1)then local l1oI=II1o(l_0I[O0I00_],Io_1I(o___I1,12,8))+1 I0oO11[II1o(OIOO01,Io_1I(o___I1,3,8))]=(l_I0[l1oI]==209 and I_00l(II1o(OllO[l1oI],ol__),O1I_)or OllO[l1oI])else if lOO_00>0x632c2bac-o___I1 then local lIO1l=II1o(OI_lO[O0I00_],II1o(o___I1,I1Il(O_lo[94],16)))+1;I0oO11[II1o(OIOO01,Io_1I(o___I1,24,8))]=(if 8==l_I0[lIO1l]then O_lo[26][II1o(OllO[lIO1l],216)]else l00IO[(209==l_I0[lIO1l]and I_00l(II1o(OllO[lIO1l],ol__),O1I_)or OllO[lIO1l])])else local lIO1l=II1o(OI_lO[O0I00_]or O00llo[O0I00_],Io_1I(o___I1,13,8))+1;I0oO11[II1o(OlOI__[O0I00_],Io_1I(o___I1,20,8))][(l_I0[lIO1l]==209 and I_00l(II1o(OllO[lIO1l],ol__),O1I_)or OllO[lIO1l])]=I0oO11[II1o(OIOO01,Io_1I(o___I1,16,8))]end end end elseif 0X632C1AFe-o___I1>lOO_00 then if lOO_00>=0x632C1009-o___I1 then if not(lOO_00<=II1o(o___I1,16637_64135))then o00_1,O_o1O,lO_1o,lOO_00=OIOO01,O00llo[O0I00_],OlOI__[O0I00_],-1 else if lOO_00>(II1o(o___I1,16_63764550)+O_lo[162][0X1])then I0oO11[OIOO01]=I0oO11[O00llo[O0I00_]]/I0oO11[OlOI__[O0I00_]]else local ooOoo=II1o(OI_lO[O0I00_],II1o(O_lo[94],I1Il(o___I1,4)))+1 I0oO11[II1o(OIOO01,Io_1I(O_lo[94],8,8))]=(l_I0[ooOoo]==209 and I_00l(II1o(OllO[ooOoo],ol__),O1I_)or OllO[ooOoo])end end else if not(lOO_00<=II1o(0x632b0df8,o___I1))then if OIOO01>0 and III0_ then I1II_(OIOO01-1)end;l1Ol+=III0[O0I00_]else if lOO_00<0x632C0c9E-o___I1 then if(I0oO11[II1o(OlOI__[O0I00_],Io_1I(o___I1,15,8))]~=I0oO11[II1o(O00llo[O0I00_],Io_1I(o___I1,12,8))])==(II1o(OIOO01,Io_1I(o___I1,24,8))~=0)then l1Ol+=III0[O0I00_]end else if not(I0oO11[O00llo[O0I00_]]<=I0oO11[OIOO01])then l1Ol+=III0[O0I00_]end end end end else if II1o(0xa394b422,o___I1,O_lo[94])<lOO_00 then if not(lOO_00>II1o(2744_431560,o___I1,O_lo[94]))then I0oO11[II1o(OIOO01,Io_1I(o___I1,15,8))]=I0oO11[II1o(OlOI__[O0I00_],Io_1I(o___I1,20,8))]-I0oO11[II1o(O00llo[O0I00_],Io_1I(o___I1,18,8))]else local I00_o_=II1o(OIOO01,Io_1I(o___I1,20,8))if 0<I00_o_ and III0_ then I1II_(I00_o_-1)end l1Ol+=III0[O0I00_]-(81)end elseif 1663836158-o___I1>lOO_00 then if lOO_00<=0x632_c1b8b-o___I1 then o00_1,O_o1O,lOO_00=OIOO01,O00llo[O0I00_],-2 else local I0O0I=II1o(OI_lO[O0I00_]or OlOI__[O0I00_],Io_1I(O_lo[94],3,8))+1 I0oO11[II1o(O00llo[O0I00_],Io_1I(O_lo[94],18,8))]=I0oO11[II1o(OIOO01,Io_1I(O_lo[94],22,8))][(209==l_I0[I0O0I]and I_00l(II1o(OllO[I0O0I],ol__),O1I_)or OllO[I0O0I])]end else local oOl_1=l_0I[O0I00_]+1;I0oO11[OIOO01]=(if l_I0[oOl_1]==8 then O_lo[26][II1o(OllO[oOl_1],216)]else l00IO[(l_I0[oOl_1]==209 and I_00l(II1o(OllO[oOl_1],ol__),O1I_)or OllO[oOl_1])])end end end;if 0>lOO_00 then if lOO_00==-1 then local O_I0lo,OI11_,ol11Io=o00_1,O_o1O,lO_1o;if OI11_==2 then if 2==ol11Io then I0oO11[O_I0lo]=I0oO11[O_I0lo](I0oO11[O_I0lo+1])elseif 1==ol11Io then I0oO11[O_I0lo](I0oO11[O_I0lo+1])else local o0O_=I_III(I0oO11,O_I0lo,ol11Io,I0oO11[O_I0lo](I0oO11[O_I0lo+1]))if o0O_ then oOl_1=o0O_ end end elseif OI11_==1 then if 2==ol11Io then I0oO11[O_I0lo]=I0oO11[O_I0lo]()elseif ol11Io==1 then I0oO11[O_I0lo]()else local oo_lO1=I_III(I0oO11,O_I0lo,ol11Io,I0oO11[O_I0lo]())if oo_lO1 then oOl_1=oo_lO1 end end elseif OI11_==3 then if(ol11Io==2)then I0oO11[O_I0lo]=I0oO11[O_I0lo](I0oO11[O_I0lo+1],I0oO11[O_I0lo+2])elseif ol11Io==1 then I0oO11[O_I0lo](I0oO11[O_I0lo+1],I0oO11[O_I0lo+2])else local I_00l=I_III(I0oO11,O_I0lo,ol11Io,I0oO11[O_I0lo](I0oO11[O_I0lo+1],I0oO11[O_I0lo+2]))if I_00l then oOl_1=I_00l end end else local oOloo=OI11_==0 and oOl_1 or(O_I0lo+OI11_-1)local o0O_ if(oOloo<O_I0lo+1)then o0O_=I_III(I0oO11,O_I0lo,ol11Io,I0oO11[O_I0lo]())else o0O_=I_III(I0oO11,O_I0lo,ol11Io,I0oO11[O_I0lo](I_llO(I0oO11,O_I0lo+1,oOloo)))end if o0O_ then oOl_1=o0O_ end end else if III0_ then I1II_(0)end local I1oo1,l10oo=o00_1,O_o1O local OI11_=O_1l[93]if(OI11_)then O_lo:O1oll0(2==OI11_,61_11239,l_oIl_,O_1l,nil,nil,O_lo)end if lIO1l and lO0Io then O_lo[107](lO0Io)end if l10oo==1 then if lIO1l then O_lo[107](I0oO11)end;return end if 2==l10oo then local lO_1o=I0oO11[I1oo1]if(lIO1l)then O_lo[107](I0oO11)end return lO_1o end;if l10oo==3 then local oOl_1,Io_1I=I0oO11[I1oo1],I0oO11[I1oo1+1]if lIO1l then O_lo[107](I0oO11)end;return oOl_1,Io_1I end local OllO=l10oo==0 and oOl_1 or(I1oo1+l10oo-2)if OllO<I1oo1 then if lIO1l then O_lo[107](I0oO11)end;return end if lIO1l then local OI_lO=OllO-I1oo1+1;local III1O=oOloo(OI_lO)l_lOo(I0oO11,I1oo1,OllO,1,III1O)O_lo[107](I0oO11)return I_llO(III1O,1,OI_lO)end;return I_llO(I0oO11,I1oo1,OllO)end end end end O_lo[18]=function(OOI_l1O)return"hWlvRBWRd.)RO^P~CAWB{+u0*91#@i>|%0mKoZXy2-9;k8EkWQ=!qL|EO(e*&F?~%?vOK4natb#;>Kq6CKU5rrrZ)bso{7:Bza$wropi`0eeq}(LXQ5/Ft=9/b4TS^k+sM3hKu=H_-K%Uhly++hxGpt`|_t,G6+Q2dsRtqxmoWS&vssi)mC1$T-t,D%R)TT(s@&oQ2a8a^{Sd7(Hx,M@}N^(Vf-JC/2O,|2&=vHW(2z9M>M9Q$&6U3rrSm;tP0%kt(#Gn8TO1|/>?_nOx_!>V{fC:(lJ-MwuG9P|HTn=G:0Rs/K7Ogu>.>iuf7yrc{yMc_bZ!u3$0xX#x/piD5A-s~~2=H?B_dToZ/:@9DJb|6`t4#xO;C`@nVRS&As0mF*po7)+*)3gWzTbz2Loix3=-F+RWdzxH>5|:+{,#}+U!LKMW/E2|>q5Q#S`Zm^Snc6{%,!tzZFX+pJkZ{`.Ak)Kd18O~f1g8a8WC|2$$c>/Bgf_Wb1GP(c!c+yqn>~Qib-brt~WPBl~JCf(l:9PM4Q8eRy:ps>sf@7&/CEyD}*eR8_`Dq0|@4|0+Worao+Cd*`{1(+g3d&0^cnXqQHFFR.{sURhkq,^qhrL*#+m%JJO/oux}6!H4;kR3?R(35Q9=1r{WvWhP}.Psu{NkdTHXruuKvM.zD?rw8>0)-O#t`oNcEpfi*y|}}S15&hBy@OF9/tPX)qSe8!0@9AyE#~7tvJ0>bfiH,NkavF$xhzo93q3FbzpyaJ}C-Ok=aVehZ;q=#@D::y$it0sHE}886RgcZk0=R`iXAMk`xQaNangfUyD(F~p+amkxhU~|yi,)=d+wV12esn`GZTwx^_~+JZ5PS%nXKgl7:1vJXTdW8^`M7h/*koT#WgQ!QG85&P-U&9G`9wA~D;^%xJGD0VyWTHKeZdZEQxCFEbTuxC}G{,9b9H%g_!6rQ5ll;RN=G#,O:*R/oOwOD?!f1LO)q!>>44`Slp:rU?~XABL&K`h=0R{;F>ssiD^KykNC~go2=M?|mcn?gSNu7Nci.?~+r6X-(VC#^G^UEzPnviU,+)2WTFra+,Zg~y4B4qG`W+zM`fxhRT3159zCU/i{{Kg3fysK:RwTWhVG>iQ.mJPQ5(W=&3ui7^b>$WvH9+:>fSi9@t{_oT3q_)#fse4:L2};x1_(,Vb$buC~d9M%7|&&`F3@/?c2iRdR%WL;RAPQ*b?2X9$)l)0wPdm{FA(Ju!Bv#K|(nebTA8Fad~,G{T-b@7aJdqpco`!8q2,H)p29CS45rax|rP=E>2C=TAn35bPMn2u_JKbJG)zOSb:0|2U-h;EDV@vBRO:OL-g/EBV6~%WQ(_L)XeFulO)OBsmEBH!7&REQBK>}5H30Szg{&D)P=qB`@RP8i`i)zccX|6agP?dK8KOk!67>9EXu-Tox9swD^-+omXJi,4H1?NvxsMb{),wMg)-`rkQq^kDo8nt11~)LeX3*@K_JN*4O^EE($t(iZxnseQdXW,g_uC`o)6=9mk2DH,2-50?)oWb6?Ei00wR`f{38OJ2eZ866.-.C+DFF0ykNfaPvyvJ7Qx6i>y&2i1C6@7o%:E,yd!,L+}nlw/XBwM;2y2m3WB0~O|!g5%q3tMzQCtiAPxX/p!Qrb{+({rgdA?(6sWPnf(G!E+D(SXp;tRdo@xi*U0&0qF7GQKLE{(;.%1on*TqR%Nl;|r7F0@KG=W/SxhU(1cU-9/ptyqb2piEW)+7*+_4NR2ed)}(u~Nw`~f.CS7pDb~dA#m|6*f+w|o8K}m&Nn!{P#_cmW1DK2W%7?pQksz98q278/D8&sv,J1N#XTiLt{ntUPm)z&CXq(,c9@,PA1&{{hGtw$.msa_:*/QE(Q0uG&#3guM*0NOghWM0Bh}O&J!DudcDGuL#5$b?O}e7olo9)DG&G8{/l*8KXMePukZf&9Z&GN:*Jn~T71GRqTTz|?%/uN4J:2/yp1d!|X#yn~}gtq>M0-WxUy(d`+(XK?wnA(Xc{4:C4ak#yRU.$!_Z#X`S=!pJm;oES}l8*qDK>z>t$DtM8d0{E:QH9~nGQ)J$zu;=^QLDl^2&*G}qBUWoVe`Az}1$y8+UF;.d3WE5fHwWL(q6}^&:a?b{BmM7C*s24T:dS{TqtO,9>n6^K;EF7,@zv``5gEMOS@qhNKB6;FOBfdk/G4UU8MNkWD%_=7!W8&&3S)y@^q8l|s*+b}V;gMp;~w!Oi)nOVnACsmsTElF{,1V0LcKrk,hi*w;d,^mRCOlHv:U_dr9KPW&CR8G@dqCiEm!e8UJVz8J6`oKt+(VZ+tOd;VFNNw#Lt>?zoW,qG>uDup7}5wbx1>{NiCV-7,$6n>pH#_ldQOO$-Td/ibP)#H&ewhA301P)*kq{}dMLVrN6K45H9hc?e.M?&A&`L7!A$H(H1~,P~N%2gC7;7Mmq=!Qy9nKytQNrJO*uE3e-M$qQd9Cx?|yzStp$Zo5^&UQ5,nZ@r:@uF_e*N$~6^)t=^opRP`H-2+D7A6i`)oWCeU>Owf806P.`qF}bu*}aelR3t3Je069.B0/@-T|4pT:~fm.u^bEUO{_WFH.wUWnXW:FgeTG?}BZenMdSzN2e,t_u$>CUixtClObof|g^=3fy=DWl>^Nb6T|hP|,lnxWZ1+b#OnT>J&2(t.C2`?NC6~d+.7)ti+hh`bpe$p+/:D|+~i7/eJ_#HM|WZcF:q%NNQd}vd{{*1W#;R()7MA{x3f:zHbsaSW^LPFFc%5HWtS0}O./Hnr&_4OK+ih^~DQ?>&ax6sW8NG3lX`7^Ay9H5.S;8iTWta8*~eE`F,`OtNvrk3cVOZq#^0J=b.By?(F?RDvi~1!Oa`*^&{$`p:(-,HlU226|CC$^l>L0y2ng_f=sh:KEd#P3E9K~G^Z)yEc~JK1T@~W>fERQK2KN!M/Rt)qo|EDXWw}bH}%hnJ~aS0%Dt0EZNy?c@69CvN2^:p)vF_N(AOxF#F`+;+nRrLRy+:Ri7X2t0AC46lfD>rL.9p7gS(>$O(=RWl&%NCCru+;ERfaUir~$b?~`}ZQvTPbA~syDLD:dJs`hDCm11V0KitE{)C_x46&NwN;_uhoS{x}ZL#EVOUg=DW^_;SCO3H%tPds0A$Vgqk=|c!T)NuL3J5Q>}E(858?.&bFZH{-y-$_;_biN.}D#W?Czqe39q,:K:_U:zLmcWmB(msNkX9o=qWh)A~z$ViEAKG&SGN{6fh!xHH>giFr/d:2ap5Qw^2q{h-}:G@Su`P?/bJQs%pAyP{6`^8)*eK&$623{4$yZ_6Ah^n2V-/{}O5F554>3/PTWH3o0q#g0%0r9Xy9~uN@`lXFVEukHNWb,f5H?raFP1:wU{V5*p1sJt5W^)cM4duKe?36`&FnmQ5rVsMS|pktEQ0$sR5#rFa.-0)hBP!oWGG{6{nySF~xf9aJL$FP7yq>@K?bFpy@Gk6i4#=>3}9=&B/HQ)Xxm}){DJz:PLh>H.ZN>%`QeMa@yq+#`h?iXGxDmAh-b6#-u%VqUzrzDB}PZJ1+_VF2^_6Tke|{iq>*Pr,=UC*O#>!FptUZCO_8eW~Es3q;(5&B6U|+RqHQ&Qpfb(r2G$=E-}_tU|xk{#MC;}1iFzB}3BFgPDip%7EL:C77@G-R`sw|Nh.vk=.v2bxsQ.r;&wG.G4eCB8WaMk~@3n$QtWz$rpqnF8$L00`gnK8u4,+io#FD0e0_|5t^ianwy;F%,xe@noUlfn9umeN%*?AJow!n^/>b?-$kH@g&O+J8*R,}3m*2D=MpMnK2$Ed~m/DBA||#N|n7>,>R:_v3H+xc}4v7CzgN+DfGaha?TVs$o6i,mx@h5zie:lGbTtxCbZ_UFk)0J/nM*~rM?Qd},h*V6a7p@mh1))=L;~tE#e-APtUvN6kkiCp#|DXX^c7:U;D($/;Cox$qzB{+T&{a3/weAZ#{2l:M?~6HWT,|kJ#T_v0%=o?Z=wu,TUWa)fkJ9^q%14,s0Hzoh(i..wr}Nm!mvT8N2#~d(@PevtDwi$pTq9-7_O/G$6wKUCs&))rHFS9mKcECR?eJapJpxLu7U1ZLp.JB,u^uB7+X|}XnHM;W*J7W6cog{$gd@.#Hp5U&x3rn./|hwPQOofRG>Ksr5i;kd47-syk5#?Du!u@vq$B#F91$&JvB+s#0.?1Gk?Zr#M;k+#,xkF+>QKsf#OS(HR009Z1;MqmF18@i+~Kz%*h3)AH!F,JB)?GhLqtlUb!t$X:1s9|&;v07,zFM^LmWDqWAR_EyOZV==.Ab9u_}K~+^R/nt(Q1|7eqZE~y)nU|CuO@8tuctoG|01o1k7Lr&.MHN9#NiNn-D:MU1f@}isVSy/Vr4)MB)DO=w73u/R{b:v2(bZ)u2G_oJTca>Fc3Rlp2xk5Tz~H;+:=-/ua0gg7mSnG.pm5cV^ydlEtSH.r}q!!&l+5L=oU)NXZM|lrKPWud#,myoZ$_Gu5JK2/?BX9;V;%EZ}BAvXc>/HsiV;M}8XMC**iakDGTD2|~?,^{8~nT:Ky4g1ZF#MZ8J:?{:^=yDbs:#SA9A217l9@(KHWzc(nOuz%o!;Nl=-$Th8br6yMbTxcN;R93h6:lWLG4fC6vxUa>zz3~zbwM23$!4Dw6CE-~QlE5c*)$*S*O0ae4TU|!/hvccX6`z6t_e~-Gv)h$cNii(2O`(WEv8Kee7H~r!(RX~:tm1.ECy:6i@}40t}lZ*nu3Rb_#~O:Tx4&BW}DLSgF9F)t)aE@*Qq=Bt._`maGVZoa?Q(Fg9~zHw5gD~fqLOZf_Bya7>RZFW+):8A+i1m0,r_SAJ{3o3$;Xcn&LN1eh?)={J@Nth|LrVe;XGNgW~^@2ei~N36HH9hPZU2b&Jbs$z-P#CwKtMX$G&pF^_BzQJ-+v>xerT/*9%1`9Ten1WMZ$5lh)$9;,O5w),Kf+uLbbJ6.`L!`J*$QEqZ{?$$lh>VakJB$9M:8+ozt!z&mJQt#D}Du;}UX9{C@(?M1CuwuGLfmbDfn7XDu>(nDB)Hz{s549;qCE@1~`={^W?021!z~#tCnKs`Ac&37WKW|BM!v6e5|/N$xgEhn#3kQ`ez&DOJ6TF)Ktp}mcT_Pi{baQSh;ahJb7#qo~w=r.MLO+Z-&2o+BRxh+S77/wXn(tAd,{7t-G$b`rK7`KwLV?zu2NEwVpAkrFi$pM/(&:-?Cs`PyP*s(i(aw`#MX,y/}Cs}y2b:hTRUk+82ryk6+P&{n=NN5=hC}Qu~PtK;{7q6`enX?uSbO>W>K2xx{A/qmvF$kC84AN+SDU;!ykc%C{TeM6$5sGQz9aP~Kv^{N$^$LWfP2%^Hsh@fs&!wQ(q}/Ks~szic{gRX7J8X%DsfQz1~}PHXXlUDd&UF2+rkD.v_rTym#Esb34(a;5;(ZWZMmh:1,&Zt&U*E7!UPwoM(eJ+LTQLCJT*vkKSoN4(^C6!B/Op95kU=VZlRa(%NHR&no(=gDCn$A*(ya}|mNG{oV`|J;$P)H;,0f%9kw4T+:}1T&+oZHylm;8-iix8>d!4qiZrX|x&F^9w=CWRE61}iyk;&z,k7xz(Kr0p(O7:x#!G^*4c&V$k>8grR3wKP0(G9z&78->iD7?`0c?B#9CE+nzao(A{kbX4CZWb=s6rNCD9PfcE)T_p~%/,hwnHG5#H.|f@cANTnvellK*M7q(|$ial2K5*FFz_=(^/%b*MBxUGR%CK>5xyP3zV#mX>iD!!l`cN=TKtU_{Huce=1yl3@HctF/g@6:!_p-Qg=TMl_RGQwqS4Q|5F6|y&Oc>E1oZWx=.9}meS_SWsEdbLl${Z:aVt{!7q/B3|?BwbNszJ9U{fRTRh+Tc:=`xrtr)+`=D,0(|4V~/`J#.Prvtq0x#1WJ-2OghhC{7SM;CudBJrne>$sb:x2Sqcb_$KkziwZp&./=#82>el&a,nnZ9Ms4>h7:zR8}|%pH${~GDP+Zi6|H/GrK{xE=2|S+%7?POtxRLkwmFH{{-c=fRU072MqfEBX^(UE15+3{Ook88baUk!6us_NF:=!GtZ=rKc/_}H;C`@UX%M)>u%E@X!l%RtLX~xh-f?c:(G=_`MlL3k-1yc|iM|@+8.RoDsa*A:lmy/1})PQSR1oGxZV#e+cJ299u{M@^^&vWN&*;S$JmmRg`44NpE/-cy~RNrb~)XJU#C(9`Wum:rL82@qb473.2l(lL8Z/oy,Vcr;.uh1!hA$=)8c1M&eAxxV$m5@axzO}q!U?bO/u?{_sxE|@,J+NH6(J^~FlmAaQ;|a`rG,A}D|_-J2(l4dKa#ZoXdd;p2~wxR0^CyL52>ZO;~cXtmt3dxZ3d7Fp-^qnd(l_F9;,ssUMq7X*{kE+.k+9PW|9naHEUpLaqGbb@MT|Wy2u99OiVD#^kBs/#W59k^x!C74MEUPm/P-r#TZnW@F_9B5tKCP&?_&A4mHx_bLA,9uaXr&N%@Z;adJR+12J-k-bE?`S&$68P@Z?DUA#soVFv3+1?T-=(h){BV0&kwbL=(:zaRxuwl^65?=7}$6Pc%R%S@qGUFgM6L)kCq#c/E9)})~g@_fpbsJHrBGX32{bAzTkAKTqu6KGetB>C8ZS:aEtA}|Q$mnTX/JwB3m;ek~)^,x6$)c%a^#HAqt$Q=xH~d)Re;/%QPO-*uXZ@wqzJ2w(bJPf7ei@hCr2C?4xS7iQ;o{`09e}BLeH~V0e&t3@pZzz(oHG/A!*_/E!y-hZ5Sg|4R?4SzTXC1)A=g|1}2$ps5~Xp8EnN5)2ksX(VP.2_dm`q+XW;kw,TB_T58S,=7f/J|hHu@q21}=bJrc}#5LB3(kOXM~3/?__H{Cgy(D8SNE->bW$%XN):oi9u~#i8!2r6KgeQpJX!6A${ZP6e/A@Pfah2m:/(9?PAve11$rCc8n%Q@tn_UF!`nq)tvx.Z-T-z@Zasl.`CH.=O8o.y4dQwvaT4-L+pC|v/h_%fSK8J&c$BduUbET(QO$2A1#+X#t@r%>)oJ!/3u6q#07cLJ5DfHto#O&%bqW>151+-1~xak!Z`&sA0|6c;wH5/RE08nhV9x;*+E.)%ZgUrc2~*H0xOWdK7wbvKQOt@ZE*-JiW$|zFFHP7RP;%1@`>$N%Jr9Cc|DqQEFpaUk}Mbg74B^r777wN:0$}N@y$|4Q|oN8:*g0z4V+@;LS+)J&2&`O.CqnX5z?/|@a!KO}=KrKZXC!Jql{8OAb$470>EeL!$OJ`|Clhx)i3LA/@Kod6K|-fN)yGek)u9Zcb6iR820p~GK(5M0r8XLh5vVLa!e}:K.4MaBVS(0FBWyEXOf9R+_MAU,bJW@_Z6,beJ?g6;,*+=f7h0g+:Streli*`8pE0hH7e.V**yxF@t^o~GLh`b6t_>EW4C_RpT_y7%g@e:0PWtO{R%,z0Tc{Aq{+*)m(RfSNVL1E=AmQRQkxr)wbD>{4FRXR-g#N%Zs5Vz;#U@ScJ}};^!k5;srXR~R6+$u2aZPgD&53q|`94RfKbm?cRvfeG!q9t;Xy7oFF6A=lyZo^HBxrUnWwzX};*Nbd.QbHAzsJk*b=02Zi0plo_$f*`?{VlG)xQusKX>kc9ggL>Sdw4cqgF7&D6N*qwk5R>O9K8DD/7c7%#~H!hdh5?t6D7CarANUX{lKqRMG{P~Tpw1/sa94)POvdSdv.B!R>}G8_T7/14?}WkpTEd*!n8+{AZN{;exo|Ub:bK%/hK{=`fmuVw@v&$K;u#v_E)tyXW`0XWq/=M:oN@AKS.wxq):gM5>^Dmao&_Xv2t)*cUQ-=iMD.^R4nd6tG5Wi{2>r!qTn*6b(L/UQk9_dCCw{`mAZtyn_/Hv$DHW|-;+#E3Okq8l{zD~#WkUgpNZx*o.lh$GCi=uQs=4oU2CteF&Nh{TKlnFgevf#v6E.MK&RS5-{bOQ;+-N,{pvnv#tlfo~t*=zlD3u&mXBD{_W.l7=aFgoGq5hEX4h#0tZ8Q+m&8Xcl1^sd}{6JoHi#KF;w#=@*Q>P|v#r+261k;G}iEE.8A?Hl7etP(pHAuG+R!|@2Hqk~SXcAb_vbflFM?GhzAU~rU}Ug&Zhq_kl{#KRWM~T8M~A`(2}7_k4_e&miK5g7R#esBJR?51n%9#i)llLPFNvi0Xrx:8dP5XMH#ZMJ$wg#*Qhp|WG6Au{o5C1Tl%&nip9a!-Ur:bsDJ-n~HJysMxMiDKmEL?plx7!ux~:#ynFSp~>B8Ri@xP/688xc.3i)94%K-6ZmO`E4!qzcPX+Xle}wV1?&}{svXpl5{kL{9,v{T,JoZWUgu+-,5X{2RQC_l5PwThE0~n/`C{>Mf_%X4t,u3gyzadd8hs}}Q@r9}6`/X%x_%&oo+84mvh65n{0>1o.+gDt$.1vTsQuOx:R{Q6+w&w!O12T.yQ#0qA:Pgn/oJTyZ?m!r4^!m/.p-+,%y4std78a`)=!p{5`qOeJMvc%1Vsl`h,C|)bg&EJ=A4-m}9-$M{{_,uL;%i^VpEo95fX;Q_D?ALC%cg|ivukxcof7`RowqoB>OX`?GzAT==ShlCvy{,3|hP^7i/=#0UqG9W-lzRcHyA$^PiS7Btf#p)5tRCm6w#fy&ETW1fUAJ4sUlRzqWZ,#4qS2|._0wz3PeG0g!n&BLgZ-)9zpk!1:MVK!8cUNlyhu9%4f>p/s6Fy8f:Ox`rWky3*C}J=%l@-8+@AsDLS>_@Z1M&JrvwnH6)Lu,K&Dl/(8OL9qXfHacr5ao|D88.a6omC?#1GH0i,%u6(x5x1MKyC/xpBT}7vUVcd55})6rS-U2`83%Sb4:Nb2x_}h{eky0GM.;qP|8:QrNx}5JLC?H0&}9-$W`eU{{-4Ebkb6SL3yw6RmhgAc1Tm8q_1uEmT}q%8J,NDzKZChT;AKA~BP}wsqb56GTf14wBX@caE`~vbxg;WE53|g_R/tt&E?Q+lP80KNaR/N1;m%`&b4dOLzZ,s?!90As%=g&20K_Ti+N!wNi^5D24R65Jaaxrb>=?c=>^%@.o4u2gk39Lo`K#4U~L&za6-`Z0BX;;_xPqxR$sJ`x(}/QF6F>/{Z$*C)d$2_XAk+A^43A:71ayMecyq1w3)Z/ABR=$3N^FF_&&n+>VL5%=N+bDFyR`Md%bB!kaMTJ6CZHPy||S!;+6gsdFx2:z@Sbi3kL`o,T6;L5AgeKCe:khU|U2FpRHRWBJ|>+JqURCNd,-4*X;Xl}gte|6z7~d4NWRf;rtagr!/=l!QX/A:/@b|oHbe!9uWJzJ*nKa`}o+KaVX|E0HXn4U>af?@2*Rf{iBnO>TKLa}rU`mU2tO5K:vc1uxh;)n8A2xKFhwcgAkuf-?LD{V!NmNQfb/#G6nE*ynp)OR&s!K/?gfC?^syu-;XB+no2P~$Du7&Z0&ZAkA%qw3-JBoF)#fxC;xn;^8VaJyfZ-k!EL`/^HN%ZnqC`}UU)L7vWe(;>7-7A2*>{&dGp0F})ci>/3K-5bH2AD7oGZD=/0Xi6%b}KobD+zT?1%0Rw&Gr,?Z6p%KSB:!=;H+K.NsWt,&qJS%)XgFiS9fn2xla,f1nBcmt3u}F/u_?c~~4u0l|v5cLGMr-#n)WHX^BteOy7D;dUx#ZGzpXnExsci~PD80+*%{1P?%:&lA^#T8-PZ)F|Xzc}AR:q%-OiN3S)}r}Z?QN0=?a#|i!JG#_Sz5e4CXm7n>}FUQL=LWx>vHfqG/ww@rs{#7p3#w(e/CgAX8U9@q_C}HsAyO{$GX_bt.%|!9FHXQ$_VLi@odW5e|s1Kor/sNXmQZH~/6Vv{,*z#ylCRL9;t@44ry:(`FM^w~wDdOJ#z6=6*uMRV,&_cF.RP-qJ`t_{))g5+Tv(RLyC#|WCJ;GEhdbv8^T{u7uvx=>h$l%Z?+(-RP{ci(cWffM4boev`1H~$nki6J{fQ_lKST;_/=nbQz;30P^o`4b/3xR0a^98{psU5EO2@v$w{!kQOPMnWWRR+2E`w=T2pD6GbiPGVVR@1#C)oT6Sw,0)X9v8>Nntf^U}7ab1-yNgwOH#n>>3D@>5Gp:o-Rok7q5Xtv,RxMB6Jx;3lyf)rs4CZcz22T9O4l7:&8rq&h`cX^z!mvE/e$CPVz/y3{6&=R@eF.:yTBNT2p:OVwGO7&u9}J+61}CRQn&H8l}H=p$n!;X!TmBod5T$C;*pGgFro~c+?hD0rQaF|xu>h0/h406*=pd9x^CC$A^(ZOT`0y_Dm3LzcCvDW-Bg8d5qW28X+%aQ~cpp~.r#|~FKhhl:M!.p6JfD}lK;}()XnMfg8P==tPLwi0Vpaoq`-Z*K`ndoDfS).^%l9ePBzyyo`2S(4;DEC|@rL%Qso>dMxUTR&GxVGNNy}Fyf&V8h?6L+Ali!>_%T>/(0SMUdV9%w^~SUVE2WWU{3F)&y$CufaSD;:3/:RJ;D`r79>&7ZS@3i}Di-8~gO7xwr~ldS!Po41l#}:T!_eLxMPgHsp75vO_?KeB!aP})r;Ldar#M^h-w&LeU)O3-oL9F(BrrQb`:@{.O2~*7}1hh1RQRB`{C!5pxclK,?^XJuc1oZ#w8Lq39tKT2h47ze152Q3}d)C-%$L{N%kpdTb~`E*mEK2+)!}-O5q2d/q|ht:!Pf%s.Wk^2`9%HdQv_|b~U{Gz|i02`8>;+{-FQzi9~J@rUhhV@%C-$um)x+p_o_(1SO)&}z~Zv@o@~3?^_?kslPo7c0J`X61At-ti!Exa1}(T2T3;tw8lquDvO!8t_V4+Zm|NUxfzQcf4|TB%hHc^f:XrN|Q?Z:@q_7irL|e#L.Xvq{`1Sn(Ub%/Vt8kv@sTw#;kOoud5#FzM@OH{@y=phXTtKO*&J6v.&PBzQZ`x45Xw}L,rl%K5/4hb|9zNpp.bi7G44Q=!zKf8*_?&O;AbqACBh#L7W,7L+C|5)SyT?V:>qd,#QQ,whV+rPD}0Gv@q?tA##.,n%}kh/DwU:d#0S~=e5ft.RJyNU!0nu>(i^0o$2b!r>0}MDqO,N~w:A0qTD`PmN/:QvT2?5FCe18`GCCNr?tU1tg>S(A*/Uw0Cw4OXTAcsV`y(&-=!r`9lLzZ7o`/;cECa{Wk1:ou?$N,NZ-1hb>Ob)9ocfgxgfUlHt1@eA*C~RNSck{d3*/d!@W|(paVh&fW5RB=-,Pdbb5WQ&`Xg1pn`08Vn>udug.;fo&R0L:7uUpf%&-X)cM`-StT+eC6GP+#_y|srFK.HEGzPBm363?&aPi*G2Z!6SlA0aZv!$80ekqKEVrz0a)Cu!NP?gXV!|Vg(obu!KgN#o?Jnu|igAa%p1|/e?t4Z~vMz{4tQuKrc7OwN&,Gw&1#^Gzd/K`h@Kl70b{S+O?`B$|yZ@Kk4TSQ&6~_tGt,GU-4d:u9>vOe0{0g&tTgkUH/gvxNCMM6!FN>DHZr}vPb32lBe8X!c?H%nAxblJ*2=FTv>(,$:L9>SBULLzNy_)(HK=Fc&.U&!GMLikKr.n:XrdE.fsgiz+dF|-^}5!V,4z}_=k`{%yUR~k$uLt,kCsV971*(AyWh?:i(xJhm%Ec)E3yNuz2vhC#hmf~2+hnMF`,ar8ucnaW4tmr!pfEK},3CHDJ$^Wya(rpu&(9t/Fyob|=zw{z>U=}Eg-(kWh9y7P=y}3s3x5B5)ymz1Xek@Q50lR>5yAyJ2b&vlOpZ(JPwO(17t0rbxosypH(~S0rcw#`Cy&!ZJ$=2v.fHU?e(xEiFTxQXOSWp=S%ri}N.en!{$chP?(S:tSOd;lvTx:t,1T=f;,^n42gTT$Lc@u?FSXDJvfD!0zmKav(+11EZiw$atzcdm_EH{Denm(?exDh`A;.%BZ>roO&H0Lr_6%N4}b.>zFw!>{c{OAf1CAgJJ,9ZU:=g#_8-WpP{~2*/^s}SE:lPh{/HXp$skz)3F,DVL@Ht~)>rPv3Z0`ZQQ1W}pNx=kJoQr?N&dt@rm38U6B~Bm2MOc|PfBblPE>F/1J80w:l*>,q/&iWgJ#c,:_#XlG$A`B}zMg%o;5fdQ{lq4OvLT1(~7pX%&{RQCwnl!N!z5?Q#G6xygS3etL`gb_abPwcqosNOD}ov8-z|k#-5o-`C#Btr=_Tv+$u0z!4KohF>(q}gsROR>yQq@pt|%KBbhkfLCz&FgJfT5RR^T6B$Aw|gu#&6pShF}iJ|JvZrw_Lzz@_Uz/qS61Tr{tP*bp%:ypDvyBQ8tW6:cksLJkCZwbsn_6`^.m`Vu}{5~oJ)ndX/Dfz@wr/v!9z9&wa#|G}$p2g!Sfsw;7SaH{6R>U^D3#W*(19+oiEybvN=b^(aOHTl,@Zn=yk&/)5G7cZH%SA~9JkJ.LvvSzbJfXxiaCSA3Qh+$Z/C}C0;Om>Q,P4mkFG7kp!.0q;,/!_u/i!OHci}t>D0`eWyq},qf{/9/tXdXXz(8WKeOv0ikQGy7{zVs?m^.n@k}wCTlNM%NBuEA:?rH^H;G&T$hkfrLJ*~R4S-BvOf&LdOmN-q.l=-F&MOvkJ)6UzL-6~2rCqdy&U{uP$3VNAp0)4eo@fr&H!5uG5/NE*5i!mUghq^RQ@k;z`q_W^oqwwEDdf|NUnX-/Uoy+!qm2Nzho5)z&a^A^vh^CL:ng~rDs!_e~>/XV;A(-tu:VZQ7fv.6&r^_Juyo:_?($hzDE_EK~|o~q6-9=ftcHFRsOx3uaoThrBAmf&|6E=PFS5n*-Li-GSEW0T-:Zl&vCE5.^^Giiw,Tz8~;,*%Z%V#qmuDBR&nk%fCrDcf5)-Ll37ZM)w>36@Kx25bg81Pxp-7:W4-^(@xX2ku`*%im}fuv3wJAZ6zOtb,GM)=+Vf2/o^JhDz|BR*cR;/sl?7ODhWq4.QND}Gd~|y=c95a4xA3y6m`N.vy~=9~a*:t$)eq6A6Q&L#/gS/ii20r>>5e&}|*40;:Df92mrUv)=9hQgVsy,$$o+bG3Ri,8R!R.~R-i7)q2xU3,OP!JmE$A=%koWS;,PH2&bNobLOFB~zbvmO=ODb;.+|Ex>FsCrcOu-AU{CX-cwnaVsQB_53*O!Sy7>aiP:8S=%7sC?Ru0Z;A^`Qg;wKySPB8uf*mp`#??$|wS0eGM^P>P76E_e;WekbyQ:Noee4v6twnn,XDWNdO;_5SL-lPR`?QtLp0a=Co>3u}iAh~zavsr&>c}7DvcudF(!W#77->A1Cly_%f*aByA!ngN(,vZPOl?:riMc!E10/g5v{L2KR,A`:VSifK$14clN*)`&fBQd-T0`Nf)iuQprApwLCUxZr#4Hk+gefLE>-U!nTNz7;@LCsyc6eA`&|ys;v%PA#.ohTa~1JzZKJE($W=Dv{UV&sCns{BpD~:m7+9kv(K7#L1:ky0?dq*x%t|h`(~WW)%Sc+gFOAbL-1ugOo4LE*X2Wu_XBisBFq}8cgO>`N}}BQC4O;NJ%u&JOpKstfDFL>@0CdsB87p>F^$VHTec$Oyl3SCG`7_6|6+SaXw-;P!lc5Z2rV`hpc`$+aekonX;l2;s(h{WDw+l>D5CiJxAsn=wk*7#0z1A)PSWs9$LHUeO(+J;=Ob6*Cti@/:cK8NF@FHi1FCEx&Q`H8Fc/ueFG|-g>-NK7s:zQdc}@f*{payF>ROG^T(K(pE*&ak??VqW>s`A.:)`Cvqt3Nrt?TP.7eGC((x`^kma;su*1$Mc0i%?|wN6C-)3d!^7HRm9XN$H^s;ue(K6DVGHdr29kGH,(av$nCn*&`k4rshF/nFot2+0%rZ(8uO!Tm@Qq%m$X5B8xw:DP_k!woVKCBV(LMCc9XR!NC`7b&OCv):TMSo|RpXr|Rb,baPmZS%?>%OxaR{z3~|#`;.!Z(Zz-TsX!iWi^!WMZx$Do6qc`%)d2Q%iCgu}LQ_,bucz2mSxT?w6e_X!l8qZhvPG*B|2+=47{e>54G;hp~AG+J|C*z*#Q,VFP.f+|Hwu%&VO*>y=S`{7?7PGJhqR$A7u;+_S!zcO=;rQQ=.(sv@J6?&Lp}/QgJ?%Ta80SnAfW;o:%^V,t~hhQRr0kRr;W045B{ktwZ~6Ls)F1K.DQetC`p^{*S37p;oVB({m@!?snk+bhyW~fc3TS_Lwd)T+}UM2a}6rE3y37~C^CA(Btfy#E)(&~VA{W*cXiF|}yox8?6K_f?K`?X1>&@d@;_;a7xe7f7+@J0WUx:HUpEBi{M_Kf/m}xHo@~kNGX;)Hq8fKtt=#G*n=Qk:E%}KM+VRW7F>}$R}%g{P+N`Cp&TMDDO+E*H8STb`!#s.z_iMu:rU`wP%CSQf%!=;aSZZFdm`-X+AuvpBK,}Fo%6SqEW(Zwq20cmLKZ&H$SF~qf7{Vyq.eh)>M:4X?dSrzF9iXD`W=(U$Prz$phVG=rp8b=A=z1yFg+Vir|&QoTTazU1:we4?-1h!PXwH}Q`PU{*AB=f0wKQNzr07-mP`/|;uFs2N6wpt~7/ZDM+RB!,w$vla(PlKlAaq|pg%7ExU`?TkX)$o$h*a@b~?Tt:N4um5zKXCrV%#ZxmgFzhdL%&KzW55hoCs>Xwtwqz8vt2AHL89p8??z2M+B;y:}gKTwo`^hNAa7y}*-FM0P!C,NK>N8DM:=W=vCN6b?hmc(}3JKOlO7mbN#$t_|Riy;Em)SCEkZqg/Eu~f2?29e9T>H1W.@|*`l28:K!GR6k{h-Xlc?D:}np*BVr,EKD?%O*~}EPX%=@Ulg2$_xt2wr}O(~ET)~TL{1;vkS)=(FHBTWfbU`|96Z,OmW0l5;>.mBvD=hsx5KT3!H_%Ogd8|wzm?ue;F#%K(P7T7,PvMdf6&26r*B`(8=(iEdBQ?hB637na_+s9iv?zf0}WmFTQ~8}3GqPGH63v0x%ZinrDGT2aNk-MqR2#lA&d_So6JAM>p^QzFQ$kL|1^59t~i4BZrai>T==,)m{q=stzQ#+`c~1;ei8kgG&aGwH^0FC3sk=G`ipyDA,C(feN$#`:Pye-z|!ZFd.Z,nBJn}AFpGi0!5TPQdE~|T~d/`}2Z94mT#}8c@S3cpFlLgF5W}#,&e>y/?!m)uRfezb_X4bQ6WcS^K+o66tG!cxXmBOMG6AZ*l-F.DBG-9zH|H#:^GGe>3FmBKAU$v-$`zd^3BiR#il)qaRCe>iJm`@x!9MKfeA%5Pto(Uq,PVH:tEQl,!ekt7D7c8xDdtZdE0U#8PR82%{A4kT;;n22|vJR73E6L7GlllODt_&lu@a;Kd3L%dX~~K>ci,X}f~EO1v2xuRUw4t2nOzcx?EE4/(wc%o/6!{`aS:J/*`SzL;.NLP#_ZXq~zvRfHSa9^}6v0$xEpZ;=C:S~qFZ6CgGp/Q5p)yJhqA>H`eQg.t}XsAP?B#(K$1D52pCK9tpwFlyAZol9sq5&b6#vUu&v6cb;km;@U}dFcMeRW8BkuCG!4|$W$:w)lg3(V6u_(@/%`Ea,N?`kz1Nb=pTNK:/07)z,2p3nJgGeRG$w_g1O,{Cs=,|x;!w@Q-0*~vy@`,d8i%^aM!2`WKG}1h69CcykAX/G1bhG0=)_qGgy,u,+1=>$4*aGW{FyOgw;i2Kp{wXzp#dXQ~(gVPXtKt@AmLr_$r2Nfr:UDuv*:_7WG#tm~GD,^Pk;D,;.{@1hgz=&)crQlm5ACCr-|g`!||*Pwmw_0{77:dW$Zp0x12JK5){U7TP%ai!15lr_US*~DADhwG#R8A&*m`OGnz+yZqau*d|PcrFr9^DKu##MifVot^oetFe>x8AS`B%;)/AAPud{(,B8^pVcyo)eWiO|/X_Ek;1UX.LfbU&6zc(f*E_mOl|*D&`h4Xy2ht{xnTn>WC!)DwME9$3l&k-O1Cz(3-la/NUT-u^%pK,Bm!E3}F1OMr/CH)yg#z!v-=%yVe(?aN^Ne;xRFQ;@kmLb~%7@l;VLtEQ`oy%y(:.O&{Eedgq}?9Suk#K5oZnye+?5A_va2WBuswcXA6v%aF&{wDM!8DU4T68dV`nfe*kdbPayKyxu{Ad)v69D#:{BX0hiaBkHph.xval31l{aSL?o.~@x~$1.;:+%?mZ3#zLaDk1W8tzT(cq8FuJD%&o;xmg5%G!&_TqdR$l.1d|*,Kkq24O-0GKv-e*=lLJ4Me(oo%TLGQqF1B2d$MJx$;G0_N9b=$:w8tagZPZQV!`eD@CMk#4ke0k%SG*A%a04h?W9{Qp.RVl3ix4u~QZ?xbbm/hCgcg;8(ADP)4,S#tfe}o*1;M!gM$L?vERxc%>`ilC>8:p;1v|kM.l!)HX84zNkiv@6+0Wodv5!1_=)bR36|_##.t/AC6mWt7C|0,.tybTC4P9r5!Bo2Sg).~wuU`DURZFvxStEhD:n1y.w|w;OUPk88$xGdkrJ^OV|F=&%M%rc(E;X{AOur:Jt^1GCf}PS/9-d3zD35S(o3-!&qDN&-kHv1}463qllLFDN_*PvFSDf{{-nrLgDd(H{*>hc8ysWQZd1EW|5~ZoUk9/:zKtztWC:4hEG%16gk;!1;6t5HQvQE2*/c)dLJLNggLN+Q#|S1>p2ou*^l~KAQf4+bO*&,|-Al`@zAJ}?%L%WFW^mbg+hLwn,U=%A:~X1i:h{3*-|97d)+J:wr;D4J-B?4N!P|7xvLqXDL{l;XhD6q!:lzn$pCMk1rq`WQ#Aka7&v7CPz!S#t#?8#`6b$eOmCBXx%2B9wX9N,zxP$cTb:wqvz9+cq:NU&NVdQWd7u4$0PsqWE3B|Z#o&,2Cq_|p:0`P=fo.09Cru?v2_7|zv4?g0c*Xo?8koPl3qqXvFGJ;H*5pb>ftVMbub#GN|WD`77p,+nqqN~cf@7_Kv!*A9UiZW,79qhJ:R#(Cc$(T+X(*Dd$#v+8Ep3}g,*J8lH&w^>-Ql9Rr4tUKav?!b0rQ/v`rbChCL%h(!xRVlzz?_e%i%Vv,Lf}-t^~C0#3WmU2kzXDBT&C,wK2l~opkMh_.fCO>dR^02XVwGEn2dLgrn69XgGS-yKke7rtWV!u4yXA3pR8)Pyta,`RH-9m6~t?DQt}?M(-eVL1:!pC&s?-N.pd?x,9T0>0vnE8tMaZZT:69_p/UcU~_;7-zS,OZD*RRnG9):|&*M/X1fempEA}>s:ab}743|1|0C:s_i>}71Pvw@C)0TH=Pdg9JP^73zx~5$@Q~K2:~?k)}5h{G=^_bV-*{$q5xC*~2sViMc2Abl50LH}5{Co4%2u2^NkAlf_2&PA(J>%ig#VdOAU$Mev;:+lUx-mUNSSu~JqCM@/E(;kx`O$8R0,GN,`qKDh3*lZBulgp2_k^|ay~4si>D6r/iC{zvJ3uVW`8o%J_BZTv}@t.K?ZCMp*mBJGqepn68x+n/~$Rbh/#HA|y7iBA#wlzHB!!&HECz{y09S@E|2cs!5HKpQ|SP)}1z$mbL1f+C.vlw*z+uvrg0B{_OCKF`6iuE,ZD*1q?fPR0m9B}7pLS;WbeX^gMG?*,Xe/:8q2zR,+Q-*MNG3^}B3,z/om)_~4tOi,%0Lii_#%A>|p^0DZ%n-T+VdZu!6>NC,5f:F2QpDU~-@B{nAH%D,O8${n(9W?{u5dv8y=74V!Ec-gO%4C*hb*G3Nrq@ZfyO>|?$qP6#Rym%WW:wg$cprV,_$4)@$ClU%mgegrv4sHUpZ^Bebsq:l1@qqqwGz#v9K3gx3_1xMqVi1{de,-zKoGfK}bv_arsFn&G`1VQ:sPc4{sl|~th)n8FetCLFKKE$!V;c2$6iQ5P^&0*?6>U@g2(@ipn|^0.$1g5aN)=Fxi%@@+1yMV%4>B9_7yL/Ve}xq|2NXnn4%.aMUi6)dC>.>7eN!AhwUW!ld!RV/,/*v`s+_0ps0/:lD@kgqicHC_K(#&N@F.r@u1=,/a@,HgGwwN}.Cn;/>1i>G%Xw%P-+_1y7#`smZvA&Ty+?:.9g.a-o)qs|_*uf!=z0Q;r473Fku+.4FkB.o4-Sm+_BBL0ms`N>*n~:RN}+Nzi;W:_zh_wD&HebE34F>_E#m~Q3iEBR|nx95_G-.mn@Ax=?fBv7N6uNbl/8|!hTB`,;B18Bvufs)7$H-Qo0m^V&b)sey-;^0pAh^7Lnw8cJ`NucR%2tgcl9s.XXX2.kC!bLQ/5ffK,a1K1hN$^}T_9a`HsCdp@lRa7M&rUV>7_mgf`D@&:zlX;xdq{VNy+~Co$/GO|PMy*7_kO#d3:dsn%cuZGPPgg:.DsH4E!J/,Efpd?v{E@cEVDe:k_+p>skyf:G{gWR;ry99L|`)XCNrGKay`Q79.UqXu*_}$&=c=Rk%q1MkD^nJ(?nw56}bM^TR,)/h?L`=).0(>(eFeZ891>r6M}B4m#^**VTMx_m(MGZE~%F!u*cN5$%Cw2gJFAy&hn-4ePwry7x8vXf|SsT&C`v-V.~WR7v`T)J,C*AJ!z#,XMmiAu}lS{dO0-k>sL0>=~`JHgPmX>y88w/@-HVLVphy8#+z(;;QkwSF5pH,4^nJdhbdsyQvHh|+b.{SL5*EFo-5cm.1Dn9f&hD#|1)y8V7#g{%{rKtG2s44GJR!|UfAmiP,Kc{wTO!;-`vkKxgu2u%VvFyC,1-}dEo@p,?o@oEkF-5Zubeo,;!ep~Hvuu+t4Q5x0tVG5rf/Rm@^L$bS0&h|#5VcMVgCP!50.THVcsw2@h3+U!!f=i+S1e^Jg|dxo(M45FS2h2l_3b={o2N:&6ZxWMGi{99.v=X(:X3P@WiD9)Bb,xEBQ2ffv19TsaLXR.A^l8?rg:yJMn-knuV8WG!0#LH1.;=A-}@Er/Aa,ZAB/ymO{,E5,kcrs-b;nCKhT.zCv%fBg2r#9D0vH.K/J6N>@N=Pr-l,LB{M.BKrR#soWblK,-&5yg$&Q#7_Ef;i_7A=Nt=xK$bBMt)}n0=kz=NW+Z=BsC=WSAt/;gVc8pa+=!&RMpPl~Wm#Q@9~5fJ+noh`dcE)#axRC0`x5Kss~s2tcsUZ/}`wyy+*dc6wJBfohrD#G}xV*K/BUD%-.yULsXTcQgiN4-$S^D,>aUm)#ZA4iX*)BKH`A^a*D(#a2;)KEwDpW9xz}NJeoAd+TK3NN^d`{)}Xg-vWAz{}E{o)i}-_bREWl%ulP(CJ:O8RQJ3UpA.uR$p5.2kn2n-yvk_if70(!uXaG7RDs6(v^tSm:Q/,oJbP%;M(*;}z2Mz3xXg~V5KsRlX7,63B!Euk>_$>dUGXEM{V%Brk;0E1tHm9ko>&SDgqwi7dZXd?cacX`Wt:$mw_Jrlh${Jv:RA4G4M9fXGL{H36N->HX?9Kku+v9LWrXCU}3L7?X-9-vcUA`qTe-qy24Fkhg*V36x$kqyn4d{98Dihmx~Qfpe?XAJ8LJ$%J~Uu!geJmypt==?z9o`sb=3=b$=kU66TFT=Gbx&r/liJR>r*5&zE>`>=a2=M)>ZF+UO|ndZ%DsqzxMt~wA=i$g2lggmni5OktA^,!oSvuX*}X0XU+Q!Nq.(X$VBDMPT,vi%.qx{r~WWm*h%:og:3,0gN!u@Ot>th%5?07ugh&&qiClg(Xvv9W+lDhobTyKilA`?z/eSd{@S3ae,(_ZvU#K1GiF9`ogt5A-CxhwP:RJNX|dBnGhDLvCkG>R{b5T`d:n9pkT4*oR,Vv1*.$/uUh)duE{lt|CxUQfotg2g(>J44~=lsrg&mw~ct_J$:0o>H:/KFZ_>C8g&Gn74fKg&=ZJ-k6#p,dyu8hW;E*MS8Jz#}y;x1+$=svT?5&x|&kZfed!dA8Ja|9wvv1V8l:4LdP{TNUJw7x%M0S4FJ}P2ghB#m^ur}yD0lCESCf7Exz=c#Tbegp0b9Om(LrwDr#MOeAqo?aio`$d=6N|mh>:uMq>;n7q-yRTJqHv|Z,iL$:$8i*mHsXm*bE)FS$tZ9##uh}5)-r/v3C=W-BFKT*hgf8pH{Hu`|c%=0zuB&kkku)%Xk*KZt$v?)?D=!|}_T#*N&8Rw_KDEC2`58B`GrXs.S3?FEgw}Kw4t/_8hms_%E3BXoAfh,0F}bd&pn$TH)H+EdMyGM:,|$&ZC#~?)ax=r)SsgU:oH:E4&J2|6#ycRM=|cm|=4`FQAz~`%d:yB^hyETC(=GdRxaZ~:w5/Lq-Z58KB.09h-59*)-FW9WM_`vu3|1QsNmd%U|0Z@S8!Gyf1OU3Zd:/=>6FXM}-BX97c0sNxq(_/stR7VPPJZwUH~reG%H4;kO0H:,*L_@P95#mrT-/W@zoy){0p7l~fzu6Oqc^a^G9~;{*1ld_liSi;+hs|eOg2U_gQc~9?z($cO_aXX:ts(Zpe7?qCR}$JPEaaan@,^}f.PXq:N(vW:X`VXLX&:.$*A9l(z@{wzm.fM&4;8;}b?DZcd|/uQ;|FGND_~Dco,q@fE%bLJTe#U{W~6F4m2Zbx!%&r)g4`hPa>Ga?F2-V0c.aRMJKS8#gR@S/s_q@U}EX)vZt5VTxM4WZA})vkX9e*5U@BOGyqi3GXr/oh_Hc4v7w=SRv@*/%{6^d,/WhumTT0-z@KiNpq>T`?s|VenD!tt36qL0aGTs.QAizUL9{X2k{T1PJ:dJ0kD>iuqqm@1DZ?5S:BW:kwn-=::EN47ke-1v8ThkM788iroeRnXGpnL>Aw:_8}.p=?b$C5)@{T/:pkiS0a^J:q3J5M1@8K,%-|d~PlCkxfpbHPA5+gf};blPe-dF&}Liv{/hB($^fw4bXBygohw6kPmy>M7D)O}${$:OseJzwo@:A>`VNdmwFl4u:%JzUm;~K#@b;ET*B-|yG~n*|#2nf~$tBsmx,,TN}T0dx}.0F|HWA~DR_c9wgGMOMEKJ:2hnOq`Na|XM}L=lEQ9%xts4p{>l/&Vpm&xRw&0S&;q_A`xv^w*0uS0Sqr8(yRp7w+lHq-TM-HOdF8ai6lJUKn&`By8ePwfKbda+~O5V%(wg@-a7-bFgPLox|/(DXL.1c05xowu}`_HCR9xM{tiV##gF10aBrT$q0Mhh!(AeiTH4*~|EH3CFHr_Z5goq}l7(a;K`A_&LQ-nCmfw/3CbEwhct(O9RUu4{bx>>cr88Kf4W&ph:K@E7h=wHUlQ/y1,+Tm7>+lC=$tacfF.}*8?/)e=Ks`K%ydbwu(pB:>m*4z5fJQT=>_6!|qD4(u,?tw-(HaZiC0:xs$!,0aoWg#S5UC+)f9/32RcMvpp{By6?H=W{&bq&e~?wrybZbDz:b~NSHQQfZ6nHn3-J$!?Ll!y+AkR$>Q)9Bmq*h0Vw*F?O{qtA{6Z}^oQq#SB8>br~JLmgMB1ydkk-6.y2!G1Bg{c4d7g?(6fH70epX3G43wEfN%G}6G-W|4OyA7^yg7s9%uOGZ8y6Os/J7+nQq3Qs#i+seTf!F_k>9%5z,%iiF?|gOuAN/5yb~Kx-{NxW-7g_|PN5=n8#VxiAD~w6#TE)y?Qv;@NSfZ+E~0dy6!3>;/}q@(9N:@OP&B=aa2DVgco*$z^?7E!9x?gG1C?iS>{L@#88zVx/BtFk/X5!|L~.~6Q,w*PFC5b/vZu$h!Pnu2>6o8sWB)O_As@!n5A9!,@0oW:1xJ7?t/fZK7T*,+Ku9Q$JN$suh}pon5}-iWAD^Tg^s^9/0yL:x!NF:N0F1s.REfh8QWc.!6#%:>4}y7QM1~pS+4xcX!,5gPG,+)#CQpT=7Pc,kuw-)A:iEGG=`A6w^B{pA!X=JM.eqLAWJx)OUBTsR3=yU}>}Qt?vb.%RE,vi2y9Tq+uhDQrMx0UL*uP+1rU9,Zg~K{!y~o.K:|+fUBM_:q/>qb>i#sUcT}@?y7_/wLS$0^77pzw7tAv(/CoZJMW8~=!GLCgBu2`RSMpp2w|`#m}c)3C&}R;#HAR&a0w@~nmXCxsssm/*>`g3{%,f>C_K07,cMCBNts4A|H{|cNHne()Sti94G!{k_?R5bKE8zf|uG9HD&~#w76NQtnW`*>q)KW^qco3N8PxN*.3i1+3K~iT*aF34{CmPq_*MKc*GE4CbGnnixx0%m,zWLR65cb`h:3@9=>6p4J{>oD~A>H$@kT$n?x4LPeQ@am)F`+4X2xDBexZ%o=@Lfuv/-G)%gPX|BQ{?V4Z0@1+d^aDv:o&3ss@0#=eM?7XqFu_ShcJL5*),/,;dFElR>ffT(b1vpys/C9!l$((NS+=JiL->Pkb~txt}CxKOk+ly3U5=b/lk0+NXPfGe.c:rgv4Pn`g{>oDL(ezh+U03o2?pAr6PiWE6&2Kd&KAl+o9>,-{xu8d^zCW9b|3@)pm?bXq@E=S/C;Dm_Of@$MwZdC>4OV{m/+)?`RJ/!Qv(M-DQBRJR3hkc/wibhzr%Uew+fL~5}hlFzb2DB6iB.#`O^?5O!t^sievg/.m{PbEtJvlHfX-Xbshh*Wql4+tTGG4MQcH?4HyfN|EA4ko08Mz_aKLvpM31zgv(bzD1E}Dk)+uuqS=Pgac*q~Q#AT5;Oz|n#XKMv=mr$U~3N`4tx14+g$ryzs2*@esCeBqgzf$zT449;Th{l}wiKqw-:&LN15ib:m87)9/h3$`&6V5eM:U28;!EJTL8`ySxXNoQ4=ezyQ*>Wk@P2hR^uOm0*LHq,F$^/c-HA^y{Rs&x`|-|*yfSr^k)1o,(0o@Fq*Re&x!:TB:-~XG07r4Lzt$J{Q%7>}iRtvE?`;GQ?+w;9z)Q-`S>&do@bk}+9XNX;r5P>S^+~O268yKG_4Fc#*B`4U}tVSh*wyXz#!FDDg1:d*1b_G{K|{ru75ztgdEA0UC(q5&rp.6phCi(0TO`w>pg,O`^i8Z+Gxml`LST&TS@rGqfkupv}bWR,9$hh7ba;>9bbqw%}B8;dulD,=nCJ$HFvv+WfpwMZ%OSwQVzKabnUThRNb%buZ:MOEaU7B0FBlxH(hEM72qyAOqQ!6wE}fm;tXfZW174?2@a=;EHB`2)2CgwhR!!D1NQd!z0pWhrg+g;=*yP`zJu%/M8o{{e=-1ftx96iW?{xH3NT#R}SQq;0@Pes%>PiN8Xm;CT(z)Z8U10a,:>8G6?l2G`:2|dyv*g`cnglkFHO>H`_qlziMh{=5g!AWpU0b%`Z5o7|WUC/^XT|ZLURO_Z7dZzg#`%l28o8}Re,lxlCnr6-{L>o4Xuf?_>=Npg~c~E@Gs3`J%A#zeGO&pg&J3233B$QkGZpe5^2`H|ywXg{!aJ1&B~7PArsyk9s$#g04w~S+~CrJeNv0/v{/lD6}Bf#n)FUfApQ6ZfHn7d=hkvlQAuqdJ1bL|@;5GEP}$$.nWp%qltpbH@(z7hFJC5sZOWn9~WPUQcy5Qe)2GN@;?FsnC^OHK|40>uJQL(H0w+/h+&-)q;?#6sxr5,C?N,RvmPLP5&f}S6aH}F;t*aX=ASWpC./GJ+SbWk3NX5q#ut4C9(V;&Tm;(-k&y>~B?u#}g?/0%{ifBDeKZty+Ra3-G?F2/X8EHsq7W:+1:)h4eVlS=poP;:(c$_q7#q22Cyi|_)fTJb/zNRf}mGxgx^w)AoNHtJs,S$l).0GUHF2=,WQigR):dRa!3c9DyvLgH33U>xMO.+_bWM,$Svt=gm,5Q.ZUwm;Li=gsB|59@oUPt)KQDfZW^wX{Jo0g|`)#;&Wm0qmcOcaxiQ!:r^*_34M}CnXrb~U,k73t+*f:U31t|#=p(f1MUF~2D2{)Ha)rcaTU=b~RX0XUK=ax:_Z(Zi&V`gz=5?-hv4k9v^B%=/AOJ0JJq+xT@O6a$nEl9K:qAOU{ZQ90PtsU?)vF*,1t,*K+pN:;H`^wCdV}?&K!Bm9E0*cn3c(e`*bUPbP(nAv7K2k*-~:@FwtLxk.h%J&..amKt%*fo@uXNdC))HZV,`Xv;c6=*0Zz,fs{RoWHUeACP8nNGxzDxtiy`#@t`T/e>wgTcG_D-6~RcUyBlRy3hE+ealS|ElLxsoC/o5__oz9p);;$8~gyKH>5;bAcScZn{/#DrinXnuz.8i91PFMpEPd*x|zF3uGSML%_cS8oN6m=o$2Z#{S:-!p{kG71;}vJy8#Ux+3Jwx7_WoKTAeV=ifuKa,g!=3GWVVTD38~EUu%9KA6-THsly#~bgq3fD2UW9xCB9a&E/+?)2zhM!wPscbx}O/LHV,Pz0F4P3=C-q|sJLS?O5$8xHkG-6J&4l#4K=H@O-nkSugPtg:z4P^)$tmu#6!Kxal2G%nMm,a,{@`f,&Wn%^ahkUMfQ^rcE({zB0Oc`&n.aaL9:kg6>OUMze-2(Ll(>S03!8-+O$Rxl3BHNLq*?Fq(15Gl&29l{c(.KkLlX#rN9==Q*Zb_Lssx%l?Mb4n&iB%Xd|Mk+Wi:A~>}n^9W>ATb}^xt|8u8&tR)ssnsAO5x9un%qv&9s(L}@Mf-(sww/LoWqGksh`0D|7;kl-bx>m+u`4R-o-#lK/(%/)!i|5?FP1#T^51LSKMk3wk!yP:g65m9A_,Ul+2Zd?*qnr}>>n2OE~kzS`vG/;03uGV#X|QWB(4,:myk2_!nXxg7-?X%O~Wm7cia{.p)n|/,Lhn`vRTTlP?;:D+>4Zd*LmL9Mwq1+:l8!nS0%gqH#p~AhWwm-TF*(PolQ2(TfJW=nHHX#ny5sX5cutJ+3=.dQWBVUQp8pfe`q+vUoH}X5w7sub(2w+Vpn$710PvM~y@Kozs$OtBgzVG/2t=_$XdLxu9Qg+RT^z8=Z2CB1r*6z&8a~c#eW3xf0`^hkliJvX*V|-Ot&Lw)b;61v#drr5rJ2}HMFB2p-3(=gz/#3-^_-/h/CJ?;BNVqMK*&ehekTE,#n#X4Lg6lqpzLQm}cRkJ>}%nd!?:Brf9G~EaZbt{erKe@>bi_^~Nx:Noc:cbe0h6DnO3gCHS>hw,)_HmZ869-z^twW4DT_-U>-+ddq2^c(Ao#pKtSVuZhKn#kz30myh+G4a2&%>`C0fyo@Xy|Zu`Q8(O?C*aT}R-c~seq+Py7C`iaAUCSFzmAUTfn?#:sT,w>EA/;efT8*~*B}+0U8Sn7}EgW:=in9Z5&+Qe?)b6+~B=F9%^6eR3fUFy?MGw}fL/W^&G@s;}(P&bm7Mh)EXZl(eUZ|,;68ucuQ~ec_UUdD(-x=y;S9&sxdJsmVBD^0M/A&:%JkJ@*tsKle=>_-sNz$ohQ*Ao4,+(:P(Qhsh&MX,gb2#!NpC7M9N~@~wFxB)XC%L|R1u^fEMAeO:NCTSlat:ML$Owu2_0`TGu@4=-nEL1;uWJ70se4}9Kgq.kkh/@~z)Q0G&r^er;?N9FW`:sL8&-&TZJ2abEP;QW@##J~=zqFwZD|q;w/W+O4>6@3`t17Wg~>UE1=xlwvUN{lJ8}0{n0URJQ}lP+#s(xvFg_Q2ARWGG-G~s_-%7VW=ZVO3T|wMyCP@^1nN#p3(9/A(StW80}0|i>7~%om.f79^Mg?aeV#gHo6%xB$V1bN};27c|GTL=vM|#BML@y=fZb1w04uA}-=%EHp&m!%qz44g0VX2xrHeXn|oX90-`WkxNb(1H(htq?JVipu~#!-~we&a5)NbOh4n$$!3EN?(:wg,7*r=(cWhorUekkD_t^_c/>B!-o5y#.V>%@;@!|SsJT_%o@>y@n9?e+iC=d&P0t8G!/vJ1$A0LelLzL8iq!k,@B2h/$xiu~===7R(M!h)wv(Mw.Z0:Aztu|Kns!17>TlOn_&bv429W22d_Z5q_.SGq%n$l/0?ZlZ@,cPH}-:VOZ5eO(l:.&|w>,V0^/EoA-;w})TcH&S=s>s3g$O/E*+%zwVFyFk=7*#LPZGl2K~x{+KH)gTK=+1$nk_G#wk-+!r?|AgD4bQy6)d-slhdRDUlQAL%eWUtVTobBa1^evcd9!t1A%J{#NdK7%l4JOPXrETs#!_98F`f>9=pT#g6:6>V_&tcJ.b2@B.DRfl)oO42P^$E+EHsGls>Ub6S+7)GO_E~^k5za4.kKey3dH9Ou24ULp3S7(A#W7.xmQx|vG)XF*tJ@ZZncOwL4q{m+XDfiO{.Z9M:rwdf,if$y@Xx}71DoFos#v_nwy@n0~Hlypz:LG(ba(5/{-b08sn)6Q!UXOSN8&kZ2Q0&E=MO}F|nQ/wz)ntzKyX09e83}i||dX/O15Ex#|R7Mr4l097Cr0>:0pEG~fyet1v4M*FZxRJX.o6B&F`#z~e>9%J9t+~+,3{dH:x-=y^Z0g:3`+8:.c->tvp@_C;WLd(MRGlD7M_kePP}%$?`t`ed#Zz1lD;:.kRP5?5ew3H5M|?MGpd{F%tiO#*$26WG6?euD!(xfr5#B:*ZNR2X2E_Z,1R,A:nEmc}HZ~SfNa8&p&^R3du$BWRkL`uU@P6~f:Q6Xg(&fmetPx5&au#4{d_M;_6:86t/rCVvq_e>-$3hdTxm{|uM4|!c^M|diQOv?NkFk{r2C2/s2VtEW_40ddo{.!dt>ruSvduk$o%s}N}^Cu?AO`ODW}B&uAp=Ta/ub,zOm5oTe/G}bGM5XQiGE~u-wM#?g1hNPl:7(a5DV7GRQ%Us$UA0?TUn/eqk(Di{cZc8#sM_F7.kZhEX%yvl7ghx;MCPKWZ#;B)Ry@VAKH=^iG:;SlN$nV-O1Q6!qstQH.1c#tgpfJ>b`@7:}dh#DP0x&G3>pQ}kzyMA)7,#>)me=zE#T~OoZu2CAr39vC%4eKusDu=Jqh,T.v/_{gG{pA_Z`//G1aU-:Xwr0ka`mT%~mfl2J&.`}WGXDDl^X9A7~q6ublXh0%kr!LxWWpqz~wEnVpVDWlMg}PaEw5(bw7s55M98{e=9@ULFpkFa)RF|=0s`T3XlzHc;?;Q4r3+T,#!M_=.hR5~zNDf7Widb|JD+^=hW)U4x?,*E~%RP%yXx-}:us>oSJ8PM/TyR.)EC#61W+6Kg^DHc:UKv)?Cq-!r>C|V_C:#$P,uv}T#GLUvZhz?fXqfGOe5;3>K3t2/8hm?Sg#tRZp)3H0y#Tt1JQbZbo:sAti}.D3Nt+i;G/Rg({WAq&D`%0QRWFO:4p_VD(N1%l/mW:R9%NQ#o@yB3&$O$fVWvy0S}#9k43@$~+M$>60!GUu^RVob7r;g|-S15&WRD8$4q4eX^PaM/LKS@B$7ngQe!uyWF`%+$XB)s9Sn}K$.(*:+r#?Ka{7q)3*(|4AO_b;=;(#NhuS:y-XPD_$Wm)0#9k,}/m=e6D7m=|Q,lXZZU},W>yKCz|-9:;7VUu8bM_bAG`Nw!$-rUmG4ZSifE;!#2X/#UhG|Vqpy0uQH>9!qy.Wkq17o3qUs>pv8oF:qRXDkir^+nkN$q`TQPH?V;8CNDb~FUS68/*&k1MeOu0XvAB2}U;V)wO>4@o|J2yZEdEsH{X4ta2%..24TKy!,?4w8/Cm@?u&Jv)|HJn,->{w*i=-._8SkR>?cxty*cS`Bn,fH7JP8&//u?~FktBh`(!>|Cl$1|Ov3|}z*fikQ?1L87n1vXh?mv2fE_v2%_vO^3Wz)p!F%9bc>q+/LkGd1Rq59`0O>Rzk27r0B4#5*Lb6_c2;M8U!(h(`8,=c;gupiw#i@!z,Dm+9FQ{47FM#!f+d?QR-qR$q:LlKx9Uc,%(OFB|rM7_6;e&ge1{bH#_?rJTGmzl:_,wWD5!$r%dRflMS-M-{,ttV:KO^RHg0ZQe9+-=E0)u+Q}p|c`UXCwS2>s$8a_yWVXD3C3-`x;ARW>0gFLii=7XwkAWHd9>OT`dwlSft0+.zNev{3r}3~HXx1t/+)odW_0p79gE(1cm},={qRaziL.B!u}8hLDun-%@woB$?wqa^3{ahG4W4rTM~bpT)D>U7D+2J}!b%T5Mdg(_lt?EANUGleBGsKPi_PF$>iZQfN1P05#6U~2.)RTCu)`X=x5D8x&B_OKu+(Fyr/.l?L(f1V%.F__+6E`yJ~CP@.N>R^)-9=DEzm1&ELmxoy;Gd~rD,fZAfC-=K1oUOBE67B0t:T92Wn37_/K&PKJnOAb4iX~iui3=_JKXCP){y1}eQB|vkG4pL>*^TuE9LAcc:J?!-HzB+Ro,o.iL08?:zNbv-=$?XoV>bn3m;`EO_AWR%|u6P~R}2HphcLC3pJ#)f31Ak7sZ.8gQB&P1y:d-SuJK(Z8#_#2V&CNVdM#4*4!k4R~>Cy.#bvm``dBMM7=Zulq#w_:u#L@Z,+Qw>|6A_)AR5NwB8MlsFA`2V9QPsQF(tO*#9y,~`XmtRa$7imFM(mJ_,^^h78`)Ro-@e}`;`aXS-KEl@`3W0S-M|/F:,-43P)hJX#EJl-cJ;E+Fhu@wh;4Gh7f3dH+}7_W5:^#a9`7iW;t)3nSN(K1LAR{l1dORlJ,(DD@HH?_v6,T2u;e,yG{>Bl3{eAWwfC#FUxJ8!A9K@PSfJ;z()$nWq}0K_,h*SO;nKnfADADeo)@RSDDtS=7PumHvoOtxH|3.M7tq+;gho.is0)lDp1v^dAXeuQ=h2d8i%Ps};3$7$0Z,pZ%6>u1RnFo=G;lN.ZGFyNM|}UuDWfP7B7&cpBD.m,3GZ-:Z&x6(QKx*|Nk`W.kP6?mgm^BJ>ynqQU|nzOd>Sq6mU!wl3E;sP>u)Nu(/;(#H^C-.x:m+B`XL:WU`m/:e9JM>w%S=8UMG7J1zG5mf)Lp~d:8m0B`k-hU&8U6l|dq00!dzRLz=#5~uVenQ6DwQZ0H1mQJagMgu30{$%7OUUku)$fbd,.n=A,@*=kHg}F%Vy0h}@BuoA&=$ua5AL5+nqyg0ETMuNZ?r=|#5EJaf@:NJ|RKc*SFBw*V6$Po3,2}61,2OHmK~@`c@w6d90eO7#G~lz/l,bewuDg2c>~l%5hQ0,:Un*XLqSnrFv?o@S3xZCu`?Jmhk3Qf!pgu_RwC$K0we6x4W0H/MZ@G_+Q!SNK;U%^Utdd>k3t};uCw&gNg:-HV>2yo7zo$,b//Q8wmvUc^!sy}$DSfOy}>DetHvk72$P,1FC&t)1sGc!gV*G|+kze|&XN0+)D-^Ag.?+MmW6?8gx9,nl%5d/*7Z~5D+9P$l.U!yV}8~)A=(nND|*O:y%a3h*s*,HO1BwsaN+WlpVoBU4z%GU?cCn`Fz}h)Hv{va*pu0?`N8Wvx|1uJ`r!W#`ahFev!SH{}iy84oCr~;2{)#QQ;u8fgkUU0lU:P7LThM|N{gaS%vKl6OqtnCpMulPZQT.;pZA6h02?%P+aXUc&M>#fc)Gy4X|ui-6VxVJ>EdbgniT_%p$)QWdu1M=P49z;?{9=b,VaqoMbW.0Q}4>:BE~f$M,^ad52Z$eH@!4,&qRaUdyLT7Le*pPpxUyqxD)%;lTHU{y;LW8miD2DwbM0~g+f-uW_ekqAnP-2M6}1;~_TsUKE|G5pS+WsJ/U>Sx>=Gv;pZR,C|%O#tk,72=bE!EABOu0Km|D-*6zr9-JnkU?S6nZaRGq-_|na0/zu0Wka{KsC3~Q%B`7_0rT{TucNGBG;Zlox|)83l*Ncek.-)@*J/FbQO7DvD-0BfdtNp8m519n&F($c$%BQ|*W+3}J7@*aS8>Mt$$8P(*QH6Z}S#WFe_Qf?1w^9}9P*MUn}B6Oc^dPkVX%A*=svWl56fz+M(Wsf`HlsB6H2oQA9!nUs$J:/@l6&^MTVADX`_eRZ@=umgVd:szMz,D0R?P^&hr#PFZwn/*OH_iJK}d-rPpUU/rKBO!K*75.bW#}qooRiLg7>GK?E5Tdd09>kH8sX^weN5Nz:iBb_{-ku#mz2dOw&hD.#s#9?wH|c#;0:g0as^)qM_p6w!kto^mA-M2:Q`MueQC,9thNbZ*Ae9&X8N^z}T/G_StSw_vv~H:Za8V%~;9oBib+ZK,x1y|l8iE/-HhJ8V-22a(Cgl6E7_B@_B0%~Z5crw!59Q159g9vmA7&;fGg:#qQsgmW_f:BgUxrui:PM7tK^i*f5&XLu#W^&HAm!|ocru78dSkP@M;Cc.aCgD:SR#,u>)gU6i$(hg`PZy*f~JMqHbD39E+cBKJ?Od7NcU_Wt9+CBavn3E$)^C~*g45c?a@GWcC-O,~qUW~|{fvg@#B:+&Dm+C9gQ{~*@Wuw18$m%:R!f:C#v*,8HGq^ABTGJbp)yoJ?KSs%^)$$O|VE9fa4tR;4uz;RN{^bz?&=$KOKO0DXQ;);0P_>kQs@5~9ku~?1)F(9SZ-}:ny!e|{aJB4iJ~|x&(*yQ.vWuXp7k}+7bD+))2+e>o~URED/:?H&9g^a*&v$WZA9m+a~@)7q%CEKb{4mfgsufn(:T1Msr?:MJM|>UD&|vbl>3,wDhX2oX54Z2Bi2+::vv6KnvJGG22bdzoLtKxt}rg_M2r5s%t+%HW{zfWRD6tp+cQg6eW;2Wml)%@C*BLS}o*f{cKZ%Blvs;=g8@LEKd2xgR-e#%KW^(K/KWRKRc>J>f&;7+&O1s4)|pd_gWd,/&X:Bi.XKm_Vr92l4qq1aTXsBrQRv/=6+~1AAJl0o?FG)pBl7^lCmcR;d7sPs%.Xc=P%ZzhDxk4Tq1=oA03iiUd?~N1N0BqG(w&wJ#f5gwsvc(!A_.Fx3hz.LP6X%fqS&x3hm&vSX1T36t11TG;HWV^2@)JfpeZb7q.*DlknVU1rJ6C|W>O-hkC26=x:m(D$V$)}/4|;vmtU0OiEPo_DuouElT~mRtqTO2>a7L,>ATwWZo`d)Ov^u>V&?e~bHLsM_Zq+%uMzV5xccrdx`qTyXfCiS$-lSQDm;l:-=VH:?}_LPV:l0N`=#5COyBB?pbowNsP|/Ka,zi3`hWFfG?&m`4by{cM732r0$vo4sd(hEiow!)XU+cD>^!KLS>vQW1f^8@>gz}+$4BN=M/Riagp)V|Bf8_!2$h6cqZ:s$TGHaM+i#9saMXml)2UkW@=+F}$P9MWe%E$LQPavWTiX}peGn8F4Psa5*,;)ey?1VQW~sxHQ$Jsp2;P4HP/%=!%_R{GK#p~5MF&TLb)u_(--TrzCPK_HP/Ct7^(RS#;Wl}+r.f:14m2{=VtzF1r*oUbQCH6uR>SxPl$oA)$?i>mK0iR+FGcvmH._2|R=eBB1p^`oz6wr^kc4=3NH*:6$N?^EW3Q`H4q)hma}$d;haz9W{U88a9DPChGvX3aL~/*k`GX&~U6Xf,%332#KRqEE:&RKCq)+Dz4C4|&d=XPF(XA%S%dUhuty-mQOR%9NL=wv_|z#+5x%y7#k)nN}d#)&bCCmZ#}W82ELXawynsz!4i%V!Qb_o{-kGuf&:MlB1XZP?ftm>nFi/%|zXRJPv=}S{MbX-XgHGb+=KgJVl.R_3*Jck:O+f6OEUS,xXo+9_5ev!aTKw9Bcr3NCb2-y$|.zpzt=dve`sdQ}y{3KvR&es;~mz/uFb:t$|c63FOO%@OE?o@/v`TU>k9rP}42Biy@rc,GQ=V-0t%3pRkUQ{}wUl=$OT%b$(Mh9W`D@e)q/z%X9p66d+!U2N|r!xv}|gJO|dpAVv4ev9b?!!Xwy,VF>n|UHF&X%6^}G#s?th_L5QSEDGN},`35Hd@D&l*,*RfS-F`>LW78raCh:+JX3Xq{+LE?Ov,m3Tru@~*lJvwq%x0dc},mq~O#VG_apx_F@C-RXPcBpCUP3E{z!r=-R*vZQ2cLxL5FSJKBa4i$Z5+%5X@?*F)L@?~}L/hEHqPk_c/!-Nm?mnC>?0E*8t|m|NZUd>^K-=e-;T(.qm{7=wD{(5:CNs6m0!RXN%Qvai8vM7``4A0oEUoEiiJ+PXp5;@M!n*p|k~Aa2E!Q9:_!JF#aWE.Prk#tP0_27%u?m+;XTiSt%;}3~md@K4Kepoa;Pgh^WdMXK?sVk/,3$g`Eu>>rdBUkgv*gQMg@`:y&7be5%q:@_7_`*7)F%US1vQ4HOL)x~4Rgb_SdW:c}QGhKv=p6y>aubuL285@2iRL*;9pEWueE88Xhgah3W2WzJA0,?Z2mA,i1k$g;S:*QiHF,a}/X|b8&C0s?6GKz{T7toz;EkZwgl-6;khv-GE|435gnxCAF/0T3=%q3*1i~v,q&2hJ1>U-osQt&rRQaW1qwhm6ZpoN)NJnigwuXL-2i#D?w>&0yWgvK$LWahW({EA@1>,#a{UB*0!:6!ammcDr9@*CqH1Q}vyE4v~h=8Eh!Oy=O?2Da~_r*_WLbhTOpsAEzc`PT/J{S*--;/k,~TL6KBa%f`uZ#;p2+i#w}3:!=h=DB-{&sxAFTy@GrSiE|&lGn`GU;P>h?wyqicPFxO;SBuz8rR|$lo@n?+@u-$Rg`lD^VXCulVrLbrD}zGfHN/Cy`pHzB.oCH)BXA;c_#=.*3$Js@D5Ocur:6bsi1hlW.}%2RO:R2evJha.((0D&/yK2/^Ht%1mg>!xJ3+#Rzk!_WwrUlyA}eV(0{HU(~e1~E&uf*:.3M3E,-:RRmVp4M+SL%FEeScD}K!?;n=?Btge*g>sB!^z(K|nCf_/1^cF~gPrAPPk1Zr~`w@,n>ER1Mp@tlk,&5k,9LC_#m7QAMsKJ3BrLte=QrdsD;1%?tq{N9PUA2M+!vwPJyMV4KNW_E_.bc3WSU3|#q3tOG-m~M>ED:cW.F`0KA;>Guf8VgxVB^$vKf/Zw#*Vq/~a#(K@$-=(p23fqE!WaR,Vqi=b;my/%8x#D&k{id9FS,fz!O;;`iVqn#ekP7!O$#&bXxFDZ0TGPlR(p^8@%Cz18DqwwH^l|,{nO8nz`pr{*rC.CLg0;=bs:`JRcOA2U`bs8nE5~Uyh9s1),F,n$mUl)on0cgPdwnXX|512MiM`:v^Pmkn@D`ma~OWMW|t;:bHH4cBBbZd)poMWZ(picn&#K8^MDvtSJ1HtVq8&mMiCs|O5KwP4hwyH+@P7yLPq|O~p$Mo_,:2*zK9PTF5OGQkc8N7oNRe8qlBiib5/+W#yiZXLkQR92*3{xey;+0Ga6*QWR;RH+=FCZTZJ=0RSZKxBqp4UJaz13;X*/(~2w^r?U{ypVP|{$^X,L53nhK{>,*zFPrC5La>kB~d,c,@)cdk%MapQgDgO1`e-OJOn`UMX6dLE7^RLgy5&_#fZu%$+a%}066xs6shP(eqW{Jb965/D^2u:!BZC0Efeot`X:.0K&haSbl>k:7pF6F=A/q$w:~k&FN6#4F1Jk8/J1!f|L+_q9dC;(fiKro:SSxvM$@T;Ucih!50zxfNiE5an5M|ApG4J&sf7do+L&}=X`rW4T,:eB-6xD4J?(:McWK9Q5+{7_wuJ5,V^`18~,89,b;A:R)h0AK._2t7$p.}8ue~h%|r}&##LaaQs)v~u+}&|0**cFxhtrqE*@4e~6yo@Rc>OA|bV6>|-u,F330)+G^T7_v,u$g5-X/J$nW*_&DW#%bCivM9(RL+cF*gZFDNbmH(,LSUvG,tt.B=uu*RuASN13+A7=s+Jn~ngzJ^saph$B;+y6vvPz9Jlk9CTAiDZV%OJb|GEm%Q~m@Chd@q9-Oh$QX&NiK?51!hA0r)m}d@K+8?7~.se:by2}=0dA%*l|p}cdbOPeF>}{WWmM*#tx}3MhiK38:JR68zrPSFZ^8*zJ%:uX@rlao?vEf+R>yVp_mDfA0GP71oaq36`&5Oh)7yrCq_RE{X&l@kDbZ`Pt=J|zcE3/T|_lpP~J),08>n/WNTo6%x$th!:7T8raXKdtt~VHOr=~Z2fOUrUv;_^X6`2;8(N>,&hRo6RJ`3bfBoNAE}&!c>UlQXr6S3JU)%|bC.f2)iyK|.Cy`k^hA}_qfz*URH,tSCrT?!MlWS_f5QX5-9p$cQu/SeP_ONWbw$~mXZ;qpdRGZq~$:6VEr4O4?,Q3`}$qKv|23k`iou#6*c4T:)0DNVqgl)aP6xgJm0zT=E/^TW2-P>RxUJ5RSUVG+Nf=Vvna`{PEWHkzqUe(Dvas9Z-hzQ&@sLbAi;OOt1&_kJR%/u.DN/4v0G,+sv^~+5cG3qZ)S/8(9fzN-CCAmfskk-y2q9/PV&/J=a8p4-rM%s*Q;3/qPokgi4>TA2$XU_XF&A-*208|4iH,>Sx:g)@~~2mp?;D>fzQXAh?N:iM,xUFU7zKo,zh|p~E:,0sH0b22ccTA63ypNJ;?tWS4yq*7B}KGh4PBe2~ppC&Q(EA_A|5lU^pxDQiA13FSk+2wft8,.6Sp=QL/*Am(CeJ9F{l~|X}4HNO,+aS1cw3rA>~u#~cxhwgpX@F?sqn>;S28%BPKPWi~#u-qt3vS_/2J~/GU/%nURP)xmfdu~wy-vF=CdOt@{Nx0wwyz2Woc#gCf/F7bDo!!cP;!!9A|7Qq;cxUEQAV@/hTJ@8eR-WToA@9=Hl,Lw%GoOEE1(6e2;d>CzF.y7QM&*{|:ctZ/2s6x5$h3m>R(x;9Z/hFC(@TdV{:AJ~o-18o$cQC_C@mF2^!em-oA;?Bo5Vo4):EG`7>mWtNl)XoU@ziXcVZzP4W/W65-rH,GoX$d$tmGaf*1@AWRmQ6.sU!nE99!;{:;+0.h+kziqK7ubF#$T~Rwt2dq?=n*RVl?75fC,7}iA}8^*:Eo=5u,(?X`Ncw0)NqORO;mZRe,kQ$,/5p_g4Tu|z48}100G`J>oZT9P!u#0|E^E=PD%taH-7{J+R&2g`HlP;kzqh`zK%%2Cf2{pDD0*m~2#$}F${bKqgqo8:t:&,$0i!nW.8N%JFN@,pMc0wH,:Sx/LhMSTQ|RK#OU5@io4gV@89Z9l/i!9(>Ufn21(Hq$D8:wJDmf_;aA:QlyUzA(O|tc{1P2g#*9&f#K-l-Z57LqL~3_i&r{A(KOUg@yext6_$>L{{.H@*opadoD2,scd|+?/Aq?^Nkmcfzngg;=T,9b|/FFJC=qvVRDnGZ_t?;is=6FW4iXEoeBawz(Zt;0!-UVEwZn9u-9:-q#CB=Ks>_gqK|k^:n|g?WH:H28W>hCZ`$NpN8uLe#Q9?DNZ2dvrAtV,^9{qBU,%@b,+4K&i?1CA{iXiegReQF7egtLzL0SN|%hE#mb~*M49C=%#r3dHUOy4f4iW|1!rHE,1P!}#/3k}6Od?Af`1KRRbp87;%rdGWq^TPKQf@RZ^=rJ:#5Z1B5)N7cz,>2_4:$F/M)#$4;%F}hGDC!H`X%oD}7_iw&Ls!$nav78Vaa`QQx7rE;>Lzo|&7!3azg{JDN%b)^/NgsS,~aDyb`L?5L&wd*:tpJwM`5sT~f7#=Cu}q86KC{%S|p=R._:@M`&ninN|!2#f)`ew>{OtrLGQHL#br{#R2`K~^|1m~Lnw?qcnsLNiLFivV=cf:AAi2;UDxCtpSKq9|}#(`lpiQc39RqlJqZW7kc5>o:JSs&!-~.}$6SH()Devh1UA}ZaTK^cnc~aoe|@P@wHs>(c=(ib7~J06,Gg^#6>;.L@XSq/?P#HMTEApM>sSTQ$~`:s14/E*a=hHbtzqipLX%S},r24g~:9;1}?O(DFf`&;J5AGPWxDnyo)ER%35$JMF5!*Jaw-M4X(@5W~7M@%|tf(~:g=^|!kp8i$$J}in*,ull-6w2H{E3/t~l5k7lt3Q4J`UB`+pawzl9|Bi$4e8+NGu>5EK1}L74ppT$LeVbdV|+hJQ8PM|,h~nrzB-l5@J}i5M5mR7{%RnRyoBq)?D>P&4nSO!z%#Bo?O54dGgx)@2mE,_Sz8HZwePLf{P+Rk&L{8?n?0{BJJtQ/VH_O8H$BxgtvkUvw~qLb)=ppht11`AvbLlt!R|1==!`nO-Q_2TE6!Rr*2B0+|yS/vz$dUo;nhVDxyR*Tz)9vWoXmfsxQJ?8N`w@6l%Tg1#-Rh:yMTcre*#UCBs424NzGN?o99X$)Gi4a%Z6AQQO`#Tz:}t*$?nhp~ov0%J6^,y@79:lxqdPBCnO,`sAep(Xu`J4uHM|7&H>q3eFmPCs(l~:=.qNWHskxu|%;A6*D3)0_7aX4K{d`xbO,%6tt:>rraq=N}_XrCx%8}+a|#K;mVo`,&F1aULyT#2(;SqPc.W&A`XrO?ag83F3^rP}JK9,UDlfO3$HlK9}rT_xQ}Dwn6qtV{RBhAaxv-JFE:NvbXc:u5P/uol,qm4PE@H9dG1)%$G(BCS7JH^cMA_@1bQ36e*Dh/EEy*lOgBU.n/T;1mH#:WA7r1Gvgs&$Kh$KG_N%>^bOHB4|N9*i/d>+`B^>Bm0*}vTAr10}gF7S^_^UFnUy>ycMh;2te3>BJoC04QKDomu~dDe`w^S{xWAyd&Nar96(,a}@O*vP}N-},ObG?@tim?x8;(Zt>zf,mJs{TUv@J-@6t7ma^|#N(wOu~1su;tQ%`?i)fObG}tQKF6$7EpOfKOUGupSVGTRpa8MMeFD:x=7f9vGk`}e2C6d)6CuPECyDKifheEh9Qh`=R9ay&?gN|;xAb{4vGh.fw20gT8hC*0`W0XKFUs1}u9ATx*|R~3F5Xoo%-K3&ox!z6Kb{nEJ%b&/OEbaX67P~uga.H3-ZbNz=p}G@@@MA,NkQo7@-Qs&W|M-;Z#4wc-Ne{GFDgDWfd@8br48/p@Ev&{t5,g?.k{XF)+uR(u$3mUM_U^Ps4s}?6hLQ2CQLUNvpwE3!JA-wXu,{T0,!N/4{_h|5,7geJaS~Q1pxh-*7SNqE?}l>Czg@&c69UeiJZC%X624*hdCeQ&8+8v$Sb0v$E.5>N+,cku|B_$Jrhz/JFuAfE8Z~s@/OJ`*)>(%;Z:T4;^LO#pMP5|9wB$Pe#f,2G?R*4yaEx}CGkCz67#/~ClR9*N+7$PCD4HJ7iVv-^H*F|f!q2d2g*wg44Hb%r:1T`87v%cnL4M%0F)6zw=LrE)3hp5:zf{g!-K2}WPM9Bwc0GRVMqCqwbiEobce9F0)wTqX*5v3;E&6o7OQe#?dT?b)l{x6SUX:ofalOt**pso!$Gfg7y2Fhm_A/m3`M`rQx~Xm,+:rU6DXU(MX{)yNDS0k7h8GHU^B^8GV@mmT=/:-l/vPnhA/9C~18ghXE}w@^gLSLlBFwgawNHb>=7m>qdwhgd;_{mB%*cvU@f|f&HB%wZSFdb,/5&|:P,}DE4({+O&ws8C3Bbu@xUs)7)Qad>-rbx|TNtDt=Tkd)a_s?^M46~_6RKDKz7Kf21ZciyizRE+=&cu4(B(E7ya#gbLe-{~*dbX))~Q5V)Kr*>(?`S_+e>@kylq!K3qx/c9&1raN(~}xWorx)8:b-$M8PlwoLD~sn*-N)E@Lhu*}.@A?kr-y|`u=Z+lP%bg^x2%;!U}>btKg9&qSZqo:3tt1W+Ewi$)/GdEUMC$?V8s/?2Bl2Eix8rRoes)JCC5}!@},+>yu6HJgt)7$Oc1@bqGJAMGtBS6_v9B:UZb.{?e}|?(L+d|+RlbVe-i&qX&-re1#KVBp{?ilqvo$XbZ19-XlQpB0g=bS(g@e`eR9Hux9J3k!;s81iaw1A5UQhU@|+,S?Pvel)A=v{#ptH%3QTKZnTN7yinXBN7G}NP2GJep$(Ox&sF>uqPx+FpCx)skH)=hrRv@l+Ui)Umms:UXKP2|u2@y|JVGKw277K0|:A`FZaTkBhKFdeUti$PENKsX^q@>)iP!k77fS;b4#PiGT:5kE5`ZEl/K{n9KJ/sFmt5k6A2-m!:=x+=9!3f;O=Bkxf?W=Fxy!c1>~?Ew;!n*!r*D2;ODh>s3K3F7BJ/~~rsdX,11?)CGx*L.-g}ee-c4m!Xnaw0()sP+NeM#~LcGA-Hq3.;xcS+ako`15tJ:;Np+Smnyp:i`0.m>O.1>BH_Soynit~oHz43k/1|CXE&WetOUg)w3,WEJARAL1-{q>_=Z7i7D>?F}SioP@#?8,:u2(r+BTge98m`%JUgw-Bh;^Kb_Cb?T;5uM};@24J=SV3/820>#`knlu}R!yGR-gl4R4{TM&Gkf&i.}bV(E9EL%/{fgE7--cLE$_$cBeHe(FoA2k*9,}T*u!7k({}h_Vt|4l58v?Zz4ow-w(sm%>i0rLNP9@$k*z0r$KQ`HFW$Ul@)8rKqim@$^4`2z={^~a21bk5*KK,72rXQ66pME/1#f`QWsBgy1Uba$obpO3cJB1+67Z!eEHzf#a+WL$giq~/494L=+30y4Es($TZ1q.U?VJ>A~S,:+QyvE!G1@X/|lR|(TcU)TSe7.o9Zz!.Zz6.pF,`:|AZTky-tJm3vV!lm4:k|v%8O)WS(WMH+w>+5|lcc_fE@gEST:8mG^X(_EUL;:McmzE3x/6@PfcWWmFJT@/NsLE{T2;_VP`s*i`A+byeAB_&y>AW3;_U$.NmoKVy*l4s^Oyms?xx?spRHxsJ(1zb+kMaRH53$.vh4DON2~X=0Qwxwcc70/{0.y_h9P6u%UHxei@P_~SD8va!(#9L%F9B3+4xH#M4^a~lKUV%O,qO-8M)ta&6ccCi54%b7!8;}tk_M2*XfhRAe4HC(dXnFzNS7K(0*FU_i)x3hzfyBU>m:?|%JCE5T892-uD_suemU_6)>gZrWN`Eq/|33!=U?Z4Cym}lEhGH0P#h|x3ZUi(pWF6LoW+GLaTKar::K:cswX}/c}EOB99Mo~)mR(BUZWUo=sa!>FumG:fS:hVf2Vr)lJ4axUAEP8&prC2n#_yOpd1#!NUE~t6!w4f1qg|3;mKpMEP--r,yASLt(H,=xFt/E~RF%7iNyax&0:l~%Ju9Hm8lOT:Pi5Lu?nS_`^PPNo2ZtirJBv>qv?xNsi,-K7Kiikha=P7w.aL9Aog,dh`9D^{yg5cqfGD$kTBRBzaA~#5bpT{`KbfAv4(MeWbmM4plh,Fhb>@sB#pKUSWr(#K`MKw*K7t`nEJQh:V;56eX^UOJa%.:+_-5FOGS$oiv?5/)}64:~v)@fbr*?nA&%SC5i$)TTw{n(J2=@7b:A=(?w$X&ZNEAh/?$CN,W6-v`zM>u>DQ19l0L~;X9`aoZv2|+Hg*BV_bK,7hFl#Dax#5(L|_ch$,-CJJv3o:(nR}RpX@,z)R(Ea=Vhk9GH6Qk*?%>vq9Ox/iyZ?`eJC(VS~;z#fa)u0cZbTxE|1%ikB+|}|q$4*BzhbxduFPFiSWbw5;os^43}M!>l~Q3cC7>u;d3eA4HO?ygd/|)o^p+b,~mk}T8}uA4Leuv+LBrLOwJ-dk{1z,e2xBV5#J!B{N`)v3ZdvFup|%7ZwwDtGXJaTJlFe+bJaxl,msaDW1(lVA=`$7ie4ESMr^.ncA=iVJkbkK!W~{P3xNNEkLRt3o1=&A>d/c?c^in`Mhp:3texFgB;MNt1_nfOQ+^3#EGM?9FHqo=|2zgDWxP=(8$6$elug;~oy(H2tSZeBMT/(M%);{,-#M4L`qC7-RCCgJws-RT%,,bX;N14ES/|6aPydkS+3fWukgZtw;__C;u(#t|3:-}dT9pTF)63SX_~XzJcx}>,P8uwF2Wu~Uo@JHJx#&kcWG6HeC/xT5sLH2zMB>KPkQG?M=}&i.FHVuu_(4s!rQtc-5%NTFw5_RO3Jh$8teEO26C/84si97&`7Jlm4owGAw{fQeo)&i{Qzl}_M0K2d:Z1i=fa;b7Eu*)3l|-dL!#K*DA.FW0=QRCom+KxRA*btRZW|_#?G`xA)y{!mvJZcO;Ng58!D!OS?K+e~o`mvo1JxHklDryuHvh3K}H1px$E`n+vQe~7U3D#$7_F1F4C/|TD1u;+7JGCpR0~lM=5WA)CBbb;ZaOf=NQJT6&wpZ~l,A@Dv+9b=ETBR2*$vX:sXomK)cEuNPG:pJc~?_/ep6an|/zTUp/C>)gX#&o:uW^>W4b!m&99&T?rCt,&CZTooGxz.wZgNbR/oe~2&-7gQxaoNShWwM-U!4vvZseex`h}q7kU4^ip$Zd2N@uf3CT=z7x7.5BpH5:;Q0Chl&(zEKhND>!G:FHvlb`WKFFuPkBti0NDrLy>MW#_K}U$a~yXD_1ZC&Vp;~yciV&8=QRU3w%uKMxme6-*_1Bhng=mgX^}e85&nZ|pH7=9pO6F>:3s).O!$qAgP|48C4;VnXtSx?zp*/7%),~m!Ug*(4q7@&i`S2Z5?+0*xT?{K*S4+tPe74,2Sqq^6eUH_$:X9hW&N>b!(q_|S{OxfOxA8:.78VblpTNU+168mWL:ynv+Q`7cR@.%)C,DlFyu@;`!)QD~z6~k|XVQc:oog1uJnb$gP,Pi{pz=317#2Rq8:>/},i2*`iAUUHw*VH;xzk;*-@W670O:Juz%LBD{Frx,RylvL;hekyB;o6B;ek+HEDX}8v4g:rBD!h>b7+k3K~%+A7kzM>Pk#8$@3L0/?/mS_E+cG-Pz>kP91xXTfAcU8G78Mic@$;zy!3cq*|Bk^Tp!HCa#QTwfs#{@-P2:XGeWGmD~bOwsFarZ*4fJ#Oxg+!F9;UWZNOc4nk#)QXt}!?!A2c+6wu-%ph(RGFV:J@$`Sp>h~w7b2#{qgv2W_@8*,27+$V&tn&-B=O@X8{%Q$q.J90PVMq!2;Fc2`0,MeFSslD3.G=/q->&6l,K5c_+k${0zDfQ0`8vt(a,0h+)D;e}h2M3V%O)C;X{7!SUMlf^hsZ7|Spp{Jwn{XUt2(i7bXN)BkyKwWmJ$fVt+Du3616iDhgzD#1N{;D5XRf?|/bREwJHdsVq2ZPueMwH&B$TS27fQm)S!?y5UdCk>mDp&avZ+7lrV8R+}7h^z/KWG(*$*8RW:6`-kh$QSyhzQG?*>_xv+:hdxQx:QC7gu@4%M?+E`3W32`n1l-91CvM7W5#RQx^W?@2B3E+MX3t,;u/K(?^7Sm=gi|b3%s}Tqh:v8tW9|ExmV&3M9*lTahgl#b0!XP)vhK.&uVBxu8C0+vJZ4P1AE1sR*r8y_:r#Q&c&})ihK=Cdiea%nkSL2i1l2ME195||a(=m.~hcDOwSfJc.qZFQ#MwQeMQ:1GFeNHKJn;Fzgot%m/knL`{noGHT!_C`{me_C!$5JX@3-S*.*A9$idZ-8GN$u{zb9M?VC*SC3|weacoBM%Z~@_=#+zq4;3uFQg/3pL>%>{./JW8nVi@:o{ltBMfAGv7l8S3:r7UPpU%&1t?aG!{wD1TMCbr@O>},l*+7RqXRQy}lUG>A$D4;.P{ENVXks=y`XH!U~VZZy:4dCi_xm$`1Eq#,8X$z50%_ogZ>>U${ocE:MmGSmttkZg3z9g*GO/>r&20h_sb(2Jn,Z_Pe|FuGSR_n;S8gr:ken&dx;/vU*~q{DR&lCs:#tNqE%xTxnZdRuZ99m(BM~$0*90;=RtoXe^:S`z|~9O&%)t-y&K)Q=S6_OWVM=WJT3=(zJx%|zF_Fc,CB^s%3y-sJ4SF5tWxK:l&vqxVCwpw=ZG)4:rXQqhVb&{t_xipDqx2(fp|G2a&ea-Pl.9^TwD^+{nlo,8^G~Xx+%koo6W*y.ioXJL4so^_k7SAGF`pE2:nzNV9oJw_)2Xs/`x-$#+qm+DtG=zC%+QnJp!rgFH?$#Cf,?B4>:@%a(n`D#^tswcAc|-a):}UJ8bPoB1g`Q=Dd1N>4>3z69SxnmZq~B-+&!_s(mkESJxs`Rg1;=FsJ8w$?`F^wp`C;|zdaP~bJ~T;9WHd@P{N6_goo8VxK;7SrQdL%>o!4+iw.`FNkd+Ket=Wul9#7hZ?P2hd.K_DhF!CzJdJ5R$a-Xo){7fRW2sF}aaV-0p_vh9:0i|imu3ig!=V1ta9ppsh8};)L*nwR@Zt5^xiG0ETxE*!+/PmLvfH|D/NHo|:i6zen?K$xm%fh6LkZJfbK3c!RbA$8CU@MF;{Ht6ef-2.wv&{?M$wH{}|fMuCNNr%qV.h$O9S/*F;e?;/}|vsx!DaqnQP(#2-C=aP|2EH?`Pe6P)uihb}gf}=_%FV5PDuh$1gg:w%wa7y;_e7C_`q5yg-DUQle`}Fg?yz1:@@PB0DxR1Rk0F0;4`pBPtC+a$${T@?/{>$.M2-~d-7yO?N^BP8$`t`0&r{y`T0b6li{C}t4>y@&|6-0H{?!nPy3qOsq/wLtbqJt>fG#(^8{.P%#$x.A+=GWPyr1a&biR$1U57wee3|/4x+%+t{tk^z2DC1nMb;Vo0TDSpT9p|e1OseUQ~M=tER@ksN!)KFSh%eisZ8Tz&?E^+mZLN:TZK`Nl0O.SPlgF85vHB.3gMhA_L|FULLQ9V1:GTtT+`mNVv7k&q$nDxxlNT3L?x?=}e-~5+B&nD7FK>EH2R5gb/;pqir2w?CD_gc}|.f3_B9ZX:p/`&-kJtQ}=gSB2/?0,9f*B*%SbCf}~-o;AadcJu@|Lop2ws:,yKR)e0Wd-ipR@%XbsZwi*W7%o*)O9*8:BvfdaVE96Q:B6D6QA@;5JPOhJ:hzen?EH>x6i#zo,5a=N&znmfdAX=n+AE6M9JS?9u!1b,78zl2f^2>Cac:w0VEW(#>t)AF}~knPn:?oO}*ycD|SCMn+ktr8p)#La&&`LhXoGy%9Re}KHzt9/s?&nQr((3!{L^ML*&oaSz||A+)}eL`{.r~2MWX,GZKlEtokiD_z%9R{:O8DF`+i!o+#dH)^}&Byw6xa`s{Eo}+932e&_;GR8C+ah1UsF+?b+|qB0@mPh~izWA;zWpB)d`gUrNT#PlNP%CTgX1!yvA042>LHs$UgH4r&+kVbZ:SDFg-78-BhAkKL0W)lB${cA19O6lZKcsQ3&:CT~wip;!ZFFOvlJ~,Tt|dbCFLNUwvap{&s7a_qRn#)auDuG::95!Ht-q$U;8&Z_!APFFlRH:*?pdbPRp*cU{Og*Ph~oSEg#!^.r:(axp~q/4x/ScL=X,rARu/KhJ-F|(=e^({{Cs;sW)`c^NA2vn_+_%2GXFsfvA:b}qFp7{LE.saAAs~)Heb2ap6D{$gN1,dq|_l|;*,0+dd(6_1k*M?O>)(VF~>pq?Lc%13-&-7)v7dy(`yOr6vF(!)XtRgr*u.>?b0J~/fR}>>:U#1T&Vq9?g%ZJ{XF{)99=308S&G>~_;Zf:{XcRneM7nR`{R6MeZwTyX7b3u=KAMupVu7&{BZ>@He;mxsptZf)E9&-_m:G,X4=/P#_2$Z.N5wZ.9yfO~U0s:kupT0S!HwmnE)v_F1g#+xtk7nXiq?ch.)S!qrxQ%pkC-1eoz1-:8.5f(Z),>*7r5N#@w=-3%2,D7K>a-v=q~Hq?%d)krwKn1LFL0P&lf7gyZ-SaXFf@XL;GE_Fb#a,Er;f`OFVr-Bd74Lf5&FicADA&g8l~~a&>qsa=hA9Uyms,wBE53h-l)8VZyd7+2KdGXEEfyTV>;K4i7G3VO_1rTeU0^TtWoX-G,EE#nZSF&;FLD,r3angc{}x=EniP#br7d-Um0|?Z|y7sCcZF6?H,^u(ulPB9cm20x!fi{kD;BuRgZ(l:DhV0Gb!X4igu#?tM:luHW%.MS#`zz@x9;|Uzk91h2Wf2WERJrp@%vZK5(EiW/Gs,Za+*Z;g}.NVKk2x2RZ((B37o5!sQo)vdo0t/i#4l%1`h4JzAR1)ky5L-Nh*l{8%~86iLXUCVwAu#zC_A2P,A{x~&@dZG!iKmUEffuD:_Q3RsV6+*A.p2)oXG.Q9V)ee6Kzq}ylW_GDqF=&2ZEy#5-c0pEl,3Wz2,M.=`cngaw|va(LEyAu{$d{D|EoEu3,*P2qWZ&0Sva$}V>!q{B}}r_3c+Pz,@wzl=4~CH&Ss.zPLumZc))fzx+nu-PfbO)HH+JS7J(65Ws$~z:dC+!Zmp|9L>y5w**l&Gnz0;g/CJSA#BhUKP*9c~t9!Xpk6&BW7H#HG*&TvW:VeHf2xWrnD|;vc=:-K@FB0,>w:VE#mBZP?cgGd/|sEMm/JO?~y.;Qm-#6At}xQ)?s~pq,}&35voX)2SX|mr~F@5+)^ceZ8%xNR2yKd0|*4Hax1#!T/}q~imt#Ww2`go=sTX$W;4+J5n7Ndwp!}S-6W,B.1$PP;*S1xN7UZ/14|LFxl.4V!&$LS.=iBgPB^(4hh-rk>Apmn^:nqiE$V3,&~E{r^SPQf53tW`$SJl7Cu*c$sMk|PXJ(*,0vCX24szJ>4r~R9FG;S~lMpg/7|iqH/@9tM+9>KB$JuFT2-*Ff4RO`F&;G^l)22OP51C&|at*zSLKkN%U/tc?O0Rvu$_PW>+U:8Htz_/*6n:wFm~(&cWq+|;Fl~5`}O?RySC+vv@AQtd-xcB{U~cK2{uUQFnBRC/.gy;kny>^!s{Wk~m7yV?;p/(|Q$Tl!b=S25+w:5A;yW}AyTV|uM}1uL@N@Vn8h1lcvBsQC6r=z^uL*dbZu`5cz$wG4!wb4h4C&B~5L,JFzo$&3kdos@QR&/DWQ)doWt/ARaKcxxiA:O^RZeJ`Ss0z@lbd}N{mMB:(uOcuya,!7v$`,Zf)()7x5QNZfwq;>f3Ef#LT`Lu2|L~(Fm;#b1_->esuqHLUwL8`4(*aB!~#o-Cy.`@GDr9on:NdC;DNJe!eGwP;`81K8ik.a:F$fwOD(rl*mRN{VkVNdzgWW,&Q!*Lf2(NSJy2RVPmV-ek9k+9rU}WQVU/L;-KC9#~(TSkGL7l`$k49qG:lH!R;e^T:EbN/PL`ffz:X8/P3O8Jdk.0n{RRio>)ivyNwWte!va*z`)C{0{lN%XZ1O)cP=Jcl}*(2|~cv9aS#+>8`N.(LEWyZd|DJRHDLnP$3p}>6)v!ulQFtxy#0{Ay2Bnc6*63l}4s1c}th9Oo*_m&#husB_g?n&t+v}VLBG~@PB,Lg#=S$gwNNtRqrL~2}Vrr^E1Z:kMXOeXVhLS1M@zg80D`O6L$FffHDkqP^eS/l23:@~SW(tea,tCACfFTP-up)-$0Q?FHzG(O%4Z_ExMA%v>^>8mT>{//zG/2#u^xxzi;,4Zp6t`oBsB>$E=PCJowi9`NA/8a%Cp|nU.szSp~Pn(PyR(-m|,4Ppvs((N~@:M~^7H)EddJBMtADPA?&Ra2)$gtNn;81PmZQiwzOSHT{z|MBvk/XssZ3S4Ns-{.zNg>71ta8r7).DLeTu|Ao9X)Q1f@ABrTl-mtcQ3(-T{H99ohMz~?nJid0JhhgsW#a6&LN|UX,c9)#T0*wK//NVx9AaPwaEy+5./%x88D|ek14;fRV/e!?%5pZEe/:UDqL14;zfe|5|_5A4hA8JdNfW2h9|ezU6/_3Hb2WdakpT|TXOypFEHh%gQ+mBum+F/f-@5=O}(@MkU}0`eOU#@J;;CzdWm?(&t_/M,B8Xe_O}Osc@4a5_t%WwTa=?X_`!?3U,?CnaQQrQ,|*HNl-)S0}SU!-qa1G+uZh;4yuE9mybslF?w(Vwk2BWrBaKkq+^!evya8N68GNnq@!)C;gi#-5~(tyabN~Jhm,APAt:EcffAHF?Cs)R%(&LM>qUQypeSgp:t%te!~fw5)6(#?b?BeTd/.ZO@Winds)Ut%;GrTqT9m*gqx0^2*w/XoZU~+(Nt*@A?PCdM:*RZ_10;iU_?%$l!NC^:LiE`~y&5&to)O}wQ/aJtk?+1@o,@woN8f`l#qg:9H})cdJ)J8(NacZDx6J)U~/|*$_KckR$XNoT(Ew=uzM39hxO~Eg0&_Z3DoeU@aP?),-sL1KxzRC6|#Pi7Tn_g|Ap^`bCw8!b8F.OTcxH-zz=q@ivNBsNbq4ZRK:fs)e}RP3zo)vZ^_.lxdn0ur}GZg81Kdz|V,|^6471}pCdt{:4W%!>L>169Whqd=CcSaO.i7FQUk|-CvENv4&6Vi#DDd9^2dD2|SQw;59`CeQ/m4^MQO2%&$xQzF2JlZ>|S&@?L_yLh@kA|!ph^.8-/9R8e-2)l5up({6~;yT=S`u)SF5/L&LtL4lvrMzp`@>uU?yE+CtmKScWE%f6-9iK^enD#M18XF~=`FiBPAVgTZ)Z^hu*yB7%M|?*HJb65Bir`DX3%)?k^ezHAT5#Bp|b)hmh1N0:;p{~UP=>7*!PEAxVwo9CyFU8h>58vKh01@Dd#_|`=q;BslfrDC^4t@D)8=92:fD-b|Xxb2+TUP&;/leJs@(e|k=:+M1d?khpi`nS4|}TNUb~;_=LEW31oovdH>XH?*f3H1:Syd}T|LJmAlw_:J`+hsoACL~sZg){5.GJ540$7}UDz`luk*@E%p.cK+H(ka.y3O_QpUD@3|S^(i+a,XzHQdS#z2>PEtL6%#+G9z#weHh3{.-Q@gNqai7)SWSZT_Z;|-ft3i&$?:(g9=E^#.uh-(TMvf45b)o{y$:PC7Qx^y91@k.U_C2M>2)?How#zaa+R+ueZivivTr+JvuUiE?y|xM|lo`W-r1S0>#s7peHuBq3{}H.4svo$-3oMx>m!{VCA.S)h2kOkaf1Vo?DiQ0{3H@gL{>TR&fK|ilP_Oy2vrrOK!{XEr2}>M|UB/8.,{EOOX9z;XFFx/V*1d8}:kv7cnM8My8pZ{v,5RxAEgl+od?e^y*f&K`U6M7g>h)n.|Q;#H}!&*Wb_Z.8cM6TkrWLK??XDR0Q)s!Nrx8?Zm71Rv4rdVv?i(@Q~Qw/K+mZ6g%dRxD-}zzw%oXWBE^CV3Oz`W`O*ox$FO!O`rFxU,f6}Fv_3XgVp0%PJJ&R}V,g*!uqLBWsvaJL25Ogt!q:3d^4:,CJMrm6#=B%`DXm$)+p,LF5~B7-vb)Wmb=A.e_yOe>c}cg(1TCMX|FV7U)|9qp_Q8v,TR5-fb?dCGJA?)/o+?1g^?3)v*u|fv}_H(NoA9vd4mhQ0RXX!ozDmFuTN2+0,zoF/=@~Qo,?}*-1p%N&##):tK{^(xEc.,ZwMkH`?~7m3){80U,42H~b>%OB`K9av{Scgbi*f7S+>gbR3o@5,Gh&gH=H/P*uLd,)Ntvug0-6QS#6`xa_z^sMBLwmSv%rzxVP6Ko^Pmb~,g^.E5Lsen|M0qpxHgpAm4@6G-PpCNZ93$)$~FBK!Af$rSMeech*6K&L({Bvzw-N/_M%uRzJ1CFf3-N86pNZk/1?uV7Dl_f.PXlo1wP)|*CTJo7?vr7cg=ZnwgnOHf>FpyJSxPik}W?PfeSaOAah?y%XsD4pb>PyAg{Qa4|la:Fb999T_J@4Q?e;{rF(&7#v`qmN0&XoA+A_/ulA&c{=L?DfU*D1W#r_*0Gvh0Xv0DZp&$`b``n_X&%P$J6^Pa#kN/#u43->0xBSdoZ`HaV_805fO4suvJso+*$B!1@cFNp6z#+{5Z~{rbE>yV:Km+x?agU5/1w/%li-L.HGKRC5K#qWNPR+Ew@xaK:7fT1v{adDO);CM:(#{$:?5N~^DP^$h?uRV@VO9._6Bg5U;ySiu!ob>5(K3o^(C$S:i/-lLB1oA?4P@2M}+_wcyNRh$g5#l4iNoM&F0}l?zLT|x;hx)J|0oik{x*n|%C=|!b=#w`KMyn8NvHWT8Kuq@G%cf}09kAZ>T{kK*L^qLT@g-``?.NUU)D~}r+B=aS)L507ibZG_v-vla$Z-^1uxGp/:3~RB?&Q@mUq@/.W@3#!-g68q*MO&VTL=0SGWRo%GtoyCX^g9TP%Lf3%Ct0mq$0,}67w.=%{4KAA|?Gnbda7b=fUp;8mX+U!NoVmDV=XOR08$,>9lmHB_@T~;Zoq8H7VPy{u+SLw90GqQhmF#(%Ky3dP:Jk1fJT;5hh.ZXLfF80!H#7PnaR$_e@13G@y3UT9})0*+{0dRR?_.pV$M,Rq(dB!$6?@|Oxg=k0A;ti|o>,LH&|(uM5WU)tQP&di-MJ~6e7eR,0+U+lR;WqgxgO47=26e}-VQT}C#*Z@P~+PX)`tG10_l9eX&#Q6wWmqsofa4H1q*9XRow6Vo;HuR$)4?T243Ov2!z)2G:NUC5pNH}7^}w|d(J37ko(TF+o4b}Kuo*_&8W,:S25nz_&-/`l}^THos`m(Tn0~,7M?;WWtECviW(f!x,lCfdQ2g(PT>t|QGegUav,WT@L^X%H+(%pB!B8@t^H6rra1|!LN{3xrO#d>7-mxO,h-yt$l8OOe8Wm;Q/+(%.KG{Zb*16JS{*vA&t@=mH1tP2vGJwmxki)9RkJe{HpJePF49om+F>dMX$Q3F0;M/CSc$+,QlL@KV33QEl2a-f7CA7q+|s8T&r=ux3DqH9FfEv~L1)W_G~Df-c2sRe}hi~acp|1&?4#-^ch(28hfESbSK%cvbh|,Ez4#sCWg7LbA+x}liCEmDd;Vr78mD18p-M|i)(l7;,3{:KHncO^.&2UpZ=WyHWmn4rL=.@/R;.#ReV$Zh1N:,cE5=iGMcE:LnDdS}*Jvt+Zwoy0bO^qJ(TaR+(^&)^UMlp7ftv,GnCdeOiWoe2M8>cQR6~5;PD9>~hME!,8ZxWFD>Ge1nv-W1kCPAK@WBRhGosJ8hl3`)T*rA$P>?t*wcs(k;@JkV%&bzS`}Hm!qs^fk1)wu#@o:4fFAeG={!b,kwT(tRwO~(Jb@AWW%0m(QF8Nr`1Q5UyCBZO)i=6uf^1_h=WUJwAS(k%,p:,y^Ept5c1,DUTx9~~mi,!sFAyPm|4q8_huw@(te0.)u0{27;Kc(#8F(%St#^bx|l,@-9!w>=n7Ti:R/,K>K&sA}A_Tzu6ceJ8!hT1}m5avu#fA.n(Z}bLO:u2l>Du%3TbZs%q5:k:l#E,cey&5_tOEn}$tZ9nASqEOQ#qGwVLg~7MR?`=&{.D5y4`}$Nokr=;lRAou-:_}m7lQosMgvx/$8sFvo7#siZX*5f5o/AJM%Stsf_HTB,6&9@?*^s%wV!6-ioB0{52PrwU>hxaN(fk=;q/om~){N=J*.{7_FZ};FxXs!ddu+??V3;7B)Zr3KHAanF/rSDlWpO+n*@mlw{ndFmT>b$p8D@}|:}aKPyqFKWQfh`ssuP,h-B)uK+rF7#i)EFZ4-37!W_vTc&2Ju5f%r:u.wZxv*a~JVM@Q!>),S3F9T%3fy7AC;~1y}0l=N|fT0CZWL0C}qFN5}N~7iQq`(~8/>{U?_V%aCS9DfhalCR^fqXJOe{L4^vDGT_cFtZ_6=$84g|bdU;&{(rywo,!S|ct5a@e68*c)6}nuA5h*wnF>P>Kd,NSTDs)NK0^/>qnnM9,C}9hd!X.dl5BX@7%=iMOGX8i3!s5^W&NH.p#E?ctJAEFt-S-6tWC)a_0hm,KhC!~S{qS7&}>hiJGczJ,!;Nd,l*s;G4reu:yM*@3uT*TP~SH-v=^ut1F,9H}#1vqHz&PlZsW/PHG!|6^S,gi96yPm-y{}V1ay9c=!=Paxk2Lch|JARJ3rNzVDG.*>UXKB)&Oh7O%#(!mRi%>A*Ue_WO#WzuBgTGQK;p5z{u-o~My_)Z|>d0|CL}cC5U*Lv`yJ3l{%_+M$;V%KrfF$5lc8ouB6@0778G7:l;mSM1?{`7`XlPlo~oF)K~lV9EE/W3fd$E>wc.Ni~x7VHz~l}9LRC^4O0@C~D|lypPJA5oFvZG,>%Ant-QLO(yALf.1+QlWCl}.Hdz,)V;.|gENVn8VgnT./9Zgq1W1>nO$+m{}yJQ4&X0^$6%lGJ+S*Ll)BpV:zr$!8pOu#9A~r4zu%3}nA2w!zk6-+Gfq;l@eCP}>#iMbm|hsyg75}Li>E(x>69Hc~=p_t*DN)}1&lgQ+b5,M4RC{r/FwK=pgbz-Tng4d,fv~JW2E>}dsPyUH6O(+ny$C&~CX)Ow@*uJqL2?>_E$UKNp5DpO*bU7K{DJLE991%pzkgW}e$`P$h7*BiSGwhRvx4HkB*BTp>~T)L,-{Kw$Sh&#xeZkC?9Ug*LNhp=W/e;$~7Aap*_+E=ObtnFV7.3JUFBy~@0eL_)tmgfC+$H4/=o}7LqM.KN|k!zlqw(cJORe8N&C_OS%R^b!Tk&f,sh8V~,L?fhE:7ua8-3bGhw>)v=g6cJ6ma3Qrwe!*=tl%c6ym@nM5hEQo;2oWP:aNAxiM7Lc&x9(_hlc@C{hk(X&(c!gql{4LD8Pb$Ft:ici$pZ3i4#a+eU#-+6:w)@_o)@,R:aSwN|T1W>^q}v#C#ymJle=|`27/!!$WEo}nz)&bTV%x50!lq4`a,TtP(X-TwuTKsAJ*Jb.;0:!m.viTP7G#|5x*:LD:_Mpy6.q2+Hs{C:usyK1_dZ)B7_4pd7OLry5B*@hBi~az>6bBHgU1fe.Rdzsvo`xc4:SUP:$Gb$`4R:0v9fQ%DZ,Wm@Ncx>C97Pp9D1>bb^,RFMF1/_XBHmm9$}d3dr}9ZA?iZq,(s>2:l86Rq4;p8CL>E=?.:xmnSN^UWMB!:yf+BdJ8U{ABB5_8)U|wN#4*m3{w*P3^sH7fcD#VdSxP1x%~_+y&b{/;Zg*!i@Hz}n8PH#~y/O.EZf>:vx_z=PB15{,Ga50=plP?m>!Smush|(yRupuEw4z`te-lum=EW+@k_TsP~.hhsaC`}_;2H.G4l9o?n:w@|(ntDXzG&/od418t&Q}XJNBh8wbwR@xtb&r*{#q00=n).Gdu^r-~g-vJGN(;k9GkBm/?(;hp*xDAP74P2^&/v6,C0KoBDp7t%c?p{}Ms6a3)}~iyBBD%=}A|{bAp+?%M7G>DKnkz^Gd9NTZ).Su6F!}%yf&X-3{6mC_zsVWHgMmqCMAn5g1=1bXBHNvvNc@MWpG+@p8/x}X%Ow}J)x;7f@.eTAk,q)F-T!9U:SgGWgHS~Ds?LJA&+!n*C7Xd.aE)U%=?:dMx(Nv$*~oJo1G~mlXUqOzpc_QG8$fA2~&vCq5R5!mJPweCJ!c/e9~g;fF(/)3~uK~%@LS~4`eex@fMH>&!dpoDGfX6tBcbr$s&oe7g1ZR_rZ~35x-Tes@SXti*)BK07HrH:y7}|r^1Vgm`?41+bDEo6+11UzXQiU?Pr`-EdP&.@yU51Z91^1qs)v0rdBK}xQuNnbMoC#bx9.a}c5)AJp4kX(1x2v`:}(%eG)G%3gphM`a|orVhe%slQde*x1,^u(O:uz4#?AFmx!f29p/,w3l*h;n24bh:|:VZ$Owf2hgF5DL@ow=kPp2.2X;+Dp%ZC9i*b`t$mfy55#%07d,c%f@;Ci#*vu8/#rs!~Otyy!o=GTg}a!eRreC#UF|QHD{L|/wH;6Lg6l~qqm1Ev.*3h!BrX,~C1Mn9.=*&sN2%,#R*75hglCW/x~Rc8d96lw*KKPv.bNdhGTm>@$grBQ,K_EaUB%dd{LR?UH4k*v9G{ByFOu>}UC$x!76-aaS0>.3ST6gk`3Mg-spBp8exrX8V>l)5*smGwm>WX(wyT5K.:p()/Etl|UouehJO9ZG%-0#-*:*i;CMHXKC0e9tgOk/@`HxZst)r&L!5GD*J{cUqeMls$drOi}zX~+M,JoUCxbD4PQ|TG4(uZ/HV/Hl-75{h,.klFzd!GQB=^L3VVCA?nb63>g(PX+V2BWJ2sB~{78{ufWaVX&d72q383z~-2`N|w(3cCGhf8XdHQE-2TgaDfT__i/f.z}CCJ@~/s>xKeS_|&u3&xM96}aN/.ZOU>T{kUSQvvmN~%,+P^uu9k&H&/BQE=K72^Lb>^;#oQ>}O>;Gd(y1`(kb=3*F>{CMHtGmZ5iLQ_pE#P(o_Mrat}Zx>k3J}kbfc_5&UT*,+a{.F}lzH#&d3Vk;!;ZCRX$P*gCiG4>(122(pRk~}9|B$vq=`bB|;U+:;U+oHU>=@8NW`4i:Zm;:iX*MT7$e,Ue}:hply};NLrV8ipnA1E;ysbCa3fu@(?2V0k43F%)X6uH`5KggJyQ*3w$RXRe,/^#T7SBHv)wVO$s&L?HdvDv(yS^aCO#~OO-e{0y6JlTUpE}||px3rq>l@qd+(9x!_f0r;f`,QFwUt&iOJVn2Rnr>!1d_{#wp-HQiP@}Ae{z+`-X0EAVqq/4*CbX1T3Q;cuZO>{laxi59:9aHWxQBCqX3i)tkg$&:BOFEC/C)PD%zX;mN=xs1NB#GQMzx,*kf77ccbXUEM?aa?zKJEzMpW#8,eAi@8`y+kt@@$}NsELuxbbxgN=#-fw0+E-m-?,|CR|04E.%sg~`!Z~_y?!+CXam72th*74Ebl3E9Ht8@%Ex9JN^2fV^/1CbdNw=9q!*dpD%zMpenw*D{?t,y1&Q=2W2U{W+380rZrl$DhlJ#Wa_=5FGG|%blC>2GP~F,~Ee-xinyw#mp,rlr6h/(L#x8,zg}|_.+ar|==U:0A+;X0TyB+2_{:$>Z=n^arxl#Z5fd:l~N-w1?W^wLQQwP|n@XNhS?hkuPue>|O0e-E7O~%q|;mlU}Bu%,+hqggBZN5ciOJssEH6zl;$V7=9dW=AW2_2P0Ll:vT6{=bFgZa|.|6#aHv8}&g/h$_pfD6QVw-v2Ak07UMtc~ATH+>+Gbx,HEUK|ctKWvcor>}:WcP>X*z-OFPQk}WmZ1@;+Cl%1pM*|0c)5qy6QK!o:ND#mCp{Ui/r#=6WUSKbgy|HK!60s:fJ)*e1b1TxM&F1pWi8x!noS8;$gi9@Tb3*fn77Z60Oz/=h&_u`GD!mfaXn8R6v!c#.307ck0,psP?^#h,Db`+v{|rC/7(M!#vun2@P*E:EHNE>GA?v+F=f5hBi2_!c^!g5V0@;a%Ou0}Z=}2L+GU~~0{r7D*VDsr?LK~D>/0KEkhMk4bW&>Ok.zlyUv,bB{w6`s&t537^@cv:BgLFEp^u{=pwx:.A#6+Da*6@=.B|/G:U8eu2e#P,bJz`K&Et`M}>$H|J84W^btkbGvJNl_}WHuJN:#Td;_48=E%LfPr7SU;bfk>P86ANBtg&90}NmH^9?2{z>D?kr:l6HoEeTP-S!@xW#L8{3,>&~x^,i6;:TsAX^AH#4=13KQe_v%Gx97q:(4${)ka)02URkG0Q8W,tp)!bleA2J`r,g#6nRmwFu(tQ|g5g,$Q|mK)onm3E?&TzyZ$b&`%,UX4>ZBw,W+!t,3q(RP?6r3>H1!m(V/PRLNeV/*~6yr24tBr~v0}!rv)d_0sF#_OSF6bMd~.?^crgSPT5/k6f2VgsC_1nz!TH&2npQK+XNb?)ADXc.6}l2L2;28Saiegn^he-u/?W?26lh8|dlKwy83Q$S%vnu8!B-+rbTc&iC!2(y1fpv#`&&M)He*$(US:5zXa*7AR3Jd0?u8?V#oDBlQ|~p:fU#+;29;Jgky$9Q5g2:HGTlf^LFbZdaft~>hF^XT#/hGP9MW0Lz(rv0%)P*8mQp/T=:Q:H/4eC@b*%t?UTSK-v*SOoK-1NSk{@TGbANP9R:Jy*EGsl_n&ukp/Z/Oqu#>Z|@V_fore}J:/o?/UNU)22z2p=slR-m$J`5v@;O}-C}PP*+2704k||MMc,X9SMf8%}D+z3cu_7yO~-WUM$mWXGU@m:M2v-w56NT-wWc/5KXo*@>mr3T|w+9E=}%i}r7ApD$VSN&NSk2Qqt/G9^A/>`//?:kXS{.~F:yS:F_d?z9yZiwah(&=Nx-2O?C_~{ws`=205`>i:44S})Ph?(n`XgG&Bq?eJ5JAlW^tdw>z}`@(|VCA!EW~Gx0cGMJ~u(rcO,JS8J1uJB%rD/A+o9xk)}%q{LfDo{7Cxeae?@9tH((6*{J*Hyc-UwH(%FJM1O>NBQ5!d%GOZ|ZiL}xC>S?WJC`/49+t}=d5,R9c5ES$iXnh@Ps*%(a!2%!#J)Ee6S8%(>X.Zt_M%PD-pn165U>b8Qcb:?9-=nHRLn`FxW1c^;*>)D+,`U6S0/J&6J,u%KZ5s{,8;Q0q=,$FT4&8Hb01hcEZ+#S=5tB@TeHfZTW7W%kS+VL6xpz{%yg/kq=c}5g5vL9&Snd7Fq$QM*x>7_Bh)c3rkyy.~t#|k_N{>=4QXF!fF#*NWhC=LrFvcMm;6`XhW,K&yc2@o`?5~3:-n,e:W1$)Spx#iXW#k#mC/~$%l-L;Cw}eCZ`V2%8;)npwtN%+hf#*;Rkv7Q3$a2vkQ6}&h%{_@Aan_ik#Rh`#5MMGy:sLqAu:?buc6w}r-tu-idvPhvo)_bb5DCA>`9ec8;~R5MN&8Pw3fp6dmHAfs(+B,JlXoM$e2z/p,>tMUEm_FTtmOJktU>wd;!fOzxAFCh8(Sha^Z3F99`bKHf$v&X+:tR)5F#d{KTe{1.QihLVV(dFM/~RMyUf6%pQ,h1Wbq23H4a%LPfFu/JB&(WP+6(CctwTrG$60A7=yoLhlA38OLwBe.dF8{mSEkt$x=*CGWoC%waT2qUo{$tcot?1ga6-P,*.niSy#a)fGD6**-62c5z&Z)Kn.s`LZ{f=^,4`mB`f}hC75-`G6ru7}-Z*glW82;Kpw;Wi@EkompM>*%X}%#g;d}CoH|b;,RV(lgNE$e5fZWufKrn$u@tul-1UiS>scZx2Lld8;b&;|a(ty6VJ,e3ql#Fx/|tQ-NPWTW%XKSALX|}H;b7X6=05!6r9Z-;FzKl%=0hbyP0JGG}tu8&PboOw5f9#UT7hLdk#8zG5k>F(eN;D5}txp3vc=OHLhgWLxWJ5qS1N7%,f-9C0`/1(G`-teaK?(t|@XPK(_M#:`KAl25DlsHrw8&tg?v:8ys2apGvQCGGSvm!>SnAF?F?-3kn`WSyRs+Ml:,cg#}xA4mbANHEJaa8voOxu4HldX.VfTl>/t7r|Zvsm8kqBK}Rd;&t2HD+*Zs.nZ_t$Q3H0V:1q^:gpEksO3cOHF*86M/zyJ}~`!%VdMwAkoGx75i}t@b940U>S6A#;hMy5(n?/Tlk;Cq7;AzR*|P|l>2RgBi*01N:d0E3{B&ZQ`%BWR3U:O$cGqa=MRG=2XE1lfy7v_~)cHxCZlu9+5aO%aX4#X$eF1Lu3heN$ZRi_&Z?q!~wf%eNkHecHR{hq|vZmiCJgXgP$3PtrO%N2/?M:n-PSat9=yGh,`d)B|(PabOZOTfZ%`g2q.TUo+CnmQsbE~c=(r7`(^L$4b(SB*5FQd4t(,hL&fu1%W3_v=&RBbw>>bT1?hA:RBNGf/%=_VRRE2_t~zL)np8&e>NE#vzG(&L&bl7o2?FqcHhJ%}urvov26;J!HzcB4EUN6}:8Vdi^,;9r~V=D6A_cmE;ohgxv7Ry/S^0B76v>MXh*:Fl=CK^$ws1zghbvK@`^.961vkz)!myEnLx+?|OHH!?(@H|1AmEvx+`PoUnNkuB%zXecJxzd3@F`bN^+SHyHP_1;%x.(fn*3b9~EEv/x2dwQvXMc:h_S(ZQ{htFgT>%H@GLzH56+J3Zw-rc{_m3-EZ}KqV%QN+f6Tk1{L#1n5}>+9n8=y(Pg(l2}`:l@}RS~xRN+=&A+LmkMUJP^Fc4JMzbilTB?nf-LFiXAC:AE?n}*~/PV~2L;3:f.HyRZG6vR-&Wo;2wF/vZ!DA41L+*?b^~KW:3t17!~Jo!3&)8U3=B_U-fO;zOqu1hJ#$C}&s`.,GuJ8HqhdC6?_:gVx5g3mk3`0hSTSGqJqU`.7pnuShQ*9Jt4P>u)KAA/vph&}d}D:/oKoP%MDG.KXp%/A_rcs^bco4)`(GwiXykmJD}B;eEne7y-5QJB_HvD9uZldElF6#)}zH,$>BAciCD9=|8c(((#B|V.7R)HMm/%;qQnXcQ9Q8#oh.npc#1}VcB)3iZJ02^eR:!m-&xzc_/n@Q+1STr_zo_)t:zlKUlbisNi|{b,E(qZ}p*?0+4M(MP4JRcRsO4a#KzoWWwQ&i$m|2J4qP/2?&LlV1~sz.k*4)hN:7OB)/0Ca_y7vw8?D^3h0=&1v#pWxAaTpA##-H)C,H~i$AZaXD1Ks,(6n4Je6E3/EzJp::7f{)z#*lBl4n?X)6Z&pB*Zz!:g86+r+,5,g3!F0XBN1908z+E;u&21|eQK{uTK.NsA=&5;7}|u@uZrqKwUzM{&Sd5>>pS%&8O;_7/(-#bS|XOKM/!VEi7;V#(P^b%>T)&vJlN6e9=Rs/l`E7-Gm?Fr6RJyrarTc5>bW>s(*D.3rOOUByN6B`>T7:4_qE*B-,}lZ6vg-B>y#w~{ra-c)1-rrJE5WSZF!pKh>^0>ET,,*rnD*B*F*w=cDL_lsa|x6)^n(QZ,Z`WNRDnc+5^Grm{2Wv`(;|.br!fc4Ubd@td(+r6UNEPyJ.h>E$Rg-{e>#|$NKnZ5zl+woUyH2:QLbbN:D4zh`G&/5CP(F6T2|8Hk~?yh*&G2(,78nAwSrx}ZtXUor!AVL#%#O7n(me#w|WpvD~6n0-}S$mvgGeAM9wi).J8/`*L{i$G/rXxDK$i&e4J1(?M6FAJc1X5)N7w@JzMzn4)/qsee0E|%H36&5KTE3Z}}4%@i.245`a6#&pRO:8DGmcx)E@kPC}y/~c~&aki?rCvU&%y*|M|kJ^gH1%!(3|BneU_}+yeD$^UkPAK$+eqUNRQ>691le$xSg,2lxcE4%`T2L8%}t&8&`-p1PqO^}sD5`+cthT(qN%L9z>2tP_c!CJ&|PWg_q(J(0f}kJ(w1qa~nXDyZa.i+hG(0G(okR&2%HO1&FN>U9GGTgkRMsNECJhq2_Go;vSy(iou:1%lsQRKu_D_>ADO+X>JA`t`uMxEBxAwR~2`kv1bTNrT|r27ELAnyO`5&?.n2vJJTa7i5Q6=@J{6@5C7;lGwuPS{^5>&L6o~@1@?Wp}431S`Z{*@3Q*~)e@o$zP^{6N4:+9w2mw!R59JhV2h+owQR~{-Jk{@?|v`Sy9dtAsFJ|x~Q/Co!8w?98nPb&3@,W3:s0xl.l_h_VB:O$$4=`)U2X~+omLnUdgEPmv#3=eH(:T8(1B>b4p5AMLx%iz6CfLU)xFkA&3(qM`xU>rGPXH01VLa`g*{A82tod;$!dHu/}b{X~oa|0hw8?Do,.#9z1Wqw*QuD7HC4iNW/B8dF^rZsDv7B{;n~pdC&id_S;7`o6LUpThAkz%QzFMrg63*xV;O3b%y-yGw*&?Lg^&f1=~hFi`Dux!.:PUJbv2WW;dV4GWVJPmiC4/J1BfpS}2-hMp>k0,tD3pg5Udqkv~op5UO:=fcsUvKu2rh{cerwG6{F3X)QX{?V%uC/Vr_Z{aG,RUvDsiC:ZWEuFAS!Pd?r&$#vhNP6w!}7K{A8}MV!ANntu)Q9(L`o/z7wN:V|A*PUMwqF,o)E/?5uXq6&bT/4!g`,8|S6`|dd0Eh?JX)+m2vsnRos{SQ4&n/w(AZtJHKDEPZL;)6m&ad#,JvSr#-:h8P#=$i18-a-iNo1!@i5Fc,XAU(0u~1E`y@Lig5GH//bhK1p0Xg5G@.x6*93twi#|V2HM{a@Tdv8Qn)1?^Xhwnpl/A*x74:Ssu7LK`Au.Q!L~vKvzOu%Et(KOGF}&y~:TGCR*k+Xp,$a-KhRwBdZ(Vaucu:#mJVqVi6,SU;qonFX*Oq,E:xtOo`{xQrqrSax!5PD6zFyGOslE8reTm2geJ*`?lg2W)R=`?$,:(iWzC1C4lTaw{vuc+BtaCn|cWi!?#yz+Uv$T|K5U!vAE_|!&`36&MeM}(QlrxAXLg(@@U+$F}~cS&bdqhi^X_B{WFP+W9?,)yu!z:;SnJOP_ShJn35RQqQx5.lsJ;y;i;&t3BdXl$nTft1XKhrB3nB),7JC5=,49hi;wJGAzT3Z&ix:%VA$`Z3.W#=3BF-}E8d6>x&AP/npe}w%.Fb:pf1Fn^O)m`7J1%{PCaSGlfT%s|?M>>(o*Qm7nPJZmd;*%3*h=9uStR~_*7{kV-GieWZGvtQX|WUc6AM7i?7f`7;/g2Jf(=h+WQuVA@~VZ~Hd1C~RfMa%}SS&2@uEtb>cn5.u~(|DD0yPy{QGs=,7l^5R6F^|QeWA6?3C,MK|KC%7HlwAMW}4pSRyw#2WuMr6Dp~8!`Ul`izJ&.{Wi/Fn*;KlTktQG{q>RPEW?/L7Fcl6rzDd>68&|D5=+1z&d0Q&,-@en8rH/M$4{zH6WMREA{lB:4~u!wD5>V?kzz;9CsZ(h?SyL|`6blpcsB)%Qa-EsN6~Z@vAUro61i!GphZOm6K>J/Qm(hG~@O#Mhi@~&1HU%F^JVB:U8?p5L3N%t.@uT-nDpT.aBN>Lu+k~+t/7,obE1,^vL`00X}^p%f`hGs&kK63Fbk}xZfT!Rx0h~E!JC?={r|Rx9e^R:SyVwNHwr:uenf,%RD>/~R$*ug0*lV>lf_oP%Prgc^U-wb/@ku%F>3A~mipmyy?tl*F3+y8),{.,k*!|AD1X15lX5a{ZFpJlR;8X5NCd@E&J_(Bf|5xfkl`lKcse6:0i8E_DO1D}xv4s;~1~)(xlb6Khrn=sPMp;fpNun$Wb./DbDu(0;Wq`/lDm~z%-aF=_|hNfoi6{}5)sv);}}^ohJ~S+8K-do796^rzmMNkhRV|OL8=(h{5=yAd;*rE4G-:7VrHl.f}cu+RR;)zgCQm.0Go)S?W/ruhmZhhFlbTKgrh=WZK^O5f`P!w)U9Z-4}Hfy@g0x3Zr@;CBh7FKag-$UdHwoq+%o7Ohv}qv>?x~9l8W.OP/~_ZihfHKo~huF@#h)Tf>.v~5PrM87u+5A_$C(siJv2UExP)E9#N15XQ{TtX4ykpE-=dydCTE.9mg5^_XX#QgK@;M4k7;nDw;~JMza5w6rDVg:)ve&M|Emh,T#!;Mt7>ET@C!El5*TG;g--kW56SH_|y+BqF^:??aMP3&>&p,bHo#gn=Wpp:Qt10~9{r?&{*XQ?dF*tSpD;/h!k}yDcd+bvSK.i|@nX!ynEXu:%4{#=$FZT?Hr+si!UGFA$$;=|:ypG`Tu:g=0`1@fB=X&HQV=4r-fWRPlU_:gdfx3C=%K#B}$t?--}5~3:(7yzQJ2mW%*UME=`#48Qev#fM4%(.}kqO1rVoFK@qw!~G#(GxkO#.(o:U)EKn^!u9bE|wp$$>$QzE-~|^~#2f}RC=/,@2xegQ@{aD_+8yWCy1%S^>Z)&Xl>pqHD+cV?h^`E5h~b(g2Kb|RV)%tUefiRo-nM2.g?FE2yHb`|Ea~WKvtO/0CL*3f+l%Hg>>WJ(Xt:TCh}QT}T:JfQp#hiyEOWB97T}a=H%X?W@pRk0RD@f(1vi_/$$^$vbT_+oL,J=i^z&>7o/r?3.hL5wKZdzS*&,8Ommlfe?uwpivM+5-QfJyr+AWS&A8e~{5`;zz-iSGKZT4BwvQ5RW,VO2%C|bug#1S-Q|KStr`W*iOhO;xVQrH~KWhEG~4hOk1wEJUu@*B-bx`S)D:$0e;fu!xc^NC&PwS$JS~w6(28L:o0cmp78uU4@;{5Q{$#zhAo:G-t`kv{tkChq`DJ^}@w?^Tskb`ao)=uRTK?{r:)PZMTS}dd5BG$SX^,P#a=-_hWpNBrbWs_~V!xLcRPQs5D,J#W/S7DW_u4V>^adcPA*z+UK}hMLy)9=t$`{gEN>l^z#kvOcxM9Rs~?V-yT04Me*y-6_c$RSP0g.|PCp&1EM+!5$i.x/#|hQaP8`U3n6{$NvJ(vzKBF>0Bov}5!/Mn:b>for^}e&LL4g#.6GftCcL3z+wcvQ?DA0J1ZDUZa_A`7cPpw=9)2A@-2MW9xai#c4%hh,c29~;>Z&=|;f6EkL/9c`9r3a_ib,CM7_&gX=G,azoGv^pB;~Fvcka?#Fx~46T&rs8vU.lu47S`iAhN*@Gwkv78AsV7qo+mG+s{h~/v2J0/W}-4G=7v/*@9wW,;WnF|n=&8E~w*MagU_tMenq:NAxX6zKOmGz1S>z8JMu:4mto_;m$c3`Fb`1|zQZtDCBmU&UuX_kCMigSBCt)->?ye7#gh6%8:l`uQOUu{|LLBG_Hk&DCv_&${V!2r@V7H-g3oKeLe0dE);FkhS/rh!bnLuagcqcCq5xl6%O$4LTx}~x3Xrk`6FlryO2zHlb4{Tif41?)3_h.cc4(,HxO$ck#yvF@wK|0Ti/8V|s{*=f_1s`DPZ}@8NN/xpk,hH`OnOO6}+{o_@P:H+K^e;fG$/}Zw?/XyUB?.*2S:k)L`&dm,i%3`trcpwMpe_3+0,vpi8=#4%%8EumU~?~c4o(BO7nNBOmBKKdBA^zhxo.K3#JS_oHX5V?CM.WLSHn_B03ut(8!z;q.g~l71&bGn?.:&UVp:p9y:@f1QN0$U?3Z2(V4yk/6A16?L&4++.{(pZ(c1,L{TFH|-EfWS{V85CPghNA$qumE`-f|vGlnM(x*?BMT(MvX:c(BHeaG=_:fGQ-HmRF_4t;U=n*_/`QFgTwNurk&bLRgh>,pgkK8{bN~9C7|JT`qbn~Gvo{&nD*4SuGG_c.%a_Oqf*S-:{bt%/75Xt.3@|QR?(t%EaFk)!^)lR!:S(z0paDuoJ+BtqNX-C3P/%Pz0uS~v+l2nt!N9+=hKbm?9ri=a9!ki+JDQHKC9$|TErQ+pzm3c}3J6HN`m~yZ5e_F#S))_Uw)8b%!ddEuJ{Kvn.K|=y;@3HwUZXhqO*|{drMw5b|xNR~gWPXHtsKuSEg.wE8=AG:z4}p:EP1sX8i2nOv+GDqa}J4mDSvLvPBxP1=d.Zv83qBaz7s,hGW5^J9e15K-MmhKk&d>KiO#,@RkTh)%9PFyg$R?zrH5Kl3f2vtszUe$~b7mtVNTO#g8}C.3H1W.(GqH{(!O|n7wQx1>k=??TO7DD4Q.(kCu_:P=B>EO88F>Efn&#}{e@efre3T%~*fR-B(Quz#&M~zTuvN!o&erzBFOga/CES8PZ8Lo1v/);cF@3;OxGua7il!uW75X|dffZM;>.m?gCVvmh8yp`T@!Q{BQNR=|LX;7^tFUJUNy(/bDv@dHysN$)4uQPTDmW(=L?Ftt;AT@>$0ul^)t=r`|-0yOWpi4c3$F>ttE|va{VX}&$:MD)EbM,:dnJQp}HHn1Oig$wHd.aWSZ%0k9EAP%wkEzu5z3?r(sZ{X1=2J_CumQWXm#;UpqHNBHF`K5s?e~mJKQs2y`-QKLk+3`4Wy:=5lOd,zc#8CCT1;!()Q)=n!XaFnb#.i~;`Edf;J^cn}f!.pStd3`dt%/k:1WSR?40RAcCBOB3ow!m~0=%z~aZntVd~3a8.4zn2|nRc$p-LAy#/i}uLctnBdGdtkuCP@L9E0ziOO5_VQ1mX1fB36D78PRrub7y$t2_t,UzcQ7,KTL3i6t>hr/LRKHt@5)skfv*CzUybS,+K/PTAoX|+cn}%+H3rSG3Wrkn7PtQg|-_Mts?m^_|3.{qr*O&1cZ8Qp>(UF:$`f4AXC-RViZ>dwdH}bz#&w>S?lJbCSO+.M@%Cmk78b7Gip);L{7z{$#P2kN.k(r2fDeG^niZxhtGWc:p)(LDeJV(dx%_!7KGE(Kri}5sn{pF^iiachD?K(zqbboq}x-JB1SbwqU6/H69N95^ycp-{a,D{A{+F.yQDm~0U&{h0lS{+22zF05yD%/b_hDs:;l;e~p5qS>3e3b&6{l)zQ/WoGBrTWcl-aDa,NL!PMLUJ#m}d.7/,K75DgD?KT%nm}0{4dLGla#oP!+c}04Z>&Z/yUaTq94Q5KQdhmr4^LxHLi7VZQiWc=#fo!##U5/1|QyFf~37#WXlX>P@(}N}RaJ6XZxFV4inRHM/!mw*dbBxJp!!4dm_2^7/V*2%naM:UWTHf0NHU;:b_Nc5G!@@fh>x=_EUm%>dLSDB&1%3ar(8k*W?5V3dx)QO!e%kl*!K+hLV>rN5U(AZM#-;x4gP}gD0~*dF7=hs=n7r2{-zf+sP5Km*}7?XBOA`U2`UbWhhc1S;;WBJU}L9&RM(L7lVBpC+s$A,ZF`qfiG2#`+g,ez7`6AkUvu8knw+9pxwxTRm_yLnASbSow>rbtOg=@m)KWQ@DcSmMsVbUEnEZaQaV:7a+>caWhL;g*0iD0oSQzeyz13WWqD=&Q@:}5DMxoOhHF0e0$.lnEs>5Kg2|=4mx|cXP_!nQ$7WtM~^%bvfWh(dp/AwwS!X1(FGM-9UrZuu(Ro*Tq+oQgFpwci+7^#}K9sLUZ$FCEDiBJn2U9wm}>Z=b`e}b`9$N0bD;8}BMZ,K{M4SO%adha.PnLEzpNhLhhVs0ka^%Fy*to:zQ/0_CA,LyWFzoz.=a^6%oXohB?h*;(-R3m?w,fyoDAa|_zk=kF/|E}$!aDt=nqK+CRJyR^rE-HS)p4aZPqLH7E_`22|lS5.,+#FzhR&+TTf,W{X5DX~&>)xcb{Ew08le&/NvTvbn&u-QN5Btvauak`$.s|J>*tr;@L{E,JgiGAG75c)3^C4Jhfg*6Dv?ChS@`E|wCqS&nqxv%q%l40%^o;k;GGTm!Bt%?WDnm?JNc>X~VcAZ~(er^-N7yaz>t&(p3;g2Pf.Tb3S_Qqse(7FN$m,9:Pqiy@5z#)!Hi0TQ1mUMh:Uel+E_SD3aJoNei)4v_g}c^,-@`{-)-*q)v891)vL1W1~EXAPG>1=Xa_Ta;H|#~eHLU+JS,pU/GlMD4)oSwP-GcMZ9v%aA$Mb:XNeaJ;/blt$hwhkXVV5m4E3>HtAzGblD{Cp%xKQF@*|$A~&JnW@a055oX,,Sb~CpWv9GVdv>,2zK6p>l%(BH8,;ox#D_sgm|N`Qs;:}*1*H#_n6DzdJArfd+%2=5X99dSZU!>xopuH1H8p-BaWW$ra>O,xTsP}lf&T:Sf1=lkF7h:s-RgeHPCiQfi`goPfON!OWt6ZQU|_;.Pu}U:PsLl.gyv*{44drJ95M|N`}mWFulS=3*uWkA|SATFy+k3amg4a(MUwr>9=edh#:q%np@RaNaN)lMc6>D9.c~LK:EVsx#WA0J$gMFZx?_0J/ckiWw&el$qNz~-/4cW>0E!ke}@:Hv^{k(xx|_NRTz}Gw~)fO*V(%fuoQ|@@dx+AHSx.4G)n}+*tr{1#Zn;5m?9Gpz2%:cv_yq3VLyqWd/Ful8GL-v-Cz9_2H7~Tzm=+)->J1M4%vJyN=lStZ33FE:ydrL/VLA=-v*9u`2&5UVm&$!TQgw>A6SbtdLgT@.prf$b05&V`p4*!Gf&e|yxmsSinAMFuPn#=xd;!RtMC9mR,-Pv,KyB2qh=xhAmD-n:Jobss)5)/GwesloCW:&>WyVQE~y,;gPw,xr7-*~;q5_cWu#~#+n11@V3C.1#b!(E/QBA`c-:JF!g}l?k*@nVoLWimr6)vq{W(o=`9Mn~aGKQSB.DChzy0sFfLNE)A%nTENgv.PNtGgeyxo+NrV)@^eJ&`Ca.M6?cH(7fEfM,ivTg;X9Zh-wXok2gte3gxE}0bhnCSB.k&(9i-a_qtd*so(T{_6k,1KodRXZ/@|n5&T5WFmNtw4(p$xQ2.teD|%f;ioLN6E88tK!y5o|l*oz/UUW*rqcwxzXT|MWyi)5sc@=c:5,wmikoVwzkXPSSEafExz:VkBqtfl&ryaaZGC3&5id=e0f>6`gF(Fnw/4{Aua=Aia!R,T5kGJb_Mn|G#8TDpf&G>S*W:;qNyGvVf2LErF@:Be4t7dHg-4(f?)P)w3eUGD6n4_,Bl>+VrmmD#40&:=5r~cdEh%.EX8Q#>7TE~LA7JJ^K1xAEW,9e}`w/PxBDqhFO0q3s`@sv*V-klsh_GZHyd)4WPrMZ/):dQ.z{@XZF5LQP}%)d.uA#Ppi!F#}H7/l;~`vWm3#58/^8&l1@H2t({TyTZaHAGsn-*9|GoA%04C9,c>_$0>H*}PSHhC&EO2B4&M-Kk$(uz?X_uQ^$4(`h5Om(o#ci|9OE~;y#br&$=RZ)rMNoMW25!u_~sbO}51g4ie)$sPl0$7F!nqAdMfkrSW%;UfUdf{*5?PgV5Dsa9n_dWcR@&Qw8AZ=&,$!UuCTt{ng1r!F,X9Lt627#}_0BM|4+(@zK-9#Sp?UHEqw(@F&MX+0MH2bHwGkM=9vk.qE>U0exe,y,!J9~5yhSg0NP`^k:5DR|Ewt7#kJE7D67{sRxzch6Pu(Wu?EFeep@od^!**;@v#,H*C&b#:B>Q7Z}ak;9qK-HV1qUEBHK%;qol8cm`VR|NAz!AKQDy(E+yvF@bm+S)`Wb{WlE>gvXqA%@H|i7!Z{SBl*i~V|SFW_`X60FhqRN~;TluhLhRKw4naD~w#=WM#^C9REbM@S)Tt@|9JQl!Ogg&p0nN#y>CFM(*zUM;C0{T-hXK%KoJxd*e{^CD4dp+!VFlUSmE;>-3v^;dX`v3Pva$qv,Z=:;R,X,19`(RXJFs&ls+BO5^#V1)`DL+6}79v|fh?28OTEx}sE.;$U%h170ZBZ^6=kA3%pfCh+uB@$rpo&.3P2H>um)cHJCA!t^/B@9tGKXTU4,>BkO:?L!5N-!v{:-@5tJ~^L&(T4Q%$K12d%|s?W`Fs301T(4|1u~pVSm}V!/5`q}%nqUAC*pbbRD?QBZUWtwuhP}M:Ma70E7FdJ,~krqygi!kSaDPqkRhW+OwK_P4FTKV(W?39hA&:oQFcO!J1DCqdm#Bc:|f|DGBli+lJ/BvA1tEeUB2DW48)~TaUrty,/#u!vA/Pa~-onJ5aB@|wF,=1;`^}mWnACOz/sG?z)3rp)m-9|o9Km-,p6>Cc1O2g{pt((~J8`J+D$31h~#B&bO&4Uou:(k2a;ms`@d9qd%Z2a8es?bS>o9m!uyeg9Q2Wyk7n!2W|_f5EE%J?GB!v1A>wV&GNMnpO0|G-NkPDWLiK.AH!W=+6$t3$1H:vTAGz$:x`d@|{l(.Xkf%AJ82yPTt&qs:Ub(u>{Ph&mA>B?>T!gl5d7t-BbH|2zFr$w;:-0x|`Mz*SpBqaB4W6i-Sf9D2~l.)G~xpf2_X=}L;CR6ow,5>3Kcr=pMvye_O%BwS4ao@1GNQ+G4!+R3gsk&t=*hFATm5Ue+fy5.Sc0MmQ7W=O5A+FVkpO}m`eCM)i>ZWV;~HwX,MeQwNDmM-w-|7OFkzenl*Pccp=N4$(W}>;TS?2V/wd%$U5fE(sCg_svNB8W*5-O5!,GeK&`SaR)oDHsNsAxnFAA3``f81Z6W2~GHDk6%E(z{Na,e4f)zcMJ17z+(Sh&VbL4vV/fqlEdzJN2|_CU`6%X2s;RbtdPyi-Z>W-!`?Jfn,{ti5_lG@R2gmh3Ou=MsOGs1TU9=,QTL#PRO/SRS#782o.nr+6abd{$C_}!M+HVPH|4ed4v,GwpNU{)W-C2Cr=-Qp^&>!$q#1K@XmnW3CU=tMp|Z}JF5TlK@3eotJXp9UxaUP:1&|b0sMa@Bb?xr#0D$+mm7mDUCDb7z1:*P((`U}6tne>a^36RZVlR(scE!QoA2xkSl3dl*&~G/GPOo=13n^={i/i06s^JJ3@{LfFdRKuE+8X-6G%Z~wGoP)q>XoZy=MXR|=*|Sk~__^d~v`5la+}CDpC{+$$7OFc3XS}*3a-,M_M(*_f4yx)/{b)hNJc^&-~|gJ,PT@p(Vl|-G.KS7*APpKvo4QWt;}vG-_$Z$zmbHMPXZ(5tUCV4)wKdEy%yu,7}:`y_mzS-W*^q`VOG6qVoR4rb,F3:^^CQ7H?$(M&`&dRw$Pa(3rZwT&W=,Xt:Oh_@?wy!E>l#5WVtfbfGu{nGT!B?J8O5f+HFx:swH6~/OagT,F)rH@}LxHB)}R%f/t?5._J}xP?;v)2Jf.#uyH>hq{^|~zc3ft{s573;&aJhOsye9ren#Ghmr8Lx8(J!R|ob-kF%!a_Uk,fPNT5*{/|7sh,P:43W^ns?4$_:c+BJ0!1A/DX:%o(rHzJw1XB}!TV>CP4M&4E4;g`KzG=R=zy7Rp_;QOG|QT:70+#e5E?/8Wt8-1B!iQ@f5!HnRa2v%H5iOyAZ,kT&z1Pm|xiW=vZiS$@6#KX~N:4*yZ0O(gh#m:?)(zr/^U9BR)6bb:nrp/z`pCnJ>r`sUkgk^q&{m)tzZ?r^r`z^&|Z$-Z{R&s{+CPXntwo$6S>h5;z;y7O7,:`cMs7F%`+y_+lR1OSsguRCg_xzN1sl6(*S-;5T%MS$MHF`7F%As{J%y5::{%:e(.`-ZQ:g>;,bkqPR08^p^:#v&Gs^T`8&S~)pp2!wDTJ`3{93R&uZ*4)$kLD}?B+^Mc:DiA+~Z?b&66Gbv8~^eCrD7r8EzydiuAVZrPrT,U1|!xVKWMQ~0_+7`%>z=*;1/9x,J:o^0S>lb~b1O|JDvoiZQ(Ge-i^/c&y?m^X(gq.R!~hOq4{xA(&sC=U9wivHHQMB;H`dggOad:1kAgGhr4@22F6E0seXgpV/K*p^/|zmt:~x=FdTiRA0Tl#BS8&!:STWx)$`5pLwdHOQ4?26J9P~_?xJq($ZitJtR*a}!+!UyTOl/t3*(@_}pDn#S+:r#KOar%y#mcP0=cA^W-&z#kvv`)QygC}c~B&(Ed>0Hn`kPS6#su94RD4{ZV1w1zCF*dsR_f&J:Ll,Wh}SR{7cl9SC*~xXkN:Q$J1%?$t^%9cu0oM9%R8JAtsE(h#6/tsZr(&AsSb!2!-81*:T80(V)3OSG-4#L/K-b0g5X}D{Zi3?U*Cvp4>4#uLwrv=7a;Mz-K2=+bk08Z/ip@0iL+idH|Kr{y@?^*,Q/vf(`y.1&t_Xsx1~uiV7{C`~g3p-pKK~+;VR{O+T{W/GM%nANk*#%75>{Q846~pAU?C:art,1@A=fXBJ6}nJ8yze;Kk`9;`}+>EHo33n=FQ;*aFtdX+UJ:Nb0dy4slBm.rC;{-gcHgZk>gxRgy%>m9#BT^u6+kw;p3;b8gQaZf;RzOJDV$P%Grh!}fWkww7,WoP%2sA/G1m+e8TF!&WL%V-pCa.mAbT?^hvh?U,UfO(PxgxA}?4l%fBM$tx)7|@9#nz1b7dPF|%:Z9D%?%Hwaw{/wc)v-%n}t~/+CsV1$r)OcGn(QRC0BTrdG4-vHg(+!hAy?ho9k0Tw/m,v}G/%{hS&zPKH8PDG4qimODy9,zHm%ZhgMxXS`*~LDc-4W9%M%!bQf^Z}#k?e^Fuq2E^V`/?MM|M(gW*3}xoQTelnaJ}E!wvRva!t?aEen%aE00d|S7-FDs$=~#|EN)P!5bP/3nlVHcl+T={gh|Zh?MbWH~Tt^W+BH63rUXhw+`e1Pz):6_a}M1BLQC!R:UER@m%/*S(Bs:e}0}xi5!J0L.0}26,StakD(iQ(+ZKK}`Jh#4VU&^S(h%6Fr;m-BKJy?$?3)WR>=eT!)~i=%!ddd#*/)%Emk;q;qQ1uJ#oC`9=kgPx.C&VUp?6z^sX+eXu~Ch!+W7@#0>F%{L6(f}oMae,Dsp(W}x9p%Fx^%Zy}~~_}1RV#Au`4/4zoq$4&JdyZ0K?ypcZa`B7hy.rhy;)VB|HH8(qUe_N2az/t,Ey9Pm!6(xMtkn,g$LHl$#mrl)SKEhw1(^qJ=ebpOZ3ezEzbO!PnBGUq5(}8f>@-5h?s%JOU:Mq{7Sgb?RD75bF:+)`Fw/9k}f({n.xX$8/dd#xa0Cv5mey-BE13E0/)OZ@|Z2J;PcA(nA~M6`1x.7$P{=WF`g/|sqw7&Sb?~B&m%EP=.Em=niq5&l2_n&q,B4}Uy=c7`A(ZTv8edG?GNV+GdL/uno6b*Dni?|Bi3Gqfwq`9Gz&%D9PKpNomFLdZRoPb/gCXaC;d3nrKXP32`D:TWx)~RT@E=+5b:?+_EP``M{DC&}2;MC&a6-F#)-aCn1C6DN`)T}2i!:-_vqN:s&/3b~-iw??PD1}{yue=c9Nx43JmN>)n-9S~Xg*e}8LQizEtnEk/{dodX5;So3nu;&LxJ!he{d3ZW`%hp|u#OGEP?6nO)k6f#:,Km11h;TVq6M{Mw?n#%9b_;tq~5R.^>5{,b$!>^((J$/-R)OPUC0/nwJu8d41DB5n`dQh`-:3#gL03m$~n?0_$@B)lsR8/(gll~#V8xp.HS7-G7Nhq}((}B7s?e|G9b7`arSKW|^nhq>b_}3&-EoihMp-Nx?aF`4yaf%{;ZDpNExMk3oztG&66v``i`GUa+`VPBT{|;S~p.MS=pKP(|$~Z44KOUcWtiX4fb@OlBs3E31FD+aKkk1x6LdBqu&aWJd#;Gw/9UfcZqfzSoD$}*zBrgu85b(~DSi={.)^NX{{_}_9ugUs1s^A/R)0.uZ/>iJDqqb:C*>.JuHFv@pz{+9=NP?PZwZn!kt*`Mzf0Q1tkEo96~#HhP>XF8BGv|Q`w9u#^G$#Olo/g;2r@mQobK1zd!>%U_?Ju>@RLnFLp)qHs5wf)G6wePMl^18^WC`SDp$dO6WbWfT!8C.76!p+vU54@K9%&,XS3ZfFA{r#.GFUJ0BoyqZA8?1sXZN#8_&aZWH`{r=8Ekmx+tCO)w69A:_`S>`B:E=uCz*C&EnEkM22zV)(7`FAcky.qWs.7w2XKG}9fcyOA.c2Uqmdp/QSsg7(tnG?>CJt>=1tG7;6B>*na{5>-lX&9rmm3-FNtQP))}?u+Vrhoa,D)27_/7mo0Ao~~7eVT1v$nZ2cxquc8;&bdh@,7cEAy~qiHZ2il_-1R>2R6`XndqO^v7ih3P,NR:7wZ-n3kZEV8UPaM2E^+/WFTcBD)T10%xZ@x6XgxT?F9za}r0~|N/E}mX=~o~wefK*&WBv4:kUowL$NOMS5?t*!BT60hi%am$$+?s=*%TJ6@gs3.zN,sbhxA6JO*09R3aol-~tF1%>f%UG$i-$0sGPxFJ2yLwrr,ZrJSct/=SJ@C+&OE(Vv5D?mZ|CsE27yMs.bD?xhz@K+Ly6K_q7n`Nrr8y:tU3H$Eq:01;!&$9/}D#yX8`1X>FSk?fp!?7$}>{XU?kRM$klD^^rJJwJfzVgdC&3wGe?B!rtlwd`(~b#w%M.14*=svz51CU=&(8+wEgrx,{hfKzO#h^vM&hxP2}$Nw;,.?3fVH$yrbd|uC2i`{9f!Ni>m!84/MTN=(QSc?yP5qNmR5vM,MH5#bQu(3Un0#~!%KbC{-KnfH;2@!M=tgdTLB{1(.D.ENd6!Ze0tvR~4H|?Bo*9FRAi*KyFoZvKsAKgUEfT5JoxsydH99QeT;.7&&60^+7QNK/rq9nDfl+v,!.stt_09.m@Zn_-d{w{H^g;Nkl;>cKM)Mb=3$DKf_!Hr|7mzNL>O&`WTE}?dD(C>Zw6S1>+21aBu^ccE=lZ?14-iDeQ*7TJPw2qAfs9VMnezn8Hu#|6hauiguu%mdd|vm:Pn7dUyhmJtxxKVH2kd5`P*rP2;@pni.?W7cr9Ct)QcmEs!aez(!$E#CQRx2wuQ9X;,N)GtudQcy:+kL=OA$gm6X~&8}x`DZDktHnreQ1,%C>E(~o-zigX@|,RJAs+P;yF/c$L|#ZwF`#H{3Ut~&c~GVDs`edBy#*&QkV*O>hukl..8l^e!vWk,B2X?sKSf})4Rp2$ok/{9~?6LX_O/%OE%w^9-Gh6_C{Xz/qy4&ywd{g:hZ-)d$vk-l$9;%Dg3c7A+~__V58}/BDrXNp4~30wF_eZ:HPJDc%&-;~1/8qw+Z%NG}&HZN@7l$ZQbT8wD_h**zU-k#tl`/Nk|OxN#=XlPu_6MFg.99T)a/}06OuR-u,37A9nC-WhlpS_tCyR+a.#X;!Au!AsfQ#^9;x0rv,}tdF>6G#:2n{0sXQDc-,lX}i_X:#ZGPM!uDT.?Tiwm5XE>8)OH=kEJ&gSrzEb2>r9?Jihx5*~ors>b@N>AkZ{x(kL1Z,ih2*`DQTaLHHi`Xqg>%MO%k40:`q2|V%V9%:!h^FnS1gt(0NL}gs4rzMcGPcKMy{zF$VcR%Seywk4-CM!TVKO^FD*~>H7*K5Z{?nf7e?tS+D)N+B8bnQ}:n~:`8N*t~oJmUcw|Zf3x8Rc+5R|tp98^!?cMO:=/LWmD6c{UHoS7}7%gHM#E+.1yh)/dkhP+Q%&eOV5,yZo`4RF1N!cvMp-2t-^M23x7st!q440#1w@(A9E~)x-iBsbZl-2@XkxX3XcD1{JG`OK)FZ36g@wmg:1~!hqSv4#sz)cX8+p4gD;6@y)-dD72J|sSLQrGSP(!&%lkD_fWfU}pwrGU}{K@Nwaa2nTNl:F1;e}N)hWGE=F{a@nKdMc7G&J?KvGD6CWU-C?v0QgR>{gt+gV@q=RO!}>00max&$^&V~9`6e%:mJSr~E2.s^1F8n{7=0s3srpw}.x_c;As0d#s)oA&SL1au*N!F:8u8Z#7K(6r"end;O_lo[166]={}do local function l_lOo(oOl_1,...)O_lo[107](oOl_1)return...end;local function O__I_(l_lOo,lO0Io,...)O_lo:O1oll0(true,0X5d4007,lO0Io,l_lOo,nil,nil,O_lo)return...end;local O0Olo=false;local function OOoO_I(II1o,OlIo0_,...)O0Olo=false O_lo:O1oll0(II1o[10]or 1,0x2c6b27,nil,II1o,nil,nil,O_lo)if(OlIo0_)then return...end;return O_lo[141]((...),0)end III0_=function(OllO,o_OoI_,I__1ll,...)if(not O_lo[139])then O_lo[139]=function(oOl_1,...)return oOl_1(...)end end;if OllO==-584 then local O0Olo=O_lo[131]return(O0Olo and O0Olo(2,O_lo[5][4])==o_OoI_)and 1 or 0 end if(O0Olo)then O0Olo=false elseif OllO[53]then local III1O=O_lo:O1oll0(nil,0x2C6B27,nil,OllO,nil,nil,O_lo)O0Olo=true return OOoO_I(OllO,O_lo[78](III0_,OllO,o_OoI_,II1o(I__1ll or 0,III1O),...))end local IoO_=(OllO[87]or 3)+8;local ol__=oOloo(IoO_+9)local lO0Io=nil do local ooOoo=OllO[8]or 0;if ooOoo<5 and not OllO[28]then if ooOoo>0 then local III0=IoO_-(OllO[42]or 0)if 4==ooOoo then ol__[III0],ol__[III0-1],ol__[III0-2],ol__[III0-3]=...elseif ooOoo==2 then ol__[III0],ol__[III0-1]=...elseif ooOoo==3 then ol__[III0],ol__[III0-1],ol__[III0-2]=...else ol__[III0]=...end end else local oo____=OoIlO(O_lo[5][1],...)if 0<oo____ then if oo____<=ooOoo and 4>=oo____ then local l_lOo=IoO_-(OllO[42]or 0)if 3==oo____ then ol__[l_lOo],ol__[l_lOo-1],ol__[l_lOo-2]=...elseif oo____==4 then ol__[l_lOo],ol__[l_lOo-1],ol__[l_lOo-2],ol__[l_lOo-3]=...elseif oo____==2 then ol__[l_lOo],ol__[l_lOo-1]=...else ol__[l_lOo]=...end else lO0Io={...}local I_01=ooOoo>oo____ and oo____ or ooOoo if 0<I_01 then local oOl_1=OllO[42]or 0;for lOOIIo0=1,I_01 do ol__[IoO_-(oOl_1+lOOIIo0-1)]=lO0Io[lOOIIo0]end end;local O_o1O=OllO[28]and(oo____-ooOoo)or 0 if 0<O_o1O then lO0Io[0]=O_o1O else O_lo[107](lO0Io)lO0Io=nil end end end end end local oO1Oo0=nil local function O00l1(O0Olo)if not oO1Oo0 then oO1Oo0={}end;local OoIlO=oO1Oo0[O0Olo]if not OoIlO then OoIlO={[4]=ol__,[1]=IoO_-O0Olo}oO1Oo0[O0Olo]=OoIlO end return OoIlO end;local function I_00l(III0_)for OI_lO,l10oo in O_lo[89],oO1Oo0 do if OI_lO>=III0_ then O_lo[46](l10oo,ol__[IoO_-OI_lO])oO1Oo0[OI_lO]=nil end end end;local lIO1l,III1O=OllO[84],OllO[38]local I_I01_,o0O_=OllO[66],OllO[12]local OI_lO,loo1Il=OllO[24],OllO[47]if not I_I01_ or(OllO[78]or 0)==0 then return end local o00_1=O_lo[102](I_I01_)~=O_lo[5][12]and O_lo[80][13]or nil;local O_1l,I1II_,l_0I,OoI_ll,III0,l1Ol=1,(OllO[42]or 0),O_lo[94],25,0,0;if O_lo[152]then III0,l1Ol,I__1ll=O_lo[144](O_lo,O_lo[118][33],O_lo[118][34],OllO,I__1ll or 0,(O_lo[95]and II1o(O_lo[1_26],I1Il(O_lo[0X6A],0b101_11),O_lo[95])or 0),loo1Il)else III0=II1o(OllO[10],I__1ll or 0,(O_lo[95]and II1o(O_lo[1_26],I1Il(O_lo[0X6A],0b101_11),O_lo[95])or 0))l1Ol=l1oI(II1o(I1Il(III0,29),l_0I,l1oI(loo1Il,0xFF)),0xff)I__1ll=l10oo(OllO[77]or 0,1)end;local O_IIol,oOl_1,O1_I__=nil,0,III0;local o__lI_=O_lo[166]while ol__ do local IOoI,l_I0=III0,O_1l;local O1I_,oOlI_o,IO101o,o_0o,l0_loO=nil,nil,0,nil,0;local ol0l00,o_lO,oloI,O10lo_,lOOO,OOO0ol,o1_I_l,OO0IIl=nil,0,0,0,0,0,0,false local o10l=nil;if l_I0<=oOl_1 then o10l=O_IIol[l_I0]if o10l then if o10l[7]==IOoI+O1_I__+O_lo[53]+O_lo[40]+O_lo[96]+(O_lo[69]or 0)+O_lo[118][39]+O_lo[94]+O_lo[12]and o10l[9]==l1Ol+IOoI then IO101o,O10lo_,III0,oloI,o_lO,o1_I_l,OOO0ol,lOOO=o10l[2]-IOoI,o10l[1]-IOoI,o10l[10]-IOoI,o10l[8]-IOoI,o10l[5]-IOoI,o10l[11]-IOoI,o10l[3]-IOoI,o10l[6]-IOoI;ol0l00=o10l[4]if ol0l00 then ol0l00-=IOoI end;o10l=0 end elseif nil==o10l then O_IIol[l_I0]=false else o10l=oOloo(11)O_IIol[l_I0]=o10l end end if(o10l~=0)then O1I_=II1o(o00_1 and o00_1(I_I01_,l_I0*12-12)or I_I01_[l_I0*3-2],IOoI)o_0o=II1o(I1Il(IOoI,23),O1I_)o_0o=(o_0o*(OI_lO%0x10000)+(((o_0o%0X10000)*(OI_lO//0X10000))%0X10000)*0X10000)%429_49672_96 oOlI_o=O_lo[162][1+l1oI(o_0o,0xF)]+O_lo[162][1+l1oI((o_0o//16),0xF)]*16 III0=II1o((I1Il(o_0o,(loo1Il%8192//0X100))+I1Il(II1o(oOlI_o*65537,O_lo[96]),23))%4_29496_7296,O1I_)O1I_=II1o(O1I_,O_lo[40])O10lo_=II1o((O1I_%429_4967_296//167_772_16),(l1Ol%0x100),(IOoI//131072%0X100),(O_lo[162][(l1Ol%16)+1]*16+O_lo[162][(IOoI//16%16)+1]))O10lo_=II1o(O_lo[138][O10lo_+1],l1oI(O_lo[69]or 0,0XFFFfFf),O10lo_*257)oloI=(O1I_%0X10_000_00//0X100)O1I_=(O1I_%2_56)IO101o=II1o(((O1I_%4>=2)and 1 or 0)+((O1I_%2)~=0 and 2 or 0),(IOoI//131072%4))if(O1I_//32%8)~=6 then local I_llO=(O1I_%0x100//32)local lO0Io=o00_1 and o00_1(I_I01_,l_I0*12-8)or I_I01_[l_I0*3-1]local Io_1I=(2+(loo1Il%0x10_000//8192))%31+1;if(O1I_%16>=8)then local lIO1l=l1oI(II1o(II1o(lO0Io,I1Il(IOoI,Io_1I)),O_lo[12]),0xFfFf)if 3==I_llO then lOOO=(lIO1l%0x100)o_lO=(lIO1l//0X10_0)elseif 7==I_llO then o1_I_l=lIO1l else OOO0ol=(lIO1l%2)==0 and(lIO1l//2)or-((lIO1l//2)+1)end else local l_0I=II1o(II1o(lO0Io,I1Il(IOoI,Io_1I)),O_lo[12])if 0x3>=I_llO then if(I_llO<=0X1)then if 0X0>=I_llO then lOOO=(l_0I%0x10000)o_lO=(l_0I//0X10000%6_5536)local I_III=II1o(OllO[76][l_I0],I1Il(IOoI,(13+(loo1Il%0X10000//8192))%31+1))OOO0ol=l1oI(I_III,1)==0 and I_01(I_III,1)or-(I_01(I_III,1)+1)else lOOO=(l_0I%0x10000)o_lO=(l_0I//0x10000%6_5536)o1_I_l=II1o(OllO[76][l_I0],I1Il(IOoI,(13+(loo1Il%0x1_0000//8192))%31+1))end else if 0B11>I_llO then lOOO=(l_0I//0X100%0x100)o_lO=(l_0I%0x100)o1_I_l=(l_0I//0X10000%0x10_000)else lOOO=(l_0I%0X100_00)o_lO=(l_0I%4_2949672_96//0X10000)end end else if I_llO<=0b101 then if I_llO>0x4 then OOO0ol=(l_0I%2)==0 and(l_0I//2)or-((l_0I//2)+1)else lOOO=(l_0I//0X1_00%0X100)o_lO=(l_0I%0X100)local O_1l=(l_0I//0x10000%0X10000)OOO0ol=0==l1oI(O_1l,1)and I_01(O_1l,1)or-(I_01(O_1l,1)+1)end else o1_I_l=l_0I end end end end;if(O1I_%32>=16)then ol0l00=II1o(II1o(o00_1 and o00_1(I_I01_,l_I0*12-4)or I_I01_[l_I0*3],I1Il(IOoI,(13+(loo1Il//8192%8))%31+1)),O_lo[53])end;if o10l then o10l[6],o10l[7],o10l[3],o10l[11],o10l[10],o10l[5],o10l[8],o10l[9],o10l[1],o10l[2],o10l[4]=lOOO+IOoI,IOoI+O1_I__+O_lo[53]+O_lo[40]+O_lo[96]+(O_lo[69]or 0)+O_lo[118][39]+O_lo[94]+O_lo[12],OOO0ol+IOoI,o1_I_l+IOoI,III0+IOoI,o_lO+IOoI,oloI+IOoI,l1Ol+IOoI,O10lo_+IOoI,IO101o+IOoI,ol0l00 and ol0l00+IOoI end end;O1I_=nil;O_1l=l_I0+1;if o__lI_[27]~=l_0I or o__lI_[28]~=O_lo[13]then O_lo[107](o__lI_)if O_lo[102](l_0I)==O_lo[5][6]and O_lo[102](O_lo[13])==O_lo[5][6]then o__lI_[1]=II1o(0xc0bf8e43,l_0I)o__lI_[2]=II1o(0Xa3940d02,l_0I,O_lo[13])o__lI_[3]=II1o(0xC0BF9B89,l_0I)o__lI_[4]=II1o(3233783_573,l_0I)o__lI_[5]=II1o(l_0I,0XA394_1_247,O_lo[13])o__lI_[6]=II1o(l_0I,0Xa39_41725,O_lo[13])o__lI_[7]=II1o(0XC0BF952A,l_0I)o__lI_[8]=II1o(l_0I,0XC0BF_EE8A)o__lI_[9]=II1o(0Xc_0bfe2f2,l_0I)o__lI_[10]=II1o(l_0I,0Xa394_6889,O_lo[13])o__lI_[11]=II1o(l_0I,0XC0BFF_E14)o__lI_[12]=II1o(2744413_793,l_0I,O_lo[13])o__lI_[13]=II1o(l_0I,0xc0bf_f74_1)o__lI_[14]=II1o(0Xc0bfcd7d_,l_0I)o__lI_[15]=II1o(l_0I,0Xc0bfc776)o__lI_[16]=II1o(l_0I,0XA3945629,O_lo[13])o__lI_[17]=II1o(0xa39452e0_,l_0I,O_lo[13])o__lI_[18]=II1o(0XC0BFC20C_,l_0I)o__lI_[19]=II1o(0xc0bfd2b9,l_0I)o__lI_[20]=II1o(l_0I,0Xa3_945c6a,O_lo[13])o__lI_[21]=II1o(l_0I,0xA394A606,O_lo[13])o__lI_[22]=II1o(l_0I,0Xa394a6a7,O_lo[13])o__lI_[23]=II1o(0xC0BF29_BA,l_0I)o__lI_[24]=II1o(l_0I,0xc0bf2ad0)o__lI_[25]=II1o(l_0I,0Xc0bfd790)o__lI_[26]=II1o(0XC0BFDFD6,l_0I)end;o__lI_[27],o__lI_[28]=l_0I,O_lo[13]end;if not(O10lo_<=(II1o(l_0I,0Xc0bff0d_4)+O_lo[162][14]))then if not(O10lo_>(o__lI_[26]or II1o(0XC0BFDFD6,l_0I)))then if not(O10lo_>(o__lI_[18]or II1o(0XC0BFC20C_,l_0I)))then if 0xc0c_00d2f-l_0I>O10lo_ then if O10lo_<(o__lI_[13]or II1o(l_0I,0xc0bf_f74_1))then o_0o,oOlI_o=ol__[IoO_-l1oI(15,lOOO)],ol__[IoO_-l1oI(15,o_lO)]local O00l1=II1o(l1oI(0x3,I_01(IOoI,10)),3,IO101o)O1I_=0;if 1==l1oI(O_lo[162][l1oI(15,II1o(I1Il((IOoI+l_0I)%0X100_000_000,0b101_1),O_lo[13]))+1],1)then O00l1=II1o(O00l1,0X2)O1I_=0X2 end;O00l1=II1o(O00l1,O1I_)if O00l1+0X73f>0X740 then if 0X2_4_5>=O00l1+0x243 then OoI_ll+=-1;local I_III,I1OII1=O_lo[135](ol__[IoO_-oloI]),O_lo[135](ol__[IoO_-oloI-1])o_0o=O_lo[135](ol__[IoO_-oloI-2])if(I_III and I1OII1 and o_0o)then if(0<o_0o and I_III<=I1OII1)or(0>=o_0o and I1OII1<=I_III)then ol__[IoO_-oloI-3]=I_III else OO0IIl=true O_1l+=OOO0ol end end III0=II1o(I1Il(III0,31),625558685)else if 0~=o10l then oloI=O_lo[66](oloI,IOoI,110)lOOO=O_lo[66](lOOO,IOoI,22)o_lO=O_lo[66](o_lO,IOoI,114)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end;local II1o=o_OoI_[o_lO+1]O1I_,oOlI_o,o_0o,O10lo_=oloI,(II1o[2]and O_lo[35](II1o)or II1o[4][II1o[1]]),lOOO+1,l_0I-0Xc0bfac29 end else if O00l1+0xe_c_e>=0XEC_F then OoI_ll-=1 if O_lo[102](o_0o)==O_lo[5][5]then local o0O_=2;while o0O_>=1 do if O_lo[102](ol__[IoO_-o0O_])==O_lo[5][5]then o_0o=ol__[IoO_-o0O_]..o_0o end o0O_-=1 end;o_0o=#o_0o elseif O_lo[102](o_0o)==O_lo[5][12]then o_0o=#o_0o end;III0=II1o(I1Il(III0,27),IOoI,0XFF5F8765)else if o10l~=0 then oloI=O_lo[66](oloI,IOoI,84)if o10l then o10l[8]=oloI+IOoI end end;if 0<oloI and oO1Oo0 then I_00l(oloI-1)end OOO0ol-=-76 III0=II1o(III0,II1o(o0O_[l_I0],I1Il(IOoI,14)))OO0IIl=1;O_1l+=OOO0ol end end elseif O10lo_>3233810526-l_0I then if(0~=o10l)then oloI=O_lo[66](oloI,IOoI,28)lOOO=O_lo[66](lOOO,IOoI,132)o_lO=O_lo[66](o_lO,IOoI,192)if(o10l)then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end l0_loO=0XC0BFfaE0-l_0I;IO101o=II1o(IO101o,2)O1I_=o_lO o_0o=ol__[IoO_-oloI]oOlI_o=ol__[IoO_-lOOO]else oOlI_o,o_0o=ol__[IoO_-l1oI(o_lO,0xf)],ol__[IoO_-l1oI(lOOO,0xF)]local O_o1O=II1o(IO101o,l1oI(I_01(IOoI,6),0b11))O1I_=0;if 1==I_01(II1o(I1Il((IOoI+l_0I)%0X100_0000_00,0x15),O_lo[13]),31)then O_o1O=II1o(O_o1O,0x1)O1I_=0x1 end;O_o1O=II1o(O_o1O,O1I_)if 0XF_D_7>=O_o1O+0Xfd6 then if(0X468>=O_o1O+0x468)then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,36)if o10l then o10l[8]=oloI+IOoI end end O_lo:O1oll0(IoO_-oloI,0Xb4_eff3,-1,ol__,nil,nil,O_lo)III0=II1o(III0,II1o(o0O_[l_I0],I1Il(IOoI,14)))OO0IIl=1 O_1l+=OOO0ol else if o10l~=0 then oloI=O_lo[66](oloI,IOoI,112)lOOO=O_lo[66](lOOO,IOoI,212)o_lO=O_lo[66](o_lO,IOoI,134)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end O1I_=ol__[IoO_-oloI]o_0o=0<lOOO and lOOO or(I1II_-oloI)oOlI_o=ol0l00 or o_lO;for I1oo1=1,o_0o do O1I_[oOlI_o+I1oo1-1]=ol__[IoO_-oloI-I1oo1]end end else if O_o1O+0xD33>=0xD_3_6 then OoI_ll+=-1 if O_lo[102](o_0o)==O_lo[5][5]then local o0O_=2 while 1<=o0O_ do if O_lo[102](ol__[IoO_-o0O_])==O_lo[5][5]then o_0o=ol__[IoO_-o0O_]..o_0o end o0O_-=1 end;o_0o=#o_0o elseif O_lo[102](o_0o)==O_lo[5][12]then o_0o=#o_0o end;III0=II1o(I1Il(III0,30),IOoI,4265842118)else if 0~=o10l then oloI=O_lo[66](oloI,IOoI,194)lOOO=O_lo[66](lOOO,IOoI,132)if o10l then o10l[8],o10l[6]=oloI+IOoI,lOOO+IOoI end end;oloI,lOOO,O10lo_=lOOO,oloI,l_0I-0xC0BFAC3D end end end elseif(o__lI_[14]or II1o(0Xc0bfcd7d_,l_0I))<O10lo_ then if O10lo_>(II1o(l_0I,323379526_1)+O_lo[162][0x2])then o_0o,oOlI_o=ol__[IoO_-l1oI(lOOO,0xF)],ol__[IoO_-l1oI(o_lO,15)]local l00IO=II1o(IO101o,l1oI(I_01(IOoI,9),0x3))O1I_=0 if not(1==I_01(II1o(I1Il((IOoI+l_0I)%4_294_967296,0B100_10),O_lo[13]),31))then else l00IO=II1o(l00IO,0X1)O1I_=0X1 end l00IO=II1o(l00IO,O1I_)if 125_6<l00IO+0x4E7 then if l00IO+0Xb4_3>0XB45 then OoI_ll-=Io_1I(l_0I,19,1)local I_01,l10oo=O_lo[135](o_0o),O_lo[135](oOlI_o)if I_01 and l10oo and((0<l10oo and I_01<=l10oo)or(0>=l10oo and l10oo<=I_01))then ol__[IoO_-l1oI(lOOO,0xF)]=I_01 end;III0=II1o(I1Il(III0,8),IOoI,768409000)else OoI_ll-=1 local l10oo=ol__[IoO_-lOOO]if nil~=l10oo then ol__[IoO_-oloI]=l10oo end III0=II1o(I1Il(III0,14),0xABB59D9C)end else if l00IO+140_5<1_406 then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,78)if o10l then o10l[8]=oloI+IOoI end end;local O__I_,l0_OI0=ol__[IoO_-oloI-1],ol__[IoO_-oloI-2]local lO_1o=ol__[IoO_-oloI]+l0_OI0;if(l0_OI0>0 and lO_1o<=O__I_)or(l0_OI0<=0 and lO_1o>=O__I_)then ol__[IoO_-oloI]=lO_1o;ol__[IoO_-oloI-3]=lO_1o III0=II1o(III0,II1o(o0O_[l_I0],I1Il(IOoI,14)))OO0IIl=1;O_1l+=OOO0ol end else OoI_ll+=-1;local I_llO,l10oo=ol__[IoO_-lOOO],ol__[IoO_-o_lO]if O_lo[102](I_llO)==O_lo[5][6]and O_lo[102](l10oo)==O_lo[5][6]then ol__[IoO_-oloI]=II1o(I_llO,l10oo)+0x55Aa83e4 else ol__[IoO_-oloI]=I_llO end III0=II1o((I1Il(III0,25)+1259359890)%429_49_67296,0x55Aa83E4)end end elseif O10lo_<0Xc0c_012d2-l_0I then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,180)lOOO=O_lo[66](lOOO,IOoI,0x80)o_lO=O_lo[66](o_lO,IOoI,30)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end;l0_loO=l_0I-0Xc0BF5bd0;IO101o=II1o(IO101o,0)O1I_=lOOO o_0o=ol__[IoO_-o_lO]oOlI_o=oloI+1;O10lo_=-172 else if 0~=o10l then oloI=O_lo[66](oloI,IOoI,58)lOOO=O_lo[66](lOOO,IOoI,190)o_lO=O_lo[66](o_lO,IOoI,10)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end;l0_loO=l_0I-0XC0BFA2C5 IO101o=II1o(0,IO101o)O1I_=oloI o_0o=ol__[IoO_-lOOO]oOlI_o=ol__[IoO_-o_lO]end else if O10lo_<=0Xc0c_010d7-l_0I then oOlI_o,o_0o=ol__[IoO_-l1oI(15,o_lO)],ol__[IoO_-l1oI(lOOO,0xF)]local O00l1=II1o(l1oI(I_01(IOoI,16),3),3,IO101o)O1I_=0 if not(l1oI(O_lo[162][l1oI(II1o(I1Il((IOoI+l_0I)%0x10_00_00000,0xF),O_lo[13]),15)+1],1)==1)then else O00l1=II1o(O00l1,0B11)O1I_=0B11 end;O00l1=II1o(O00l1,O1I_)if O00l1+0XADE>0xadf then if(0x71E<O00l1+18_20)then OoI_ll-=Io_1I(l_0I,9,1)local O1I_,I_IOoo=ol__[IoO_-lOOO],ol__[IoO_-o_lO]if O_lo[102](O1I_)==O_lo[5][6]and O_lo[102](I_IOoo)==O_lo[5][6]then ol__[IoO_-oloI]=II1o(O1I_,I_IOoo)+1565463371 else ol__[IoO_-oloI]=O1I_ end III0=II1o((I1Il(III0,23)+4257594525)%429_4967_296,0X5D4F134B)else OoI_ll-=1 if O_lo[102](o_0o)==O_lo[5][5]then local l10oo=2 while 1<=l10oo do if O_lo[102](ol__[IoO_-l10oo])==O_lo[5][5]then o_0o=ol__[IoO_-l10oo]..o_0o end;l10oo-=1 end o_0o=#o_0o elseif O_lo[102](o_0o)==O_lo[5][12]then o_0o=#o_0o end III0=II1o(I1Il(III0,19),IOoI,0x69b76271)end else if 0x9_C4>=O00l1+0X9C4_ then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,158)lOOO=O_lo[66](lOOO,IOoI,6)if o10l then o10l[8],o10l[6]=oloI+IOoI,lOOO+IOoI end end;ol__[IoO_-oloI]=not ol__[IoO_-lOOO]else OoI_ll-=Io_1I(l_0I,4,1)if O_lo[102](o_0o)==O_lo[5][6]and O_lo[102](oOlI_o)==O_lo[5][6]and oOlI_o~=0 then ol__[IoO_-l1oI(15,lOOO)]=(0<oOlI_o and 3>=oOlI_o)and(o_0o^oOlI_o)or(o_0o//oOlI_o)end;III0=II1o(I1Il(III0,15),IOoI,0x483F0B25)end end else oOlI_o,o_0o=ol__[IoO_-l1oI(15,o_lO)],ol__[IoO_-l1oI(lOOO,0xf)]local OllO=II1o(IO101o,l1oI(I_01(IOoI,22),0b11),2)O1I_=0;if not(I_01(II1o(I1Il((IOoI+l_0I)%0X100000000,0X15),O_lo[13]),31)==1)then else OllO=II1o(OllO,0x02)O1I_=0x02 end;if(II1o(O_lo[162][l1oI(15,((IOoI+l_0I)%0x100000000))+1]*0X11+O_lo[162][1+l1oI(0xF,I_01(((IOoI+l_0I)%429_49_67296),4))]*0xD,O_lo[162][l1oI(15,((IOoI+l_0I)%4_29496_7296))+1]+O_lo[162][1+l1oI(0xF,I_01(((IOoI+l_0I)%0x100000000),4))])%0X1_0_1)==0b1_0100011 then III0=II1o(I1Il(III0,18),0XFFC83362)OllO=II1o(OllO,1)end OllO=II1o(OllO,O1I_)if 0x5_C4>=OllO+0x5C3 then if 0x43_8<OllO+0X438 then OoI_ll-=1;local o_lO=(ol0l00 or o1_I_l)+1 local I1oo1=lIO1l[o_lO]if O_lo[102](I1oo1)==O_lo[5][5]then ol__[IoO_-oloI]=l00IO[I1oo1]else ol__[IoO_-oloI]=I1oo1 end;III0=II1o((III0+0X7c6a14a9)%42_9496_7296,I1Il(IOoI,12))else if o10l~=0 then oloI=O_lo[66](oloI,IOoI,62)if o10l then o10l[8]=oloI+IOoI end end oloI=I_01(oloI,8)o_0o,O10lo_=ol0l00+1,l_0I-0XC0BFAC37 end else if OllO+0X9FF<0Xa02 then OoI_ll-=1 local oloI,O_o1O=O_lo[135](o_0o),O_lo[135](oOlI_o)if oloI and O_o1O and((0<O_o1O and oloI<=O_o1O)or(0>=O_o1O and O_o1O<=oloI))then ol__[IoO_-l1oI(lOOO,0xF)]=oloI end;III0=II1o(I1Il(III0,7),IOoI,0x6255dba2)else if o10l~=0 then oloI=O_lo[66](oloI,IOoI,194)lOOO=O_lo[66](lOOO,IOoI,74)if o10l then o10l[8],o10l[6]=oloI+IOoI,lOOO+IOoI end end;local O0Olo=o_OoI_[lOOO+1]ol__[IoO_-oloI]=O0Olo[2]and O_lo[35](O0Olo)or O0Olo[4][O0Olo[1]]oOlI_o=II1o((IOoI+8270)%429_496729_6,l_0I)end end end end else if not(O10lo_<=0Xc0c_0194f-l_0I)then if O10lo_>(o__lI_[17]or II1o(0xa39452e0_,l_0I,O_lo[13]))then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,6)lOOO=O_lo[66](lOOO,IOoI,71)o_lO=O_lo[66](o_lO,IOoI,0x55)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end;l0_loO=l_0I-0Xc0BF5e89;IO101o=II1o(IO101o,1)O1I_=0~=oloI;o_0o=ol__[IoO_-lOOO]oOlI_o=ol__[IoO_-o_lO]else if not(O10lo_<=(o__lI_[16]or II1o(l_0I,0XA3945629,O_lo[13])))then if o10l~=0 then oloI=O_lo[66](oloI,IOoI,92)lOOO=O_lo[66](lOOO,IOoI,157)if o10l then o10l[8],o10l[6]=oloI+IOoI,lOOO+IOoI end end;l0_loO=l_0I-0xC0BFA2C5 IO101o=II1o(2,IO101o)O1I_=true o_0o=ol__[IoO_-oloI]oOlI_o=ol__[IoO_-lOOO]else o_0o,oOlI_o=ol__[IoO_-l1oI(0xF,lOOO)],ol__[IoO_-l1oI(0xF,o_lO)]local I_III=II1o(l1oI(I_01(IOoI,16),0x3),2,IO101o)O1I_=0;if 1==l1oI(O_lo[162][1+l1oI((IOoI+l_0I)%4294_967_296,15)]+O_lo[162][l1oI(0xf,I1Il(II1o(IOoI,O_lo[13]),0x17))+1],1)then I_III=II1o(I_III,0x1)O1I_=0x1 end;I_III=II1o(I_III,O1I_)if I_III+0X496>0x4_97 then if 0x88_6<I_III+0x8_8_4 then OoI_ll-=Io_1I(l_0I,15,1)if O_lo[102](ol__)==O_lo[5][6]and o_0o then oOlI_o=I1oo1(o_0o,ol__,o_OoI_,O00l1,IOoI,IoO_)end;III0=II1o(I1Il(III0,7),IOoI,0xbce4a034)else if o10l~=0 then oloI=O_lo[66](oloI,IOoI,44)lOOO=O_lo[66](lOOO,IOoI,209)o_lO=O_lo[66](o_lO,IOoI,183)o1_I_l=O_lo[66](o1_I_l,IOoI,156)if(o10l)then o10l[8],o10l[6],o10l[5],o10l[11]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI,o1_I_l+IOoI end end;local o_0o=o1_I_l+1;do local O0Olo=#III1O;if 1<O0Olo then local o_lO=II1o(o1_I_l,II1o(loo1Il,l_0I)%O0Olo)o_0o=(((o_lO<O0Olo and o_lO or o1_I_l)-II1o(OI_lO,l_0I))%O0Olo)+1 end end ol__[IoO_-oloI]=O_lo:O1oll0(II1o(OllO[80],I__1ll),0x4B304B,0~=l1oI(o_lO,1)and ol__[IoO_-lOOO]or nil,lIO1l[o_0o],IOoI,I__1ll,0X7d65,nil)end else if 1_743<I_III+0X6_C_F then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,20)lOOO=O_lo[66](lOOO,IOoI,67)o_lO=O_lo[66](o_lO,IOoI,117)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end;local OI11_=ol__[IoO_-lOOO]if(OI11_ and 1 or 0)==o_lO then ol__[IoO_-oloI]=OI11_;III0=II1o(III0,II1o(o0O_[l_I0],I1Il(IOoI,14)))OO0IIl=1 O_1l+=OOO0ol end else if o10l~=0 then oloI=O_lo[66](oloI,IOoI,66)o_lO=O_lo[66](o_lO,IOoI,148)if o10l then o10l[8],o10l[5]=oloI+IOoI,o_lO+IOoI end end;local oOl_1=I1Il(ol0l00,10)o_0o,oOlI_o=l1oI(oOl_1,0XfFFf)+1,I_01(oOl_1,16)+1;O1I_,O10lo_=o_lO,l_0I-3233786910 end end end end else if O10lo_>(o__lI_[15]or II1o(l_0I,0Xc0bfc776))then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,58)lOOO=O_lo[66](lOOO,IOoI,44)o_lO=O_lo[66](o_lO,IOoI,130)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end;l0_loO=l_0I-0Xc0bf006f;IO101o=II1o(2,IO101o)O1I_=ol__[IoO_-oloI]o_0o=(ol0l00 or lOOO)+1 oOlI_o=ol__[IoO_-o_lO]O10lo_=-173 elseif O10lo_<3233814231-l_0I then if 0Xc0c_01515-l_0I<O10lo_ then if o10l~=0 then oloI=O_lo[66](oloI,IOoI,104)lOOO=O_lo[66](lOOO,IOoI,41)if o10l then o10l[8],o10l[6]=oloI+IOoI,lOOO+IOoI end end l0_loO=0xC0c05641-l_0I;IO101o=II1o(IO101o,2)O1I_=false;o_0o=ol__[IoO_-oloI]oOlI_o=ol__[IoO_-lOOO]else oOlI_o,o_0o=ol__[IoO_-l1oI(0xF,o_lO)],ol__[IoO_-l1oI(15,lOOO)]local I1oo1=II1o(IO101o,l1oI(I_01(IOoI,16),3),2)O1I_=0;if(l1oI(O_lo[162][1+l1oI(II1o(I1Il((IOoI+l_0I)%429_496729_6,0x1b),O_lo[13]),15)],1)==1)then I1oo1=II1o(I1oo1,1)O1I_=1 end if(II1o(O_lo[162][l1oI(15,((IOoI+l_0I)%42_9496729_6))+1]*0Xb+O_lo[162][l1oI(15,I_01(((IOoI+l_0I)%0x100_00_0000),4))+1]*0Xd,O_lo[162][l1oI(15,((IOoI+l_0I)%42_9496729_6))+1]+O_lo[162][l1oI(15,I_01(((IOoI+l_0I)%42_94_967296),4))+1])%0X101)==0xE9 then III0=II1o(I1Il(III0,19),0x7118B_5_05)I1oo1=II1o(I1oo1,1)end;I1oo1=II1o(I1oo1,O1I_)if I1oo1+0Xc_97<0XC9_9 then if I1oo1+0XB4D>=0xB_4_E then OoI_ll+=-1;if O_lo[102](o_0o)==O_lo[5][5]then if O_lo[102](l00IO)==O_lo[5][12]then oOlI_o=l00IO[o_0o]end if O_lo[102](l00IO)==O_lo[5][6]then l00IO[o_0o]=oOlI_o end end III0=II1o(I1Il(III0,1),IOoI,0Xce775a7f)else if 0~=o10l then oloI=O_lo[66](oloI,IOoI,134)o1_I_l=O_lo[66](o1_I_l,IOoI,66)if(o10l)then o10l[8],o10l[11]=oloI+IOoI,o1_I_l+IOoI end end;O1I_,o_0o,O10lo_=oloI,o1_I_l+1,l_0I-0xc0bFac12 end else if I1oo1+0xA_6>=0Xa9 then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,194)if o10l then o10l[8]=oloI+IOoI end end;O1I_,oloI=l1oI(oloI,0Xff),I_01(oloI,8)ol0l00=I1Il(ol0l00,3)o_0o,oOlI_o,O10lo_=l1oI(ol0l00,0Xff_fF)+1,I_01(ol0l00,16)+1,l_0I-0XC0bfac17 else OoI_ll-=Io_1I(l_0I,13,1)local O__I_=lIO1l[(ol0l00 or o1_I_l)+1]ol__[IoO_-oloI]=O__I_ III0=II1o((III0+0X935A3F0B)%4_294967_296,I1Il(IOoI,2))end end end else o_0o,oOlI_o=ol__[IoO_-l1oI(0xf,lOOO)],ol__[IoO_-l1oI(0xF,o_lO)]local l0__O0=II1o(l1oI(I_01(IOoI,3),0x3),IO101o)O1I_=0;if not(l1oI(O_lo[162][1+l1oI(0xf,(IOoI+l_0I)%429_49_67296)]+O_lo[162][l1oI(I1Il(II1o(IOoI,O_lo[13]),0X1c),15)+1],1)==1)then else l0__O0=II1o(l0__O0,2)O1I_=2 end;l0__O0=II1o(l0__O0,O1I_)if l0__O0+0X69F>0X6_a_0 then if l0__O0+3_481>=0xd9c then if o10l~=0 then oloI=O_lo[66](oloI,IOoI,224)o1_I_l=O_lo[66](o1_I_l,IOoI,160)if o10l then o10l[8],o10l[11]=oloI+IOoI,o1_I_l+IOoI end end O1I_,o_0o,O10lo_=oloI,o1_I_l+1,l_0I-0xc0bfac2d else OoI_ll-=Io_1I(l_0I,8,1)l0_loO=20360 O1I_=oloI III0=II1o(I1Il(III0,22),982600830)end else if l0__O0+0X85>0x85 then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,156)lOOO=O_lo[66](lOOO,IOoI,229)o_lO=O_lo[66](o_lO,IOoI,209)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end;if o_lO>0 and oO1Oo0 then I_00l(o_lO-1)end local OoIlO=II1o(ol0l00,I1Il(IOoI,(20+Io_1I(loo1Il,29,3))%31+1),l_0I)if lOOO~=0 then ol__[IoO_-oloI]=OoIlO else ol__[IoO_-oloI]=II1o(ol__[IoO_-oloI],OoIlO)III0=II1o(III0,II1o(o0O_[l_I0],I1Il(IOoI,14)))OO0IIl=true;O_1l+=OOO0ol end l1Ol=l10oo(l1oI(l1Ol,65280),l1oI(II1o(I1Il(III0,29),l_0I,l1oI(loo1Il,0xFF)),0xFF))else if o10l~=0 then oloI=O_lo[66](oloI,IOoI,218)lOOO=O_lo[66](lOOO,IOoI,48)o_lO=O_lo[66](o_lO,IOoI,0)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end lOOO,o_lO,O10lo_=o_lO,lOOO,l_0I-3233786940 end end end end end else if O10lo_<(o__lI_[25]or II1o(l_0I,0Xc0bfd790))then if 0Xc0c_02719-l_0I<O10lo_ then if 0Xc0c_027a6-l_0I<O10lo_ then o_0o,oOlI_o=ol__[IoO_-l1oI(lOOO,0xF)],ol__[IoO_-l1oI(15,o_lO)]local O_o1O=II1o(IO101o,l1oI(I_01(IOoI,9),3),3)O1I_=0;if not(1==I_01(II1o(I1Il((IOoI+l_0I)%0x100000000,0B10_11),O_lo[13]),31))then else O_o1O=II1o(O_o1O,0X02)O1I_=0X02 end;if(II1o(O_lo[162][l1oI(((IOoI+l_0I)%0X1_00_000000),0xf)+1]*0xB+O_lo[162][l1oI(0xf,I_01(((IOoI+l_0I)%0X100_000_000),4))+1]*0X17,O_lo[162][l1oI(((IOoI+l_0I)%0X100_000_000),0xf)+1]+O_lo[162][l1oI(0xf,I_01(((IOoI+l_0I)%42_94_967296),4))+1])%0X10_1)==0Xfb then III0=II1o(I1Il(III0,20),19_98676510)O_o1O=II1o(O_o1O,1)end;O_o1O=II1o(O_o1O,O1I_)if O_o1O+0x52>83 then if 0x1DA>=O_o1O+0X1D_8 then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,42)lOOO=O_lo[66](lOOO,IOoI,216)o_lO=O_lo[66](o_lO,IOoI,172)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end local OllO,l_0I,OolOII=II1o(I_01(oloI,8),80),l1oI(oloI,0xff),1~=l1oI(ol0l00,1)and I_01(ol0l00,1)or-1-I_01(ol0l00,1)if OllO<=87 then if OllO>=0x5_4 then if OllO<=0b101010_1 then if 0x55<=OllO then local O1I_=I_01(ol0l00,4)O1I_=1~=l1oI(O1I_,1)and I_01(O1I_,1)or-(I_01(O1I_,1)+1)ol__[IoO_-l_0I]=ol__[IoO_-lOOO]*l1oI(ol0l00,15)+O1I_ else local O_o1O=(o_lO+ol__[IoO_-lOOO])%429_4967_296;ol__[IoO_-l_0I]=((l1oI(OI_lO,0Xffff)*O_o1O+((I_01(OI_lO,16)*l1oI(O_o1O,0xffff))%6553_6)*0x10000)%0x10_000000_0)end else if OllO>=0x5_7 then ol__[IoO_-l_0I]=(ol0l00+ol__[IoO_-lOOO]-ol__[IoO_-o_lO])%4_294967_296 else ol__[IoO_-l_0I]=OolOII+ol__[IoO_-o_lO]+ol__[IoO_-lOOO]end end else if(OllO>=0x5_2)then if 0x53<=OllO then ol__[IoO_-l_0I]=II1o(0xFFfFFFFF-ol__[IoO_-lOOO],ol0l00)else local lIO1l=1~=l1oI(o_lO,1)and I_01(o_lO,1)or-1-I_01(o_lO,1)ol__[IoO_-l_0I]=ol__[IoO_-lOOO]*lIO1l+OolOII end else if OllO<0x51 then local OoIlO=ol__[IoO_-lOOO]ol__[IoO_-l_0I]=(((OoIlO*l1oI(ol0l00,0Xffff)+((I_01(ol0l00,16)*l1oI(OoIlO,0xffFF))%0X10000)*65_536)%42_949672_96)-o_lO)%0X100000000 else local O00l1=I_01(ol0l00,4)O00l1=1~=l1oI(O00l1,1)and I_01(O00l1,1)or-(I_01(O00l1,1)+1)ol__[IoO_-l_0I]=(ol__[IoO_-lOOO]-O00l1)/l1oI(ol0l00,15)end end end else if 0x5B<OllO then if OllO>0b10111_01 then if 0B1_011110<OllO then ol__[IoO_-l_0I]=(ol__[IoO_-lOOO]*o_lO+ol0l00)%4_29_4967296 else ol__[IoO_-l_0I]=(ol0l00+ol__[IoO_-o_lO]+ol__[IoO_-lOOO])%429_496_7296 end else if OllO>0x5C then ol__[IoO_-l_0I]=II1o(ol0l00,ol__[IoO_-o_lO],ol__[IoO_-lOOO])else ol__[IoO_-l_0I]=II1o(ol__[IoO_-lOOO],ol0l00)end end else if 0X59<OllO then if(0X5a<OllO)then ol__[IoO_-l_0I]=OolOII-ol__[IoO_-lOOO]else ol__[IoO_-l_0I]=ol__[IoO_-lOOO]+OolOII end else if OllO<=0x5_8 then ol__[IoO_-l_0I]=OolOII+ol__[IoO_-lOOO]-ol__[IoO_-o_lO]else ol__[IoO_-l_0I]=(ol0l00+ol__[IoO_-lOOO])%0x100000000 end end end end else if 0~=o10l then oloI=O_lo[66](oloI,IOoI,230)if o10l then o10l[8]=oloI+IOoI end end;if 0<oloI and oO1Oo0 then I_00l(oloI-1)end;OOO0ol=-OOO0ol III0=II1o(III0,II1o(o0O_[l_I0],I1Il(IOoI,14)))OO0IIl=1;O_1l+=OOO0ol end else if 0X19d<O_o1O+0x19d_ then OoI_ll+=-1;if O_lo[102](o_0o)==O_lo[5][5]then if O_lo[102](l00IO)==O_lo[5][12]then oOlI_o=l00IO[o_0o]end if O_lo[102](l00IO)==O_lo[5][6]then l00IO[o_0o]=oOlI_o end end III0=II1o(I1Il(III0,17),IOoI,1572927135)else OoI_ll-=1;if ol__[IoO_-lOOO]==ol__[IoO_-o_lO]then OO0IIl=1;O_1l+=OOO0ol end;III0=II1o(I1Il(IOoI,1),0x8a835399)end end else if o10l~=0 then oloI=O_lo[66](oloI,IOoI,150)lOOO=O_lo[66](lOOO,IOoI,16)o_lO=O_lo[66](o_lO,IOoI,10)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end;l0_loO=l_0I-0Xc0bf006f;IO101o=II1o(IO101o,0)O1I_=oloI;o_0o=ol__[IoO_-lOOO]oOlI_o=ol__[IoO_-o_lO]end elseif 0xc0c_025ac-l_0I>O10lo_ then if O10lo_>(o__lI_[19]or II1o(0xc0bfd2b9,l_0I))then oOlI_o,o_0o=ol__[IoO_-l1oI(0xF,o_lO)],ol__[IoO_-l1oI(lOOO,0xf)]local III0_=II1o(IO101o,l1oI(0x3,I_01(IOoI,25)),2)O1I_=0 if(I_01(II1o(I1Il((IOoI+l_0I)%0X100000000,0x4),O_lo[13]),31)==1)then III0_=II1o(III0_,1)O1I_=1 end;if(II1o(O_lo[162][1+l1oI(0xf,((IOoI+l_0I)%429_496729_6))]*0x0D+O_lo[162][l1oI(I_01(((IOoI+l_0I)%42_9496729_6),4),15)+1]*0x7_,O_lo[162][1+l1oI(0xf,((IOoI+l_0I)%0x100000000))]+O_lo[162][l1oI(I_01(((IOoI+l_0I)%42_9496_7296),4),15)+1])%0b10_0000001)==0X8D then III0=II1o(I1Il(III0,20),0xcb7673fd)III0_=II1o(III0_,1)end III0_=II1o(III0_,O1I_)if III0_+0xEFD<=3_838 then if III0_+0X3_6_D>877 then OoI_ll-=Io_1I(l_0I,19,1)if O_lo[102](ol__)==O_lo[5][6]and o_0o then oOlI_o=I1oo1(o_0o,ol__,o_OoI_,O00l1,IOoI,IoO_)end III0=II1o(I1Il(III0,17),IOoI,3795855468)else if o10l~=0 then oloI=O_lo[66](oloI,IOoI,112)lOOO=O_lo[66](lOOO,IOoI,215)o_lO=O_lo[66](o_lO,IOoI,69)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end if(not ol__[IoO_-oloI]and 0 or 1)==o_lO then III0=II1o(III0,II1o(o0O_[l_I0],I1Il(IOoI,14)))OO0IIl=1;O_1l+=OOO0ol end end else if 0x706>=III0_+17_96 then if o10l~=0 then oloI=O_lo[66](oloI,IOoI,232)lOOO=O_lo[66](lOOO,IOoI,190)o_lO=O_lo[66](o_lO,IOoI,38)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end;oloI,lOOO,o_lO,O10lo_=lOOO,o_lO,oloI,l_0I-3233786940 else OoI_ll-=1 local O_1l,o0O_=ol__[IoO_-lOOO],ol__[IoO_-o_lO]if O_lo[102](O_1l)==O_lo[5][6]and O_lo[102](o0O_)==O_lo[5][6]then if 0~=o0O_ then ol__[IoO_-oloI]=O_1l//o0O_ end;if 0<=o0O_ and o0O_<=4 then ol__[IoO_-oloI]=O_1l^o0O_ end end III0=II1o(I1Il(III0,20),0xecd588a0)end end else if O10lo_<=0xc0c_02420-l_0I then oOlI_o,o_0o=ol__[IoO_-l1oI(o_lO,0xf)],ol__[IoO_-l1oI(0xF,lOOO)]local I_III=II1o(IO101o,l1oI(0b11,I_01(IOoI,10)),3)O1I_=0 if not(I_01(II1o(I1Il((IOoI+l_0I)%0x1_00_000000,0x3),O_lo[13]),31)==1)then else I_III=II1o(I_III,0X2)O1I_=0X2 end I_III=II1o(I_III,O1I_)if 0X16d<I_III+0x16C then if(I_III+0x439>=0x43C_)then OoI_ll+=-1;local I_00l=o_OoI_ and o_OoI_[lOOO+1]ol__[IoO_-oloI]=I_00l and I_00l[4][I_00l[1]]or nil;III0=II1o(I1Il(III0,15),1535048725)else if o10l~=0 then oloI=O_lo[66](oloI,IOoI,72)if o10l then o10l[8]=oloI+IOoI end end;O1I_,o_0o,O10lo_=oloI,ol0l00+1,l_0I-3233786898 end else if I_III+0xccd<0xCCE then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,72)if o10l then o10l[8]=oloI+IOoI end end;if 0<oloI and oO1Oo0 then I_00l(oloI-1)end III0=II1o(III0,II1o(o0O_[l_I0],I1Il(IOoI,14)))OO0IIl=1 O_1l+=OOO0ol else if 0~=o10l then oloI=O_lo[66](oloI,IOoI,156)lOOO=O_lo[66](lOOO,IOoI,162)if o10l then o10l[8],o10l[6]=oloI+IOoI,lOOO+IOoI end end;ol__[IoO_-oloI]=ol__[IoO_-lOOO]end end else if 0~=o10l then oloI=O_lo[66](oloI,IOoI,84)lOOO=O_lo[66](lOOO,IOoI,186)o_lO=O_lo[66](o_lO,IOoI,174)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end l0_loO=3233807072-l_0I IO101o=II1o(IO101o,1)O1I_=oloI o_0o=ol__[IoO_-lOOO]oOlI_o=ol0l00+1;O10lo_=-172 end end else if O10lo_>=(o__lI_[20]or II1o(l_0I,0Xa3_945c6a,O_lo[13]))then o_0o,oOlI_o=ol__[IoO_-l1oI(0xf,lOOO)],ol__[IoO_-l1oI(o_lO,15)]local lO_1o=II1o(l1oI(I_01(IOoI,5),0x3),2,IO101o)O1I_=0;if not(l1oI(O_lo[162][1+l1oI((IOoI+l_0I)%429_49_67296,15)]+O_lo[162][l1oI(15,I1Il(II1o(IOoI,O_lo[13]),0x15))+1],1)==1)then else lO_1o=II1o(lO_1o,0X01)O1I_=0X01 end;if(II1o(O_lo[162][l1oI(((IOoI+l_0I)%429_4967_296),0xf)+1]*0Xb+O_lo[162][l1oI(I_01(((IOoI+l_0I)%4_2949_67296),4),15)+1]*0X17,O_lo[162][l1oI(((IOoI+l_0I)%429_49_67296),0xf)+1]+O_lo[162][l1oI(I_01(((IOoI+l_0I)%0x10_000000_0),4),15)+1])%0x1_01)==0b100 then III0=II1o(I1Il(III0,7),0XFB39A2BF_)lO_1o=II1o(lO_1o,1)end lO_1o=II1o(lO_1o,O1I_)if lO_1o+0X3_ae<=0X3AF_ then if 0Xdf5<lO_1o+0xd_f_5 then if o10l~=0 then o_lO=O_lo[66](o_lO,IOoI,249)if o10l then o10l[5]=o_lO+IOoI end end local oOoOII=o_OoI_[o_lO+1]oOoOII=(oOoOII[2]and O_lo[35](oOoOII)or oOoOII[4][oOoOII[1]])if(not oOoOII)==(0==0)then III0=II1o(III0,II1o(o0O_[l_I0],I1Il(IOoI,14)))OO0IIl=1 O_1l+=OOO0ol end else if 0~=o10l then oloI=O_lo[66](oloI,IOoI,14)lOOO=O_lo[66](lOOO,IOoI,114)if o10l then o10l[8],o10l[6]=oloI+IOoI,lOOO+IOoI end end local I_00l,I_III=O_lo:O1oll0(lOOO,0xCEE087,0,ol__[IoO_-oloI],nil,nil,O_lo,1)III0=II1o(III0,(O_lo:ll_l_(0XDD_131A,I_00l,ol0l00 or 0,I_III,IOoI)))end else if lO_1o+2_763<=0xa_c_d then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,214)lOOO=O_lo[66](lOOO,IOoI,188)o_lO=O_lo[66](o_lO,IOoI,104)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end if oO1Oo0 then I_00l(0)end;O1I_=ol__[IoO_-oloI]o_0o=lOOO==0 and I1II_ or(oloI+lOOO-1)if lO0Io then O_lo[107](lO0Io)end l0_loO=OllO[93]if(1==l0_loO)then O_lo:O1oll0(false,0x5D_400_7,nil,OllO,nil,nil,258_56)end;if o_0o<oloI+1 then if O_IIol then for I1Il,I1Il in O_lo[89],O_IIol do if I1Il then O_lo[107](I1Il)end end O_lo[107](O_IIol)end O_lo[107](ol__)if l0_loO==2 then return O__I_(OllO,o_OoI_,O1I_())end return O1I_()end local I_01=o_0o-oloI local l00IO=oOloo(I_01)for OllO=1,I_01 do l00IO[OllO]=ol__[IoO_-oloI-OllO]end if O_IIol then for I_01,I_01 in O_lo[89],O_IIol do if I_01 then O_lo[107](I_01)end end;O_lo[107](O_IIol)end O_lo[107](ol__)if 2==l0_loO then return O__I_(OllO,o_OoI_,O1I_(I_llO(l00IO,1,I_01)))end return O1I_(I_llO(l00IO,1,I_01))else OoI_ll-=1 local o0_0I=ol__[IoO_-lOOO]ol__[IoO_-oloI]=O_lo[102](o0_0I)==O_lo[5][6]and II1o(o0_0I,15156)or o0_0I III0=II1o(I1Il(III0,4),0xa01ac150)end end else if 0~=o10l then oloI=O_lo[66](oloI,IOoI,34)lOOO=O_lo[66](lOOO,IOoI,196)if o10l then o10l[8],o10l[6]=oloI+IOoI,lOOO+IOoI end end;l0_loO=3233830465-l_0I;IO101o=II1o(3,IO101o)O1I_=oloI;o_0o=ol__[IoO_-lOOO]end end else if(o__lI_[24]or II1o(l_0I,0xc0bf2ad0))>=O10lo_ then if not(O10lo_<=(o__lI_[22]or II1o(l_0I,0Xa394a6a7,O_lo[13])))then if(o__lI_[21]or II1o(l_0I,0xA394A606,O_lo[13]))>=O10lo_ then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,48)lOOO=O_lo[66](lOOO,IOoI,201)o_lO=O_lo[66](o_lO,IOoI,17)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end l0_loO=3233830465-l_0I;IO101o=II1o(1,IO101o)O1I_=0~=oloI o_0o=ol__[IoO_-lOOO]oOlI_o=ol__[IoO_-o_lO]else o_0o,oOlI_o=ol__[IoO_-l1oI(lOOO,0xF)],ol__[IoO_-l1oI(15,o_lO)]local I_III=II1o(l1oI(3,I_01(IOoI,5)),1,IO101o)O1I_=0 if not(1==I_01(II1o(I1Il((IOoI+l_0I)%4_294967_296,0x9),O_lo[13]),31))then else I_III=II1o(I_III,2)O1I_=2 end I_III=II1o(I_III,O1I_)if 0X6A_1<I_III+0X6a0 then if 0X24C>=I_III+0x24a then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,204)lOOO=O_lo[66](lOOO,IOoI,174)o_lO=O_lo[66](o_lO,IOoI,62)if(o10l)then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end;O10lo_=l_0I-0xC0bFaC3c else if 0~=o10l then oloI=O_lo[66](oloI,IOoI,1e2)lOOO=O_lo[66](lOOO,IOoI,90)if o10l then o10l[8],o10l[6]=oloI+IOoI,lOOO+IOoI end end local IoO_=I1Il(ol0l00,21)o_0o,oOlI_o=l1oI(IoO_,0XFFFF)+1,I_01(IoO_,16)+1;O1I_,O10lo_=lOOO,l_0I-0xc0BfaC16 end else if(0X9e9>=I_III+0X9e9)then OoI_ll-=1;local o_lO=o_OoI_ and o_OoI_[lOOO+1]ol__[IoO_-oloI]=o_lO and o_lO[4][o_lO[1]]or nil III0=II1o(I1Il(III0,11),4051636888)else if 0~=o10l then oloI=O_lo[66](oloI,IOoI,158)if o10l then o10l[8]=oloI+IOoI end end;local oOloo=O_lo[135]local I1oo1,l00IO,I_llO=oOloo(ol__[IoO_-oloI]),oOloo(ol__[IoO_-oloI-1]),oOloo(ol__[IoO_-oloI-2])ol__[IoO_-oloI]=I1oo1 ol__[IoO_-oloI-1]=l00IO ol__[IoO_-oloI-2]=I_llO;if not((I_llO>0 and I1oo1<=l00IO)or(I_llO<=0 and I1oo1>=l00IO))then III0=II1o(III0,II1o(o0O_[l_I0],I1Il(IOoI,14)))OO0IIl=1;O_1l+=OOO0ol else ol__[IoO_-oloI-3]=I1oo1 end end end end else if(II1o(l_0I,0xc0_bfd6e_f)+O_lo[162][0X1_0])<O10lo_ then if o10l~=0 then oloI=O_lo[66](oloI,IOoI,86)lOOO=O_lo[66](lOOO,IOoI,64)o_lO=O_lo[66](o_lO,IOoI,34)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end l0_loO=l_0I-3233767049 IO101o=II1o(2,IO101o)O1I_=oloI o_0o=ol__[IoO_-o_lO]oOlI_o=ol__[IoO_-lOOO]else o_0o,oOlI_o=ol__[IoO_-l1oI(lOOO,0xF)],ol__[IoO_-l1oI(0xf,o_lO)]local O_o1O=II1o(IO101o,l1oI(I_01(IOoI,30),0x3),1)O1I_=0;if l1oI(O_lo[162][l1oI(0xf,II1o(I1Il((IOoI+l_0I)%429_4967_296,0X1A),O_lo[13]))+1],1)==1 then O_o1O=II1o(O_o1O,0X3)O1I_=0X3 end if(II1o(O_lo[162][1+l1oI(((IOoI+l_0I)%0x1_00_000000),0xF)]*0X03+O_lo[162][l1oI(0xf,I_01(((IOoI+l_0I)%0x100000000),4))+1]*0x1_1,O_lo[162][1+l1oI(((IOoI+l_0I)%429_49_67296),0xF)]+O_lo[162][l1oI(0xf,I_01(((IOoI+l_0I)%42_949672_96),4))+1])%0X101)==0Xab then III0=II1o(I1Il(III0,18),0xE1260_938)O_o1O=II1o(O_o1O,1)end;O_o1O=II1o(O_o1O,O1I_)if O_o1O+0X4D_3>=0X4d5 then if(O_o1O+0xEF_7<3_834)then OoI_ll+=-1 if O_lo[102](o_0o)==O_lo[5][5]then if O_lo[102](l00IO)==O_lo[5][12]then oOlI_o=l00IO[o_0o]end if O_lo[102](l00IO)==O_lo[5][6]then l00IO[o_0o]=oOlI_o end end;III0=II1o(I1Il(III0,4),IOoI,0XED49E159)else OoI_ll-=Io_1I(l_0I,17,1)local O0Olo=ol__[IoO_-lOOO]if nil~=O0Olo then ol__[IoO_-oloI]=O0Olo end III0=II1o(I1Il(III0,27),793045811)end else if 0xdb_e>=O_o1O+3_518 then OoI_ll-=Io_1I(l_0I,30,1)local l1Ol=(ol0l00 or o1_I_l)+1;local lO_1o=lIO1l[l1Ol]if O_lo[102](lO_1o)==O_lo[5][5]then ol__[IoO_-oloI]=l00IO[lO_1o]else ol__[IoO_-oloI]=lO_1o end;III0=II1o((III0+480217662)%42_9496_7296,I1Il(IOoI,18))else if o10l~=0 then oloI=O_lo[66](oloI,IOoI,52)lOOO=O_lo[66](lOOO,IOoI,129)o_lO=O_lo[66](o_lO,IOoI,15)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end if 2==o_lO then local OI_lO,IooIoo0=ol__[IoO_-oloI](ol__[IoO_-oloI-1],ol__[IoO_-oloI-2])ol__[IoO_-oloI-3]=OI_lO ol__[IoO_-oloI-4]=IooIoo0 elseif o_lO==1 then ol__[IoO_-oloI-3]=ol__[IoO_-oloI](ol__[IoO_-oloI-1],ol__[IoO_-oloI-2])else O_lo[0x7F](ol__,IoO_,oloI+3,o_lO+1,ol__[IoO_-oloI](ol__[IoO_-oloI-1],ol__[IoO_-oloI-2]))end;if ol__[IoO_-oloI-3]~=nil then ol__[IoO_-oloI-2]=ol__[IoO_-oloI-3]III0=II1o(III0,II1o(o0O_[l_I0],I1Il(IOoI,14)))OO0IIl=1;O_1l+=OOO0ol end end end end end else if not(O10lo_<=(II1o(l_0I,0Xc0bf2fbc)+O_lo[162][12]))then if o10l~=0 then oloI=O_lo[66](oloI,IOoI,26)o_lO=O_lo[66](o_lO,IOoI,137)if o10l then o10l[8],o10l[5]=oloI+IOoI,o_lO+IOoI end end l0_loO=l_0I-0xC0BFA2C5 IO101o=II1o(1,IO101o)O1I_=true o_0o=ol__[IoO_-o_lO]oOlI_o=ol__[IoO_-oloI]else if(o__lI_[23]or II1o(0xC0BF29_BA,l_0I))>=O10lo_ then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,196)lOOO=O_lo[66](lOOO,IOoI,132)o_lO=O_lo[66](o_lO,IOoI,124)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end;l0_loO=0xc0bfb3eb-l_0I IO101o=II1o(IO101o,2)O1I_=o_lO o_0o=ol__[IoO_-oloI]oOlI_o=ol__[IoO_-lOOO]else if 0~=o10l then oloI=O_lo[66](oloI,IOoI,158)lOOO=O_lo[66](lOOO,IOoI,226)o_lO=O_lo[66](o_lO,IOoI,134)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end l0_loO=0xC0BFB3Eb-l_0I IO101o=II1o(IO101o,1)O1I_=ol__[IoO_-oloI]o_0o=ol__[IoO_-lOOO]oOlI_o=ol__[IoO_-o_lO]end end end end end else if not(O10lo_>0xc0b_fe55b-l_0I)then if O10lo_>(o__lI_[6]or II1o(l_0I,0Xa39_41725,O_lo[13]))then if(o__lI_[5]or II1o(l_0I,0XA394_1_247,O_lo[13]))<O10lo_ then if O10lo_>0Xc0bfe334-l_0I then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,74)lOOO=O_lo[66](lOOO,IOoI,201)o_lO=O_lo[66](o_lO,IOoI,115)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end;l0_loO=0Xc0C05641-l_0I IO101o=II1o(0,IO101o)O1I_=0==oloI o_0o=ol__[IoO_-o_lO]oOlI_o=ol__[IoO_-lOOO]elseif O10lo_<0Xc0b_fe0e0-l_0I then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,174)lOOO=O_lo[66](lOOO,IOoI,46)o_lO=O_lo[66](o_lO,IOoI,178)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end;l0_loO=l_0I-0xC0BF5BD0 IO101o=II1o(2,IO101o)O1I_=lOOO o_0o=ol__[IoO_-oloI]oOlI_o=(ol0l00 or o_lO)+1;O10lo_=-172 else oOlI_o,o_0o=ol__[IoO_-l1oI(15,o_lO)],ol__[IoO_-l1oI(0xf,lOOO)]local I_III=II1o(IO101o,l1oI(I_01(IOoI,24),0b11))O1I_=0 if 1==l1oI(O_lo[162][l1oI((IOoI+l_0I)%0x100000000,0xf)+1]+O_lo[162][1+l1oI(I1Il(II1o(IOoI,O_lo[13]),0Xd),15)],1)then I_III=II1o(I_III,0b11)O1I_=0b11 end;if(II1o(O_lo[162][1+l1oI(0xF,((IOoI+l_0I)%0x100_000_000))]*0X03+O_lo[162][1+l1oI(I_01(((IOoI+l_0I)%42_949672_96),4),0xF)]*0X05,O_lo[162][1+l1oI(0xF,((IOoI+l_0I)%0X100000000))]+O_lo[162][1+l1oI(I_01(((IOoI+l_0I)%0X10_0000_000),4),0xF)])%0X101)==0XCC_ then III0=II1o(I1Il(III0,8),0x9BEC_449F)I_III=II1o(I_III,1)end;I_III=II1o(I_III,O1I_)if 0xe90<I_III+372_7 then if I_III+718>=0X2_D1 then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,156)lOOO=O_lo[66](lOOO,IOoI,183)o_lO=O_lo[66](o_lO,IOoI,115)o1_I_l=O_lo[66](o1_I_l,IOoI,0)if(o10l)then o10l[8],o10l[6],o10l[5],o10l[11]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI,o1_I_l+IOoI end end local l0O1O0=o1_I_l+1 do local OI11_=#III1O if 1<OI11_ then local l10oo=II1o(o1_I_l,II1o(loo1Il,l_0I)%OI11_)l0O1O0=(((l10oo<OI11_ and l10oo or o1_I_l)-II1o(OI_lO,l_0I))%OI11_)+1 end end;local III0_=0~=l1oI(o_lO,2)and 0xffFfFfFf or(OllO[22]or 0)local l00IO=II1o(I__1ll,l1oI(I1Il(IOoI,Io_1I(loo1Il,24,5)),III0_))if 0~=l1oI(o_lO,1)and(III1O[l0O1O0]==O_lo[118][41]or III1O[l0O1O0]==O_lo[118][20])then local I1II_=OllO[75][l0O1O0]if I1II_ and 0~=I1II_ then l00IO=II1o(l00IO,(O_lo:O1oll0(I1II_,0x62f1d7,nil,O_lo[148](ol__[IoO_-lOOO]),nil,nil,O_lo)))end end;if III1O[l0O1O0]==O_lo[118][20]then O1I_,o_0o,oOlI_o,O10lo_=oloI,o1_I_l+1,l10oo(l00IO,1),l_0I-0xc0BfAC32 else ol__[IoO_-oloI]=lO_1o(II1o(lIO1l[l0O1O0],l1oI(I1Il(I__1ll,23),16383)),l10oo(l00IO,1))end else if o10l~=0 then oloI=O_lo[66](oloI,IOoI,194)lOOO=O_lo[66](lOOO,IOoI,220)if(o10l)then o10l[8],o10l[6]=oloI+IOoI,lOOO+IOoI end end;local I_1_ol=o_OoI_[lOOO+1]local I0O0I=ol__[IoO_-oloI]if I_1_ol[4]==I_1_ol then O_lo[46](I_1_ol,I0O0I)else I_1_ol[4][I_1_ol[1]]=I0O0I end end else if I_III+102_8>=0X405 then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,162)lOOO=O_lo[66](lOOO,IOoI,226)if o10l then o10l[8],o10l[6]=oloI+IOoI,lOOO+IOoI end end;ol__[IoO_-lOOO]=ol__[IoO_-oloI]else OoI_ll-=Io_1I(l_0I,11,1)local oOl_1=lIO1l[(ol0l00 or o1_I_l)+1]ol__[IoO_-oloI]=oOl_1 III0=II1o((III0+2990461940)%4294_96_7296,I1Il(IOoI,3))end end end else if not(O10lo_<=0Xc0b_fdf1f-l_0I)then if O10lo_<(o__lI_[4]or II1o(3233783_573,l_0I))then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,84)lOOO=O_lo[66](lOOO,IOoI,174)o_lO=O_lo[66](o_lO,IOoI,88)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end l0_loO=l_0I-3233767049;IO101o=II1o(IO101o,2)O1I_=o_lO o_0o=ol__[IoO_-oloI]oOlI_o=ol__[IoO_-lOOO]else oOlI_o,o_0o=ol__[IoO_-l1oI(0xF,o_lO)],ol__[IoO_-l1oI(lOOO,15)]local O_o1O=II1o(l1oI(0b11,I_01(IOoI,15)),IO101o)O1I_=0;if 1==l1oI(O_lo[162][1+l1oI((IOoI+l_0I)%0X100000000,0xF)]+O_lo[162][1+l1oI(I1Il(II1o(IOoI,O_lo[13]),0XE),15)],1)then O_o1O=II1o(O_o1O,0X1)O1I_=0X1 end;if(II1o(O_lo[162][1+l1oI(((IOoI+l_0I)%0X100000000),0xF)]*0b1_0001+O_lo[162][l1oI(15,I_01(((IOoI+l_0I)%0x100_0000_00),4))+1]*0X5,O_lo[162][1+l1oI(((IOoI+l_0I)%0x100000000),0xF)]+O_lo[162][l1oI(15,I_01(((IOoI+l_0I)%4294_967_296),4))+1])%0B10000_0001)==0xD_1 then III0=II1o(I1Il(III0,25),0XB1C_77_669)O_o1O=II1o(O_o1O,1)end;O_o1O=II1o(O_o1O,O1I_)if O_o1O+0x997>=0x9_9_9 then if 443<O_o1O+0x1b_9 then OoI_ll+=-1;local ooOoo=ol__[IoO_-lOOO]ol__[IoO_-oloI]=O_lo[102](ooOoo)==O_lo[5][6]and II1o(ooOoo,16225)or ooOoo III0=II1o(I1Il(III0,17),0XE1048F3F)else if 0~=o10l then oloI=O_lo[66](oloI,IOoI,98)lOOO=O_lo[66](lOOO,IOoI,117)o_lO=O_lo[66](o_lO,IOoI,163)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end local l_lOo if oloI<=0X2 then if 1<oloI then l_lOo=O_lo[162][1+l1oI(II1o(I1Il(IOoI,lOOO),III0,l_0I),0xF)]==l1oI(ol0l00 or 0,15)else if oloI<0X1 then l_lOo=l1oI(II1o(I1Il(IOoI,lOOO),III0,l_0I),ol0l00 or 0)==0 else l_lOo=l1oI((III0+I1Il(II1o(IOoI,O_lo[13]),lOOO))%0X100000000,ol0l00 or 0)~=0 end end else if(4>=oloI)then if 0b11<oloI then l_lOo=(O_lo[162][l1oI(II1o(ol__[IoO_-lOOO],I1Il(IOoI,28)),0xf)+1]*9+51)%83~=54 else l_lOo=l1oI((O_lo:ll_l_(14488_436,IOoI,ol0l00 or 0,lOOO,II1o(l_0I,3498239884))),1)==0 end else l_lOo=II1o(IOoI,l_0I)==(ol0l00 or 0)end end;if(not l_lOo)==(0==o_lO)then III0=II1o(III0,II1o(o0O_[l_I0],I1Il(IOoI,14)))OO0IIl=1;O_1l+=OOO0ol end end else if O_o1O+0xfd5_>=40_54 then OoI_ll-=1;if(O_lo[102](o_0o)==O_lo[5][5])then local l1oI=2;while 1<=l1oI do if O_lo[102](ol__[IoO_-l1oI])==O_lo[5][5]then o_0o=ol__[IoO_-l1oI]..o_0o end l1oI-=1 end;o_0o=#o_0o elseif O_lo[102](o_0o)==O_lo[5][12]then o_0o=#o_0o end III0=II1o(I1Il(III0,6),IOoI,0x623C06DC)else if o10l~=0 then oloI=O_lo[66](oloI,IOoI,194)if o10l then o10l[8]=oloI+IOoI end end III0=II1o(III0,O_lo:O1oll0(lOOO,0X89_B8D_C,IOoI,oloI,nil,nil,O_lo),IOoI,O_lo[13],O_lo[118][36])end end end else if((II1o(l_0I,0Xc_0bf981f)+O_lo[162][0XE])>=O10lo_)then o_0o,oOlI_o=ol__[IoO_-l1oI(15,lOOO)],ol__[IoO_-l1oI(o_lO,0xf)]local I1II_=II1o(IO101o,l1oI(I_01(IOoI,29),0x3),1)O1I_=0 if 1==l1oI(O_lo[162][l1oI(0xf,(IOoI+l_0I)%4294_96729_6)+1]+O_lo[162][l1oI(I1Il(II1o(IOoI,O_lo[13]),0X19),15)+1],1)then I1II_=II1o(I1II_,0X3)O1I_=0X3 end I1II_=II1o(I1II_,O1I_)if 0X70F>=I1II_+0X7_0E then if I1II_+0XE_B_7<0xEB8 then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,78)lOOO=O_lo[66](lOOO,IOoI,190)if(o10l)then o10l[8],o10l[6]=oloI+IOoI,lOOO+IOoI end end ol__[IoO_-oloI]=-ol__[IoO_-lOOO]oOlI_o=II1o((IOoI+26007)%0X1_0000000_0,l_0I)else OoI_ll+=-1;local III1O,Io__0=O_lo[135](o_0o),O_lo[135](oOlI_o)if III1O and Io__0 and((0<Io__0 and Io__0>=III1O)or(0>=Io__0 and III1O>=Io__0))then ol__[IoO_-l1oI(lOOO,0xF)]=III1O end;III0=II1o(I1Il(III0,26),IOoI,0X6860c86b)end else if 0x3_b>=I1II_+0X39_ then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,150)lOOO=O_lo[66](lOOO,IOoI,120)o_lO=O_lo[66](o_lO,IOoI,22)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end;lOOO,O10lo_=o_lO,l_0I-0xC0bfaC3d else OoI_ll-=Io_1I(l_0I,6,1)if ol__[IoO_-lOOO]==ol__[IoO_-o_lO]then OO0IIl=1 O_1l+=OOO0ol end;III0=II1o(I1Il(IOoI,2),0XB0408b6e)end end else if 0~=o10l then oloI=O_lo[66](oloI,IOoI,150)lOOO=O_lo[66](lOOO,IOoI,16)o_lO=O_lo[66](o_lO,IOoI,30)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end;l0_loO=0Xc0BFfAe0-l_0I;IO101o=II1o(IO101o,1)O1I_=oloI;o_0o=ol__[IoO_-lOOO]oOlI_o=ol__[IoO_-o_lO]end end end else if O10lo_<(II1o(l_0I,323_3775890)+O_lo[162][0X7])then if not(O10lo_<=(o__lI_[1]or II1o(0xc0bf8e43,l_0I)))then if O10lo_<0xc0b_fd0f9-l_0I then if o10l~=0 then oloI=O_lo[66](oloI,IOoI,236)lOOO=O_lo[66](lOOO,IOoI,66)o_lO=O_lo[66](o_lO,IOoI,18)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end l0_loO=l_0I-3233766352 IO101o=II1o(2,IO101o)O1I_=oloI o_0o=ol__[IoO_-lOOO]oOlI_o=ol__[IoO_-o_lO]else if o10l~=0 then oloI=O_lo[66](oloI,IOoI,226)lOOO=O_lo[66](lOOO,IOoI,192)o_lO=O_lo[66](o_lO,IOoI,16)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end l0_loO=l_0I-0XC0BF5bD0 IO101o=II1o(1,IO101o)O1I_=oloI;o_0o=ol__[IoO_-lOOO]oOlI_o=(ol0l00 or o_lO)+1;O10lo_=-172 end else if(0XC0bFCe7b-l_0I>=O10lo_)then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,90)lOOO=O_lo[66](lOOO,IOoI,101)o_lO=O_lo[66](o_lO,IOoI,75)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end;l0_loO=3233830465-l_0I IO101o=II1o(IO101o,1)O1I_=0~=oloI;o_0o=ol__[IoO_-lOOO]oOlI_o=ol__[IoO_-o_lO]OOO0ol=-OOO0ol else o_0o,oOlI_o=ol__[IoO_-l1oI(0xF,lOOO)],ol__[IoO_-l1oI(0xf,o_lO)]local I1ll_1=II1o(IO101o,l1oI(0b11,I_01(IOoI,7)),1)O1I_=0 if l1oI(O_lo[162][1+l1oI(0xF,(IOoI+l_0I)%429_4967_296)]+O_lo[162][l1oI(I1Il(II1o(IOoI,O_lo[13]),0X19_),15)+1],1)==1 then I1ll_1=II1o(I1ll_1,1)O1I_=1 end;if(II1o(O_lo[162][1+l1oI(0xf,((IOoI+l_0I)%4_2949672_96))]*0x0B+O_lo[162][l1oI(15,I_01(((IOoI+l_0I)%0x100000000),4))+1]*0x07,O_lo[162][1+l1oI(0xf,((IOoI+l_0I)%0X100000000))]+O_lo[162][l1oI(15,I_01(((IOoI+l_0I)%42_9496729_6),4))+1])%0x1_0_1)==0x81 then III0=II1o(I1Il(III0,9),0x8_58baf5d)I1ll_1=II1o(I1ll_1,1)end I1ll_1=II1o(I1ll_1,O1I_)if I1ll_1+0xE17<0Xe19_ then if I1ll_1+0X8ae<=0x8_a_e then OoI_ll+=-1 if O_lo[102](o_0o)==O_lo[5][6]and O_lo[102](oOlI_o)==O_lo[5][6]and oOlI_o~=0 then ol__[IoO_-l1oI(0xF,lOOO)]=(oOlI_o>0 and 3>=oOlI_o)and(o_0o^oOlI_o)or(o_0o//oOlI_o)end III0=II1o(I1Il(III0,9),IOoI,0XCDFFC51F)else if 0~=o10l then oloI=O_lo[66](oloI,IOoI,132)lOOO=O_lo[66](lOOO,IOoI,74)o_lO=O_lo[66](o_lO,IOoI,192)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end oOlI_o=O_lo[155]O1I_=l1oI(oloI,0XFF)*2 o_0o=I_01(oloI,8)OOO0ol=l1oI(o_0o,7)+31 local I_00l,l00IO,O00l1,I_III=O_lo[144](O_lo,II1o(oOlI_o[O1I_-1],l_0I),II1o(l_0I,oOlI_o[O1I_]),if OOO0ol>=32 then ol__[IoO_-l1oI(lOOO,0Xff)]else 0,if 33<=OOO0ol then ol__[IoO_-I_01(lOOO,8)]else 0,if 33<OOO0ol then ol__[IoO_-l1oI(o_lO,0xfF)]else 0,if OOO0ol>=35 then ol__[IoO_-I_01(o_lO,8)]else 0)O1I_=l1oI(I_01(o_0o,3),7)+190;if 0~=l1oI(o_0o,64)then III0=II1o(III0,I_00l or 0)I_00l,l00IO,O00l1,I_III=l00IO,O00l1,I_III,nil end if 192<O1I_ then ol__[IoO_-Io_1I(ol0l00,16,8)]=O00l1 end;if O1I_>191 then ol__[IoO_-Io_1I(ol0l00,8,8)]=l00IO end;if 193<O1I_ then ol__[IoO_-I_01(ol0l00,24)]=I_III end;if 190<O1I_ then ol__[IoO_-l1oI(ol0l00,0XFF)]=I_00l end end else if I1ll_1+0x4_8b<1_166 then OoI_ll+=-1;if O_lo[102](o_0o)==O_lo[5][5]then local ooOoo=2;while ooOoo>=1 do if O_lo[102](ol__[IoO_-ooOoo])==O_lo[5][5]then o_0o=ol__[IoO_-ooOoo]..o_0o end;ooOoo-=1 end o_0o=#o_0o elseif O_lo[102](o_0o)==O_lo[5][12]then o_0o=#o_0o end;III0=II1o(I1Il(III0,25),IOoI,0xE1b78a76)else III0=II1o(III0,0)end end end end else if 0xc0b_fda0a-l_0I>=O10lo_ then if(o__lI_[2]or II1o(0Xa3940d02,l_0I,O_lo[13]))>=O10lo_ then o_0o,oOlI_o=ol__[IoO_-l1oI(lOOO,15)],ol__[IoO_-l1oI(o_lO,15)]local o00_1=II1o(IO101o,l1oI(0x3,I_01(IOoI,22)),3)O1I_=0;if 1==l1oI(O_lo[162][l1oI(15,II1o(I1Il((IOoI+l_0I)%4294_967_296,0X08),O_lo[13]))+1],1)then o00_1=II1o(o00_1,0X03)O1I_=0X03 end;o00_1=II1o(o00_1,O1I_)if o00_1+0x9_5_8<0X95_A then if(356_8<o00_1+0XD_F_0)then OoI_ll-=1 local o00_1=ol__[IoO_-lOOO]ol__[IoO_-oloI]=O_lo[102](o00_1)==O_lo[5][6]and II1o(o00_1,50744)or o00_1;III0=II1o(I1Il(III0,11),0xB01E1CDA)else OoI_ll-=1 if O_lo[102](ol__)==O_lo[5][6]and o_0o then oOlI_o=I1oo1(o_0o,ol__,o_OoI_,O00l1,IOoI,IoO_)end;III0=II1o(I1Il(III0,13),IOoI,769848291)end else if 1_156<o00_1+0X4_82 then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,150)lOOO=O_lo[66](lOOO,IOoI,166)if o10l then o10l[8],o10l[6]=oloI+IOoI,lOOO+IOoI end end local I_OO10=ol0l00 or lOOO;ol__[IoO_-oloI]=0<I_OO10 and oOloo(I_OO10)or{}else if(o10l~=0)then oloI=O_lo[66](oloI,IOoI,174)lOOO=O_lo[66](lOOO,IOoI,78)o_lO=O_lo[66](o_lO,IOoI,138)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end local lIO1l=I1Il(ol0l00,31)o_0o,oOlI_o=l1oI(lIO1l,6553_5)+1,I_01(lIO1l,16)+1;O1I_,oloI,o_lO,O10lo_=ol__[IoO_-oloI],o_lO,lOOO,l_0I-3233786912 end end else if 0~=o10l then oloI=O_lo[66](oloI,IOoI,66)lOOO=O_lo[66](lOOO,IOoI,44)o_lO=O_lo[66](o_lO,IOoI,132)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end l0_loO=0xC0bff827-l_0I;IO101o=II1o(2,IO101o)O1I_=oloI o_0o=ol__[IoO_-lOOO]oOlI_o=ol__[IoO_-o_lO]end else if not(O10lo_<=(o__lI_[3]or II1o(0xC0BF9B89,l_0I)))then if o10l~=0 then oloI=O_lo[66](oloI,IOoI,172)lOOO=O_lo[66](lOOO,IOoI,212)o_lO=O_lo[66](o_lO,IOoI,82)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end;l0_loO=l_0I-0Xc0bf5bd0 IO101o=II1o(IO101o,2)O1I_=oloI o_0o=ol__[IoO_-o_lO]oOlI_o=ol__[IoO_-lOOO]else if 0~=o10l then oloI=O_lo[66](oloI,IOoI,56)lOOO=O_lo[66](lOOO,IOoI,112)o_lO=O_lo[66](o_lO,IOoI,72)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end l0_loO=l_0I-3233767049;IO101o=II1o(3,IO101o)O1I_=oloI;o_0o=ol__[IoO_-lOOO]oOlI_o=ol__[IoO_-o_lO]end end end end else if(o__lI_[12]or II1o(2744413_793,l_0I,O_lo[13]))>O10lo_ then if not(O10lo_<=(o__lI_[8]or II1o(l_0I,0XC0BF_EE8A)))then if 0xc0bfF2FF-l_0I<O10lo_ then o_0o,oOlI_o=ol__[IoO_-l1oI(0xf,lOOO)],ol__[IoO_-l1oI(0xF,o_lO)]local lO_1o=II1o(IO101o,l1oI(I_01(IOoI,2),0b11),2)O1I_=0;if 1==l1oI(O_lo[162][1+l1oI(0xF,(IOoI+l_0I)%0X1_00_000000)]+O_lo[162][l1oI(I1Il(II1o(IOoI,O_lo[13]),0b100_1),0xf)+1],1)then lO_1o=II1o(lO_1o,0x2)O1I_=0x2 end;lO_1o=II1o(lO_1o,O1I_)if lO_1o+0Xd_2_1<3_363 then if lO_1o+0XFF_8<0Xf_f9 then if o10l~=0 then oloI=O_lo[66](oloI,IOoI,202)if o10l then o10l[8]=oloI+IOoI end end;O1I_,o_0o,O10lo_=oloI,ol0l00+1,l_0I-0Xc0bfAC2D else OoI_ll-=1;if O_lo[102](ol__)==O_lo[5][6]and o_0o then oOlI_o=I1oo1(o_0o,ol__,o_OoI_,O00l1,IOoI,IoO_)end;III0=II1o(I1Il(III0,27),IOoI,0XEc06d7E6)end else if 0Xc_9_4>=lO_1o+0xc_9_2 then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,152)o1_I_l=O_lo[66](o1_I_l,IOoI,60)if o10l then o10l[8],o10l[11]=oloI+IOoI,o1_I_l+IOoI end end O1I_,o_0o,O10lo_=oloI,o1_I_l+1,l_0I-0XC0BFAC12 else OoI_ll-=Io_1I(l_0I,17,1)l0_loO=19663 O1I_=oloI;III0=II1o(I1Il(III0,2),0X3F3bD47b)end end else if 0~=o10l then oloI=O_lo[66](oloI,IOoI,168)lOOO=O_lo[66](lOOO,IOoI,214)o_lO=O_lo[66](o_lO,IOoI,24)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end l0_loO=3233830465-l_0I IO101o=II1o(IO101o,1)O1I_=ol__[IoO_-oloI]o_0o=ol0l00+1 oOlI_o=ol__[IoO_-o_lO]O10lo_=-173 end else if O10lo_>0xC0bFf082-l_0I then oOlI_o,o_0o=ol__[IoO_-l1oI(o_lO,0xf)],ol__[IoO_-l1oI(lOOO,0xf)]local o0O_=II1o(IO101o,l1oI(0b11,I_01(IOoI,19)),3)O1I_=0 if not(1==l1oI(O_lo[162][1+l1oI(II1o(I1Il((IOoI+l_0I)%0X10_00_00000,0x1C),O_lo[13]),0xF)],1))then else o0O_=II1o(o0O_,0X03)O1I_=0X03 end;o0O_=II1o(o0O_,O1I_)if o0O_+0X2B1>=691 then if 0X7_A_5>=o0O_+0X7A3 then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,232)o_lO=O_lo[66](o_lO,IOoI,92)if o10l then o10l[8],o10l[5]=oloI+IOoI,o_lO+IOoI end end;O1I_,oloI=l1oI(oloI,0xff),I_01(oloI,8)o_0o,O10lo_=ol0l00+1,l_0I-0xC0BFAC36 else if 0~=o10l then oloI=O_lo[66](oloI,IOoI,2)o1_I_l=O_lo[66](o1_I_l,IOoI,186)if o10l then o10l[8],o10l[11]=oloI+IOoI,o1_I_l+IOoI end end;O1I_,o_0o,O10lo_=oloI,o1_I_l+1,l_0I-0xc0bfac2D end else if o0O_+0X31d>=798 then OoI_ll-=Io_1I(l_0I,15,1)o_0o=ol__[IoO_-o_lO]if O_lo[102](o_0o)==O_lo[5][5]then for o10l=2,1,-1 do if O_lo[102](ol__[IoO_-o10l])==O_lo[5][5]then o_0o=ol__[IoO_-o10l]..o_0o end end;ol__[IoO_-oloI]=#o_0o elseif O_lo[102](o_0o)==O_lo[5][12]then ol__[IoO_-oloI]=#o_0o end;III0=II1o(I1Il(III0,17),0Xd1df6cda)else OoI_ll+=-1;if O_lo[102](o_0o)==O_lo[5][6]and O_lo[102](oOlI_o)==O_lo[5][6]and 0~=oOlI_o then ol__[IoO_-l1oI(lOOO,0xf)]=(0<oOlI_o and oOlI_o<=3)and(o_0o^oOlI_o)or(o_0o//oOlI_o)end III0=II1o(I1Il(III0,29),IOoI,0X56BE4D41)end end else if O10lo_<(o__lI_[7]or II1o(0XC0BF952A,l_0I))then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,148)lOOO=O_lo[66](lOOO,IOoI,17)o_lO=O_lo[66](o_lO,IOoI,105)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end;l0_loO=l_0I-0Xc0bf5e89 IO101o=II1o(2,IO101o)O1I_=oloI~=0;o_0o=ol__[IoO_-lOOO]oOlI_o=ol__[IoO_-o_lO]OOO0ol=-OOO0ol else oOlI_o,o_0o=ol__[IoO_-l1oI(0xF,o_lO)],ol__[IoO_-l1oI(lOOO,0xf)]local o00_1=II1o(IO101o,l1oI(I_01(IOoI,5),0x3),2)O1I_=0 if not(1==l1oI(O_lo[162][l1oI((IOoI+l_0I)%42_94_967296,15)+1]+O_lo[162][l1oI(I1Il(II1o(IOoI,O_lo[13]),0X7),15)+1],1))then else o00_1=II1o(o00_1,0B11)O1I_=0B11 end o00_1=II1o(o00_1,O1I_)if o00_1+0x6F5>=0x6_F_7 then if o00_1+0xbe9>=0xb_e_c then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,216)o1_I_l=O_lo[66](o1_I_l,IOoI,124)if o10l then o10l[8],o10l[11]=oloI+IOoI,o1_I_l+IOoI end end local O1I_=OllO[71][o1_I_l+1]local ooOoo=ol0l00 and II1o(IOoI,ol0l00)or IOoI if O1I_[57]and not O1I_[60]then O_lo[144](O_lo,O_lo[118][25],O_lo[118][26],O1I_,nil,OllO,ooOoo)do local o_0o=O_lo[11]if o_0o and not O1I_[93]and not O1I_[53]then o_0o(O1I_)end end end ol__[IoO_-oloI]=I1oo1(O1I_,O1I_[57]and OllO or ol__,o_OoI_,O00l1,ooOoo,IoO_)else if o10l~=0 then oloI=O_lo[66](oloI,IOoI,198)lOOO=O_lo[66](lOOO,IOoI,170)o_lO=O_lo[66](o_lO,IOoI,222)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end;local lIO1l=ol__[IoO_-o_lO]for o_0o=o_lO-1,lOOO,-1 do lIO1l=ol__[IoO_-o_0o]..lIO1l end ol__[IoO_-oloI]=lIO1l end else if o00_1+0XC9_A<0Xc9b then if o10l~=0 then oloI=O_lo[66](oloI,IOoI,182)lOOO=O_lo[66](lOOO,IOoI,18)o_lO=O_lo[66](o_lO,IOoI,132)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end O1I_=lO0Io and lO0Io[0]or 0;oOlI_o=(OllO[8]or 0)+1;if lOOO==0 then for o10l=0,O1I_-1 do ol__[IoO_-oloI-o10l]=lO0Io[oOlI_o+o10l]end;I1II_=oloI+O1I_-1 else o_0o=lOOO-1 for III0=0,o_0o-1 do if O1I_>III0 then ol__[IoO_-oloI-III0]=lO0Io[oOlI_o+III0]else ol__[IoO_-oloI-III0]=nil end end end else OoI_ll+=-1;l0_loO=20360 O1I_=oloI III0=II1o(I1Il(III0,30),0Xca71E46F)end end end end end elseif(0Xc0b_fff36-l_0I<O10lo_)then if O10lo_<3233808760-l_0I then if not(O10lo_<=(o__lI_[11]or II1o(l_0I,0XC0BFF_E14)))then if o10l~=0 then oloI=O_lo[66](oloI,IOoI,58)lOOO=O_lo[66](lOOO,IOoI,228)o_lO=O_lo[66](o_lO,IOoI,80)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end l0_loO=l_0I-0Xc0bf5E89;IO101o=II1o(IO101o,1)O1I_=oloI o_0o=ol__[IoO_-lOOO]oOlI_o=o_lO+1;O10lo_=-172 else oOlI_o,o_0o=ol__[IoO_-l1oI(o_lO,0xF)],ol__[IoO_-l1oI(0xF,lOOO)]local l00IO=II1o(IO101o,l1oI(3,I_01(IOoI,5)),3)O1I_=0;if 1==l1oI(O_lo[162][1+l1oI(0xF,(IOoI+l_0I)%4_29496729_6)]+O_lo[162][l1oI(I1Il(II1o(IOoI,O_lo[13]),0x11),0xf)+1],1)then l00IO=II1o(l00IO,0X3)O1I_=0X3 end l00IO=II1o(l00IO,O1I_)if l00IO+0Xa7b>0xa7c then if l00IO+0XE73<0xe7_6 then OoI_ll-=Io_1I(l_0I,6,1)if O_lo[102](o_0o)==O_lo[5][5]then local Io1oo0=2;while 1<=Io1oo0 do if O_lo[102](ol__[IoO_-Io1oo0])==O_lo[5][5]then o_0o=ol__[IoO_-Io1oo0]..o_0o end Io1oo0-=1 end;o_0o=#o_0o elseif O_lo[102](o_0o)==O_lo[5][12]then o_0o=#o_0o end III0=II1o(I1Il(III0,3),IOoI,1938472927)else if 0~=o10l then oloI=O_lo[66](oloI,IOoI,36)lOOO=O_lo[66](lOOO,IOoI,126)if o10l then o10l[8],o10l[6]=oloI+IOoI,lOOO+IOoI end end;for oloI=oloI,oloI+lOOO do ol__[IoO_-oloI]=nil end end else if l00IO+930>0X3_a2 then OoI_ll+=-1;if O_lo[102](ol__)==O_lo[5][6]and o_0o then oOlI_o=I1oo1(o_0o,ol__,o_OoI_,O00l1,IOoI,IoO_)end;III0=II1o(I1Il(III0,26),IOoI,2983768365)else if 0~=o10l then oloI=O_lo[66](oloI,IOoI,190)lOOO=O_lo[66](lOOO,IOoI,223)o_lO=O_lo[66](o_lO,IOoI,49)o1_I_l=O_lo[66](o1_I_l,IOoI,194)if(o10l)then o10l[8],o10l[6],o10l[5],o10l[11]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI,o1_I_l+IOoI end end;local I_III=OllO[71][o1_I_l+1]local oOl_1=0~=l1oI(o_lO,2)and II1o(IOoI,ol0l00)or IOoI;if I_III[57]then O_lo[144](O_lo,O_lo[118][25],O_lo[118][26],I_III,ol__[IoO_-lOOO],OllO,oOl_1)end;if l1oI(o_lO,1)==0 then ol__[IoO_-oloI]=I1oo1(I_III,ol__,o_OoI_,O00l1,oOl_1,IoO_)end end end end elseif O10lo_>0xc0c_0027a-l_0I then if(not(O10lo_<=0xc0c_003bf-l_0I))then oOlI_o,o_0o=ol__[IoO_-l1oI(15,o_lO)],ol__[IoO_-l1oI(lOOO,15)]local O__I_=II1o(IO101o,l1oI(I_01(IOoI,5),0b11))O1I_=0 if l1oI(O_lo[162][1+l1oI(0xf,II1o(I1Il((IOoI+l_0I)%0X100000000,0x01),O_lo[13]))],1)==1 then O__I_=II1o(O__I_,0x1_)O1I_=0x1_ end;if(II1o(O_lo[162][l1oI(((IOoI+l_0I)%42_9496_7296),0xf)+1]*7+O_lo[162][1+l1oI(0xF,I_01(((IOoI+l_0I)%0X100000000),4))]*0X1_7,O_lo[162][l1oI(((IOoI+l_0I)%4294_9672_96),0xf)+1]+O_lo[162][1+l1oI(0xF,I_01(((IOoI+l_0I)%4_29_4967296),4))])%0X101)==0X7_d then III0=II1o(I1Il(III0,5),0x151CCD43)O__I_=II1o(O__I_,1)end;O__I_=II1o(O__I_,O1I_)if O__I_+0Xacb<=0xA_CC then if 0xde_4>=O__I_+0Xd_e4 then OoI_ll+=-1 l0_loO=20360;O1I_=oloI III0=II1o(I1Il(III0,3),0x94365538)else if o10l~=0 then lOOO=O_lo[66](lOOO,IOoI,52)o_lO=O_lo[66](o_lO,IOoI,12)if o10l then o10l[6],o10l[5]=lOOO+IOoI,o_lO+IOoI end end;ol__[IoO_-o_lO]=ol__[IoO_-lOOO]end else if O__I_+0X4E5_>=0x4E8 then OoI_ll-=1;local o0O_=ol__[IoO_-lOOO]if(o0O_~=nil)then ol__[IoO_-oloI]=o0O_ end III0=II1o(I1Il(III0,10),880464236)else OoI_ll+=-1 local Io_1I=lIO1l[(ol0l00 or o1_I_l)+1]if O_lo[102](Io_1I)==O_lo[5][5]then if O_lo[102](l00IO)==O_lo[5][12]then ol__[IoO_-oloI]=l00IO[Io_1I]end;if O_lo[102](l00IO)==O_lo[5][6]then l00IO[Io_1I]=ol__[IoO_-lOOO]end end;III0=II1o((III0+893862705)%429_49_67296,I1Il(IOoI,10))end end else if o10l~=0 then oloI=O_lo[66](oloI,IOoI,176)lOOO=O_lo[66](lOOO,IOoI,50)o_lO=O_lo[66](o_lO,IOoI,172)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end l0_loO=0xC0C05641-l_0I;IO101o=II1o(IO101o,3)O1I_=ol__[IoO_-o_lO]o_0o=(ol0l00 or lOOO)+1 oOlI_o=ol__[IoO_-oloI]O10lo_=-173 end else if(o10l~=0)then oloI=O_lo[66](oloI,IOoI,122)lOOO=O_lo[66](lOOO,IOoI,95)o_lO=O_lo[66](o_lO,IOoI,87)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end;l0_loO=0XC0BFF827-l_0I;IO101o=II1o(1,IO101o)O1I_=oloI==0;o_0o=ol__[IoO_-o_lO]oOlI_o=ol__[IoO_-lOOO]end else if not(O10lo_<=(II1o(l_0I,0xc0bfe122)+O_lo[162][0X07]))then if not(O10lo_>(o__lI_[10]or II1o(l_0I,0Xa394_6889,O_lo[13])))then o_0o,oOlI_o=ol__[IoO_-l1oI(0xf,lOOO)],ol__[IoO_-l1oI(o_lO,0xF)]local I_llO=II1o(IO101o,l1oI(I_01(IOoI,29),0b11),1)O1I_=0 if(I_01(II1o(I1Il((IOoI+l_0I)%429_49672_96,0X1_0),O_lo[13]),31)==1)then I_llO=II1o(I_llO,0X1)O1I_=0X1 end I_llO=II1o(I_llO,O1I_)if 0x20_8>=I_llO+519 then if I_llO+739>=0X2_e_4 then OoI_ll-=Io_1I(l_0I,15,1)local lO0Io=ol__[IoO_-lOOO]if lO0Io~=nil then ol__[IoO_-oloI]=lO0Io end;III0=II1o(I1Il(III0,28),633873743)else if 0~=o10l then oloI=O_lo[66](oloI,IOoI,48)lOOO=O_lo[66](lOOO,IOoI,44)o_lO=O_lo[66](o_lO,IOoI,140)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end;ol__[IoO_-oloI]=0~=lOOO;if o_lO~=0 then O_1l+=1 end end else if I_llO+0X75>=0X7_8 then OoI_ll-=1;local O_o1O,OoIlO=O_lo[135](o_0o),O_lo[135](oOlI_o)if O_o1O and OoIlO and((0<OoIlO and OoIlO>=O_o1O)or(0>=OoIlO and O_o1O>=OoIlO))then ol__[IoO_-l1oI(0xF,lOOO)]=O_o1O end;III0=II1o(I1Il(III0,22),IOoI,2659102228)else if 0~=o10l then oloI=O_lo[66](oloI,IOoI,40)if(o10l)then o10l[8]=oloI+IOoI end end;if oO1Oo0 then I_00l(oloI)end end end else oOlI_o,o_0o=ol__[IoO_-l1oI(0xF,o_lO)],ol__[IoO_-l1oI(lOOO,15)]local Il0I0l=II1o(IO101o,l1oI(0b11,I_01(IOoI,29)),1)O1I_=0 if(not(1==I_01(II1o(I1Il((IOoI+l_0I)%4_294_967296,0x2),O_lo[13]),31)))then else Il0I0l=II1o(Il0I0l,0b1)O1I_=0b1 end;Il0I0l=II1o(Il0I0l,O1I_)if Il0I0l+0xF7_D<=0xF7E then if Il0I0l+0x3_2B>0x32b then OoI_ll+=-1;if O_lo[102](o_0o)==O_lo[5][5]then if O_lo[102](l00IO)==O_lo[5][12]then oOlI_o=l00IO[o_0o]end;if O_lo[102](l00IO)==O_lo[5][6]then l00IO[o_0o]=oOlI_o end end III0=II1o(I1Il(III0,28),IOoI,0X70fcbe8e)else OoI_ll-=Io_1I(l_0I,23,1)l0_loO=19663;IO101o=II1o(IO101o,3)O1I_=oloI;o_0o=ol__[IoO_-lOOO]oOlI_o=ol__[IoO_-o_lO]III0=II1o(I1Il(III0,23),0Xbdb5638d)end else if 0x4_c_b<Il0I0l+0x4_C_9 then OoI_ll-=Io_1I(l_0I,19,1)l0_loO=20360;O1I_=oloI;III0=II1o(I1Il(III0,11),0Xd0d8bC2C)else OoI_ll+=-1;o_0o=ol__[IoO_-o_lO]if O_lo[102](o_0o)==O_lo[5][5]then for ooOoo=2,1,-1 do if O_lo[102](ol__[IoO_-ooOoo])==O_lo[5][5]then o_0o=ol__[IoO_-ooOoo]..o_0o end end ol__[IoO_-oloI]=#o_0o elseif O_lo[102](o_0o)==O_lo[5][12]then ol__[IoO_-oloI]=#o_0o end;III0=II1o(I1Il(III0,4),0xDDA88D3B)end end end else if O10lo_>(o__lI_[9]or II1o(0Xc_0bfe2f2,l_0I))then o_0o,oOlI_o=ol__[IoO_-l1oI(0xf,lOOO)],ol__[IoO_-l1oI(0xF,o_lO)]local OoIlO=II1o(l1oI(3,I_01(IOoI,24)),2,IO101o)O1I_=0 if 1==I_01(II1o(I1Il((IOoI+l_0I)%429_49_67296,0x0F),O_lo[13]),31)then OoIlO=II1o(OoIlO,0B1)O1I_=0B1 end OoIlO=II1o(OoIlO,O1I_)if OoIlO+0XA78_>0xA_7_9 then if OoIlO+0X25C>=0x25f_ then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,106)lOOO=O_lo[66](lOOO,IOoI,0)o_lO=O_lo[66](o_lO,IOoI,64)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end;O10lo_=l_0I-0xC0bfac3D else if o10l~=0 then oloI=O_lo[66](oloI,IOoI,184)lOOO=O_lo[66](lOOO,IOoI,98)o_lO=O_lo[66](o_lO,IOoI,208)if(o10l)then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end local OI11_=I1Il(ol0l00,24)o_0o,oOlI_o=I_01(OI11_,16)+1,l1oI(OI11_,0Xffff)+1;local lO_1o=o_OoI_[lOOO+1]O1I_,oloI,O10lo_=(lO_1o[2]and O_lo[35](lO_1o)or lO_1o[4][lO_1o[1]]),o_lO,l_0I-0xC0BFAC1C end else if OoIlO+295>=296 then if(o10l~=0)then oloI=O_lo[66](oloI,IOoI,32)if o10l then o10l[8]=oloI+IOoI end end O1I_,oloI=l1oI(oloI,0xFF),I_01(oloI,8)ol0l00=I1Il(ol0l00,6)o_0o,oOlI_o,O10lo_=I_01(ol0l00,16)+1,l1oI(ol0l00,0xFfFf)+1,l_0I-0XC0bfAc18 else OoI_ll+=-1 if O_lo[102](o_0o)==O_lo[5][5]then if O_lo[102](l00IO)==O_lo[5][12]then oOlI_o=l00IO[o_0o]end;if O_lo[102](l00IO)==O_lo[5][6]then l00IO[o_0o]=oOlI_o end end;III0=II1o(I1Il(III0,5),IOoI,0X85cAd607)end end else if not(O10lo_<=0Xc0b_ff451-l_0I)then if o10l~=0 then oloI=O_lo[66](oloI,IOoI,20)lOOO=O_lo[66](lOOO,IOoI,150)o_lO=O_lo[66](o_lO,IOoI,56)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end;l0_loO=0xc0bfb3eb-l_0I;IO101o=II1o(1,IO101o)O1I_=oloI o_0o=ol__[IoO_-o_lO]oOlI_o=ol__[IoO_-lOOO]else o_0o,oOlI_o=ol__[IoO_-l1oI(15,lOOO)],ol__[IoO_-l1oI(o_lO,0xF)]local O00l1=II1o(IO101o,l1oI(3,I_01(IOoI,2)),1)O1I_=0 if not(1==I_01(II1o(I1Il((IOoI+l_0I)%0x100_000_000,0X15),O_lo[13]),31))then else O00l1=II1o(O00l1,0B1)O1I_=0B1 end;O00l1=II1o(O00l1,O1I_)if(0X4c2>=O00l1+0X4c1_)then if O00l1+0Xbe2<0Xb_e3 then if 0~=o10l then oloI=O_lo[66](oloI,IOoI,174)lOOO=O_lo[66](lOOO,IOoI,126)o_lO=O_lo[66](o_lO,IOoI,116)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end;O1I_,o_0o,O10lo_=ol__[IoO_-lOOO],(ol0l00 or o_lO)+1,l_0I-0XC0BFAc33 else if o10l~=0 then oloI=O_lo[66](oloI,IOoI,108)if o10l then o10l[8]=oloI+IOoI end end;OOO0ol=ol__[IoO_-oloI]or 0;lOOO,o_lO=O_lo[144](O_lo,O_lo[118][29],O_lo[118][30],OOO0ol,IOoI,OllO[62],loo1Il)if not lOOO then if O_IIol then for Io_1I,Io_1I in O_lo[89],O_IIol do if Io_1I then O_lo[107](Io_1I)end end;O_lo[107](O_IIol)end;O_lo[107](ol__)local oOl_1=OI11_[O10lo_]return oOl_1()end;O_1l=lOOO III0=II1o(III0,o_lO)OO0IIl=true;o_0o=(I1Il(III0,12)+II1o(ol__[IoO_-oloI],l1oI(loo1Il,0xff)))%429_49_67296;oOlI_o=O_lo[162][1+l1oI(I_01(o_0o,4),0xF)]+O_lo[162][1+l1oI(0xF,o_0o)]*16;o_0o=II1o(o_0o,I1Il(l_0I,28),oOlI_o*65537)O1I_=OllO[34]if O1I_ then oOlI_o=IoO_-I_01(O1I_,8)O1I_=l1oI(O1I_,0xFF)OOO0ol=l1oI(I_01(o_0o,8),O1I_)o1_I_l=II1o(l1oI(I_01(l1Ol,8),O1I_),OOO0ol)if 0~=o1_I_l then for o_0o=0,O1I_ do lOOO=II1o(o_0o,o1_I_l)if o_0o<lOOO then ol__[oOlI_o-o_0o],ol__[oOlI_o-lOOO]=ol__[oOlI_o-lOOO],ol__[oOlI_o-o_0o]end end end;l1Ol=l10oo(l1oI(o_0o,0xfF),ooOoo(OOO0ol,8))else l1Ol=l1oI(o_0o,0XFF)end end else if O00l1+0xCB2>=0XCB_5 then if o10l~=0 then oloI=O_lo[66](oloI,IOoI,78)lOOO=O_lo[66](lOOO,IOoI,94)o_lO=O_lo[66](o_lO,IOoI,82)if o10l then o10l[8],o10l[6],o10l[5]=oloI+IOoI,lOOO+IOoI,o_lO+IOoI end end;ol__[IoO_-lOOO]=ol__[IoO_-o_lO]oloI,lOOO,o_lO,O10lo_=lOOO,oloI,ol0l00,l_0I-0Xc0Bfac3C else OoI_ll-=1;local I1II_=ol__[IoO_-lOOO]if I1II_~=nil then ol__[IoO_-oloI]=I1II_ end;III0=II1o(I1Il(III0,3),0Xe8D080F0)end end end end end end end end if OoI_ll==-53229 then O_1l+=1 end;if-1>=O10lo_ then if-226<=O10lo_ then local o0O_=O_lo[118]ol0l00=1 while 0~=ol0l00 do o1_I_l=2==ol0l00 and oOlI_o or(O10lo_==-172 and oOlI_o or o_0o)do local III0_=#III1O if 1<III0_ then local I1oo1=o1_I_l-1 local O1I_=II1o(I1oo1,II1o(loo1Il,l_0I)%III0_)o1_I_l=(((O1I_<III0_ and O1I_ or I1oo1)-II1o(OI_lO,l_0I))%III0_)+1 end end local O_1l;if 1==ol0l00 and-186>=O10lo_ and-191<=O10lo_ and III1O[o1_I_l]==o0O_[19]then O_1l=O_lo[26][II1o(lIO1l[o1_I_l],o0O_[18])]else if III1O[o1_I_l]==o0O_[20]then o1_I_l=lIO1l[o1_I_l]local l1Ol=O10lo_==-218 and oOlI_o or l10oo(II1o(I__1ll,l1oI(I1Il(IOoI,Io_1I(loo1Il,24,5)),OllO[22]or 0)),1)local l00IO=II1o(o1_I_l[1],l1Ol,l_0I)local I1lI0O=(l1oI(l00IO,31)-1)%4+1;l00IO=II1o(I1Il((l00IO+l1Ol)%0x1_00000_000,o0O_[5]),OI_lO,o0O_[8])local O__I_=2 while O__I_<=#o1_I_l do l1Ol=II1o((l00IO+I1Il(O_lo[162][Io_1I(l00IO,8,0x4)+1]*0x1000+O_lo[162][l1oI(0X0f,l00IO)+1]*0x10+O_lo[162][1+Io_1I(l00IO,0x4,0x4)]+0x100*O_lo[162][1+Io_1I(l00IO,12,0x4)],o0O_[6]))%42_949672_96,l_0I)l00IO=(I1Il(II1o(l00IO,l1Ol),o0O_[5])+o0O_[7])%0X1_00_000000 l1Ol=II1o(o1_I_l[O__I_],l1Ol)if O__I_>2 then I1lI0O=4 end if not(0B10<I1lI0O)then if I1lI0O<=0B1 then l1Ol=O_lo[153][II1o(I_01(l1Ol,24),o0O_[37])+1]else l1Ol=O_lo[153][II1o(I_01(l1Ol,24),o0O_[37])+1]..O_lo[153][II1o(Io_1I(l1Ol,16,8),o0O_[37])+1]end else if 0X3>=I1lI0O then l1Ol=O_lo[153][II1o(I_01(l1Ol,24),o0O_[37])+1]..O_lo[153][II1o(Io_1I(l1Ol,16,8),o0O_[37])+1]..O_lo[153][II1o(Io_1I(l1Ol,8,8),o0O_[37])+1]else l1Ol=O_lo[153][II1o(I_01(l1Ol,24),o0O_[37])+1]..O_lo[153][II1o(Io_1I(l1Ol,16,8),o0O_[37])+1]..O_lo[153][II1o(Io_1I(l1Ol,8,8),o0O_[37])+1]..O_lo[153][II1o(l1oI(l1Ol,0xFF),o0O_[37])+1]end end;O_1l=O_1l and(l1Ol..O_1l)or l1Ol O__I_+=1 end elseif III1O[o1_I_l]==o0O_[21]then O_1l=II1o(lIO1l[o1_I_l],I1Il(II1o(I__1ll,(o1_I_l*o0O_[9])%0X100000000),o0O_[10]),o0O_[11])if 0~=I_01(O_1l,31)then O_1l-=0x100_0000_00 end elseif III1O[o1_I_l]==o0O_[22]then O_1l=lIO1l[o1_I_l]local OoIlO=II1o(O_1l[1],I1Il(II1o(I__1ll,(o1_I_l*o0O_[12])%0X100000000),o0O_[13]),o0O_[14])local O1ol1o=II1o(O_1l[2],I1Il(II1o(I__1ll,(o1_I_l*o0O_[15])%42_94_967296),o0O_[16]),o0O_[17])local I__0I0=O_lo[80]if I__0I0[3]then I__0I0[11](I__0I0[8],0,OoIlO)I__0I0[11](I__0I0[8],4,O1ol1o)O_1l=I__0I0[12](I__0I0[8],0)else O_1l=O_lo:O1oll0(O1ol1o,0XFFE3F5,nil,OoIlO,nil,nil,O_lo)end elseif III1O[o1_I_l]==o0O_[23]then O_1l=lO_1o(II1o(lIO1l[o1_I_l],l1oI(I1Il(I__1ll,23),16383)),l10oo(II1o(I__1ll,l1oI(I1Il(IOoI,Io_1I(loo1Il,24,5)),OllO[22]or 0)),1))else O_1l=lIO1l[o1_I_l]end;if 1==ol0l00 and-191<=O10lo_ and-186>=O10lo_ then O_1l=l00IO[O_1l]end end if 2==ol0l00 then oOlI_o=O_1l ol0l00=0 elseif O10lo_==-172 then oOlI_o=O_1l;ol0l00=0 else o_0o=O_1l;ol0l00=(-188>=O10lo_ and-2e2<=O10lo_)and 2 or 0 end end end;if-186>=O10lo_ then O10lo_=-O10lo_;if not(O10lo_<=0b10111110)then if O10lo_>0B1100_0100 then if O10lo_==2_18 then O10lo_=213 end else if 1_96==O10lo_ then O1I_,o_0o,O10lo_=O1I_[o_0o],oOlI_o,219 end end else if not(0XBA<O10lo_)then if 0XBA==O10lo_ then O10lo_=213 end else if O10lo_==0b1011_1110 then o_0o,oOlI_o,O10lo_=oOlI_o,o_0o,209 end end end;if O10lo_>0Xd_5 then if O10lo_<=0xd_e then if 0xd_b<O10lo_ then do local o0O_=o_OoI_[O1I_+1]ol__[IoO_-oloI]=(o0O_[2]and O_lo[35](o0O_)or o0O_[4][o0O_[1]])end ol__[IoO_-o_lO]=ol__[IoO_-oloI][o_0o]else ol__[IoO_-oloI-1]=O1I_;ol__[IoO_-oloI]=O1I_[o_0o]end else if 2_28>=O10lo_ then if(O10lo_<=2_23)then local Io_1I=ol__[IoO_-oloI][o_0o]if(not not Io_1I)==(0~=0)then III0=II1o(III0,II1o(o0O_[l_I0],I1Il(IOoI,14)))OO0IIl=1 O_1l+=OOO0ol end else o_0o,oOlI_o=lOOO+2318,o_lO+608 if(oOlI_o==610 or 609==oOlI_o)and o_0o>=2319 and 2321>=o_0o then if 2319==o_0o then if oOlI_o==610 then ol__[IoO_-oloI]=O_lo[139](ol__[IoO_-oloI])else O_lo[139](ol__[IoO_-oloI])end elseif o_0o==2321 then if 610==oOlI_o then ol__[IoO_-oloI]=O_lo[139](ol__[IoO_-oloI],ol__[IoO_-oloI-1],ol__[IoO_-oloI-2])else O_lo[139](ol__[IoO_-oloI],ol__[IoO_-oloI-1],ol__[IoO_-oloI-2])end else if oOlI_o==609 then O_lo[139](ol__[IoO_-oloI],ol__[IoO_-oloI-1])else ol__[IoO_-oloI]=O_lo[139](ol__[IoO_-oloI],ol__[IoO_-oloI-1])end end else O1I_=o_0o==2318 and I1II_ or(oloI+o_0o-2319)if(O1I_<oloI+1)then o_0o=O_lo[0x7F](ol__,IoO_,oloI,oOlI_o-608,O_lo[139](ol__[IoO_-oloI]))else local o10l=O1I_-oloI;local l_lOo=oOloo(o10l)for o0O_=1,o10l do l_lOo[o0O_]=ol__[IoO_-oloI-o0O_]end o_0o=O_lo[0b1111111](ol__,IoO_,oloI,oOlI_o-608,O_lo[139](ol__[IoO_-oloI],I_llO(l_lOo,1,o10l)))O_lo[107](l_lOo)end;if o_0o then I1II_=o_0o end end end else if oloI>(OllO[87]or 0xFf)+4 or OoI_ll~=25 or ol0l00~=nil or 0X100<lOOO then if O_IIol then for lIO1l,lIO1l in O_lo[89],O_IIol do if lIO1l then O_lo[107](lIO1l)end end O_lo[107](O_IIol)end;O_lo[107](ol__)local I_III=OI11_[O10lo_]return I_III()end if(oO1Oo0)then I_00l(0)end o_0o,oOlI_o=oloI,lOOO+3192 l0_loO=OllO[93]if l0_loO then O_lo:O1oll0(l0_loO==2,0x5_D4_007,o_OoI_,OllO,nil,nil,0x0_05b1_5)end;if lO0Io then O_lo[107](lO0Io)end;if(oOlI_o==3195)then local Io_1I,l1Ol=ol__[IoO_-o_0o],ol__[IoO_-o_0o-1]if O_IIol then for O__I_,O__I_ in O_lo[89],O_IIol do if O__I_ then O_lo[107](O__I_)end end O_lo[107](O_IIol)end;O_lo[107](ol__)return Io_1I,l1Ol end;if oOlI_o==3193 then if(O_IIol)then for l1oI,II1o in O_lo[89],O_IIol do if II1o then O_lo[107](II1o)end end;O_lo[107](O_IIol)end;O_lo[107](ol__)return end if oOlI_o==3194 then local l_lOo=ol__[IoO_-o_0o]if O_IIol then for III0_,III0_ in O_lo[89],O_IIol do if III0_ then O_lo[107](III0_)end end;O_lo[107](O_IIol)end;O_lo[107](ol__)return l_lOo end;O1I_=3192==oOlI_o and I1II_ or(o_0o+oOlI_o-3194)if O1I_<o_0o then if O_IIol then for I_01,I_01 in O_lo[89],O_IIol do if I_01 then O_lo[107](I_01)end end;O_lo[107](O_IIol)end O_lo[107](ol__)return end;local ooOoo=O1I_-o_0o+1;local III1O=oOloo(ooOoo)for O___Io0=1,ooOoo do III1O[O___Io0]=ol__[IoO_-o_0o-O___Io0+1]end if O_IIol then for OI11_,OI11_ in O_lo[89],O_IIol do if OI11_ then O_lo[107](OI11_)end end;O_lo[107](O_IIol)end O_lo[107](ol__)return l_lOo(III1O,I_llO(III1O,1,ooOoo))end end else if O10lo_<0B1100_1001 then if not(1_92<O10lo_)then if O10lo_>0b10111111 then ol__[IoO_-oloI]=o_0o;ol__[IoO_-O1I_][oOlI_o]=ol__[IoO_-oloI]else ol__[IoO_-O1I_]=o_0o;ol__[IoO_-oloI]=ol__[IoO_-O1I_][oOlI_o]end else if O10lo_<=0XC_6 then ol__[IoO_-O1I_]={[o_0o]=oOlI_o}else if o_lO==2 then ol__[IoO_-oloI]=O_lo[139](O1I_[o_0o],O1I_,oOlI_o)else O_lo[139](O1I_[o_0o],O1I_,oOlI_o)end end end else if 20_9>=O10lo_ then ol__[IoO_-O1I_]=oOlI_o[o_0o]else ol__[IoO_-O1I_]=o_0o end end end end end;if l0_loO>0 then if 196_63>=l0_loO then if l0_loO<0x8_9_4 then if IO101o>=0x2 then if IO101o<=0X2 then O1I_[o_0o]=oOlI_o else ol__[IoO_-O1I_]=o_0o*oOlI_o end else if 0X0<IO101o then l0_loO=not(o_0o~=oOlI_o)if l0_loO==O1I_ then III0=II1o(III0,II1o(o0O_[l_I0],I1Il(IOoI,14)))OO0IIl=1 O_1l+=OOO0ol end else l0_loO=o_0o~=oOlI_o if l0_loO==O1I_ then III0=II1o(III0,II1o(o0O_[l_I0],I1Il(IOoI,14)))OO0IIl=1 O_1l+=OOO0ol end end end else if IO101o<=0X2 then if IO101o>=0B10 then ol__[IoO_-O1I_]=o_0o^oOlI_o else if(IO101o<0b1)then ol__[IoO_-O1I_]=o_0o+oOlI_o else l0_loO=oOlI_o>o_0o if l0_loO==O1I_ then III0=II1o(III0,II1o(o0O_[l_I0],I1Il(IOoI,14)))OO0IIl=1;O_1l+=OOO0ol end end end else if IO101o<0B100 then ol__[IoO_-O1I_]=o_0o%oOlI_o else OoI_ll-=1;l0_loO=o_0o<oOlI_o;if l0_loO==O1I_ then III0=II1o(III0,II1o(o0O_[l_I0],I1Il(IOoI,14)))OO0IIl=1;O_1l+=OOO0ol end end end end else if 0x4f_88<l0_loO then if 0B10>IO101o then if 0<IO101o then ol__[IoO_-O1I_]=#o_0o else ol__[IoO_-O1I_]=o_0o[oOlI_o]end else if 0x2_<IO101o then O1I_[o_0o]=oOlI_o else l0_loO=o_0o<=oOlI_o if l0_loO==O1I_ then III0=II1o(III0,II1o(o0O_[l_I0],I1Il(IOoI,14)))OO0IIl=1 O_1l+=OOO0ol end end end else if 1>=IO101o then if IO101o<=0x0 then ol__[IoO_-O1I_]=o_0o/oOlI_o else ol__[IoO_-O1I_]=o_0o-oOlI_o end else if(IO101o<0x3)then ol__[IoO_-O1I_]=o_0o[oOlI_o]else ol__[IoO_-O1I_]=o_0o//oOlI_o end end end end end;if 1==OO0IIl then l1Ol=l10oo(l1oI(l1Ol,65280),l1oI(II1o(I1Il(III0,20),l_0I,l1oI(loo1Il,0XFf)),0xff))elseif OllO[89]and not OO0IIl then local oloI=OllO[35][l_I0]if oloI then III0=II1o(III0,II1o(oloI,I1Il(IOoI,23)))l1Ol=l10oo(l1oI(l1Ol,65280),l1oI(II1o(I1Il(III0,20),l_0I,l1oI(loo1Il,0Xff)),0xfF))end end if l_I0>=O_1l and l_I0>oOl_1 then if not O_IIol then O_IIol={}end oOl_1=l_I0 end if OoI_ll<0 then if O_IIol then for Io__0,Io__0 in O_lo[89],O_IIol do if(Io__0)then O_lo[107](Io__0)end end;O_lo[107](O_IIol)end O_lo[107](ol__)local OoIlO=OI11_[O10lo_]return OoIlO()end end end local I_00l=153 end O1_I__=function(III0_,lIO1l,Io_1I)return O_lo:O1oll0(lIO1l,0x5DE480,Io_1I,III0_,nil,nil,O_lo)end do local Oo1Olo,o_0o={},0;O_lo[144]=function(OI11_,l_O00o,III0,l00IO,OI11_,OllO,o00_1)local IoO_ if o_0o>=1 then IoO_=Oo1Olo[o_0o]Oo1Olo[o_0o]=nil o_0o-=1 else IoO_=oOloo(0x0038_)end;IoO_[15],IoO_[11],IoO_[5],IoO_[2]=l00IO,OI11_,OllO,o00_1 local IOoI,l_I0,lOOO,o_o1Oo,l1Ol,IoOlOo,l_0I=16,O_lo[24],0,0,0,0,0 while nil~=IOoI do lOOO=II1o(l_I0[l_O00o],III0%0x1_00)III0=II1o((I1Il(III0,7)+lOOO)%42_94967_296,281584169_9)l_O00o+=1 if lOOO>=II1o(0x156F,#l_I0)then if lOOO<=0x16A0-#l_I0 then if(II1o(0X15_57,#l_I0)>=lOOO)then if not(lOOO<=5_757-#l_I0)then if not(lOOO>0X16_8D-#l_I0)then o_o1Oo=II1o(l_I0[l_O00o],III0%0x100)III0=II1o((I1Il(III0,7)+o_o1Oo)%42_9496_7296,281584169_9)l_O00o+=1;IoO_[IOoI]=I_01(IoO_[IOoI]or 0,o_o1Oo)else IOoI-=1 IoO_[IOoI]=l1oI(IoO_[IOoI]or 0,IoO_[IOoI+1]or 0)end else if(lOOO>=0X16_77-#l_I0)then o_o1Oo=II1o(l_I0[l_O00o],III0%0x100)III0=II1o((I1Il(III0,7)+o_o1Oo)%0x1_0000000_0,281584169_9)l_O00o+=1;IoO_[IOoI]=I1Il(IoO_[IOoI]or 0,o_o1Oo)else if not(lOOO>0X16_6F-#l_I0)then o_o1Oo=II1o(l_I0[l_O00o],III0%0x100)III0=II1o((I1Il(III0,7)+o_o1Oo)%0x100000000,281584169_9)l_O00o+=1;IOoI+=1 IoO_[IOoI]=0~=o_o1Oo else o_o1Oo=IoO_[IOoI]or 0;IoO_[IOoI]=(o_o1Oo+171489_0119)%4_2949672_96 end end end else if 0x169E-#l_I0<lOOO then if lOOO<579_2-#l_I0 then o_o1Oo=II1o(l_I0[l_O00o],III0%0x100)III0=II1o((I1Il(III0,7)+o_o1Oo)%429_49_67296,281584169_9)l_O00o+=1 l1Ol=II1o(l_I0[l_O00o],III0%0x100)III0=II1o((I1Il(III0,7)+l1Ol)%429_496_7296,281584169_9)l_O00o+=1 IoO_[IOoI+1]=l10oo(o_o1Oo,ooOoo(l1Ol,0x8))IOoI+=1 else o_o1Oo=IoO_[IOoI]IOoI-=1 IoO_[IOoI]=IoO_[IOoI][o_o1Oo]end else if lOOO<II1o(0x01555_,#l_I0)then o_o1Oo=II1o(l_I0[l_O00o],III0%0x100)III0=II1o((I1Il(III0,7)+o_o1Oo)%0X100000000,281584169_9)l_O00o+=1;l1Ol=II1o(l_I0[l_O00o],III0%0x100)III0=II1o((I1Il(III0,7)+l1Ol)%0x1_0000_0000,281584169_9)l_O00o+=1 IoOlOo=l10oo(o_o1Oo,ooOoo(l1Ol,0x8))if 0X800_0<=IoOlOo then IoOlOo-=0x10000 end l_0I=II1o((l10oo(l_I0[l_O00o],ooOoo(l_I0[l_O00o+1],0x8))+l10oo(l_I0[l_O00o+2],ooOoo(l_I0[l_O00o+3],0x8))*0x10_000),I1Il(III0,0x16))l_O00o+=0x4 o_o1Oo=IoO_[IOoI]IOoI-=1;if not o_o1Oo or 0==o_o1Oo then l_O00o+=IoOlOo III0=II1o(III0,l_0I)end else o_o1Oo=II1o(l_I0[l_O00o],III0%0x100)III0=II1o((I1Il(III0,7)+o_o1Oo)%429_49672_96,281584169_9)l_O00o+=1;if not(0b1_101111>=o_o1Oo)then if 15_0<=o_o1Oo then if not(0X00_D8>=o_o1Oo)then IOoI+=1 IoO_[IOoI]=O_o1O else if not(0b1100_0111>=o_o1Oo)then IOoI-=2 IoO_[IOoI]=O_lo:OOlOI(nil,0xff833b,IoO_[IOoI],nil,IoO_[IOoI+1],nil,IoO_[IOoI+2],0xa_3b)else o_o1Oo=IoO_[IOoI]IOoI-=1 l1Ol=IOoI-o_o1Oo;if(o_o1Oo>0X0_001)then IoOlOo,l_0I=O_lo[78](IoO_[l1Ol],I_llO(IoO_,l1Ol+1,IOoI))else if o_o1Oo>0 then IoOlOo,l_0I=O_lo[78](IoO_[l1Ol],IoO_[l1Ol+1])else IoOlOo,l_0I=O_lo[78](IoO_[l1Ol])end end IOoI=l1Ol+1;IoO_[l1Ol]=IoOlOo;IoO_[IOoI]=l_0I end end else if o_o1Oo<=0x008_e then if not(o_o1Oo>0B1000_1000)then IOoI+=1;IoO_[IOoI]=O_lo else l1Ol=IoO_[IOoI]if l1Ol==4 then IOoI-=4 O_lo:O1oll0(IoO_[IOoI+2],3_97268,IoO_[IOoI+3],IoO_[IOoI+1],nil,nil,286_28)else local o0O_,oOloo=IoO_[IOoI-1],O_lo[80]IOoI-=1;IoOlOo,l_0I=o0O_[3],o0O_[2]if not(l1Ol<=0X0001__)then if 0X000_3>l1Ol then IoO_[IOoI]=IoOlOo+4<=l_0I and(oOloo[3]and oOloo[13](o0O_[1],IoOlOo)or(o0O_[1][IoOlOo+1]+o0O_[1][IoOlOo+2]*0X100+o0O_[1][IoOlOo+3]*0X10000+o0O_[1][IoOlOo+4]*0X1000000))or 0 o0O_[3]=IoOlOo+4 else IoO_[IOoI]=IoOlOo+2<=l_0I and(oOloo[3]and oOloo[15](o0O_[1],IoOlOo)or(o0O_[1][IoOlOo+1]+o0O_[1][IoOlOo+2]*2_56))or 0 o0O_[3]=IoOlOo+2 end else if 0x0<l1Ol then l1Ol,lOOO=0,1 for OI11_=1,5 do if l_0I<=IoOlOo then break end o_o1Oo=oOloo[3]and oOloo[14](o0O_[1],IoOlOo)or o0O_[1][IoOlOo+1]IoOlOo+=1 if o_o1Oo<0x80 then l1Ol+=o_o1Oo*lOOO;break end l1Ol+=l1oI(o_o1Oo,0X7F)*lOOO lOOO*=0X80 end;o0O_[3]=IoOlOo IoO_[IOoI]=l1Ol else IoO_[IOoI]=l_0I>IoOlOo and(oOloo[3]and oOloo[14](o0O_[1],IoOlOo)or o0O_[1][IoOlOo+1])or 0;o0O_[3]=IoOlOo+1 end end end end else IOoI-=2;IoO_[IOoI]=O_lo:OOlOI(nil,0x1b_49b8,IoO_[IOoI],nil,IoO_[IOoI+1],nil,IoO_[IOoI+2],0xECB)end end else if o_o1Oo>0B1_111 then if not(o_o1Oo<=0X00_5c)then IOoI-=7 O_lo:OOlOI(IoO_[IOoI+6],7606_169,IoO_[IOoI+1],O_lo[86]and 0xFf or 0xFF,IoO_[IOoI+2],IoO_[IOoI+5],IoO_[IOoI+3],0x0_0_1481,IoO_[IOoI+4],IoO_[IOoI+7])else if not(o_o1Oo<=0x4f)then o_o1Oo=O_lo[162]l_0I=IoO_[IOoI]IOoI-=1;if l_0I==1 then local l10oo=oOloo(0x123)l_0I=0 while 0X1_00>l_0I do l1Ol=II1o(l_0I,IoO_[IOoI-3])l10oo[l_0I+1]=II1o(II1o(o_o1Oo[I_01(l1Ol,4)+1]*16+o_o1Oo[l1oI(l1Ol,0xf)+1],IoO_[IOoI-2])*IoO_[IOoI-1]+IoO_[IOoI],l1oI(O_lo[69]or 0,0XffffFF),l_0I*257)l_0I+=1 end IOoI-=4 O_lo[138]=l10oo else local II1o01,o0O_=oOloo(0x123),oOloo(29_1)l_0I=0;while 0X1_00>l_0I do l1Ol=II1o(l_0I,IoO_[IOoI-7])II1o01[l_0I+1]=II1o(o_o1Oo[I_01(l1Ol,4)+1]*16+o_o1Oo[l1oI(l1Ol,0xf)+1],IoO_[IOoI-6])*IoO_[IOoI-5]+IoO_[IOoI-4]IoOlOo=II1o(l_0I,IoO_[IOoI-3])o0O_[l_0I+1]=II1o(II1o(o_o1Oo[I_01(IoOlOo,4)+1]*16+o_o1Oo[l1oI(IoOlOo,0xf)+1],IoO_[IOoI-2])*IoO_[IOoI-1]+IoO_[IOoI],l1oI(O_lo[69]or 0,0xfFFffF),l_0I*257)l_0I+=1 end;IOoI-=8;O_lo[77]=II1o01 O_lo[54]=o0O_ end else l1Ol,IoOlOo=IoO_[IOoI-1],IoO_[IOoI]IOoI-=2;for Io_1I=l1Ol,l1Ol+IoOlOo-1 do l_I0[Io_1I]=0 end end end else if not(11<o_o1Oo)then if o_o1Oo<=0x0_002 then l1Ol=IoO_[IOoI]IoO_[IOoI]=0<l1Ol and oOloo(l1Ol)or{}else o_o1Oo,l1Ol=0,0;while l1Ol<IoO_[IOoI-4]do local OI11_,I_00l,lOOO,III0_=O_lo:ll_l_(0xDD_137_4,II1o(IoO_[IOoI-3],o_o1Oo),IoO_[IOoI-2],IoO_[IOoI-1],II1o(IoO_[IOoI],3970_315948))o_o1Oo+=1;IoOlOo=0;while IoOlOo<16 and l1Ol<IoO_[IOoI-4]do l_0I=IoOlOo<4 and OI11_ or(8>IoOlOo and I_00l or(IoOlOo<12 and lOOO or III0_))l_I0[IoO_[IOoI-5]+l1Ol]=II1o(l_I0[IoO_[IOoI-5]+l1Ol],l1oI(I_01(l_0I,l1oI(IoOlOo,3)*8),0xfF))l1Ol+=1;IoOlOo+=1 end end;IOoI-=6 end else l1Ol=IoO_[IOoI]IOoI-=1;if 0X05__>l1Ol then if not(0x2<l1Ol)then if l1Ol<0X000_2 then if not(l1Ol>0x00_)then IoO_[IOoI]=#IoO_[IOoI]else IoO_[IOoI]=O_lo[102](IoO_[IOoI])end else IoO_[IOoI]=O_lo[148](IoO_[IOoI])end else if l1Ol>0X03__ then IOoI-=1 IoO_[IOoI]=O_lo:O1oll0(IoO_[IOoI+1],0X840b20,nil,IoO_[IOoI],nil,nil,O_lo)else local ooI1110,l00IO,Io_1I,oOloo=O_lo:O1oll0(IoO_[IOoI],0x62f1_d7,nil,IoO_[IOoI-1],nil,nil,O_lo)IOoI+=2;IoO_[IOoI-3],IoO_[IOoI-2],IoO_[IOoI-1],IoO_[IOoI]=ooI1110,l00IO,Io_1I,oOloo end end else if not(0B110>=l1Ol)then if not(l1Ol<=7)then IoOlOo=IoO_[IOoI-4]IoO_[IOoI-0x0004]=nil;IOoI-=0b111 if(not IoOlOo)then IoO_[IOoI+0X01]=nil IoO_[IOoI+0X2]=nil IOoI+=0X2 else local oloI,OI0101,O00l1,ooOoo=IoO_[IOoI+0x1]or 0,IoO_[IOoI+0x00_02]or 0,O_lo[162],IoO_[IOoI+0x7]if ooOoo>=0x40 then o_o1Oo=IoO_[IOoI+0X005_]or 0;IoO_[IOoI+0X5]=o_o1Oo%32 IoO_[IOoI+6]=I_01(o_o1Oo,0x00_05)%0x20;ooOoo=I_01(o_o1Oo,0x000_A)%0X20 elseif 0B1_00000<=ooOoo then o_o1Oo=IoO_[IOoI+5]or 0;IoO_[IOoI+0b101]=I_01(o_o1Oo,16)%0B1000_00;IoO_[IOoI+6]=(IoO_[IOoI+6]+I_01(o_o1Oo,21)%0X8)%0b111_11+0x01__;ooOoo-=0x20 end;o_o1Oo=II1o(I1Il((oloI+OI0101)%0X1_0000_0000,IoO_[IOoI+0x5]),IoO_[IOoI+0x4])l1Ol=II1o(I1Il(o_o1Oo,16),o_o1Oo)l1Ol=O00l1[I_01(l1Ol,0xc)%0x10+0X1]*0X1000+O00l1[I_01(l1Ol,0b100)%0x10+0x1]*16+O00l1[I_01(l1Ol,0X8)%0B1_0000+1]*0X00100+O00l1[l1Ol%0X10+1]l_0I=I1Il(oloI,IoO_[IOoI+0X006_])O00l1=IoOlOo[II1o(l1Ol,l_0I,(oloI+o_o1Oo+I1Il(l1Ol,0B110_1))%0X1_0000_0000)]if not O00l1 then IoO_[IOoI+0X1]=nil IoO_[IOoI+2]=nil IOoI+=0x2 else IoOlOo=ooOoo;ooOoo=O00l1%0X1_0000_0000 IoO_[IOoI+1]=II1o((O00l1-ooOoo)/0X1_0000_0000,II1o(l1Ol,I1Il(OI0101,IoO_[IOoI+0X5]),l_0I)%0X10000)IoO_[IOoI+0x02__]=II1o(ooOoo,I1Il(OI0101,IoOlOo),o_o1Oo,I1Il(l1Ol,0X11),I1Il((oloI+l1Ol)%0X1_0000_0000,IoOlOo))IOoI+=0x0_002 end end else o_o1Oo=IoO_[IOoI]IoOlOo=o_o1Oo%0X100000000 IoO_[IOoI]=(o_o1Oo-IoOlOo)/4_29496_7296;IOoI+=1;IoO_[IOoI]=IoOlOo end else if 0x00005__<l1Ol then IOoI-=1 IoO_[IOoI]=I1Il(IoO_[IOoI],IoO_[IOoI+1])else IoOlOo,l_0I=IoO_[IOoI-1],IoO_[IOoI]IOoI-=2 local l_lOo=O_lo[80]if l_lOo[3]then if l_lOo[4]then l_lOo[4](IoOlOo,0,0,l_0I)else o_o1Oo,l1Ol=l_lOo[2],0 while l_0I>l1Ol do o_o1Oo(IoOlOo,l1Ol,0)l1Ol+=1 end end else O_lo[107](IoOlOo)end end end end end end end end end end else if lOOO<0x16B_D-#l_I0 then if lOOO<0X16_b5-#l_I0 then if not(lOOO>0X16_A9-#l_I0)then IOoI-=1;IoO_[IOoI]=l10oo(IoO_[IOoI+1]or 0,IoO_[IOoI]or 0)else IoO_[IOoI],IoO_[IOoI-1]=IoO_[IOoI-1],IoO_[IOoI]end else if not(lOOO<=II1o(0x15_31,#l_I0))then l1Ol,o_o1Oo=IoO_[IOoI],IoO_[IOoI-1]IOoI-=1 l_0I,IoOlOo=l1oI(l1Ol,0Xffff__),l1oI(o_o1Oo,0xffff)IoO_[IOoI]=(IoOlOo*l_0I+((I_01(o_o1Oo,0x10)*l_0I+IoOlOo*I_01(l1Ol,0x10))%0X10_000)*655_36)%0x1_000_00000 else o_o1Oo,l1Ol=IoO_[IOoI]or 0,IoO_[IOoI-1]or 0 IoO_[IOoI]=II1o(o_o1Oo,I1Il(l1Ol,5))end end else if lOOO>=0X016CC_-#l_I0 then if lOOO>0x16cf-#l_I0 then o_o1Oo=II1o(l_I0[l_O00o],III0%0x100)III0=II1o((I1Il(III0,7)+o_o1Oo)%0x100000000,281584169_9)l_O00o+=1 o_o1Oo,l1Ol,IoOlOo,l_0I=O_lo:ll_l_(0xf4==o_o1Oo and 0xDD_137_4 or 0xDD131A,IoO_[IOoI-3],IoO_[IOoI-2],IoO_[IOoI-1],IoO_[IOoI])IoO_[IOoI-3],IoO_[IOoI-2],IoO_[IOoI-1],IoO_[IOoI]=o_o1Oo,l1Ol,IoO_[IOoI-1]and IoOlOo or IoOlOo,l_0I else o_o1Oo=II1o(l_I0[l_O00o],III0%0X10_0)III0=II1o((I1Il(III0,7)+o_o1Oo)%0x100000000,281584169_9)l_O00o+=1 IoO_[o_o1Oo]=IoO_[IOoI]IOoI-=1 end else if lOOO>II1o(0x1_53F,#l_I0)then o_o1Oo=II1o(l_I0[l_O00o],III0%0X1_00)III0=II1o((I1Il(III0,7)+o_o1Oo)%0X100_00000_0,281584169_9)l_O00o+=1 IoO_[IOoI]=ooOoo(IoO_[IOoI]or 0,o_o1Oo)else o_o1Oo=II1o(l_I0[l_O00o],III0%0x100)III0=II1o((I1Il(III0,7)+o_o1Oo)%429_4967_296,281584169_9)l_O00o+=1 l1Ol=II1o(l_I0[l_O00o],III0%0x100)III0=II1o((I1Il(III0,7)+l1Ol)%42_9496_7296,281584169_9)l_O00o+=1;IoOlOo=II1o(l_I0[l_O00o],III0%0X100)III0=II1o((I1Il(III0,7)+IoOlOo)%4294_9672_96,281584169_9)l_O00o+=1;l_0I=II1o(l_I0[l_O00o],III0%0X100)III0=II1o((I1Il(III0,7)+l_0I)%0X100000000,281584169_9)l_O00o+=1;IOoI+=1;IoO_[IOoI]=(l10oo(o_o1Oo,ooOoo(l1Ol,0x8))+l10oo(IoOlOo,ooOoo(l_0I,0x8))*65_536)end end end end else if lOOO>II1o(0X15_a5,#l_I0)then if 0x1658-#l_I0>=lOOO then if lOOO<=0X16_2F-#l_I0 then if lOOO>56_77-#l_I0 then IOoI-=1;IoO_[IOoI]=(IoO_[IOoI+1]>IoO_[IOoI])else IoO_[IOoI]=nil IOoI-=1 end else if not(lOOO<=0X16_48-#l_I0)then IOoI-=1 IoO_[IOoI]=(IoO_[IOoI]+IoO_[IOoI+1])%0X1_000000_00 else o_o1Oo=II1o(l_I0[l_O00o],III0%0X100)III0=II1o((I1Il(III0,7)+o_o1Oo)%0x1_0000_0000,281584169_9)l_O00o+=1 lOOO=o_o1Oo>=0B10_00 if lOOO then o_o1Oo-=0B10_00 end;if o_o1Oo>0x2 then if o_o1Oo<=3 then l1Ol,IoOlOo,l_0I=IoO_[IOoI-2],IoO_[IOoI-1],IoO_[IOoI]if o_0o<0X0008_ then o_0o+=1 Oo1Olo[o_0o]=IoO_ end if lOOO then IoO_[5]=nil;IoO_[15]=nil else O_lo[107](IoO_)end return l1Ol,IoOlOo,l_0I else o_o1Oo,l1Ol,IoOlOo,l_0I=IoO_[IOoI-3],IoO_[IOoI-2],IoO_[IOoI-1],IoO_[IOoI]if lOOO then IoO_[5]=nil IoO_[15]=nil else O_lo[107](IoO_)end;if(7>=o_0o)then o_0o+=1 Oo1Olo[o_0o]=IoO_ end;return o_o1Oo,l1Ol,IoOlOo,l_0I end else if o_o1Oo>1 then l1Ol,IoOlOo=IoO_[IOoI-1],IoO_[IOoI]if not lOOO then O_lo[107](IoO_)else IoO_[15]=nil;IoO_[5]=nil end if 8>o_0o then o_0o+=1;Oo1Olo[o_0o]=IoO_ end;return l1Ol,IoOlOo else if not(0X000__>=o_o1Oo)then l1Ol=IoO_[IOoI]if(o_0o<0X08)then o_0o+=1;Oo1Olo[o_0o]=IoO_ end;if not lOOO then O_lo[107](IoO_)else IoO_[5]=nil IoO_[15]=nil end;return l1Ol else if 0X8>o_0o then o_0o+=1;Oo1Olo[o_0o]=IoO_ end;if lOOO then IoO_[5]=nil IoO_[15]=nil else O_lo[107](IoO_)end return end end end end end else if not(lOOO<=0X16_5C-#l_I0)then if not(lOOO<=0X01662-#l_I0)then o_o1Oo=II1o(l_I0[l_O00o],III0%0X100)III0=II1o((I1Il(III0,7)+o_o1Oo)%4_29496729_6,281584169_9)l_O00o+=1;IoO_[IOoI+1]=IoO_[o_o1Oo]IOoI+=1 else o_o1Oo=II1o(l_I0[l_O00o],III0%0X100)III0=II1o((I1Il(III0,7)+o_o1Oo)%429_49_67296,281584169_9)l_O00o+=1 end else if lOOO<0X1_65b-#l_I0 then o_o1Oo=II1o(l_I0[l_O00o],III0%0x100)III0=II1o((I1Il(III0,7)+o_o1Oo)%0x100000000,281584169_9)l_O00o+=1;IoO_[IOoI+1]=o_o1Oo;IOoI+=1 else IOoI+=1;IoO_[IOoI]=nil end end end else if not(lOOO<=II1o(0X15cb,#l_I0))then if lOOO>565_7-#l_I0 then if II1o(0x15_a6,#l_I0)<lOOO then IoO_[IOoI+1]=IoO_[IOoI]IOoI+=1 else IOoI-=1;IoO_[IOoI]=II1o(IoO_[IOoI+1]or 0,IoO_[IOoI]or 0)end else if lOOO<=564_9-#l_I0 then IOoI-=1;IoO_[IOoI]=l1oI(IoO_[IOoI]or 0,IoO_[IOoI+1]or 0)else III0=II1o(I1Il(III0,22),IoO_[IOoI]or 0)IoO_[IOoI]=l1oI(III0,0xFFFF)end end else if 0X1605-#l_I0>=lOOO then if lOOO<=II1o(0x15fb__,#l_I0)then if not(lOOO>0x1_5EE-#l_I0)then o_o1Oo,l1Ol=IoO_[IOoI],IoO_[IOoI-1]IoO_[IOoI-2][l1Ol]=o_o1Oo;IOoI-=3 else o_o1Oo=II1o(l_I0[l_O00o],III0%0x100)III0=II1o((I1Il(III0,7)+o_o1Oo)%0X100000000,281584169_9)l_O00o+=1 l1Ol=II1o(l_I0[l_O00o],III0%2_56)III0=II1o((I1Il(III0,7)+l1Ol)%0X100000000,281584169_9)l_O00o+=1;IOoI+=1 IoO_[IOoI]=l1Ol+o_o1Oo*0x100 end else o_o1Oo=IoO_[IOoI-1]-IoO_[IOoI]IOoI-=1;IoO_[IOoI]=0>o_o1Oo and o_o1Oo+429_4967_296 or o_o1Oo end else if lOOO<=5_641-#l_I0 then IOoI-=1;IoO_[IOoI]=(IoO_[IOoI]==IoO_[IOoI+1])else o_o1Oo=II1o(l_I0[l_O00o],III0%0x100)III0=II1o((I1Il(III0,7)+o_o1Oo)%4_2949672_96,281584169_9)l_O00o+=1 l1Ol=II1o(l_I0[l_O00o],III0%0X1_00)III0=II1o((I1Il(III0,7)+l1Ol)%429_49_67296,281584169_9)l_O00o+=1 IoOlOo=l10oo(o_o1Oo,ooOoo(l1Ol,0x8))if l1oI(IoOlOo,0X8000__)~=0 then IoOlOo-=0X1000_0 end;l_0I=II1o((l10oo(l_I0[l_O00o],ooOoo(l_I0[l_O00o+1],0x8))+l10oo(l_I0[l_O00o+2],ooOoo(l_I0[l_O00o+3],0x8))*0x10_000),I1Il(III0,0x16))l_O00o+=0x4+IoOlOo III0=II1o(III0,l_0I)end end end end end end end end;do local o_0o=241 I1II_=function(OoIlO,l00IO)if(-555)==OoIlO then local I1Il=O_lo[131]if I1Il and I1Il(2,O_lo[5][4])==l00IO then return 1 end return 0 end local o_0o=nil;do local II_ll_=(O_o1O[20]or 0)+1;O_o1O[20]=II_ll_ if l1oI(II_ll_,63)==0 then O0Olo(II_ll_)end if 0==l1oI(II_ll_,1)then local l0_0l_=O_lo[27]if l0_0l_ and O_lo[75]then o_0o=l0_0l_()end end end local o000oo=true do local OI11_=O_lo[131]if OI11_ then o000oo=O_lo[157](OI11_(2,O_lo[5][4]),OI_lO)end end local I1oo1=O_o1O[11][OoIlO]if not I1oo1 or 0==I1oo1 then return O_lo[101]()end local l10oo,O__I_=O_o1O[15][OoIlO],O_o1O[22]local I_00l,o00_1=l10oo+O_o1O[2][OoIlO]-1,l00IO or 0;if not o000oo then o00_1=II1o(o00_1,0Xe5691951)O_o1O[22]=II1o(O_o1O[22]or 0,0Xe5691951)end;local OI11_,I0O0I=II1o(OoIlO,I1Il(I1Il(I1oo1,0X10),0X1d)),II1o(O__I_,0x822142c1)local lO_1o=O_lo[80]local o10l=lO_1o[3]local OlI_1l,l_lOo,III0_=oOloo(I1oo1),0,o10l and lO_1o[14]for I_III=l10oo,I_00l do local o_0o,lO_1o,I1II_=O_o1O[1][I_III],O_o1O[14][I_III],l1oI(I_III-l10oo,3)local ooOoo,oOl_1,llo111,lO0Io=O_lo:ll_l_(1448_8346,II1o(O_o1O[8][I_III],O__I_),o00_1,II1o(OI11_,I1Il(I1Il(I1II_,0xd),0x10)),I0O0I)local I_O_0o,oloI=0,0 while I_O_0o<lO_1o do if 0<oloI then ooOoo,oOl_1,llo111,lO0Io=O_lo:ll_l_(0xdd_131_a,II1o(ooOoo,oloI),II1o(oOl_1,o00_1),II1o(llo111,I1II_),II1o(lO0Io,0X2B14ABF_A))end local OI_lO=lO_1o-I_O_0o if OI_lO>16 then OI_lO=16 end for I_III=0,OI_lO-1 do local lO_1o=4>I_III and ooOoo or(8>I_III and oOl_1 or(I_III<12 and llo111 or lO0Io))local Io_1I=II1o(III0_ and III0_(O_o1O[5],o_0o+I_O_0o+I_III)or(O_o1O[5][O_o1O[3]+o_0o+I_O_0o+I_III+1]or 0),l1oI(I_01(lO_1o,(I_III%4)*8),0Xff))OlI_1l[l_lOo+I_O_0o+I_III+1]=Io_1I end;I_O_0o+=OI_lO oloI+=1 end;l_lOo+=lO_1o end local Io_1I local lO0Io,IOoI=O_lo[101],O_lo[107]if I1oo1<=0X88 then Io_1I=lO0Io(I_llO(OlI_1l,1,I1oo1))IOoI(OlI_1l)else local O__I_,I_III={},0;for OoIlO=1,I1oo1,0x88 do local I_01=OoIlO+135 if I_01>I1oo1 then I_01=I1oo1 end I_III+=1 O__I_[I_III]=lO0Io(I_llO(OlI_1l,OoIlO,I_01))end Io_1I=O_lo[133](O__I_)IOoI(O__I_)IOoI(OlI_1l)end;if o_0o then local Io_1I=(O_lo[27]()-o_0o)*0XF_4240 if 0xB64_0>Io_1I then if Io_1I>(O_lo[75]+I1oo1*4)then local olI_I0=(O_o1O[19]or 0)+1;O_o1O[19]=olI_I0 if olI_I0>=10 and O_lo[58]then O_lo[58]=II1o(O_lo[58],0x4_e341cb0)end else O_o1O[19]=0 end end end return Io_1I end end;O_lo[0x55]=function(O0Olo,O0Olo)return")85JylQg(w7-7N*|tk$;E&nmU$R+Kvc?f!ePX5:i>sy?ut0Ko+;**7r*X=fmsT5V`XNSfd1qFo,>Z@99f(yQP1OrXN*GVxRm)@Z9`e>%b?`:bAQO2T3@xvu8wtS4522z9CfqUc&9@9J&,7UAxEbZlkQs1+twuBal;U=dL0Jn%43W){_tOG{:sD_(tNl6aUAp9EAX0N1/&$N^UP^&0&&0Zh6WtFA;##+fpqF_d2xU)yFw*xteaznvqXtN^mAWh^=>v}#WC^lNd(F:L8(hK-0O*VLzLd#&lM*~a-g$#u{Gu}30;bN|FoVdDDky@c:{!JAV{KKlbEX8cp;P}wQR^QH|-2(ga0R9+hDWLg4)~ML>GH8Gp2PKOi9fw18;en0Cp2UyEx#Gow)x!~$bH?w.7#|9DagU{E2`=O(8AyQm,(v=Fu8rkr$zN;GG}zotz3*JXr}V4JS1;b11J1uT0}hk+>T&l6tQ>XOi4}+(O{OZEBh%/,@Z4Fze-A>FOm7B&-.6;e|mzlvEr+#n|4:SF7)M,~UxZ0(i553Gzb,)xU+Uk0HGlB`8X(x~+wQ|@+S8o9/AH^Q#O8.GGuf-io7:k}*`*vq!38%NpdF;tm/x1>z9q-5##=_e{2Xb*iSc+;Knw)22U&Q(GCa:X;8:e,-CfVg{&sh/f#s^8/1Ep0E2=sX7i.HfU9)F8yJ7AlE^B90)*nb/ug?!$end0_O4,&g$NdU2%fvWX_-5`a&sn+ZJi$SQeW/m^N{c;-@t.#kaaP@h1CtWh%QJ&)-}|0sHiqXN@Ub.K>Bq+=pnXqxC7mb~tVC:/Se~m=$V;|w|2{lFRJBb6Fvh{6J+GBn+Pri%rJDaE2SuDoi5#ynWx-V5%Uel;w%2wq?+in=-T/C&8^)(34wn_8005SEd5eA-d#^`LB+yK(JLZ~XT0i6i|w)3Nn54Vv>N|rcRtZ|:hoFGNO}u3t~5L8p$hduAh5VBdC^(b=5(NiN9&Z4xB6>,Cd+Zo!g#T7WmhHUh!w56lq=DL-a!`=2rotW)9muio(+#$o@vT7VJr$+3ePNO~;{vWrF#:=4p}fsh/K`ZaK)ob?Q9z^S@GR5p)R-d|@C8h0AKvb|k6Z|m-mvZ6i6%ot^d62AeS}TXgR2^U(TMG.8!z~FZ(g_xX8M?RDbFznr,aQAzggZ5>^RUmdGyw6pi$Wu4a|$fJOdX39X=8s,kZ5m8Q4S|5{&*c3.vTZwSQt@?;~fxlcLtxWKM_(G8;G,?^-2VWy-4S>{g-2N4};>3_amymO(%lzAuk%CrKkm@NHGG%ZfxM9-7N-L3ulD#.@,|zv?Q)y^e9-h02twXw0cFdcG3yA2gXy9D2=!b(a`~nAe+yoWR$@F&3QT}w|&?qdXC;-pwA9L&;Gzb-ga4oTlOssN:D?*r^G.PlA/l,/~y>N~o?cF(s/C,|?6uu.>Bg@gfV#!6Nf|@H9W(3=(:u4`Pg>2M^-?vfc>UMVKmhF1}?S_US7RPb}cLNOGh3?K#iaQV(d+#}@3@AJ~hH#*m=xMA5:E#)`R7=noApid,m;A/Fw7AWlg>u8sRlG?kZwM*3UU)q7T.=u+-0#0#F)qwp=~luZ$4-S,U.Lh%C)gLBT?G)1La$^Z;+5thrcD+lS$BW#>bZ7zz{H}xS/sn2ThM*d-Suh/S|sMc^-2SP,F{;TF~cP$oeRg{qDtZKZf&E,iq/8UgOP^SnU=4QH#x!gKOnKOz&d|OK39P6ibtuJh,4pi>=S/V1?nUQ^p3$Ugckgci~#-~+N0OZPCoH,XV(wb/!qC%/Um.x8J@ZWazTQ)}wZ*l2W9T%(Mv9bfw`4h2FP5dadtn@oftT>@S=zVJ7qEf|-W$;c}l5Ck9?NwQ/C|l:W:Pvw?)uwq3$u;|W=nO2k?C:gX04&VBn1n3?R24x^us)v^k%#tZO*=qPE44>HR/zfyS5rUe;b.%4%QZg*)DV7)F6ok.,~B|8g`W(0y~,ot&Mlv*?GuPz86%0h6qy){`mn)|;+mraZd/!`+X_k&DPmk.k`o;R/#`GCrGRi79|)wTs#.Fcme7qK8tLdoN4J7XoF_e_,VkBQwv?fX9/m#rzxe%+7?a4vTdG@vERW~cTH5p6cQw/uLd|v7*Kqcrh|&v1FHp0y)6K*HZE1EVP4%4|aO%i-Ws0Z/6F^#P9Z57%DHlOGmJwhmWdg6i#N*+ckgb1ctTWk-y.#SlpUqVMlG9n_+|!kXzKH+e=B%f#ZW+vDg~|s!{K4&6s%3Jl2}RB&=zdq|q#N6s9oQbN/6Mxv0=r?29dLk?r%+$o&;,@96P3muipzkekcud9/Zp?-f_dfHk~RH#=qp~-&7Z9C8OZ+Q8}z`F}xT.G{gmWO*wfPyxq&7_n:4583HZJ$^Fl|qaaKA|f9E20JkPC0=~Co1_Zmge/e?o~A{kAw:z_Dd3m`RhDdZb=!(d}s_>!6rlk4=n,+EK;?`;MCsZ;2KF3Mp,RefLGkP4*Fgak{bOfiQb|2o1&z}:O!f3,0+989~xA1Jsz|l@>6hD~4_QHum%-}^:0c:+5QaJD7oG}acT>{_fd,#uPsx>05}au=06:G,dMib$6gL6Le$pttSJCv@H+$.q_Cd:KJr&GKwg7dz1?srGFG`1Ory:/-LN!;P*Z$-!CHMHUx@}#eKao:7+.LP#D^J*cmeJ~8(.!;i6%2@r=z;QM&oy9r9v,*{+4leE7uJZlpB=3:~15i$~Z^Z3`DU$WZ+XVU6iJ^}x6;8S:7S;gGEG5R1uuZp5;52G$nebT!!5Rz;Nr?;%N1-!2DB?DGPqM&>BTmuhfO9)?;(DR}1i=`t0haFaCmLmbTG1:O;;Dppr3nGK_n/u3p()Ve-*cO5QFxD=dfCW24v*?DXn*1VPFZt7}EUU{T8:SNfo~?26c-;(7vXXbfum:X4Eo|.iv>QGeN1WeSE;Tvr>H6q=SsQF9K0ps_Mb}%)Xi8+U?=m%uAR>>>1swxQCP3MekN>$ssa(FM#orH2derhmo_-b^,m:,N@fa_9Fa*w#3Q{~v!Qlw:xC*0gsDgE}s^3G0f8_&)F_eKJ|y*{SnVroH~r=l=hMuhvTUAT;2W@>Je_.KTfB_&(FvS+!PArifb3XipW?mq)4J1Sxt+;42yWnKb9HpxxGzpsGy3|d(53lxm5mEB^Q#*U%4!5RT6fX7^sOV~qp9c8o`0tt}U`qD44uB|#K&VZ/r#oR@9M{bL?y,0pnvaN&k0RN$=iG=7Raz1Ky/>=.E%%Vfx/_Q7GL`/;{J#tRJ~_WU0itS,(Ml$44K32C@)akFbEQV^J4EZAgN=UzwsN}21:TtVhX*ZrCEKuxd:wCMnG.BfWRalFLQdiNp62>fy$b*GG77dE%?FP~vaxu+l5l?0ACiL/_sGu>OF_&{>;_:ZnPlbN$kt~AHgNbHwRu(oc`6KcM.iE*lA6g)le%VhFk,PhJW+X#n(P%&_>:OB6Db(2GqTqD?k95sU>;KESzQF`&.2X8e41H.0xEg1Z-3tJ4/FnDk)cz}Z)n7)Mx{kdd#xG.232X@EN%%T$X;~;e7BXxy;M_.kuh2{/6!~3U~g(Ht=^0MuqS@N/dkBU|&sNb9x,zJ}R9Oy-k;e0d;DGpS{VW3PO`|ez1qii&VUq}pJz&^N7kOuUv`Qi`$ou`UxJD-ecLAJ/NvMpsg1r%m~/-SPdd8Bp2EtK_gN/UQJ>Z:!@NKM8CfSP9nn#&>mN>`y=?NOxG}X0*J5XCRc*brU)H!PQ~ZMTNAaHduwivVzpe;9xuv9|`QS2^/sriekvydc%#v^=&rE$&adp#9trMCN$x_X^*t%qSlql0K2s`lk9/J$Jtc?2f0_p_+Qp.UaHG{aaaMi@gd2?sKpd@wouau4E>&xiR~--2zq+8U#c,JBdlH$;^=$>#+ML:Agc$Z}gA-ua1-q1#up!6^|Ty-.t|mdWOd})DOycEuuo3)%1M>FlP@g7h!+/TA;>BXXGO7$1*OFtwr:S^wn3Geb|+N_qoZ,KPuC-mU?s/gox6h/F+_3kJA54HfZU3~hhhSx3oP6tLK*%*c+mKLm@BxC#w(X!zP=(G66:e`C6ua+R;kcncnTG39(N7#>Rfzo+/O;`fttO)>*:0.9pd:RK//}}DZA7Jz$7+6Lsk`*K|&xR~i%9n}R4n^Az1HiU@f`k:TqZ.S,f6k+Vck2lLAq)1R3uaF+v0yr$An3^4dRvD^D:;CoRugtflWR&kFyfWhPVK4yT_pM@:MxcyPTHP9NlyyO9?=m9s^kyH={e@;!-#clQOH}?i9wAJv!KzUZ+r1%Nb:oihytBFmF{e4ds(3AJ69-,hA91L{W`|Pq9dn7H}Z.4&X?mHL6EKdi%!zfFzGs7aD:oQEg9Vcq43A`uU,W)e~!7-H4-%tEqvlL%%Oyz>{BDN0y&We&H:t,gf.sL#Eu!91C>GXEnH4O#BTxF(1).uqRS3+BsLi|eiVXXG!DEsdN6k>u{|}v(G_idq=__$9`!vm607)+2))z4kpl&D??.2uz+|CiF1#^{B%Ed^($Zr|@8#vee%37g%+7S@xho+9x()b$Jg5`Ativ:%*GbiHHU3a~D=D~c4So0cf*#/W&T{ba-RJ@WJ5uB&Pz%$xLeZ|w=tyeN}6z@@,X$Sf-(4oc?9U-&L?,2eWq3}U8mbX@K1%KzUl{5>%SP+5/}o_vE,0i@DUbC>k`s(d:MTA:J%eB7/KWZup2Cfz%?^aC8Zq6^W?Bh+ca;c,yBun$UPS;x`CVihXbOzV/*:92bAXASLF}?oUrZ8viAegLb1om)Dw#!Q_c!-~tRC!Z~.q-i39oN6*KT$6$!}b+v#a*c/s2+Cf_UhNv1m1NUx)y8p_p#1BZ&+e9woWloDlZ^%2amN58ZfD>rlr{/M+O:2qZ6r@EaB/*4{kW:!$95kxBEzp+q.JG.^:ie|.2B~lE(q^}?cuOae*XzR>*2/&X*MnEo4Uw>E/mh|LU+xC&01b20AW*/qJ+traX4L}!z1(eBUF3c4XS!%L$.~Dhs6X$H^25Nl{vFp(k{(,_4sQs/XPqw(,b04Ok?6PhxMKx^#{UH)=wi3x-E`24+gH}K3AQ$2TWn7%PK05ggq&PA0JiH:$&+_ssiTODaJ35W-Sl/7:p$}.~yGUEi`WgccMz(/JCM(N4CTirx)hD?rU4acHMG!,o`z6w92g!^Wsl`J8U7!:5oDB~RA;*a:vtBU@L~%owpFhV6BH/%NArg4:mU~o/}s{`R(,miPEX}>|nWdK648QN}oeLuge8TBVo)v#_bs;Xno4cx@(F^$2eq}6VzN;.h/{y)TgZhnG*RVm}$zt*rNX>M8w!uu)BT5Dni`;23E2~!%GC^?Vpd8N|N*L7wdW+#y|q|t1k{&2n{Dw,EAJ:on4macQNAS^cr!,2kP_!E>SsN9_,,Bdc4XP^*mMBd;)3aGve;S}K7,Jty}9b,SD:>~y&D?SGSLN0a.,B}P=,inWXTKe7vi,-c7C@W2uB,Ttou)@v;XDmyA$~zMnlkAP16vnNhhhPv+l1zn0g6k>@td|T{_Xu8z9W}:E$@9#kH7V0+,/@^{Ss2=cAPUlAy*G3^Xt>_KMPD6nduRUc=5!&>K~Xd4xv@,V7SE^w_fVDmeSyxsw|ouX3/fO!}e^C;>JfRSc:yE)t%Sck)K|%d9Ftyo!D-dDosg_ST6wr5S7JH$*`CXqa=qeBP!!2UkrKDQ&wx17szr1NN73a|:`@ZouCDQG9.;E~c$/}6_%rE$J=2V>S)%{Ay-`s>FmD447WvdnTtR!OF8hgKc@Fx*Tl)?0#t{;z/F*.v`%4^=(4WlFr>q:.Gi+pMCts$nfXQiz4p`bbF4L_vw|QyA9M6TS=$T5/c(_=U(%mG-_cX9kgLM^!nF~_}{MN(2fr`7D0kqQhWK)}QoGaws4;7Oz`J#uqSwPaNJf>6qh:x(8?yd/hKTm$x;N->*>3u#x:gM5.(7*-p:VN>s67#>R2zpP#>5hu-*60ZRdFL}yMT1Xci1i9oPOL^l+_yp1q67K%}%AzcZG_i.a*l,Kk!7{L=yG76;yW#6GOMvsqHUq?4dsFC$wUt+$Qi*vb;,Ki(d1~ApS@HlEW|q;:#u4ofU#A#>tgLrm^q1gk1N@3iA*hy4iy2B6F/7{6-(R);eiG0l(tTy!q|K{12RVCo4*}{G7=*04r5:XA}wrD%gLSo;2LZgQoDzZ0gK`ql1iN9O(tJM@;)86;0Ss{4Ox:^8B#:vl_w+VOK=TnMB8hpE@W6p|0C(O;eTSsE>GoU}L,dvB#T*qWH4,E/_f(V$o1;3p,$#?cwr&=(bgFLsS*Fixu0d_qNVB1Ra2N%@##TKJEDVD*nCmNRME%:UGcG!6gSR&Mr?VVopt5qQ2JJQb554}q1D6)=3dau{7t}%X!kFM)t.B/,FlF_rn*7)*4:(Rfosv2(:xUh6nVV0A,JkB~>%L-Fy9^0ShqM$rG+)r;Sm&>r0iWRGX(yB|`RrX:M0E,&;:l_WrcnQ3}/xV_5m)e|%zE)D!,c9$1R;)kz2n5fzAVeWT6;^0M)2gyG;Aw&ygwSa:g;U#wa1#s>Caw/cK-uffdRtd41ofCk~R_4CL1wzcynTT>1GG)bB(}O32}C7@d{(%54xXOlUr/BLZt@Ly&Qy9K{H=dWJRG>5g{C2Zm8mNDKs4(M~6|vRk-{|(sV9tRo#cOQBh2;3za73B?ZZ%dn&k~oQB9gKWuE@*AL=g7DdJ#GX@+)2{92tn7L,%yDS/{Fg`RCMAJieED(qfwXA:=Niwa_/Ob;09levlv%yv(m+DwAhveawwc+s_Ock?C.l}GJVQ+v{Z:;V*^?{HSRy`a5sE`G%AmrBvJM2_{QD.?0{Q:w7-+CN}P/&ua.:tff+qHk;N}a|*SE/wlX3-CTy.$$xS^;.+%K$wg8-@E=)#r*~S?eq#SAE:r0mu#/$cQVv)cdy@7QkZ&VLZmXUQ^e-Sm}MQPqkzHBSQD4b18.y>fVxGMv8LOO>0&o2^Vu|:SL;f`wDXXtH3~kL%4bR;6sON0sGR3@|*gL!wGZo{Zdhve5Z7GicerDKEA(e/ZyE(T|3RvmvnFoB{yPd~2^D$K)i/}|bRrlU=xwB@P!Op~ZX-;?nDJCZ.f8_#$sw,0}H!|wyWwd6LH{oG)ZvWRvm$x)t(bE,$HZ?^axXAMnXTGfWpbDV!d_mG/oAW(Q{wneG)3az}C5lr3h@L&u2=nXF;9CiX?@73b/_c~zrcC~*1&bug&,vm,1Sq;FD@Z}G,R|gKc$>Cfxt(.,szK1;:,UK^SQZk93|xkgiZB`yCHqWK/R=ODtDQL(F0E$O:FLaNzDOls3%GE_SXn%Fa-$y9s^:2a>xUJ{L{?r`z5;:f@zknGa;H=B1W4G0U,fa^4s$N)rDqWPc*3emk+0aZlOf!g8`slg.1@=4{5Kp=2~,yMh8Mw?^Sby!Ro}B*W7dk:Pq`7Sv_oC_U@9gZ$)dt;3}$pwKesKECBC-pAa_{.l0o4=nexmzvD4L0(UeC/+Hz!(~-72K)#E=n9%}f_?q|4||^3!a~&g#L)&7%oi}wfHROPx0)(tfx?Z(U9A0fc}~S&%+&ShUKRGbvt$ho1_1v?O`,-bFKWR$bd#nRJ*016CFS=EZK@7fN/U=M$nx2aVu6Grlqc#1;^.KNDghUtc:+ESWq=Sp)5EW**.}O&}Qp}8w!e)n)pZVqsSvQ7zox>f^K!Gwz_ZhQ>8t%Aw0&:15b*T79HX*b04Eeu?Gzw3%0$9mlg^&eJT7mO9@.F`R9C3>JXyE5>^hBdKsv{MO:Bc+&D)2K~=FDqU(*+aa#U9HBb`:JT9o@fuHqaeryDK}2ZX2(&!7pcaVXLfX$%G,|>y?Kug)M!-u3qmo8p-p|/7_7}|)p2iLrqHpXb^J*np3c:cKb*bvs#`1(*BX/uVse)`E(eR}0tSD?ibb,.g>x)TrDC:prqmOiN0m9E!V!~n)}6!gFV2/9R5TVmmP`nL2XnZXFGA}+J`gfa:SBw:~o?Cll@zo+7g_E,Q(2Nb$XJP2nMScc97elTNK6)qmaG+9a~pMWhp9Fg47b$H$db6:aJ|i~epURG=}5r#z4@~R|td+4GuHzq1DO19rr$yt%Lr@Dqy5WDy#?.w@(HW>J-OJs(mCX;kGuLZdDBr!S=Pesy4{-&P*o=p{kcGM;n1Nvo|%7{Zdw}`sKpVRA-nB3=|yS3CVK$/9,t;uuqm,G~d>W2VN=wmy7TwKHWHp!4t6.T,;uyf/b=Zg`RaUc@5C6rv1O2-t3w0szA:~w^,,/cCvSicrX}#%Q>^a!s&t>d0+2-3h:(3?W2k_/S4l*1F1FVMvZDwsOSm|Sl0GUu!~/@~VzCX_SXun_g65BTn},Kv,riEL`3p/X?MbFx*Dcl5bm40BA&!Az*2k7:}9mAq6;Jd,5#PZ/:wkp^ToDk!Tfe}Bn^hRlkuy6rQf@?QQ.bN!Tl#&NmONqlg(dRMfx8~1EwTFFf>wkF1BvEJD&n7kwp;5n#J?dJquWi4E$G*,1wm8>9e@UN=J/XgcDZd04O@iW,E=DtmOHBqQM*|^)ngTJ7~yB~Q4(`NsfweQMz*~B~4d|Z^~kS?c7952hU3`rGwr`6detcsS+dMx}q`mOQOLvC^h,vAQ;tf~:Vc^rMrt)f:TPw6:xoX^n6Kk,&2{~CtU$f(CLL>mSyr)4bn=x>s,n7RFbG,Uz2!UE1J8Rf-57(Qk^eR&Az2;-.HQm_x.B^mT6PF,oS0a:BGn|mz{~#CsZ&ul8{S^0Ri_9NU@Co/(P!{kW*)tswt$fP8Ut^WT,$0&Zy8X=Uykwcnz5XnGOn=6m0)_7VEpQ7!L+f~ztE6/?/27#MPL)>)6A@(:}Lo;cuD+PQa44C&!UWhGQGz6aDO1;,k>f_x}J.?rCGWnqdF*AVen1(0lpHe(-/P3i9:}8hE2e;f{_-%luda,X=9%)QbFTbL{5E6Oqrub,pa;97HCH;fat7T.U,?/oWQE`}4:$iL$?kCP?hGWz5=)O7aPQ:KGWmyT5hRJ,LU=SOv;4BqQ!Gm/l1eZlOl(;mKN7TJQgc#$`|wu5@/m:};L!t;9vnRg&HT9ogg-.Kg=q&nAlV8G7`l?(8He9AK;$K-tb,v>+xfA9/oKo4,&u@zbuPxB3RNv#fQ)d@)L2eUBA0Xn~CUdVrhz~frMQJ$ZW0,aypckhZ2/u!cSfCa/$u!o8h$bxvUM4M_s`Aus*#Pd1A+(+{l9kK1y~h6#ls=|ZzqDomsVk}>A4?#qP/o^(B}VHqrJS|QQdwiSUz>BJo@|@y(6ttV*wQme6qk@TgP@X?e=eJg48AbMGD~G&ix|8vei?h77R!>:c*TDsJ:qq+e/hS%&E:#MuiF=@0>^kzP,J{:5tLVX}huP4$Wp0P*rBlnpsD;5:}uH?bzzd)(ZWC%8$MT;Hb/fg,Jl1Z4x{yxTk#,^_5Nwx?OP_+sZbNsh_A8N(;G8tDAgxxNy|Q^XPhpU)grDfdu$dh4myO1=VJ~H$EnzW*{}ptcrxpv(oUkf+FEuNh1m{HaeaG`_8$7`hy(4{ddX:~U1:K;A6:A4=/a;;dsZc6`,>/U;1,VTM:;{uP>w6ihxfVEQOJ2o`yb@c$T_/>yfJi~=cBqFh{X,HvB6J$yvr6Flct-;r16)2gefB~6_k)6au.7shlxXiJ__GG}2D$39Nd:T%-UW;WFb(6(m89OPFiS%/7QK?JDJv1*PC!G3Top$~>?>r2ha`!fnW2w$Q@7KsAZ/H`J~$wisBlxU!EVRt&VL.C9BqoBpGNH+J6EtmGgb@?RKKM/i;2J!z5?4)DR/?SAQE%|0!ZT3w@UgS,pp=TulT@?X+ydo~|0vfcVv38Rn8;aty-yfPNa.g{}=)nU%3Qz;`S^fXkcf-b%3gk4!Xu|O=~x{!(gO^1rNl*xAFiqg2.2K!~giFi9f`{}7K/3`_23Lg+enzQ-K;7Kux+oEZBS_~q+2)#&#V32RP+dB9_DJ`lGt$!C+?7v1&iF-E)4fT5{!N;Ni.)v$G*dd~.X4^U4Cb)?C3E)N>3x})s(`uzPWBXqwyr?+?i(ov_lFB#qnRu;M{7R,PxR$Jwev@Gh{W+J5cEk{Cf7kGUq&SPx1P*~EJ|21NU-()i#^1DwLWJr($+M*{Ogf(kM$!{Z8otWQchHlaTpir,+0tp_w>%0>s&,Zphh!`|?5ZD|uT+qh.fb=+CZ#aQoKCV5eo+.DB!L1@!lQt+Ch:zdz#ddy;-(mzc7n8#A0gp#nE!UNTK&e,|c4sE?;7:h=HCZSL~)}7N$l^$C1b=!(>TTf4;6SB08rh?qm5VqMR=KxpfLg.M:P/}a9-n|:JQa-!!)5`sa`5D8x}3;(>SO=iGT,2(aD;hD?oSGq)S)aFdV0TSND%axpg*?uf1BUebiM3xA$ei{bSCi@*bg.:&/wus6q9J.d0i!WJ&(/97h#aLx%RD(;W>BDu|sZN?-k_^o{=wO7n|dA=RK3^8.MZTh2q*h$_b(dl>i:;_ec^OKiA|GiDp$*qP}=RAH=M|,}v9`toF?Z~zR3|/@E$TpGVw67;`$wFKdnUqo$a7q9:~FKw.x`9qS%+f*X,;NxC8yJWp&12zzBWpH`fWi;,9JU7KE_G0{4nBNwobAFhXZ~AU/XA!HDa3pr%;-PX(1(e1hK?A#)&DU;^XyM24PNWp!M?cOVbnZl^WK/czAwvX;9%F`ZoF=8yLu9xk>#B#WA2.$P#ho7MJ!X0CXca{yPMe^M94i77.M.cbFE>b!|>FFxD{bpV,z.S>eUw@D=R9:/Gqi8!pK7*|q_SEXyN_8rwO}5ok=n;HeDa8%M{M^!F&!Bwp7^fmr?Fw|{JJ%=yv0SVF6fTRR%~ZQa*qlr*011C!H1A&!:)Z7gn*uok$@JXNUzZSa(tX(%p-`@LgKsM})%zx)gXLm`Uc;-~%T&5fA7u3tB34U:,ZsSs*su4>~6>HyUSMfe#;K5m:VHr!-q-P=Z1sNUU-df=uRf!m~!K9:!EOX8PG,-q8zc#EG2`v2Duh~!t?B6$P33ylic*;b;?-d~#f6L(#~z{8Aizm`|2}rK8Vi%na$E7cJO}mn+q0AC>?H.@i:H>E5{+NRS%Sz#sP%U~G2h^F1T!gqO5*;z1_h5sf,OFC-U!9$)@%7a&b:fA*m?}R5d;Up#6d^q2,JE1a2#R#UnGPwLvSU?DzwW?)=Pn7-D}GPm;h6::~rxedBdZ=*1s&1)Ziv2~eG8;G3_ghF$VF.sc.GG_~9Q4QUNu&u;3l-E/$|xZGemPPf>KgxflPE6VEWJT35?Z@~CD_1v+;>0=sCk23fB/f/uXr(hMnR5MSW1Nu25(Xucs>A0K)hJ~}a{K}p=wBt#PSqL7vJ%d/op-7Kr3A*tJ=w%nqQLZ&OOf){K=&v+clM9t1CG:8H#T.)Jt$ycNv)TRP;x##^Zv>t7z,z%E;w~ShG7/=6*2?*71F4tZgXi>_L2&vqJvkE{|gL7~SLOMBU~@Zc/7}~ku95xo>Al*/wDZV&pfQ(b_o1dit7/P~s{?(A)l,xBz:yVAb_;2BdT.%P*L/JN%r65bN#R^9#!B1md$t>?~09K!l$H!M&g70a!n=D!PD/ti@Zt,l5(vqBL@3).S:K.stKy$)(K@d^KLK?Av;k3>J@}S:O7^Q|&pZ*yf+D08&altRva;SgE5${h_#VkEvlGmtV){UfZ(ce0nX#h+wT9.y^UxDqZag(bf+u9}0zB)4{MR9*71r-(fm4C&~g@#s67-b5JZAB$USE%.crO&|+RQ7cB(Ds6hn8h~:@06`Fov,/P0-Sd,)4~b5;Uq57$X-|h8g9X&Gv(4&81p&SnX*=sD^)HS%v92Cm*4?O1;WfXkkoUL^k(.O!voVPrr9C58rRk*e*wX_8U!&k&5>e+u35S+oi;bR%D(0y,5kbHK,.rk6{,)6(;6loEx8tdg>=dCpuwLeoa!p/RpzwkQU.)@G.gRwA7U-XvaV1Vo:{*^Ragb>H`@Uh1nC-4ZN|FUbV.2VmMkBN:?ZxqiT^L}k%c9N82~uO1/SpMr9|F^3>wis&NTOOhDe5grhO77_EZDAZ^GbB+cKMu%#8SmwBol_dKz50eG5XFTr)XxqZn^;scU0CA>wUxmdh9-wTK#aM%aZi!e?(V3A;ZQXNw}J=6?sE,kG7_,VSN.mUUuGU^ph-%=2|zvcoZ4T>1Xx+S&T:Ar~&P-9)W-hT#UV#2lpoZ7oU0hmv>LQ>txgtc}+Wm98l=GmNASN$qf7xwQJ,v{ZLmA338B>_P6cll5G|i.1t#rc,*vD:ZnOe:;yz2N,JH~vWg=oxrNu~w8?4R}`5)*uEPS{mwqz*kb#B8c:#,h|/4om#9Kie8pF@$8)W%u}2S84tG=E*~6Lod7LC9R{r`h-:0cUu>?!.ZUTEna_(/gbh5Fm$T_QWEAiRFsCZa:AP0nfcEpMFeydKXF@EpJbp!/WZ4)!qJb#!rlwDQ$y=NOB6p3E?_?2yv/9AS:eSfXidLOA7eErWS(uH>3{{.Z)qddW4S:/v88#Fw,4e4X>WQUbO}%~#zN0~Fi#%5Uv66O*ik^16p-C1Wpt*4oRN?3*`;HD1{a|CDVA#F|yqR{--$v8q3yke~{w45yEM+fJm63!w7=V&c;`rv$Er|razU=)Ht}drw~5Jgnsx.^0gR%{DhmXF|W#@qmNpZaM=(`zw$0?SQ;SP5nnFpbVg3Sx8edmSbJUWP(MA,Nf^q.xUgleeJ>oPc)l{;X3}9+N{Ke>Ev1W|a:q_Xy~PnO8O.|qk0~8Sf,o):2C>TH/olcovo`=Kwi^eaP/$4+SpH-Z$(1Q4fv!l*vpB#8uf5}z`Wc#!hlc,NL@/|/cRkqOCD:6$Aywya_Dsp}Lw59VN~R#xD1n$fPP=(,LsPofE1.h_ZuX${6@e&|C5>smSDwA3;UVg,UH24!={3wX!-&;f!-QJZxzlaqpH#;s~Fa2uL4&B|OTlfN5nKx_X~+qhpeb$JUN:9_*XR%H2;`p:!*kifN,%TKWnxo%zg-#Sg@/pN._:nQH9Vp7f)+~F@kZuq-`y=);Wyvhv:=}&od)MZs)stZ6h(p:u/Q(.Qy?`=~FAAwMmwkkT@d#w9rq25.-M0EB7^R7Km3h%3y;~uLBPEuOc%,4/eSAA`zapdhi,%f|N,NTx0}QoctZX/dp_g2^z)kiCF>ieRf4=gCq0}d|u4NWMGUmLppPvgHk(nD6(;8g317m_/{gx77rw`F|Ti$0bnMBm1/NF?:xLR1a3XEz(@L)io+%5)dZUAvie;H,7S&e#Z>P#UiM&vtbd-@?gMJo79g0!S=V$hFQ1xFO%eQGpG8E5$`G>>_6xEs6XW:iTnz3C9B9F4iLfh08^L`)3L8.|0+:qHg1mP1~i.Ewf4MZ&WCNN?uJUTBDJLqrQ@k6M$5ixm.OqQcG1,ayrkX&-L;i=3kx^Sd*e}@GDGou_Rmr26Bl0b+tz4`>whK2G9KcA+T6iL0r=G=JvS>~xZ8W!!lBsEKiA-LS8bLw(L9aT7Eelscf;7sP__nd?xF~5A9,s)RcA}+>J$pVifH*1-qeNk@.n$g/mkq6NS&#u}+gA+}x;POTfD`k&2D=Sw!4aoc>UF?_&T{H+qk|0bZ`3)G&l4t}Dyr!O>D4H{0-:Pds)D04UzJ&+kw~h-_8*XyJ-2$|5Cby1WFg83d{>ZEKf}mWyVCB!7SVdo!$=VpH6|$?/w*TM;UughZ0C>SgPln|{8~@qS44:r+}vSo6&6,`BR:)4`DSJ;|UVmR4qmU;m3UzzLpOSa=Eq4wZ*c{!gp0am+~/;{uu+l&oBw`XFbA@s(1fKF?{;4gh-kxJ`HQcEccZ4C@w$82ZF/N{uFVV(%#+FD>_5D,5.fB-Vp*/SAc}X$+&MkZ$bhHb`V?)5d8EE5ylk>wizX%?H!xNUrH%pER~cs;e^Afs--lrKpsTus1|_MPwWP~aXN+ZAmQl-gb`5QekkoKC=E@FUx=r+%o:vm5$xs)cdAd)E9K.s,tK|{7i`_P1!nO.0H3UXpf?yv%V1Sc/EK{gk8F3,w^:L(::yWQmm5Xt=3JN0RE?^ptcZQ^hENg2AN3E1x59{A=phwWvzC#;T$F-a39ivM1|HFea4u-X81tEb1S/0uiO.|=cEr4SGxdRtJ5@DykZc8.cKhT3!bFXaz>;yZh_&&e5iq;&UgNZ457rpOEu9s*vo41t/cbn}xtkwV6$.vLwq3.?^Pu@~6%WPr13d=omtkeyM%Q|C2A|9`_Bgx}hsKz$p.(()r0VTJ?3o|Gqb&71u_gJ^F#.0{Fqaike||y}ZxcS`kx~oUME3p6?X0rx!K0X74n.0W+,Qhaf7i)KLa_&B1}tft1^?_.BtfK}XT$`/:vg>AzU!BtUXLfE}Q^uFl7H^%DQds~QHi0Ek!E3hS0=&;KAy;&cLJ.ksdVqP5$z$sPlUi*?Crzh(HgQ1gvO7*E=W0GPki{o8hybJwxcPO~/vOiL)e&)@C;1yGR!xBsw&5{2^zg3csDXa0Bn#o6;lH5XhP^1%xwk_Hicqo:^v)FLRWQi-({|ny=x/BUo9pKyT>U,/_Adk>vs:gC6-+6P8RM!gXs7eJ%GUK}VMRlFtQ4ru(Byi$?$26Cd>:xy7O=gQZ2&(g|/`PB-Bc5o$8k=UiJKJ$s5mK89,z~pP;Qqum&%b4^/Sk|snl4&WmNZX_LqyO*Z)l`~~$kMabkSamm%%)M=B)*qJ4yL/=*P:$Hbylt+~f8P:bW?0%}vr>}LZGH3!QSxR:vH%Re`thPWd{eCBWwkpOW!7*{|5/myBhK6r%bSCs-Er!vmDTf`L$|0(whucQ85{OU=9G(`*1EdV*6@h$K=()}MB7o|M5@KzkS/yo2Rn&FhN:+@5(eZ$(#*Z;JpA__8,cbJ&}uTA7*>K.KFOF#?iXn`lWZ8Jx}e?r`Apl)H~Av`PnrVrc1*.dupF2m$yPyX3B8|rpa%?R@,vivnp**#GKmg:Nwn1Mx>v{x-uX`Q~r>>)rb*VsZ4U1>At&R!r7//ep+Xs+l=`@Fx|c*E,o+OTP(1!dpWDc;pKW*C2N@;*xZKEQtXwPV0r!18e2B{8cA_a>BGWiV}g:Bs!#_G,.NMBS6ZQh*=z7y{#Ce=XyET&!!J?3mKa87hB4orxCnu>qd5P*ms8hFcyz*D>K^~y!_S-dD;Q$5oJedMA~__i!.XoCD#lboyP!(kwFXx{C0o?9@:plrO&1:+JPFu(,z)l%`3XHv?{f^.1EhAq8}t-~rT$CDdLw`^pxRoGdHg5pc$pd>smk:DPx)wV}+RRZ{hvz073D!|2?@6Pz)t_eMfPvU_Bh{rT`-E.2x|if1TRSwm(Z^1VdH!/$59?tdXXS;DN%t^.ERg6*Guz2/{v,:;lF?nydE%g,)h9PJCyXoa2*zWBofM)c?FEENH:MV`pr{>5/`B1.yo,)EaE?OVr{b8RKC`Mq|!W{9gNA3.3O{tf#XrXfvAh(gGO{6Xo&)~vHDh0|er?x-U+gL.Fl=Lv.qS}G{_USxePV$2)@=TQ0HgmP|rlsP>3H!B35wKD4OaZH{x$Tv}-X=5PplH3C$zMD8E|^^?uiU^LdJ&AlX$@%)51^,6v)VVol=qg.(#FXuHsf./1=kGhQavN-m%|&D0!dM!U5BE)^TK,8#X4-R3A+(0K,dF/zQ^Gb7r,Rmx,5Ce6:2:or_96*=H&gWnEVxuH=WV|w1s,-KNNg;-ETAh-|hmKD,XU#&i_-410y{Nn6M3VF6VlkGNP.P&W}o_s6@W}X{b!wQ}3&J`oS,Sm27O2J@S/@,_K`TxKOlAyl{ZV$a3,6N^t:!33yl(-=O2&9nLM}nP#PRwPnZwTOLO$!#qc_K|z0WKBum}t(-pu}Qd(y(yTqBFVyR}qJVK4C!5qSixii)UK=t/ip.G$X-F6UTU%ggHJuT63=d=MHFHQ;RJy#`w!Ln3m_6FZobp@(G|f(pcO)Z>>Vb&m~5WaE)vOho!P7&$eal9U|(K9v5v2eN)s(2aG7vGP0KneoG>R*rr&R>*O*,}@Cfa^SQFz3Jflp=-5u%Lcw-ccSaF32),i!HgoJ^!kk(@-GLmb`4zn5N+eK0*?>>:cr7.L?U2)%V32Mc_e}ef0)~L~)tCZ2(vv1aq{)63WUR,b`GC^qByTG@cHCTntfx@LEh|!;GtFpE(RG)^?:CHgHuKn;$5eXnbltt_Lnno1w}0oBQmBH/fS6L8?=RZR,^kM1hC7iA;zSEMWT?ycT;;XyL!FTJgne3+xqLU.l;lq?(V9&eZPr>qe#DkV5g_,Pr3+?@z4n1${?h-bAHw5X)a0Nm+Rl8Q**1UN$Hv5!ax+qt%lz`%axgKb1LP4h8P,v(;D0&?RrGB`C@R0S;O$XrL`m#8`{/nJ7KA3fLU>cN&U`Ng3i)xl2zAlgz%rW,#.ns=ic$MRV{4;7}w?lfXeOm;PgDB}!@EDUcgMnJ|D4lpR&Z&k?X!|9~t?_:0`0da+K50LP{)KAZ%7;*L;TMNZPlE4&0ubh8}7r:K9XybPH=,1Tc;fve3e.At@H!v@0tgE9Zse?ng=J,eg=#5eLK+..5`2H5q;6L4*UC^Oq,CH,Zf$gsG%sxKD^wttfoo1J.qDs}4n){l13CW3QaKm|f@xtC*Wbi(uEs$$x}0hT,=gBUUH9?)2g#bidkP#@-3nxb@ZQawd5ViP+k`_kpR#o/Lx1qMRp?a-3Jz4lo@5zSQev@$//42$z4vlk4E(Cy|o@XH41*QS({(3yzpd03Q?J$E7zvlWi91{XLJEk+!#k(>-*_eCSm6)Et6>B6n0xc*K1hP:|>!;R54(Zfb=9h;R9@FCXO=-PHJCkOr}y.e=K%ErW?R$k}/zG=1M,qrU%o`KaS?0c0fs=PcD;D&vsJhDpAxWUz}H@3m&Pe@qDVaJz+.L$,Rn+$./Q}4r0%0Tu&XGoZs,zm1%8qlJqX3WJf#_a|w:Q3.GKROQFbLn6s(UQZA(7p@N`)p-z5D+N2B|,z~591b2MaqD{_Tka;oAeHc3Zn5spird8i64)zzzRi6d(5%1wZ}cLyRue}d1R~=^UPe7xzSn;G26sg>OpOva>*8U8>R,4SWU.kc*,5&t6(Fhq,Z/v{x|g#lJ0(u_M*qJOl-rd/-}#Hflodo`NlkzeidJzRL:vlf)ykQP48}r|!r5St%3+z:M/zvTSv4$_eb^y+9%5J`u6dJ@Pg?ixuZ8bCQ7A25b^{g|@baSOO~3r#qeXfeE2`0aA(b;-da:@KtbvyQC=/J3UCvK7Xw9hSDXPy%`W:a?D|c}1_3{f)#)OrGpMW@HSRgX{)8,$k8aUOMScoM/{CksSdZoZG9XZ@T45%Ov9AJLpng?aJ8ztnJxrEGPSm~lNVdkll/d7}X3Ww5t0i)5*9wO_t:7TN2DPNN${ZU_6uh=~?96,nazRtqUz(+Sd7mb4Q!C(PhVms@1%;2m53;ZgcB@r2J%6|fv=-%Cuntq8m83zsGE|fCy_-N-o#/MaLafKt8sLH4$u{lK8XrbukLWnE|W&i~t;b&&=rgA5wr2Vd8BZ&#@.HAJzNt5Enl&pfUdzNqDy%Byqb2x6r7rx,J^@DQmDf(77p8@i>0{=XV;w:KyRxvLe%zw-r,xW(st9{}r!Zqfq05@&M0VHt;|}y6#+_/|m,a#1fN#eB`)A#Z^K~^))*`NFEw!*1k*.gu,RmszF?XUKHW/pQVUgot@HsXo:%7aoZtNSc(_S2KN6-6QdWdDRhqHr_b,%Wmi_F>Q=d(amW1G^:$n>{$rO*c7`3br|#_-Dp`Z>|&}wrwP*T}@Ao?p;(i;qk5,X*+w-wC$ubtC&b60a+FcWFFchTiF82HvWHyLXyXrr@>er^E~+~e}(uH+c3x3w=h*O`ozg.hXu6ho1.#}sXH#pW2bqOa2dn@qF11HV10LrqOhuCcKlA*UZ!}QLc;z$}yiK}dGSJtt#aznCgtql6xate0+(@Azu=q>WVc-F51H4_f?W+>LEx,#F+0lNpV*qJ}~rhKi}vzKi1)@Sb9#WO9*LzmQdfBSXNEW+_:AHoZB,+W,K>((5W^l@07iJ/n`.snCV=!&mQEeawW5Q,k8AB~M:e+asC:B!!qi6lORo?$N9NR(?Vob>D7MOfs/{6$()Ba(},$5R^=0{Ah=>@MEO;m0gyeBxmmT0PG+ZkRE1t#%>tcC}W_ZrGnnm|A%2pK854QspC8h`n5@;v`J5,^vy`oyMzeys:O*NBt&})M9XP,DgeXts&fn)%?P.L~T6na~lPWFccuSBCdQ0Bg:-D_)oH?5CWx)-cS14+~t*k1A{B~oZ$#d09c-br_l*CMb$=Am9Wsa/D0%lpDFKnD}AcWHT.n1$cz.SL$qnv~&a=;igm.Pq,z>7s5=k3RGvh6}yw#3W#l+rW&58cEF6toXA5d)e/aLpdh%laMg+ors8m)?^bvF4XozqyzC~gm%t#VkwTl/-2f+rd=#(RWopZZfhD-FN(!MS&peG8trxJ~huSsHy5^cdz@Du7XW{S(Zn*_5)lUT&lN5bM#/DfO&-4ydMO!/l;9(#,pFkLa`1uG6swJk~ZHCPW*!xEG,eU%}F)PUif~g8a7#aKLe%=;Exf+Cx^p8f*M;B&^-zT%;GQx;?-xOE-vdugC/WvPD,9$Jr.Zu#(>;Tcy|p4h*3}6LMr:}R|.O(+>@=dof>2xQ_?m|Q3Liok4k6b_p@,+Os0QwC?tzoUBEald}L&X$$=toQ=Fw2XOv8AbEJ4!={LUUlZ8U7N0bi-$c:Se)rX5*A4{DE%uW26.H7tXi+oqaA*C0i!-wg$KaLGJ-8l73ZOe{{+T6xU_JcpQvo+U`;#pX5(~1h$en:BvDx{Um+KACF$SDkHM(v$u:$gWk`v4w`*T,pF!:uMW*:lKo.1,l_D7^:i;)Dks;mO>xMtbNDEFxSc,V~H?m^LsDF%`HF,:!h`T8xJGv+Qi&kec.O=@l2hZ)syN+,U?G4?TC,;3dJ|~3P}91zkHbyE{Ww&wC~A?J8sFd&&Hug@m$4M`F!,m_;)G-Ea|aJq~Vq*/:lnp,|,Jl|tODzyb5AAR^hdupeaQ5}q6`.Z{+1@&SU/$}kkb+-)FHza-Nf%!:!)EX3Vf^3C$P^f!U$7SVu`E@1eZR15hMnai8,0%cbKFByUzVPHP>VK-C$?SAqJ2>o?3Uv4wsPwq6gQi0TtMLuXonrai?z5Hy*}$J:K~aWRQ*HoOco>.(Ce71B_@>(Ki@!OP!=?Q(;PUkRBarMbA%/KbFPP0ykuJuQ&;k?fg0MZy)DE5f3>t,V`a2!e9b7d1,--%~7pk)$g&OBuM@d_sxg4E}%bL{.#pL_hOJv:J/sD_O+g1w}b&hJfWtgrGyt@7aU1)~Z#vXsoL`LEsu?g-E>4;LaEXpz)N-$qe()4_`w:oMSegxLFM&W!48`nvy?cmtCd4Rig1qt;B!zSHl)eDpgpePkbP)PcC,CbBK#Xn#T#H0*@MofVs|`yu$OB~&J04Sv*E4G5K5bpNo,(a.BqkZ+6Due-y9Bf-X?^5upL{!rF`4Ku|fMb=,W)Q?c$fx3644DQg&`e4`Jxh$M>5s8|F^yGDu!qkFUwhNqNP|}28pQTf$bK-Fk2P7:zK!UAK^c`;~v&aG$q})_)$&50TeJmsZT^MA:#1-irR_$2}}1a_W&`5DDs5^5~K}$qhfgK/1eLuo)kGB):HG*hT%#$feo*Zm5HcJo2m6.`5:etJDKQ:2;O$=f>R;PFG%/kt6N.p=2XkAQMTeW;8C8LufRiQ2@ZlGH-o{CoT&$sT8g$ETrrR-t*>91s~}SWE8am7-U0?B0K#{E+7e,_FB8NKS*n_gZ43Cq*Kao5#gtu`a/zXx(ae77ps-t88b!UXfdav9de=6M+*8losUazU|`;4c*eP/-X>el60>}w`6cT_A!thmOfD9!@i~?/.PPffkETGM3!ZslPHe$F/+R=ZGpHROg8uR(UWybnu.P3_{oy.r4n38(5^B3hOzK8%c&|QL34H(DJqzTa/FEE0.K!oX3)t*t(:Sg$H@geAK=/ADhl9:?iB:+lRwW`~?Tma+RQWGwT,tiN&ER?Nidg`Pp_BG8m1hBH~su>sF.-,;ig:9#0(C;~&dqapG/#AedR:6`t/MNaQB%vT&cM,k^.Oxg|7u{sish!wSQf1N)@S|ufmEGtbzmbgvnWH,/Zg$q)_Tai>s*NwzP:?=_!4)x6zLRnH~o@$z`@=)5P6-8V,E-HT:FS_(z;D7wA^F#uM`hU~zU!52}dF~87EPUt=i?p7UF69AB+8cF*nRR4d%*R,r+D+(H}O%CD+XS}yd#D=6,%dWfkU76wAltqCr-:z_B9CSgmb2crZK6e&,BtL2~-r>HrA:EeLh5Ms!V7PCBdmLXE{Q7DH1Z2gA)xNN1#~?S3dHh/?rgG1t82TG@?NK:H?a{.))T9Tn^e}z%e%g|@1+s.t01W^~El.WCx*QdAvh{:a+_m3G0nOr9y/ik#z`UFPa73h-f/E=~G3rl=O;p!Gq@9>WS~},A.Lu)@F@n~$Jw9QHt*9MD1*;`J!~a|iQDhHlSh@&p*0,9OyT`7u,ng*-1EcQC>e$6z;fx~9Ccz;C2bUeWgbcvDf(EC@PcV{zF/1e?DXv83;crJ7RTuyDUMWzLb`2B/;ixHrz*zW@m@qhEN2R@rR73t#eUa&;4{b39VOwa}JX2.?#zx?+NF3~nHXsgw}Xquo8sHfAb,O#6^teH4sXH$?:nb0#J06iZ;#0=WpLzT%Bb4=Bd`9D4.++u/CEx/r:)sXH^K7~;^um^?DKk_9GyT5Gk|T)34c:pzorD{CGCD2NWtUpBocWv)4@N#ddK+#G|30HMR.BAxx^CODA9G@:n+c`pf`dbA5+^(Eyl+y,l}R}agf*?0PU8oX0AnQ1.aoP5uHlUN;`0*$E0y%TBRHPKUdFLJW#$CWg>wPS1Tp%HgeV+~,BEF)^Kyp`lE>w{S;qQ,G=1+&?==}8q^,_/@6poH5+nX/AV_Blp{(0kct$%&:{FvWL|FGXWi.%~t248c(,#r$STv_!Mk*$>77,P>Q?gS6nf1`=M~AF`:Q3U#`})f&`tp>saPgr,)F(CJ/Q@&07./Tx:^/Wr@!)P9u.C4FJ%*GN?QV>*M2A_`f=rml7|:=Ji2:__:S1mAE=PhWGd`Cm_|,qF:^,?U?pL7te3MC)HS$rFHtJ@B@KdfwC?cmaOUBQa+k3,(6izouLFOC58oO!U*g6pQ$c0g7&Gd)^_vK/96ET,RWMgWcH@lNBq}A$P*SVxa-p8$Q>tu4s*RaoFW:AKCS3(,SalT4*1TkJMw+d`!cr8&Xm?;W4c7Kud1dBU627pU5VS)>&cP^g>d:)6gvhdd*%ek9s:AsVkQ0PlrMKC;/(3.xFLNGH1Odvr!Bov4T`JknsngK0WVk8Gn&q>C,`4sldnGyeET%}O$1x|)mF#C0X$|5ewg7clQFTJ7EG.pSF220PC`WW)B.4b%uqRv1dcvHJ12zoyNCg&SNL_DU|#T!nS{nRfGo~W:9wJi#CptGagk|i=JC#=d?k@>^249m2s(q59,&pL1T~wmQ4sTO#XUs|C,mh2~xkw.,+JtWw9?5;`b~RU,3_,SyyUr|b,@HMibqNZDkU8g%Q`W!qwMySmeG%x)/}PLy1`&DC5!(@9xV@MD&z6Z3v@p=u5H`=TAX,fa*0=|@OpmNOEb%sMka}Nhq4BfV@)Kw!*D0iQ)XBtGwyPy#??8hopqM$7C0G33_.)O1U$wMDozk%K5BT)?&{JAdkozb4:awrHSgoC8u9z_X}8U6PTX%H:mZT3Oz!&`JH876U!4F?+?E0R?HGw!8JARqG!6UO$wV~,6&;*A)NM|+xO46^X|653cSX{A|7uiS,e+(k~c(NG3i2@U3t,7gr$>.:RkwO}cWSF{)$7R.{?Rygnzo6bt~fD@a5l6:f~+g`;hKmVfX7m;7!L/mJh3CFxFTMRULeoX)okAcxM}.q=wV&_HT@r2(pUfJP0_ohSr(AvHt@28%>?g*W2NXCd#-W/xXEB.R->%EiwfrGP1XKWKXmiZ^&3vvw#y+++Rc4:LZ:RKV|*+ne$qe0OuEP*VH*y.GM(`BHJ6FlwT2P|Hn;Sua$%(+P=M:>@t*1Or2W{xZ2U43eva^Qb/nOWS?S,@zW~vzJedGN-!??~.*/8&Aesd$!6tRM9~e%K(sw,Kn6J5/8m9UHL0A;2Sev~=iiMD:Htwc{Slum%o1TW0K@r|ZwS`TdK0.w`qa&(,a>5=5OFOzpUF-K@O6Fq/4r{$k=+)EhizN,_KKLwQJA$Mw6nE-S9{q)s6l!{bQA~y=q%N86*xX1r4AGPl7v4&m-qo:xWD_7fi/-@/~*9b|^&FkWHRG=>8l^fX,A-Tp;=81t{gL-C5S44#M6%31%mgwZyP1kNnB}.|Tc920*K0iNzGs?EM3%Mq4iUx$al9L(Ga{u|GNt$)t@y:W)X_4sG+zMqGg:WW6q-=3XbovH`>Ex/A8r{ECtChG9NdrtfxX!=HOoG{pwR@^HHh!erTh1(8y`5Bp9JF8;)x:6Qc`&g^|@Spi/q`-QKPdx->xAFS{Sxg~5-r3dzT6p#tedFK`VDvZBim)9A;^l:wF~JF)%nk=6A%EHvW{}Dn{mV39Kv3?yF}Swh+zKy?ma5%`hAwKHrD~fB*p1LoC+XS|:Un9c/HoPmUcJD9l?WAZ8#S^u;qlH{hmB$51%B&EKX2Qz:uvQ%1wyyWag&?`Oc(pLXRvNnEBmZKt**yy=C,ifTQZ;NwoZ`i5,syz-u~Hp^rX:>4v-K)=sq*PbOo:@:&a0*cqeBT@UOa)s0%)s2aPD#Xmi_+m!O~HXtP;RQmC3zB}4Pbk1O5+15)x5_-OO(5ku9hBK1URuWsF*8@`qcD:*wg^mw(0B6R)4+!#r;2@$A&;;@B1S%KJ(zpz~wyff43g0C>+HH|)(?L#@aA%~zwm&p$9~%ld2UE/U2&8~Jovq%t^$SfGB/P;Qtpt>oq}J.9$i^$lD^A1iDRolHQlX=_&5~MyuV~L*$0-lQ:S8deqFyJ%*ROy|W^.w(n?/4Vq?L1kL/_408@sDfLX%rGzl9P1p{0W!PzuD6pB{_}gXio:&2MJLK|h4Z/s~AFFU-zlFC`uG:=t+{f.Z0FrmTS}W=}_y`*6Kkhq^zwWr..,DVbweB}_fSA2etC}vJ-!,+2>}_1>|w,M%JBqTRMq^PaSzGzJK{)#kE1~amq}+R(eKA,5y&~EbC})U~dMcNZp794UhQu&VTDhn@?x3cz/Dy-{)T9`r5)zBl|0O(sP@0>4fuFMZ9WFOq1qMT)(8quZ7Es$%vSmZr-&G-.&hJhoz{{VxRNe8H7wxHszf}NGR`N%Dwd%QDL,-8DG1gEtWe4@wi~;TP|Kc^BD3~t+$$dSlxtRsDg3@N6ySHK;P{?a{|`dg|R1tP+b28X-GbbfT>9#4rG2P#nA/,c@UPl8ESV}E._:||!QvEx!TozvGrQGQ`KcMixD79pRv9X(`3r9?awzQka,.1G|:Uhu=w_U@M^,=k=MKPJ>k~QoB2,L{&KFK|Qzf$DSO?#(Enk}:`Xy2?B-|Jg76s:&O.MB~Bz23>#0ios-{RhkJ4u6ROM:S!h^oyaWV{GSk#7>VM`gFZ3L;lG5)mNl6l0:aQUiQ*S*stl-3Z_:BW^rltl?dEZ&qu2lU{fEgn59(AaN*)X>~ig-T2U|1t.D`JreX,VeZaET%9`T5+gG;eO({KSJ?op#`o3r*=X2!thtX_uTg2-gzbFFT%LJ|v!}ri^w6z/%aCRlRd28Q&(+(B5NoU$~18urZ>5:1RXtRTlSfr!HdO*pW`lHg*A`Glm}E7|`h-mo(.Tg/y!2g&+~}&g(JsR_Z!8OuqNzeMe,t~RpuDUM+&VU$CeB;dt`~DW*N`(8FR*EVS!5n-:t4,$#iBg?!O!vR;tx:s}*OgE_U)J#?_,G0{#|5#;%LbP3$(K~N4q7|B}ww&UD:RRK}r7i;rwmf`W&ZR6OB4vo)+74tQZHJ,23rcd}spWSLA(Ml*844;+)4kzXoKuW:+:Zh>R`o,srL.k1nu,zD=7>{y22=Vei;:WfTy1Z3h>KXRV&Lq^H6LXA:ih5W$uHA.ONzFeQ@X|rP*^^C2,sywU(G&TRGZL-tyZny.TXQ~TF*~b:z5(xu~K>Nk2/8PAb(JhKqJ@RUZ8H.3Qo8g`!dCF*:sQzSbaw1ObCHUs@|y~&l{>c3;7qAX?5u4iKC*cbFRV,)c4,4d7}qy5OMThV?O@(L#(h&e-*Hs:8`?GEsEk_q1S4P,8CVy@J~PH{Apw,*%O9dQ7uo8ek!x>J1@q5c&6k;:aR?i~qEh.G7^9U)Gh3W77^@H3uRX^i&:$?OqBUbL/|TmPm%6CUlSgGc4o,Aconou7f;s#/)#,3-A)FwmF#q,8K`6+ESJxx7$R(e1RMSi4fOkg*l8S/~HQwP*7vdhaMp@=``gFWS>:u6Jgm2RN+1!yo5Q~(V_.&kyst-e14qfSvz*/1&FGxV5Qw{CdQgVV8@$}?*8Uid@3lQiV0(n@B=LT@7>e@{la/SP0=DKM`+X`uJeq~yEs;PJ?aqXx#ofFC|BN+VBpmy#Q*)yB2Q|0?c2>4EiJJXK~%0b>(at0p!7Vw!OHDofD;mVA$X.Os)XS$g&MlN;4|CBpBO~c^ze24);}&s1@t/3,l;^q+RQ!b_hm#0TM6weUN#r6fkX39u:CAO.40n{Lez1@DwGVJ@3fs#%^+Avl~srrE;+*%yC`)F,%b09)hqx/G=Z^+?;o8Cyv0)y2DUniLT/?Xtz~2o^d3K7~5STbXTd^v~JP2Nq?D^g7&HU}ceG;(-nD^EqaHN7;!*wkAi-99KAAkq!FD;G}kWCX75qLk7@sGaq2::-}xA>,|f9HL#-#BkN?/:&4JS8>~m$xi_2Ft&X}#/0nLX>rOxe{p`ABdx.&!;7b82)Jmd%*96byf2;*3LB8*&UwvcmG@:>Sog63C^yws`JC_h|^3e3}*Ru/6tb?>0ypAQB^QUm~/{>CE3&-c0%c~.akz`?6$g+w04M4Lq7@~;EDFiWqE-e`Nu%B`wUssc8TAOShb0OXSUAa-WhUZoBAA=G=9-o{vz`St;mp0*/mUyTMs.Z.?p3@+OCqHoae5@?nMZ{H&VPab{ydzL*+6Czt7rTugPNAgmKF&SFEJ*H$t(S|ufu^So#SJzT20,q{Z34eEt;9AX%@.zH!rWXi#l;l;:oD38^QiVH|O`uP~C.py-E32G^2m.FN@/rw-#E}-kl@o(R.NCXWAxV;=Z8T@sVZ*!,2y*et#wai&B.6WzNPBb&Kn+{sZA=kt/O69*eTny@*l(Zm@$_lpxQB:n5%R4h^?2`E,yiOM}6uW}3tsA_`uwu$x5@~}1.LeQb1GfoLXLw%}}5tQ{sd}/&P=lQ%nWt5Wz_|Um(R_O^Nf!{0HLot|tC4Z-3KFwLvnFt5X`$Gi:X/SBbNJzO{!#F(GB9!)v.H@b%~}QNuKk`hVJ5PsRi1/yv/^G{wl?@Q-py`-h2l_zFT?3y2MfxlUGi5OlkekV0KB2wzX8KPEd(M/vP43l4BvetBTU,?d9C;/d0GuQn;$yM>;kZUU)#ep|KrC#Dt4._Op-FTrOlU8PAOKmZA,U^l6@lG9#KWSnNddcyD-8g}$6-#Wog4&X^qa?l@s2dbtfFQFk$zE75?E:Sq!eGWpdy!z`,U;tcSLbGmU:zWG52tx3h?>v|m(fMmOL%Gr6q+P>mxq>FP$UJ#,x.|x/1R{W9T?s0:/CD*pyZtyc(Tqbnw5M|!E7U#K%N-|`SU2drHBR7eUZ4_6;v;pp?q9RE{u,yLOeK_DQkLNn#7tgNCKsZh_#r=edOTiQVrspm(lm*+d_,DsX8e}8n(wNp`cg4>X)|iikx5$etLWm^}lzm)Dw-fiT8D&h%nMkD58v@!m)NAcQH-UXAX!9Gz.TfUf`copmz.h9zgoc29l;G502q)qRR1.1Mg7:8^@ORWa@zg^$_.(bOn5cTV+9?2V,EtT&U?S%~T&ga{UeWnZCsH;3%Ne3V0?DzU>K(p.J/RTO_6SS|6}qElcg4~wno/{21xxBK8ovaKJzQdXt>F5pRr(/GB;Z}uKOPMUC4zOtWkkMH9TV#;SDhn+d*4FLRr@1c;nu:6X}RHMwKfAN%2BO@8Ml(lhb-WTe28LaH-/9Jk?{:~_+{kh1t&4VLa)p3LzbMLlPq8NHT;:;>5Gg>|k#=DO!$;mZUv-z;{iHa#PxF8p|V*-=K^eWJlXuaMgSCZ9%5!gkXMvl}-waWae&;JhX0nuXDa4W7$bcG1JGPKUBKkZAl?wke6CJuB:Gi_fRrnS6-*!PTwDk282r*x:P3`n;ABd7^NB4;,+o4}VH1HkN_|0Wa7$QFq~L_*@KiX;#6e!+Et@@P!5Rw,,%|`Q?Rt_8Pke`pe!-7^8:&`iB*D:b+S(b^gcSiZ-CV@Gg_Oy-i9tX-=dF7KZtn0uGu1lh1XA6kl3)Q$V!03{hz4cg370u)E3|A@#U.Q*+fo}Mih&tc)J3)h>|rzv1T3hp}eqd,~UVh$x;8>)hQ`},/TNEwWx+aRg-99>k;X,0m,M85ksQb_NM|,UiMl4((#r8;qg)U!G}#~`U0:;>/3F8Rwtd5/sLZCo`{3Es4UwTfP7oO:tv={MnNH}?=qsEPJ4Kf+@`z^PP+Xs0;sX`dLp~?56G}a^d(BH~d:4Q!>`5})Lu;}4}%3#d)plnoL!lp3XF~wsgFv0lF`^RJ8KDyk9#;q=aF.bGrE*;-pkpU{XB*GP,sVXiHlvWPa42e:N:O!He@81`^2)`Ml_pK2n7A=?ma|q(iTdq5oC%S|i}l!1GZef+)Z@L)vK?2;6wxA?s9!`f3CH*7?o2ag9WQw}K0mySA69+2dz(oft0{mr)-dT!V6oE%$UVzH%&C3aXce:FbCqx!o;ES7$7p}S_3vW3f,^|+:xP$Apw?%zNwXhl_XZ-b_P/,tpV61TC9v*+Nq@uF3(`;kU?Z=H~_L(mx0kQC5~(ZGRLDRGJbHKA`514ExG}l)(dDk+hyU~0@Jk|)r}>Uhdh4>.8WsrhD.}=h8e4C@`w$b^Beye.G`ppGhO2ZVCOq!LP5iO!hKsh48rROS(C>1sA3NmOVM^@uB%hibNOGb&DQGFTe%G*}=r)i6(q+#){vOAVLKJcuGSg*B/_=NidE+y(D7HdNg&/R;blNdFH|Fb(s/Vnam^s83c^vn*Jvz6T6`K|WCiX|3k/50|cEoqur&h&~+|}g!aRz9QPvs,F|1EW~XJSa{#)Z-kR,tNQ*z(rMsn2(_{oaZrGgs&DM6txh`U)r)$4vc1EQwDhW728L_9VoC#rL%LUQ^=>@-MP@*~V?LKCm)}tz/mv|eAk=fWVOZzt-md.fM8yT}g2?H1tS~L&%GVZHM2~NFzKw`M06Mn,3/k8Z%$:w4c:a2)tZPy/d72&#@59i4;rO_w,Ti{`Ekxi?Xk8E_g8!E@g2ggp%vZS((WvE8&6&&qcvgdh9(=tXV({#}N/-TrpWl,uZ9?_avW:lD)J0DH,s2vG`OKpncN_onFs$yVA+|JoT+hxKp:1Vt~,NT3bQ4/NK@2``:#Z&y/S.#Uz2g3fMM{f9SitMV||.?}Hau8^bf~)OQJvs~=DKOW::,ywTf!ip=Qktn_HNh,mP_:lC?CWm(Pp4@xvkaNpzBbk!8c9HV~QaM0,}oC89EQ%w#x^l;Nny.>QGW6EWA!*PBGs?k5+57WWZ>*fJk|bMhQ&}Kc8.CM-Qn|b*m1HP*ifTB#+GbX?~a=25_}1kmhF)%:/y5RQf1SQ%=:yXeaw{l&!R@W$FAK2NoKL4/6?0c,|+(-gHz=cA!r3CGG1JcwN/-$M35xV(3TDAv5zT2i!X2f/&e@,#ET|z>:y}Q%ov}ZBW&H_H=>(f:}Vq`TfRT%srBk#OpNV#=8G_#RK#r_msOP,5/-Z!PQNwv?:aOZHhLB8/GL~K`3!d_x6in4~Ve~v-F!u:t|@{a$xlVwo?k{lO94vwa#UwH285?89^sxsFdRSfUhLpxgUWT)Bt~2SSW+uappwD_(4(,^$vcQ_h6E5#@#fch0}sQ>`$*co#VcqN2(0`%zmLfb3?TvEi+MfQP+zqGlAd1bNlUtA{9^>|2u2?z`_8V}r~Hb*n1)F`=c@UccyctmZQ*BBDvk(o_&ueb%7MT:s.0c.(59w;-!~q4c$^hJS6y(Tm6.5#*3:6C_>pPm|eSt$`cL~)i{QT6(H;($mc{.FL20/CkUkp5n%2G)#M_D%_L7KnSdM9.PXa`K*E(+1r^XpfxTK/qQvXD{L&#-KwRLc0/bU5o||n-Na(y#D8+Hz2i!yH4x?cSWai4&p)y.QGaOLum6s..iLhyXJ%%Dt2,R%xMnCV=ebzkcbtz.LhRoZ87n=g&M1*P>BgiLO;{}q$Gonthf#C*!sA_(pnXf84N:=VNk+$/#)2`Qc;~,KF6}p#JTbAhmc/A0=;X2#_e(;Ls((T_>-0p2~5|n-w%Gs+1nKT%DgJiA3lz!vHUk?xCPNGbnxPZE-;2+Da{2bBZgDfV(5WN`0+l|G.MzXJMT>7J*UEW#1#E|4RcQ^/z:>s=eS>49bfZl-Hb*Rlhe_oGk*Xov0rg=x.*73P?f}}KW;kJ.0vUud,%75_,6E8JPNa%@`Ztmsgq$;e`vLek$Ay.T1`l|`k4=C6x@,0!o?xA{K,^G)dtDRJ-4vhw9}3;lq0*&El+AC;idwC!VpJJB`_^PuVF=uS)=$fci,-6kN#DX3D26cCo,%RKo8omV2p};OBRN4doKr!/iM:^l2xBpovHoRd6CR2@ZW0xa!)Aw7!wX@N%F;n{a&/{PqZ{BW8,p!|(#&3/V&:By(?@L1U0Ww6-};nDRlXfH39aqze>R,-$6a&nZ~-2*$d@5RxP9nBxLsx)$k`rkHH(.~acU-+-z+!wS$REnX,4P#X-:`Cc_NP/6vs)Mkw:W;ApR1g&7hUtO657oWBo.%u~NOi)&>JB4EqX!rBp/O3mx46?_,JBS=1)+rF~bo,tz>/S+x%ap&fvw{@pPTn%@vR/wOFfe(!hzd~swX}ue%=7g1Ryz(BwFD5}PV`Fyr1R&(,vPUuv^1ZAs%N$J9/~kPN}wS5*,2aQk3bH72f/3cXe|}pv(bhdoz=K&&P,g&B4^L:uJ&O5}acsdMU?=QUy_dH%PATbv=5,i**}|rM*uzdXDNB@uhzy0ELHe4S7H06FODe2/&z*mSZ=:KC|#=f!};gR.u77_2Zn+iUPO&D?ADSlM*n;K(i)/q;OdBJlcKry{J/A*psnT99/UUS+m1C=6`SK|?K7:ptvhZtlg$((V2hmS08s53dx%_4c7?^/pe+l6,Hy4bv:/_BP`)KF#nqFxk/po&x`ZN-(f!s9y;XJA@DWxNHdTgytZ/svn4ZKB8dJRmq`z%Ep>Xy,}lbkXd&y$y>FRdXJP$C{bB4R0M/2+R/UwbBA1ggJn}D#Tz-+snz3aCGqS)OxFkW&J$,5NBGSA%Nmf$$=Fa%8:}PE0h0GohkrE#KBl1s;8^`sPMFahz+Er6/sE|7UGtKHEF:TQ&yK@Od#E`+URv/zB2NPs4o{?pNh5)~t7(u,mp(_O7`RpnA,@AoK6$^J)nce>a3Z.W7cnuLzu6DrFKWD?DrO@r.G)Fs*9%c_#Xaw^>kG>-lEe,kMx%Cdrl91%y/K65xrh^Pos+|Q>Gv&V?/hPkO#drtB4!wD-yHSboR+%V%H{?$xvJHSLE5XG^C?G4Hvg-^#&ux?!wOy,E)@xkk1M=o{a.F=P*k5y)qDff+x$5Acw:$~?M9mq4iN*0Ld{yDlC@B%_3h*^}R(bg%a:!d:A`P%*B;NL`Lh{xgLi%:l2K>FnybJVmKg@y/w+g)pbCJPz:ni$xEsO4oQ,RP|&>L1M^2kUb;/nks/)c.^onbOG,Cp)yDsfk64kR/?`b5@aA%k>(g_(OP#9T;U((X7QD7mkzFZzVCyt06?/9x*e_twaiNS>voCLdr@(MmQ{/TPe{qwtfh0-slX=#xs0BmG|H-`$$V0/!y#q(KcT:ipV+L&,D{ZZ&So4JN$3bsDTU6F3%*/ma|slR?y7:oA-Jku2~@thT~n&/bn6;or0mPmOP|d#BL^XeUA-k*/Smp{Dud=o?v_ozO!.D{Kb2ss_Elk`X&f%Omq_|`pCV%THU!yH*:4BF_TS~QXp/2zOwy{E|&sh$ND`|n*r%5P>Pfx(%l1sW?XEq|3z:LUVQKT9Tmav>zm2-*A84_OE31$qKQ^obJO;CqD_ySlCFas*R2D2hq@.GNZO}Hi7*cuf4zySM?n/bi%E5Svzb/;J75Q!s=SJ1A)&2!AAp%e=akO?%b.GwGJ(*l9ndANP:J{!`6GbnuTvb-#!+FK=Ea3C@9/L8)P)wz3Pn{7tC9r|s,e@SPvEoaJu*!1Tw5d?#Any%)(m#:l>5x_(;::rDfS=k|9+inzu9AN`w3%`w,WTk&5:;Szf}yQMm1,ovs*#d{*QH@*=4?Dcdf>xc}GirugR%m6pK.y4n%VDo6%@w=sE_-iX=O,>(0W8;URtP?sKgea:DV/!0c#8RRAJ/J5iwf3LPK7n^:.&,;FZh&*$6ff3En;f/&bqR=htteycekcZ#xD,s>&@mw$TDi0ntU0`-|kFRC5i+ll^vuw7hGqoL93D^@.|-Br|5W2=&iKcGF5>0ui+Qr=/!MgSkcz*OQM4iR!8{AyKMd0}2(Q9p4|9o&s{BTbp0!Cykh|%Z.7/q$59v@ufe-h(~T`kpat:D%DMVloN@hilG`5K5E6W:l%*QrDG42B3,DeQlczUDR4ze4Bud8Hk@1J*bJlm,$bllF^-XeC$h3lLR#>!&KXSwkd(Fx%E2w!olA|+2$(?6OvpTpG=xW:f!RKlZ2e5v0HqCs10hmF6sv@+m|vT1Nh9;V,0}-bq+x0$4w{4>/+ouF.EF(>9GT8BZAKT>2}|--5xz$@E>CFltwko0H{uR8^!ltC_.g4ln^eFK478h``pDfrQt,JyBt}U5t|6wgFcTQ3DzC&7.u.$%rcsPJac0R=Li,ZF5O>~+gw{$C&aZ%{1C&1PQa4c$0SSyBt)vN3$C$sLL0O07c%JETpB=G.*&TDgeSq@eFyHHfD-sLgQWvvMN(y=~nB.u)G5%iots2mvrl4ZAL(p56#^s?OO~~fb0fs=?)Wnnoe@*O8McK:)P(wm{O)!QyH~T7FSq2tlBudFe+oF&hN2G:B++Rr{9rO!({:id-g=!?6,K5k9Cd>B{).x/;hn0%93m{@a_#Bx^GF|HNAGeE_1R)@CPo7D2.E#>loJizMRZWtDWfm%n%|15,:Eq1M&D5%l8&A!=O%AUMX5qA|:g^pKT)R)1zoUDb-)*RP>cdF0r)cAANG:xF)ySFTHA,>uFZ^5NQqxx>}3P#V.4b_Nq&k)hNMLt`Rti4LSMTUz,_G:;mC1z;84.h:n%=N@vrKN_V{nh?GO_fuv8d:BQ5{ni6oFT~Cm_y#_yWXmp(!;4S%tcOZa?+_L#MJ0bx)NQw^d7Es6mscGHclP|~dp-C)gu!yk_i/mqpv,GHxgh>bTipgXqK@S0T{s5>+:ty`4Tdwh~LZq21sDbad,FHr%y`R!=46nbfHOL#DCZE4(e=AZ3mN?+JDiczXE%x0}&WOF!X6*tDsM1Kg6rqEPG@`6?Q$t`(CmF@`P5Jt%`cwCXQd1Wtmsh(3xEb?bCWCbhS(n;:%`~~4l)=|t/%c>dtd1%,?4^vMfx24,+$R:*v$g0Fh0`9nC7:1~JKq7?HnS8~`H=qo&1+t8#95AUm)/*F__nT>$uG4)#)rFrF3;?!;%C*J:^0gQi303Pnw*;$~TF%PJHJ5@Hn.G(t-:9?Pspsu`T*l+!sJSAw?1,^9K6sddyOziN>Ab_65RWhfA|z3mhqcGp=XU3Pd_D?E,&8~z?PgrF,wGf%xX+6R;Ww-={=(HK>-G$$+TR?zru:R1ZOs!,`S|?AP~*h-$;&J$AX8`Ept}_){_p>Wh-3MX`@h%@N21Xvr)FevS=6G0XQ)}=n99hTczCU/SAHQQcNC&_>7G@Dk7MhL$p+hO/Db9i/e%nC037Ek#s@*+::MW$1D~1p@;i|35Lb})PQJ6PV7vXK/Re@m;CVW;C!kGSV^92be,6HNnQ:eL~Nv1XVpvH@g1{)g+go8~lbR$-^L/ulgCB$Nom:P;y4`G8rQ7@5U5GN%fJJbwFNf{C~U&+7(&rUDWd)3+^9irsx0aP?wtLM#w7y9z6d=8ka$F?_a6-*7SP9Z#H~SVJJB*!_1AED|.oafh=6T9Hynt@!^twcCdRbv0FkGhnh14Z#fx&Ax#MZ3*pQ(v;&|auAPpd,$alt@k,bG9cy*|~1ANMhL^8`%p,+{LL`bk&byADKePAlc9{W$vy:s6!JiC&#O%bGmPrO_UaN$*J!7#byD>tVEX(f@4pEL.mT!es`~=:!9eDXxk&Rulks_$rcf+BxK{#JN9,bd7D0UlO.RPD+gDKtU;2T+E,5M:~ryXRP2*MhA/KQ5QQ*c9tPgfrmdC:&z;6FxHFCS!%wBB95~ZA!eC8ctHR|tQ{3qis(a:EnfXNwW.18cANM,~h!G1nRnhG=K@PB>FN+:KFk-#{g`6rmRo8|RVs3cWy5p5{CBAX%/oBC23!A|Hn1PyNVgVDTnl#Mhr1N;xbB./!m@K;0Fc`~MF|e/Zy)3yQa{LRP9L:A))a6fD6l=(ZW-PNP`AJPkT4Q>G4ZJ6z#aa>`Hutk9})C}f?f/pSNC,U:6D:7+/#$1OgvX-!;n_yR~HG4h)Z`Tw*2qLQk=U,>txaZ~u?#g/+x-zp:^6/oLLq}H@Tw@Ue+hB_ZE,-tAgh6_ab3ZG&gXPi2o`SB!ixHGm2~AJ+Qr4ViCM#)/05SWM(RsAiOf{W>wOAPd}4S%x@n(hlUu%qNg(-9eiKJ_Eu>|G^h>Zl~rECxAW3uAOB.5H~q`kw*7XE.ASa!wU`@9l{6k2Zuv?{zl`U-t3^ZOu3NM0-.JxP4w:VHeh+|}9u$h2eL2C~#8:N8/f-v1Sv+fKLi+ELq|=N>yNoH;HbJR-O5G_qs1@.Zox}c)(N2&c7D~Cd,wRNBW9x^ws/A5(LDo7O3h>L8bRheU.)lq5!NT8!?,#Dsk+$qk$MyWG!vwB8bt`RK,BF3CBHRoO5txh2y.KT+^Rb!_+@L=2JDQF%;=-0n:xn>nJP.KK6L%z`8)7cntyG#3mGt3AP6u;F|,@K2f3(=C=v3Rx05resr%B108}2S{2?T$Gac$u6E*2FtBs8osDUZ(x`u:%v.`2tS_LO8+>t}=%M#~.N9HmA#.qb?4XaZ-y.&e0n59_JH&,he%ndN/`-8p*!>fLZ23sWb#wc*~&(#K`=r_yL?/bF`_hhd=?s_|H(@;+L*Gw,;9uUo->RxdFaTMWM7@tDlwqGZ&Lg3Je%{$60Lxw,@#9Gg?!wdq.J9L8hiL?-&P|4bXz@(g429-;cH0p:2Gm=5#,+>-$r#rZiWdU3|5H*v&,W+rUO@:lV(kSyGe8eCaE$s,dbquw}=0+E.N5k=WX4G(QrhD)?4Hl4_#L5{Bcz&Jb,K9n;6@!euX.}liADKq_p2/hO*aLe,{kuf-u7FD|61T,9JV^BX3`Dtpwtp}M}54HJKp5!b~Th`&zuhT46ta{ZCe},.chTl7=+|t^W_xxuzu`yb=zKVuG7O%CSA%Sk|tA}dWTW%Q)`feK;PZlH(F&lE8l6_P7V:wV}g1.RuhU|=$`ytUB`w2?=4J&G($o?.A}=mO2p|~hrnu/gLh&tzJ3/.2z,?cP;iMUwbR8iXo@lk:nA.&57T,c4-d#7$E$bq/Ok`R3Mfe>+*6z,XF.6=L?iu&49}s`9GnpP_&=kDv)rHFy)thLPoDOerE)JAulr0#o*-8Rlzk$o45me}#d#Wf5cqCO0zbw0(3K^M@1:Jq9:sriWHE~,@Kv:ic*U8^q$%noc1>(E1XKch-L&W9v!cF7VhQX7{6$1G:/B-ZUX;^A/OR;a^#=5Aaz!oz#piS~1~QNnglKUREX$W:KwpcrBv}72JKWS#)4vo&L3&}4w;$_m@Q_>f$JG3&l~OcoJcBAcFGm57c/QAnai3:g96Z0Bi$f#V/ufvp0nZ~Ury^%%+ZRk|RT(e/JFPQ-?L+8G2`.3|2cD7pD0e{bdPbS33Fl=i}NGR4Tk{d%f5t:.{}K5iG$w-#W9{v:%&x0wLvZsyD7gcP@K/u+{&&:9^+|-fpOTAe}d5-@x&WEUd7=)s+TR`P!9m.3em4b_%|#X9;)?:@o=KLDA)rOLeSlfzKlnpXZ6pK-n#AkyF$AG6F)OR&XG&zMME~%FyfHovV,&,cK0P1y$JV{0Rz1Sq+Et@/$L&Z#:*KrEP9@$%$oJR9&-C?Q&/X{J#M(iVJJczlc)9CL+r3Or`3:f>l:4h!1xTuF1BHDTGsUJKp7.ny33dy9z=@bet>Xbtl;u2$a1Rg?xFcOEG9uM/P_/N/9m-|zJCL-lTP=Fc:|+$gDhq$UE/!22XB=r.oxcz#:8^9fXqk+1kLrmP1Rin|4v5Dk`b0=gu*H(}f-:aoM}CS./qgx_E;1{rzmx(BO)_w-?3OFB@W4q96v98zFzgWtdpyE$O}Os^lBJpGW_M-3{>X#Fn=yZ@>vZqGi{M{@Sx3dxANCEVUMbtP%;y27$Q,OSnBwd~dy}.nP7HJ=zJ+9iWb`7GP&i!G&_@#nQbpUVn8*!skP.(/(sD4=/%J1Wp##Xh>!5OulCcX*D)?-urlJ&he45X&,GGqNiDQ;hWWh&~DH:m.>zFnQJ~g>*-R3QlPJi7lc?z-6FfABr{GpNm?!39:J+$H.eO%&K}OaE6uB&b7tyRoScgh{:`k9PdLgE|.3t&B6krf;hiO=h_p3JT%QPXg$SM-(2}dt!vy~!!@,BuN{y`*D|LdZ&p2$)l0$W#%xticwJZ1MU}xPm1ytK2eSFr=BU:3}c`{+4BU1*qJ-8U73DP$Op!}|nF{,i%ZDNc$@`?9LKaJ-37oUNJ?0D,UK/&*3J`iOLH;m>:@Db6#aZ8MpdU$2|r;+~OpGs+&u}n&3@Frlx5OX(8x@SNhNgSo+w&)mU#`|vLHZP1W~D|Ot+sb+v8noL&Hx~+3@vEz4;ZFvzA~8?ud8^h`5*c;%^t|$v)gZ,-;BH%-xlh9sBXOm36so1Ji@sTz*H*DJVEi8F^RHK5VM3yXb!sN${h`g_9){;h^4T8?hD-~+,=;(Cg2J>Sb57^~ryi1f6{2s^G/+5x$Ls|~Xa}LsfFxvB5uo;oFNdWK-tsQ#,OfTp>pZHyMBLt}ufyWhm>!(rpeTadz:Lz;212y72c`+6P6_Slx&?t1s>3KT1dT0vBiVU=SF)7ku?n7@`gba`b(7B:4Q@e&a1FRqCFysaKWed%)F,4N}!t?(AD}U9{{TGi^T-)wCMg2LZgipv>(HLoln}7#qqKRSu:a4#+J8rfpt{(f_RN+c)p1=Qx:X(0+yZeu)/}}BKJqT#t@,qZuQ2n4}.x;2Ra@x045CA70!aBeGris~/v+{e>StmRif_u=,|X8_f`9,Ky+i%k>biU*Skx)p$%dd3Xg5=7kO?2Nt-319}{GM1boN1/o0(zd6BwPoZi.W*!W&=OM,uFhUif(`RoX%O.AoiyEz@`|8FGs?S^Pmk6vN?@%fA0XR2Butg6hlHC1Z`y/aC%;E7SvlcU(!!1,`(C?hr8bWR*m-5Htu_,%uWL9$}=n7N5f`{/39gWV(U/7)9N.i&y>,u!ycvWp;gt/7SD6:o=Qf:b|,~:`M>m8MHfM=C/E{1Mld%!-E3g>h`LvVPked_pgldtp#AC>Vz1z8-HxZqz`3A?d+v*?2Q8W9SR3xV:>$4T4$ftPcw2bo!{4Xr4Cu&R1*51D%79u/9giEuf4$JVR.?Aa|h0+JH%7>aT6L3e^V*gg:;%?O?-z2;LlhZ|.w3~%;CAAEuB~S$?7-8|XZ|@_U|3MOz}EA}p(BgNG/c+O)()1A+V!.8v&wbi!/b^8UA4S$oXAt)nNCNk;N@?|x)7W>m}QLo#KwzGRmv*p%Ss5%B,8?7n$(@/b!=P;0%`:.a{P?AaeQ0M:yc5;/%BN4KhCVxZa*LM|Hx|KU,ascl}K7EQtrC0Tbg(HlT4_hzx&mh_m@hl7M&_|k98Vr&WxZAZtz-HM(ZbXLR(xmVP_Mu0O;(bB,c{F|Z5?qnz+Vl@-r(OnQC*1?dBvsKv5!%`EiKsSR286~g6MVge8frkfQ;)m.qMm+oi%:LN=u-%FOk>6NzT>N|bzFy+=w$$1nR{5Mp_/E.xC9&g%X|4BJ}?,-mo/M#*iR_m,F1SA)Upu6&6hC#Wryly8V.w;EBXh&iP0XJgygA~r#gHQWoen(>eWr&>)eSR~wq8WC.qaMSw9GeDxdc=C*Z5=oXeU%r_W%Pmi8kh+>Sq`|ls0)7#%EH$t*A+_u.2T(lQE_ce|`}m1dVMfToUFttPtJ~JUvX,:zCWG5oPV+DGaVDTo_?XGKR%DA9Gp&$!:Kz%,?)U./N_3S$-ckdd%bwU@>.a`u17Ukpu4-D_sgbtHFxQV^2NFl=+,KzafS-hrMtC:5O.6lX|c3=pcvQqy!HN)0PuO%O-ZprSh6n.*Ry!/%1B7%EMvn({;ui,gKV5HHRmfezBtiis-}X1dL_6;54rEuys}e.>h%ouVhQo;5(%zw%iN7hbMuq|&dm0>zO,qt/T>:SGEe$ZHOb2?/dz$ktw/cTeJk#Tr^WQLG)t;3y:?!s}$r4@`}+~Dxp>$AQ`LR:AZ>5Xe3M0Kc00SHTH2}SlVBdtqT57mEQZ:rmu`hf:QS9V:^Msd?*6kq(8:8sX>SpO}u&b~U|{nHsR2}7gROfAD^#|W-TXt&8c^y^1.bPH9?_EiXo=~>!J6c(x+R4Qb/RsA-N7MZ;w/L,,LO4WoGzX+MQ4P#7&`S;{A8!}7+GXrDa3F_G*a6/uBP,G#P)aw4~mH,St$O;K5sMyB5tS?xo.H}S=3aAfBT`?BQ/;+8enq)z5lRGapB*huxZM6adAEJb~2a;cPL=q5OHh!JpO_qzq15x*W2J@9)a@!#^-uFaatR.c4y8ak{Ap+t@b+6,bG{c}Cdk99+F%V,O}$Nz0|xAMT9kJKaTZlv9XL%^Sbq!-fsf7zxwnFq?#U}N*DpWg9+pHoRGlv2WftMa(B77txZfr^SSHVMh}T}lb503P6@!!~@ie.|1,{H4GU7Qn.H1K3PA+?Gq.>|qaPOvNyidN#@wv@~Tb=Vd*wG|xUsy@5_A45|B@qD:;FX!)Q,}$egat:@TDs!>NJMkq_x7ZEm!xZ`p6(y5PND?;x>WxXD/;X=oJ_f4f3=OzU@JHF$u-quT#AT0A,FBs}iU^EJs|Py_,zHeKe^PE(5bJAHvq4{g;!@3BWpKNM8DM(HC:$%t-AN837JO`;>-/ON(EauO9?~Nx1L;e34CB3gqxxP^HlfvH3g4M~DSsC8$ml@PQ@B++SD#SQ=UgvMnfN{Gu7W2_zMb_D5bz6Bd(C-^1NM}H5,^6g&9D!6(_)rVSp+M3`9EoNmTAZr^e|Br.M}i4qt&/S`G.n9:?`|DVwdKACmB.;UXvv#`WKL$kFkxuo+~.$5oy$$5T)!{^y97vA)TQ:N!8ym*R(GDl5XqW3u&WhN?#nZa-OJLMykS4gXN~em+C=/~(LDD%w(?W|w:B.EPRJc+v68u)>=0fgBDV(qQu$$R(FsU|Qo#AK17y~S2s(V:k)kVciZal$D;K_7l2l~r~O(&@uU+DLrshLxO=>9^%&,c6Fp0m%u1k)_HZ6AW!8R%B&FE!|Di+vd6eJ+xf!X;uQZ,Kow&bNrnF^k;{f8sL=andVEDp6g{_Q6y#UQK`M0Pp4*_Nxf)@1MN(.X*qJDa0dHtoF.dprpWU@-D8F0H{z/KMNUGh$9FQ2gX{&:&Zsq#:Z6r,vXaCc+XP8=/ABg)4eTw?@p#H`dD72GNFtr?xPQXM_s(6/$%(eXfh*4FsC_9lE+tLdGAs-lXi?%;{>~;y@9s_ocrnl-`9!gvgQ`5kZEHQ/6@K#Nth|`={)`q;vfEH}@0**mLr*sS36zR**QQ?K>9.B3dFo:.H`Op~Qmo?^Fai|THL8kyO(Gn`?~l4o4Kel8x&_G/QEQefftHZ{mqgdQvpTpEfZ4`p0|,p=8}U0@_!|^MhftZt9Jc_(P/*Ar9~+p/l*>Ekel_!8xc_T+;H,>Pp3d>h$,z;arB2Q3d3qZfs*>M7+Z`)=FOF|_0*faVXZ-`lnyPZ&H`Z{r_tl%DwX5:K2Z}rCl,{H7##PP(D1@)B|)u9FK{11>mMq)hJf|JR8$@SR_n*oGhc~c)8G_{h>400WUOH$%D_q6*f28y:7{`%^s3Q`Jd#}XSBopksJ8TZ(8nqPJNl`iN^@Ob3niCw5VSF(2q-ci&N6m%zW~d8E`$|d1lKCo/{|J$No8{?vO$uQ/XZ2x$7y&~VQWx;m87u}pg.sm0@!l}gL(}DMuayaA0yW%Bg}R)lX/B&&$iQgfrlR&#{KfK{7TnGzR+K9D9U{v5>dSs:f~Bs{hn1QTKP+WNc{i1?sq&hea!g0F&^(g>u0QdC;.@$-cUaJr(6(9)@!p/cu,O_sSWNMd{5R)ex6v5p9;wvAu2X7{hmrX/v/KQD*A{&L$6v?Dm+l#Bx3%10(BlS_A(;TRzGc1|ARJRXQ&}T(^+kT|5VNcQbk26Ck~ri^#Q0lTQ/)c?T^lGwkd3+:#+01T%WU@KM>P//k=r4B9,Q66#/`DEHT%B5.dm/8#Fpaa}}SZ}MWK?0#$_hVKKh%wO:z5q==rDPn/hTs`M&tCHSf&mUzf8LD8|qLdKt`KKGnCC!Nri`d_qNvCq}?;Pl=FO?lRW,-8TQg$_kgSpWZ(;%U5$o2Nn)Uhd7+yhtC/RwhEM`FuJiLPnPl$Pu:dB2)8ln/MA+)ym_E:B.R)owV%!>JBF3AUCmiAE{iAtH|Hq%&QORA/PiD>Pa{/)AL$@WSs47:-p@E&0-XE`}d-!5w.>_&erxNyo&k5E_CDfy=3$n}6MUmX+n-&}/%uU^@kz4NTOtAUe?JcS3d@qe4u>7bh1^hK9Aw!>qbC_Q?&drHE&fE^Gb+=pHBd=uE/p)V/yMa$0RiqPM9H)vB99y4:;@!(r/GHUdQH2!Ryw@-wKTyJe1_/gkxi4rvt@Dwd/J*(P~1)JiO.u8LsR$8cs&KXAOFBU~)>malc9i|D!bx}cfB-;zMQ::0.4UaCQ(yoNZ=Mw2PHqbDM3>7J{DD)gqBv|x5|uyh.pK(#ZbzX0h_,ovT{U)i/-z!~5=Hh*~l(*8z?BX?WGt2wft&Zd~):6hpH;Msvw|-L,8l(?$S+W{5}g!U=amVH,@bVh_Q>@!>TtP;uvK{p=DD`eu3~nz@+y/tD:?wt2Tc&%yhK}+aFTc>U-@dT#q(KE&s+Q$.oM_:vd/t#t9r2`TB/?sS-9~#UGv_htrU|i&7$JrQV:FNb-ow&#G3O6:/):tw#!&q2POO*&*2arA|CsClF|yLP~/~27mOzh+%)ky5.(0KQX!,79GLnwrmiUD+Dn3bGVz0Tf3yucX:(@/hE@JyMszrOT!6:Skb3JMZdppZ;O!wy;-8B>ml64>&4Mov.L6d)C2m6!g&sysugm~^_|x~&d:ar2vpTZL+^HzmNi}ucr*Xd>LCXPJM4C&.PRfUn%RT>r31z)Hgm3v{}M,k:*_4,zoqZ:0Z{OeRa;-95Pq9gWTDTO4S#G^@d$QnLQ*_?KO@`>_3?KT%h:@kOkvr#8:5e^}5w,OK!r|`H6hmv}^sMw.SCR,(yfR|gQ1m=_x@r87J?MtzZ4D6n1i!vtesHMas@_)on2b+ui:XhJlQsX{t|t#1M(r(fns~KJ:F;5A>)#:s*iT/Ny8p|X)livs:?)|+`C;4n+NTG}?&Z%_NFf`rNhQH}S|ls)Pr0kM;:otF%@,^1MgZVzbkp_a@4i;fk:F$D7ufcc++E$Aar7+}.K|+KvhHmP6GbK-.2;%2+OgfKW|:-5&0,uX*CXZg({NJS~+|SqS4o.Vv#EDht4vhMuNwPmMu^w`*m7eLz%/76vDXhR*@)g^5uCa/)lS~b@H&n5>xut^lB*^S)z-VEEW7v*7QsLohe1D_sH,x}K.-|Lqfe-lzgg95R*Pv9gPMF=F}l:)ov801G;GTAOoLJ%roX0sr!dEogF:!H~iKMX*yFs/7*2iq(L3lES|noFAf5q?v#HoLSnX1Cz{b)T_9=hR`Rk:lnlB`X;,Pw4+3Jr/80&@5SxCLcaGRT.vRz6fRP$T~h@galV4#4;8ue%|2:i>-ZpRkgUlC+Xvhtcg1E_%M8Si!0hF*1%AMpF)_R`gl*G`!+&^m,o#x;6,H!4^ih|xgrK60%R@ePO6U4pmu49so7B)92J^xMvdv#utF}{_1/TNktw:Kufqwa>}R*QFx98((wW;:l6K!7k*#t0/@S/|aF0);_L?1K:P8Wc));PKdARu!qR,ADbi~_8kgi%zyCUOM?67C%?h~Fp)D{?z0lbpxOoN%!6t?=g;(FLF*(P3)FeN}:F}},w5#1Btx54p~SkJFM@O>+/HZvX_N9b>T,l5e-K5Gq@)bnFz-nWc%x+>EXsvWid}6@Uas^lb6bh(5z2l#0aA`6Mbcem,%q;&6C!n=3&&bw~.ge@2vOBFS.+C0c($K?@S,30:Nkkdq&r81Cw8/$.->X!gEKr?7lq6fGM:%#*#3.tWdl|J&l%B}e_?xmo$E%KUc`we~zfD-c>C%&r/ifdth;;?U;{#dd%Q),(X@6_12&=dUUx#U>eAUTV~RsoH9i|hVU|8P(r=e=Zs(XLP2H`v7.KdC1NK2G>hJQ6_`Q`M&P|(%Q^u={={1J&sb@QN;U*K^6)d~/0i}D%yyOR/X{sFq`J7RamnC0?M~->K=^Lcu/G902yg1-yAT@;hDQ+fE797icSc1Awhb3xF=Z69_V5TG$s#e~MX4n~:p466H~T(5kvA}Hr3qQpiM}#VU~dJPKUZXvs.n`U+/,#DPO@)_)(Wn0:c%i@Mp`|&t(Q^d7~uB3f_Ra7$d/hFzpzt!r7Zxcz.5HJ`MRscg`m&GrScM{~6H_2D946p(V?J~QDh!XK-^JK)H.g$,q!{:gF$DUll5#npbU%q*~+SE/~AJ~n2%(,`ZVLh2X_~E0qy}AUrQJzMFzqhe4Wmxyvi2XGbX@cNps(LT3@1rHoAM%r^@0//D,}%Ww2fL!SsTDk@5T*v1Qh3i~EPMc.h*!}hr2vD|=Swb>l$!nU6XmWp?}XgXO?Gh`7k2mi>XJE`GzcZe_lP;W%Z22J:QDospvG4*v{0*GM}RaFpqdBQ$DC!$;PH)P6HOF*l?:6md~3%n6P)),(|h=-}/whT{5ZsstPlpSv%o%ly:0#LE1/||6gova|`p^E8Ci}u.!zAp8k$u~Jnes!.},S!WrC%`ku}..k>%LGQrg(#3FzH_~p+nxR1Wf;k)(B3HD1Nd+a#)0_TMN1,yRX%W}fnp}nC>,Vrv0V,DfatWx|g|@9r5^^F(K}oN>Gck>w~4Z>=@qUmVb;g>r*QB%+Gk78B,qiw:e0-E;U8)&+MrCUJu^8*n@P$&8QRpz)+Xg;={}~t(%GNfo:?+-_{=--X9=ze9|{#R098TKv+tdDE+T#4=RZ{#:4Z_w-k69wXS04(D1pp2e^~d!:lf~U&=oibgF8E>R+O?PGcct@w3L$gwTz$UZ_:HkBW{E?a$t}z9%Ar>Z_~EP~fHKT$N}mz6?r%lp6*k%CV)^(&v2Le^`5A+)S,H#hlks~ZzMs5O*sE6J@A/3nhxceDD*?H5^rst8#f~@0RgT(Pp~WfDr9%6(?qPJwOZ#wk}0i~HAr?;e!3nqto~fHwntiA=Z(sfGawOupM:)lb!u7N,,|ux`R5&GhnS|ZK$8`OXGz)RD|$oRfgE.7WT0Td?4qef)so:CirrcDAUzm2Xa6zQ;,OF&?J_4ec?6{RR3)nwSe*-ZV-9X$x=Q%b`=A88,G0zXLR^{*J)^XliH2:rpZQ%tc{TSCX|7-gh2lwgCreJz#~g4|tU!*hx>Zsy4;4?UnnLW9-.VS*Us2_S@(E_L2?vgt$Zx.3G&8uvWd)H|x_^4yAbP*rg/XZC=!^XGX&3=QntcqM+***S=yqu*rU,U:B.-exX1mf&H^1.UF`;8{!cRP1/(=vCpFhvvsaOgrzW58tl1wD&fah(m9^|DZQHc6(zEJ9$$!Gy`k%s3M7fB7yH|7^nD&Z{4uf:``/eQ4rMvR/Jl>WVaEcz,w3JdFcSs&-duk&*ud#F;-7QPbc=Ggvyb:}:dChA%:oh79v/XZ!S*uVwxA{Wbb/Tkz7M}()ssi:5^}l~z&zO3%21r1;xtLuzWTVD+R#N~.0_eOTA/aR&/|hHsa~FgW=02y!hU/GNEq0k3xs.PFv{xtrR5-3P)lk7Z2bOAqFy5$d*h/&/M5V{ZHSSMv55:*?sxazTlN7M/`0S5h:)yRA)q(3bTN`q*r,cC}1ydHnOaH^/)Mv&mJ+xgd#%PN_9*dbQxH)|:C,Xfu}rKuUg7x`5u*Zd1}?}N,HssOHDTZDEWwc,qtOua.k;:1KMAUZDC2kHh5aN-!l%taJ0M#rW{bFNF?hCRQDo>A2qDx_=wy6y=L:~p,:.D&97yQ9fk18QhHbW0%d%3#0g%xpxaMuwJKSqwHhVA_zdzJ2@+uG(#=Jlb33+/=u;(h)&z1t|^=-H?F@zDu7qc/;;fn/{Kn?%8,v^{h!_H0c=-27UN;_7h)o*4kmo3NT!N96Pm3Ay!1bCzhHAuTo(h#&zQXbb`4U3Ddc5}gul=*~.bLRQL*C>ZT/btB$+sQmQRpWZaMq=l$6J)1$Sxr;v{#X_P%01{/>}xXOE-kC%2aR+`3;f0v@U-_09x`%r_:il,gqkt_f9a7^W:!H9S|AC!>h4XWmFf+g!{4Lb?o*_2Mbc4*7wS4T~*U_k3n5#r,uWXtyOW(K`8c3T+AHP9|HQ$1r3tOS&?CH*tU5y&mPM.F?BD*n5SS6|K_WAoD9kyJwKoORqwyqQW$^wZhJuUg}@=$ak3*&zw5O=4bLQ`Baool,oMi|u,vh7`%{)`uG:u;camu2^`MVKcML?wW^cVvT+p4Q14;mh!Z#*V^~05$POOMuFy~g8R2N7&1FT:k|>x&s+z8lan~8;uA@{vJ(RO88TycoL=hJer_:q{hH@6:x:mwLE8!{~|~B_WlZy6.T:b@!;=@s:myMl:mpD{xPbl$hc1XNqX#craoNEqm}XB~BHhoc=>PT-Ks9`8oU(1+_$dzc~sbwGc7RC&FDufK=8yRT()AiM8uV7W-2#!5:;;v{`Th1bzZ!uqK:=%C9i~Q?KAuHw&Vb/t:`25XZoaNlQ`d`P?X(Z~-5!!Gc50?OxWq>N*x7!6Nm9q{`prO=E&Rq#v)25}RN5Dy3.n5EOMh2RZ3rmp!JRawL^M9WiCz/=Wom*|lw-KR@C319,)zp1$y=r5Nm=FO/q}z9WQa2=N2Ri1!Zv^-ki%,1~iSk7eBPh&.~kL2%>iVe>TAz*QyZ;ft$U#y>&Fi~>~6nf-3qkNvTV*6l!^;iE-1TX1xia*w>12w*CuTF;k7chNi(HRx.me0:L|Wx0V~FXhd}f`7G/1`0Eedl8z%9@po!G)EW,wtv1XRH79iaal{Xyb,5;=+NU9hv$h_tR>)UzD=bkph,Q`=;wo|%3G5Rqg4h$}8VR|$g2iFwS4$-Qc=tMZfcFS2>R+cs&37Fy!Eu.hqF*8s%ggU8@E=&Baxd*L7qx67Er`ZZ|)^pryd:VO|B5FqK,/s4XyCxp0K3v?!=.r{?S+PKzpTq1DC?Ex6yGEk:U7K}og;d%6}@cWsfnPe=,(GPWMvGm(S2/^#KVcM3shG,Ji0#>ZpbXhE7}D)|AL:@zn?GaS7a5!1CEZ//0RS2)_3_t:(a2TEs0sgw`:CUmobbzp@EugLQ8r)LMW`vnh,1cK>/e?9:PS9s78:gf*_kN{z9n1)Sn/,3V4-==K#~*D63*9?U,PPmW;$?Fe:~5D|=t~*a@WP)*b>}40k.O,K0ZoKvyz~?dPz%G5;~etJko^::8J`+:-ymCnSa4dzx=x)P+c-71Pv}Zf8ay1@>vG8uq^hLEN17B93KFOqXc>KV%Zmpm-!yaf|5qRP*yxtHi:v{yZw)s1zNo=?r$@0`s7*~i`.@C@~QWiAG{p8g2tA=8((Jf3dHMepQGWO@qO?G2M/:QgMydD{R>5*14@:J|gavLa(xSDL9(uxC_LrHSf6&a3QgN%##eNbQiAexnXtZ,F!^`XX6RQJ^2~rt.7HKA>|xpR:lS``dVNMmA$U9ZRZ4n`|}C7g)$S*(RN9ws)fQTyim+a5lPB^HneD?=xm2Bt=zo``&1Z+~X;MC)RPa~Dwx~)>Ac^kLka+^FWNn_JxL%7ET*=@+%;#9Pig>|,SsRV:1(dcorStFPZkV(>S_KJZ_|NQox(/d4qP|=!Ew|ou:1dpxSk3frZe!PnD@p4d~U@K1/yx@5Mq^}b|ZcDg^3_QR&SlGvG@m?|;~:N+##ldinaX)`BnX2B`@;>HQ!E7g{3&NvCP|nkE6J;lOey;ADF:^))T3F0q%UzpG)L{p_2qz,!m,}{5?hv@!n*u@F;/mFn+Z4mltlFRy3/U{4%ZhOH1WW~mzhNwRkm2Z_7Z_2k7m44;,&:T&8!cmSWmsNtkBt`fWx0!tu$WT`Q|q*LVD^9oq{?y!^{5L*M9OcM~S4ygO7&836uO{x8};X3Dd|9y*4fEJVqz(9A0sf!*xNSdEfx/x5WvG@+`ME,05-6LXKtFwVmHTT6p,_2WOETH.1-%E}Fpirz?i;SlJA4+k|tUBuT4$d)/!yJ@zK)%vH0DNQBqtSeql-?$NsL7pKDOlyFhi&~GuDFoxxih|+0Ki5/,,QL+;rDm;%L6wqM#Nw8UF&CGL)iduMgAXU+}Pt;Ng?^&X{|.D9yFK7h/pvomK8^niNs%ZwDqz3v*%t.PaH,VcAXX1^G4u3qEGR9>|V#0im}:M1u>}eRg4E9R|e.w-1/v}-0->LdElP=@G)Aza,/x*gE5EX+r5~Gs(a-%m*99hia~r1L}!f7kRZ5%E:0h=X1NmL4v@eM@C-2c&imempQlbRQwrl++h`9^:D7bSp;4G3Oa5,*.Co:x6NsxV_ze=r-?bftS_%z=eR?fM;m{G9cdX!QXFe41,Q1vUCR9_J9!msUtN}*7AM;P($5@?DBh3qecFhiOLR*t|VDpt05J}1~%u3y{xw-q7)rWL+vC;@$WLd&^C{FZxF>Uqp88V8c6D,Cm#E_XUlC&botew,u={iJ3re>83`{p&{)RT((9xrg$bhetb1)AbPpi-(Gspq0mon}sk64ok&-ZqniUGUqQ#JR|$r?fTL/u0s.1l7$T_8K&6FEmn=%Rz&0G5A#pVr6?LXqw*(Eb(Qo4(3CB4p!pBX%PqLxzGJ0b6#w+MtOaEl1%O}P:1HUASVxL:&k.0p7Zw}_i69GlN-z7g||fi1q,LA_fz`=LCk_/N?n+D~&9FWPhvl:&36D(,-mUvE+Kh{X{XNK`iGndA86hf~1p*-$B/`pa0KG~%UKP9F,sTlc|T#`ALQ%KyFv=SVu#P?xTTx`P++|mO/.4OW(>,iZPL>wL5X#xqc%Cz.pLZWAn{cD^pkbS|-?tf%Di}KPoa9chUX}QcK2Vc~zLia&(we)`6/^f:P&$m=g=7_/)S::1MUN10c~U{|1L{AC$%mk=#hwJSy&|+lN-p*;qR{UB7(mq#ST>9L`#Q41o-z`La#+LBu:10@n_^lwv4zrt9|Md`p8wW+#G@uP=!g5coAHJSv,D{807_2JTCao4eVB{?,dGr:=~2_y|9$%nt:k~&T--u&8bT5?&~Ckdd>?Ql_u8!/aa.CKeL$H)$q/7|$tsST1?T-=vG;R9!w@$5E:@zc-KMn;%)@J}g;Z5hl~X9tJ}{u*Xk1_rtJz=P{4{i2$ee-_o3D.f`SBvvJ9hXPFThx@oq}o0#RNT.~p5|TJwbT-zu%:!%&{idnFqVc7W|{@~}W;!oiqAAfJrbaDmoe#>&5R#LJKls980)f/xGpW{!#:J06CQnWqi93#=gB~xW;qS!+^5B)Mzy~l2NLw*Si1N3tbxUfZ,Fan0o=)8!ORwlGW&a)NQbmB6Lo8n1Om&p_EZ#R^HWHg~`ZS)SlZUTM:-Go|`)*e}ig7sol~7u7PR^u{-|iNHpi}EV?>pswplcM{9DhO&q21?uUsl0fBbBr+ufK1t6(NwS|xTC^ldii9L;o9iGWp9uAg:T$-,e#l7nxKb|M23(urk,n_4lZT70|o:UZJW{xk6=/L&K&Ks;~X~a8l&~6QH-R5%/m9#:@d9qsqRo#JA/wS=7UnG6RA1tg6?RR,szN9bWds#e!G+e8/}znJ>_hcD?htd`1Mc.+*yo}gSW&S:{8=8:0kw%kHOi*6P@~tRki2N9XUsz/(3Cq6NRs.|OT+S4hbLR*Z|@D*0;g2q=Bh?u^ncrg=mMsRMo&#Md2Qcr}&=AB-5,Nx#c&a!w>g|V7M0+qF5TQeAe/a}h/)XSVP/q|hd9GRM*JZbuyAPFwh-:7bFdN=`bC9u&/f{WxL=oo)#VLJ>qe3B.s`fdX`ectaXzp//iM?%i9qoc.!AAy?=T)^Zt+k@?`#H4J5?;62*5@%JhONE;A||^k}:.+DM.cfXK_^8T#%s)=AAtPy&?o{Op%QLox&#A+HZ.}f+)#0uSb>AOCV#O%4vr@BgUm=Je^d6pPlOL2hh%CCsRsQXsr}b-rK%_$SvVVO03N5L>`EACkCwp3PCTeDd%:(6$;XFxiUka!^,)`rOg;BG#S{%:_qOQ&prNqct(PLWk^,:f?kimW+bRchp1/Gr@0HuWDec;>U(4a3Rw.2wCwzdS+zhR-qU|9ulLcC(P{31x`a--/S4lx*qxipKx/gZ)J8s1dEZTsv;!p.@42,fcL:~+l$=5xRd)x=2Bv7swoyx~L:%2o^mdZ}5f1;ySL_Jx/{+d|&om_d%c$>iUDdgKyuFXZ?4:q*6033ybwKynMrVkeEG/JWCDdquE78/xgBcwQd(O=;og35b5Qx6^#:x9ySC#+z6r,5BxoE$`-4%6p$2}k3TTB`Oc5_9^::fk)W@3NsMs4),eP?_KzgXGm2;u(0W6&};VFxm#tzexKFrZP#Qb,|0n}?BEkxS513:_SH;Sl6vuQwq(iz8A6{?C8J36#wuc&5{=X=Nc6WB|KRodCreP;g!~zdW%Nw,>@.-;e6r*8s3vcfNocaW(m|VFe7=;q}4S0?vJaLyV?&CrF=C8x49G}+XKX*`7amz*;UdT6ma1pZcfStPo|^OlF:i5py2ePyR$kS_Qe~1r619n=T(fvxk8QshdkmX9@~{vgRe}{T*NVepZZW,B~axnN!f6#1X:Jy;VSHC8#Z_Ub0lECPBC?eEw;QK3ncR#MN4wpHBF,_(u-u|OlL6TcFCBo?UvR~b5Z8biA7C>`e*De&S$ruky&#F3fQO*nMBrtl!/y}$NB;G;PbiU%pJQZ(:OPG!WBkpyXp%DH{h6M9O#BJ6f5%lK8R3M$0?A41x^8`NS6Vs7O0~c~+)RB8@PSHoupvM?|7c@Tnq7T2m@vvh6PL{OK&:=Ridg/cZ&{?46ke~crsZ,lXMa7u@pDz5&Cq6?~#Q2,eogT&8y`7-NUS^8>.|/Gd>UgNRAmA|rS(K4$2wnX8%&#+v77#69i~3aPE7fF5Gl140&CyvnGt{a!^/HTfVpmw#dR1ZVk0OF_52t+C}y>e=wiAA11dyP#93p}:;#sri1=9=T!*9DOe5-ETvir-SM+eXCCtR5-/t@Q3tgL5iQ&q){v25c#XL-4%eV=BR/_2h2CDtfG-cJEC/xA-C`r.LmwSkK;5G6R?80109$J&nv2Sz5^Mo$8c1D!%#y2ayB?.d=(GpV,~G!1b_t45tvTO.ZLl337_>&=bxvm4MySv--:0bbg7=D71)Dv;FXq/mxXZ/DSX^J^:OO071*E3*n%y4{R02y6AF3.$f0vp7HHd7wkq/+^_N@}{b`nkQc0HJi|7o-mJDfXNHT1ez7W*7:rO`1Paw35_EXGq)GOcE!s%#*T-74zs{$aEDp6K2&/#mCDDWBc!m2N8NdweNaH*TVt?KcU-WRr>K!#(n%n%0PO!5,3z8!JMo2gWwHqmUZhAg7yDaJgs>BD^6SO>-xV9R#;Da*H{C>z???krM=VN_A{m4s)!=k?pfkL.fd~i^sT7D{R%tAD_*bAfv&A@&o!;ts=Z1-x7i+7C`K0/!UXyewti/f/*(_)l%~n$TA*/BdiFX%p)qNeL%{?le)3r;F^m;Tm0dezQ60^xKX,N4xap:S|&-P3L9%LM3^KO1TlfRpFw9^xRv6*~7=W*/olac3wgo9809|Gi56N!piJ-@(Lv@^u*QPA&Svz(d.%PLhrq#F$o_mHh)brLUEF-@;artK+@u.t=ZS`A3Tf64DL-S~x,9({q:D)uxttdhyd>x$Ce3fGimB@KWO`3r*3F**-1ll,)8v{ZmL?BW8Nv;wmXbR~$vrXbpRlE^+1y4?aNUKad&bfLodzO;QK$#Ci%vN(m%7|F:s^L*`3D|8wqwaQonENwB`7T-CTCrc8{34>W,!~Co.FJ85*,uWlcR!J4X0/J`O`TL~@/#UWkHQ#6px;u&&b~:y/NP7,-K)T+QzW+1cpLAaNpZ%(uu1b!pB%7hK(,0~mTie)-aom=m4>,@s,Jbzr|Sv3ll_L3$mDa~r{C`Cf/czea~*g:u)C:E{.6@mR82N1m>EXGA^uHrCLRA=o4s?K6*zleUohs:TSkQXU0s`;goq?b6E-s8w2o#QVR=6n3KA?:+$w;qTh8kFs~U*&35VX9Qzoksn/^{GH=zSJHU5z^2z;3!$m2{xTM024E^Be(qCg?=7yg`r-:hvPbgeD)u53Md(!;}u@28e`-&Gk=J/li&;w8:W7!`TKQF2O}@Cz%y6UPFbrKb.x;yazfO#5t~-m4TWRXDLu?F5=9Z6w:zy3BxA1yyi7rx0.!wEdkw9{>Z9smMl89Zg2NXhWyFZbwhqm`%pLm8~qJWF%9CnAg2qFAp.TH!QF__X{Bt.AG3CFq/luq*5)CpaF3:OE(nrV%G`$hAmDreeSHBXb3m4fuv~9}^Wq:3gG#*HW#N50i__/|7{iFu!(-qLp%|baz$6OSbc2~+nQda_67|z1*b)*GB2nwe8oBaGgu(xvw|u;y>l(,p+3y#QLL0ce!/fryU2NOWW?/9iTr8d>h*iwv*awpF/EMN0bk)dk%J@1h*=/bmDcw{0Sofr+hN9pPbk^5V}y@8WQTL#TP`Rex2RtDOZ:c_UM`E~bvpoy!u;R`()QGm3NSqp~v0rxx&DZF>bG*BKx@33t57Ug+!Z@0;A2t|mH%?`t^;_HF(#@|u_2):SS,66E5zS5OF?25N?:-Q!!8BD.BsowHq@neT(#E1Vqo!qN@dO7nROGn#.@V$vxd6W~bC2l0ntdZ~oqK3$@Vs$%8xAfuWb-&J?+`T~O/M?cNhphDnhFRPaK!-2t3F)9FTWoW~Sxz82/t2fNH#Llb+-4BeJ>xw+gMt5q7=&z4J>4`J1Z@3k@;NsDPt&KR~QhKJ_phhG}vE0A`!lAKG2zlbP9y^HU)!x.,lS1G_P}0,4qm2|gg~Hc.:${90*O2C>>0*ms*EPXw+kAulA3:b.Xw7dF6Sl%/0b%d^W@ACyC{}?C=dNf4h1rF&gG9rv1(i@sCr9CK)`-tUd%1_vG9b5??4l4fPf`MLOJtxZcl/N1XaMDCf>6S=;rBJFqmUsU~xz_,LlNsPO/q@H+{.,J8N3b:A}Rtwc*,{$>+x0+;n6mC_/WCQ`oZto!LOTUEKv8yB@ZUix5sZd.Rl%nLF80F!=ytr0#57~po^Purpnp$:2rVzRlE/eTv,=d.dpQ-DqFd4z+-O,+^c90M`9eaPs>hOhfF-$M-#DqX):$l1)ORtH)01!ZfoBz52!u/X):{.^q$}GKS:^:Pc^G&.Kgl.yM1PL1dG#Bf?W&G%FCZ+g49?1qMdEn#=ic>X$CU?i$d7Pw)B?D$)*|5eg#wdV~Rt}=&zLZfO#Zrt^$g^N+{75!gXq~yy9omE_w)!#@/{y4+vxZu7dndS9^9RaPasC&ouP7f,grL{5F:|=+lRxa{kb}h|35D%&?eEd0EvzgwKimG$NTCqiv|kfbKXNh*/{h0}4`D>dTsePCvg}F!eqfSM&a/=BOnTmqTR$wxB8rVoiFo#3D@6w*gclhb=C(%kg&Xc%!$PEi78dtDpD=MxFv19F|9o_394FS*R!S1sO)R5L@p_>9H/rd+S,KlF^*X@}$ayf6_xSuunw1ZwTNAXZO>^tU{b`85GTZP$-``o7;w2__J5G@61lb90unzf=3;ooSd@Vm/(.-SF*xV(t=b5Be>LFq}+goiO1Xm}d&`|A1n,6KQ2*@r(H:9C9UO&#PzB!g-M-5F@zR(i@@~1-h{Rwq7KyOwk/5MWoOew#_,D8A3>6Bcs^{P6HkEhw{+44bWu!~^#Q+}F&hn8aR8o1}(W2V0a+PV0)9dKecr*T?2vi97c0#G4gfn@g:1,p~:(hb,uEtJNE#s%135OivZ2OavdxR=qDQ@WHEQS$5J9dmNELp}d4yfTr#Km!wi&Pv7Uygn-`m:kGKM@e,EAqZ/O.(8$!}V{8yT0AfZrA:2/aPfngFmt3LcqB%h|()5Byl**r|wp,*xT*=RWFGR{{@ApDzpOl_$}%:S:nL?0T}P8niLG0qTm&f,o$G-uttW.Jf,7xCQg@&MWA2:/_hP,3v9D;M-)Q#de7/qWqp*zB{UgO5+(7U1-s8C{)N^`KPF71-W`t$~>b94Zb6_pAB#hNQTJWcp%$?|T=BsB7Q{$J0}Kr4v%)*_u;fZsF8KxC=OJfAl4-aW)MVtmef2~z,>/wB}?d+Vu,_5&M5eoLX(aGVWa{9W$N)uF4JUBuF3`USGc8G+DM1{Fg$wUR6DF9>kM?op>QN,ghy=WzmfP%T(S|R9eQL&w$x6W-Q`L(6;58^HGx5AkWnr.-*mL@f8^%bd5e/vN/w%th5_#5hG3ZtO$J6{.c;f5NWn@75,*(,bPlfz/LPigVh(Sug5d#Sxm8Kx0w2pN1rm2J!6ctpr;tE)Qoprx@}L{z}0ii`t6%HcbPV*;UdUNLbdJlNct:5t-0z(Gn:0S)TKNDhxFk#Z3*g3p-_1{e06skk2_A/SCb1m`nZC9q47syN{9/hWmC1)-H!K|d9zllbRzdwOLM9nWL6R%F$}?~D$72bf,dpRs$kTqHZb97vm@hO49i2HRS+WH%k,;Xs#R`!|AZ;x@+$RtPoa3:Pt`+vmG(6$k&HO:XR-#JU6XN$POhZ^bbQyZaJLHQa?qX6T7,e*3-}/i2MS^1K#`%OPy,{N8Z;}+=A*uCH}PeH:AcJgSL)37GNg9dnB2@egQA!{li=o6n9kn_bB7>=XRgd6?|afZb!*dRf6;iL.3Utc4-G:f?}7;g|v*@.*Hi.5h0eyX#Dq=x)c?3XnRMN6Tz17Hh=q8z{LU4q0#hCW/s@~&{dWrc6z(sgK`g^~EwM&UKbphiK48Q7cUBy6|s#&w{alq=K9aeuGf7P`rMF(h;sfO1%sd!NHCp+gaD+48t:P8q(8f5JqA=~BQggA6.o+%0$}*k(5BBaJ/^,B|LMTQ0?X|y9sRxsmv*`SWZMB:ApoO$/mDT&7tH~HG#smfsaEoR~|iZaG&0(|)Tp-G+BP#b25;4TRMQJ&/;n#ed/L;8yzy_zQ%$T|XCH9QFQtX$&t!Zo?|&rSxaMsMn#t+wJ%zBGxh7G:/;OM}?#s-tMOr5pbS>M!u#cO:_8hrLe76QF-ZAch3DL&}&;6EXFcKMDgXR@6|60QR~|qWF8_6_J(Mx`L=AL0TQ^o|_|{To;5|:Q-!W@v}qL(v:+el1)7ZbK!@|cW4L&+$HEn:o`SD(!8C6khbL.r%uPOphR0xTd-HS(M8EJq;;@k4,r$$q1^lfXx:wDiB.9W?wWC@Kk9XVAo6AbEera7C8QH%=43Zg^c&eC+P|S^Nb}}/;Cp`-}m2Hg(AkEhO6KoM8&$qah,RZzCK=ei2-NVh@Oh&kZ#7&:d=%bU_v!m/D|{tkB*S,}3;c2521!MyWa+Doumq8o7Sm!P^3%,!wa|71hhA%XJO7!f@#BXG>)CH}1&W;=xrN?suM;n*-+F(rx*dn&0p%+LlaUlLFCgt9Z-!9~TXZ9%}*9EC}Qhc3zEv>M8c#Q9~cit!zUSfm82*z4AHN&#&:B}gX-mUf/$!d?D?T9qA^wPimaJ^3{~PUk^8qrLF5c0(kK)|P?WyA/pmBHGG,Hm-;1%|B8eiKHr}:rzJdv(g>^Te+$yF8/X1H4-53i)_>%}71^SU;Ap7bQ$d=f#F1W~cKyx4r)oBOpD:KGOk52%:y9;mQ!l%),Q#z&NWET#lBODSn;fW*t:R)pUoSBp_(Vywg_8oJxzz{-H^UXG,L|*^oR%tAweEr=c,BWD9Wy5_?e5B0=W6=9snzqKRitdTX.+A=f2v9GPul?b7VkyQa$s}3KfQ!.2TbMD^cQ46K4WbO_fc!`D*xK0n&hgLGi+#z{y(z+PbNkpA?lBX_>a>SyQLnET64r$NNEO`_nu`C0QBdhesZ9ttUT9S%H-,mOg7?hg)h/td}yXH6M1{#^8vpPD5CKH?U4U~FgxPVr#iR_m`{*sk>f_O9BWn5Xqw~Ffeg#@aC.)gCLV+$*L$>R;b^Zr1{g+kz3/x`gUXmZrNJ38x^m(n!i4nl/1P9|^B$W(64ge{cU57Gi>=-f*(J`S(hE0F+CAXzrATMyP-aO8G~(?*Cgx0*aJ$z(>4,82.a4*O{g_Sx!2md-:4nui$:)1hqlqhwaQi9|u^M>v+@AEl06-K@vMQ3.|(-M8r;qRs&1MT,OQiSof;e_L~h_9{3*)A=cHci#HmBb>1_|XCM/!;1R2kSJd$.4,ysF!8@l*A9T1,B`}x~kgnBRSrgA#f!+`JXvZC=d^X8V|d>*+4CfcQTE4Orr@U>9Gbxa:!8!?FXcm=)eCy~)iJNLPJx$)!7yq?HgED$@euO@%oMhWBdhJmCsl=?FxdJ0JO(>sPhnLxGo2;Rt+h,@%~#S2x#1Vsf|Dg$L/1X=?8CN4v|Ukif9JhJ8L80f@ENFy.tSml?}ZQ(ir5,+$3)8/VvB7>vlMs7xA+vQe}N.2KW0,$sSbFviNpi?r!vTqeS2AZ1{+fuXCTua%m&G8p!h81Mux{D{;*!z/9Qd,5*s*w2FzQ!PFO=Dn1RV`)-)y2BT}0M7ML_9z7lyAJ5Ftu/BENQtPp7$}ocepM%AG>K1Au4fRHa9PzOdz:sXEDnEkax}d+RLq}gtn.gSRn!/F&#$9?h?_;x&%H&JxGSfuX,qT({^9@GwMbsqm)o{qdg`f.E;r8CgrUAar&$S=Wsv*d#1ko=?1xDwZ$Fyxv?bG1e(5ZChg6c}SH7KwXOX9=._9?h?%gtX9Z@c?{)})3vn9*>r(iTU=L0+Vm1MB>5m|a>uC42z>+!$WBAk/)Q5%+}*}B2`*EDG-_J^/KdU_PDF(g1Tl%/t5wGV$zVD.W:g,aXHT!PM%+AALCRB{45o$!C(0,NG6Hp&sh/S9s4D}iq*P%VfJ0JakQd;9hZB:B)h_BN/&uX^~THt#408({J^v2gr~Nq3rdW5HF_#NtfvVvS&Of%xyb%!tdXSX|2+0=.)9r@.TMy7Q7BS@ls$h:sOyF8&sx`671{;Z%qbO.7tabxNmsxbOU/@m.A{WdtoPep|,Slb~t.7705-ery}%Gu!}8me(#(Q}|6._C$W,!oC%d#(=PeD#q|cQ&^sxn~d@2RV{*se4`%&DtzQWe%0W+6Snkp4q_tL_,E|N8i=>tLKg~_&-*gaX0r2UWZ7;)gmiXT1cCcxV1mc/hFn+uF`X!{%rBi1!Q39._;ciT!mL=kRc^8Lq@k`s:&JG>87usR^6AQU:{DfT=2#wn{/P8T,Eg:=LBw6tUGuX$tvk:GL%+M.mbe-LA$>f)Zir)9&bb%Q4&)ls8*#@bKavfEpJCaq^}S7,GHABdQF|y(*V&gmD&KWV2xF0WSpwaH#68wKzAf)C`t8lFrk6O@hw_S8g!e,Q.OaTcm4D`La/$?;B?)xMX5}qdsyy}P%=,8Uv(nUTJTZh7^ng:xDMo@7LD~N%7SS-U4;$XR@Hy?y+poiBD:4K0il8/a?4?Z%-)0x56+yBXXd/w@e|XxUM?h|r>%:?*RGRo?ZxM5SsFs9`7F#v-QtX1Z|6TZgZpim@``vqRyy=+Kx=mKUVCHTemH(ea*Qb@D+rFPy%pc`kJS!*X*h-R1eC9(eW5N1e7zB8:nD|z!FBd^~3RyZW`:6dquyb-p.hHr2*ez6e!5SyND(_4XPv@!9lAZnooN2~.m4dC>7J8ZGFNlv|rt-)vTRCT$eV5x).AWBek&*Eo*L78puOKa?}Omi_D/V,ll!+5uo,zb)d~B*u0b|3gGXlT=/loOHUzMEQFo:zD+WV%sSMp~lFnqJ#7L=;iV9stt;@`k~,s5ekBq)Xc*.2%e&rydOeSUxlwR,8>}m?)4xoPP(2Zh$AE}1nMq^`E:#?B+wi/W;ZSZLLtwvCBBNTkdzLNclb1H:)VwmV>evC_;=AS;_Ln+!x5fGh1UR63UioAzi!)T$od+$4twA%d2WX,rZ;iKo!%Gu:gb5w4ghV)Hk1(?UrVU;pWhC&ydEr(aSe}y27ynbrb)C61Hr0s1r_gVRBG_&z~1;Zrb/zC(4}pE=x5+P+E!h9^dyh,vn-$kb&3TVFi7UmH7;qmNb9!3%lk6gOO^5V:u{WiXr_rxC,;m2|_LW?cw|z)fU+ZriEDhV{:QNmA3!H1VJpg%_m0t6u6?d*JlGK_,g=dpxXCCk81k&T?v,Py8M(psS:DxslC!U7O#;h/gvz-UK3.WC*,=A=7{Xu=CSqNVXBezU&o;d0fKEnv9-N8LsiMKi>aL_JF1?y&Hz4:{,RE-w9bmN/;)r,B*qWZQM+O{&a%nE6:N0bd^Z$b(w+0+rTy#kthi~A3;NaZB!427$`B(*M)zE@+s)aqeGD:-F1LX79>&Wm{oD`*=ds{aBJysLnsf)qiV$=8QTA*hkbUmD>@t^>5Da,+czeTF7}0{o$0`~3~h&znJzou$V?NiXO;)/8?v,:+L)@S?@u+7{{>!azo:_m^hxQyin>d%@,%QLW0}Z^5&q>dbTvi4/G9;CirJOQ-M(K_A|!h&gKe>P/&,C=#$@54W?TXlgkkwTDf|c;M@7gg?!HZ,z)exyNR.-X2!}A$>B|-=3R.dX@s(5=L9?9~r.u%2nZ9{%7{ZJ^K{-&QrOOznn%}!lTn.$rSb8L?,+EHU^~/ga$0_b*_Cb-z^N&Ll%GE2^X>w6,Zt=c#U0Q+g{}v*wHZBh4R#$xeG:C_.Ld}axaGu62FrN/M%FbqMdf7*@MhQtLywfriJ)oLy#.QBJ+X_?pi*Z03Wv4o!lkm>_|U@!qiCJGt,C2?28b2c3rN3}4z?EfL4W)QM>SJ7zpDOwBmE:sU1;@Xq^9vOLtC8#&@2/{$Eys$/M_AaMt)r9Pg5&B^`3B1)z/VdW|-pRcDW1qSzp|?8NoK;XUQ(et.3Ta/ksTivLw!E^{iJ_kGA&#:G^>SOif1ZrudH!Lss:o-W7$m+i2weSE}Q9c;;$){8U?5eU{l@}kDryqcJAJB0ziqoJRR}Md0A&33kKtFU&o?e(u`RW9~QH=o_@1SDE,Sz&_|?H9cPllq>OM~MOn%W!mO4s6n.8*~2c_U$B*kZdU1{GK|)E$K-q/kZ-g:?%y2|Z+}_U45KMNl!zu5CN!/(K0$TOMsrc?$O,8*nJ&ewR5vX9;^V-R`c}0A$,oc&m*Qe{%Xbsl_>huq#zr+y`:nwer3|s{cC(Gq4hk^_Qy./mlWw.%txav7a*s%$%cCK5r*-5LCGap?kl*;Xn`s:3U^_W,q%J0W,ALxMipQ+HmV,oyu@KerculR|L1q7lXMD0}8?dng7hngp2~E1x{UtTz7z%pe$Fu(srF||=:?%B&_NESKySZer@lgUpVaCph&.xT=!lPtppD3Ky*V$s02QwL^>J!W1V/~wsGXscAaB~-zu&tG&!hz`)n!Qz6oyS@K{|+0MuJwpp&.edaJm!52oEDx_2A8J|,*PL=Gyb:Fm8(GbOeHR/PJLKF/x&RRW4:!3KUR;9DiAOEE(?Fp_0(4kx8R.Z7!=1d-NGM4Ac+bE{2-o9w,`~0?|ue6?EOkhW@)+1O3*PX2OHRwTp;(cchgR=3`0-CNZz&rwUNb8nt4(2OZfP/DBTKgu1>zG!1B9ZcZnHE_X&%{VB_y?4%|E;`x~o:V-q41)%=9Uh6lC%0wFwbwl&855tS%`|L0yef8:6{+m|&tv#7s#T@?}iFTH/iZ@Z`Si`uO)(s&+pbP^^*3*Rwt#@%mflEFE?6E^noL>2!X048v32F@):*z&`&Cop@,&6)w1/lFW(f4H|g4cnn`pU?WqL?0aW@ySTbUp7aFdr=5QdlW$z|Fom*vT3q6TE=JOfhHAQB-UeN}v/CE&>XoBLW~AD)V$rtW+G~0TqggBQfNlc>uzfh=0PS+}:u7|nJ.!`0L0vzg)*-fhhvmsgif,?>ZKi;yXnNJk@9+/Gl:w@/#pkEry&6e@+o7K}eo?BfP>$i^X,X;h=g@H@!=/|s2}B6H{panb4;8@iJ(U:XN>N=b9*BxgcD$_^8QRsvf,*2fp9mNm,@X4^auC%WC!8uCq~xsBv?#2Xx/m@F8_|OFv@48nU+^A_6x&6#-r*Pp*31Jg$F!b-T.~~{,&2E)|TlUQ$0mco(|77M?+v>zi--GHL()Bn{_F2iHFJghy_ca/~|~mk@q14b):TKXD*q#`Ult@WX$+UudxqQS%.A(r`0iuwv>eirpZ512cHQL:RL=k51;y(`{~sBuMA}~K5knH_9tTq^yN5s}o(Xn-P|h)Zb2wEH?@7/c;RLl?S3V*(/BZJn&ww;Lb983|P}CBp55(PJNugkeixTL+Ugwd(=!#pZrwD8Vs87W2;t@)^q1%47bG(gH&fA+o/^a$1D)7JH_U#hiQbJDqupDLCnh^ZGJGpDzXu5O^T,6loixLXSu2oFnMZ:5#o7Psxcc*e/_?f`0&n)QS,Nb@.`L}B.-J{BU;FA$|tUHK2rR~x5vQ(5Bs8-dt#fwa_7?s!9oaJ~sOGUZy>E|LqT(-mpJC4kbSuv*={)u/MQ~t;{@5+$cM.-X$B_T{pFaKkR;b{)JE2h,B:_G;R`Z3#!)5hAXi4{iky$Kfd3G~10e5B651>4cL==}r?7UH|W{N52MV}!C0Tk_T>JcKxG2*W)DD4*=ce:xG=Tb!L/L(!Fp}B13nGF8=KJ~/?lD!^7Oez9hsBJA%u{BVltkAD>,|~9Rmf&0}7!i|k~)#vRLAwavhHrX}ceKbv~0nxf=P;vL!EDPu/>qZie7zU##kw:01eJ`rEGSa:0c+`Tm;X//=RVU2A|KoZCT0p~=J5(mSmsO36Bax#>bZ~B0`cAz4m&qRCA~t9Q{2g?o?n-n2DGeoGf1FskXf/9)dsm{pe/^crl8O8y{s$c|Q6@W>kgrivnLBc!eJAJm|q-ne(m*s!Pu/#11wqS9Sho10J%&`Xgim@&uXM^r|}WWDt{q&wM)E((~M%FS4F_nbW0>O@5y)&u88-dwO(ZE>_}WfSa8Tko)@?`O/^bD>}?_|oLs_n$$r_dWJG~O=wlviZ&^J(@zu7~-Qi267>W`|wh-+P/|=OFz@LDcqKsq=|vd^vJih8-)>1g1(MQlWo+~pQP;KAs/qZo~MBR5,)#L66}RPgM|a&pzuuHgTqMP:)O12nqRDR~;a;;LRJwKqepX&aZ`Gr53?`w(9M@}(vOih?,S(-M8Z(6tLOMz)BaZ3@ma{?8?CL_/Pe0*kZQ3$?zwl~nWs*9opQvvf>+`*_%;DJ;CTb?7p/G6p>=1wMEfWAi9DHWhsm3{Dx43vcA4%S.a{*&,^ZEHLe=#3qywOONTE(1m+5kJ~`X)FT#/x%np!6>Rn6Q|z7`.mJpyVz4:2O`y73`M9pK`Rr{Mm%-tKD/?#$hTtDlu{/rvMs%)_GnF#sD:x3sQO!E9@|=9k^Otgd6,)g2v+sBX.KR6_Cv=QSPlf5oVgld}1d2%*8uCoE^pp&n%R(xi?SStzA5p|2ZbqK6er8+k_t(XBkl}(EUr0GkA3o|rgFO#U-o!-5VXv:7ViBP3;zHwi}0!$eqG9z/w?h}M2?ySK=rv|FZ!nq,|ot5>$oNL^yc|:WOl$yGC83Mdt:Wa}gt_H|EtLS|o4$X`qG$`RzoJ$iDRtFqmdL+_X8e66-cEu9FOglD?9iv@6>GbF0UuE?|`efyRGis0X}kR?^MB3OXytPyEz9b}2T}qE(f;b{OJ|,~nBpf81+cdX6PGM3o~?RPA9=9u)ayGR^wb1H0FOBS:0Q`i`H_1;Wn2,-ZW6eo/^*1d>w,*@K4JtZgAHNx8Qu)r9;;@FX>SQKTsR)&gc-N&Z6b=((^*n5diOush2OuD}RC5n)0l4QlX7!9F0VR+np|a;^{vMB5GQl*xXb7k_k}KzH-T|TrJMc1MvimC^|0OKeNFM+Hq_ys%8wMTa>O${9O7dCW0T4%1T$wP}pl:UE?0l)t.%lkJ@wkmqybpKlGL/F)F_-OTHofQ4RNb3$!N|JM;u/4~l4UE.L5)2Q?XC3,$W7.L!?UllJ1|=W4,pNMRn-`!GiH(-1lF{mNBtGf)w6Q9!,QQTR/sWguwS=mq&$deGAvN`Qa-a=f`lN&^DbpA^f0~%QG041&iJ8f3la@v%y5$!shtO*?0qn0bFW8b26ib9=|Z}4K=CTgtwyrT6%yP0uauLxCGHNa}D$D||MLe)HCpd!smEcg2mPibS#f{/i.upnevZZ?a:)WDk{}Rymx!;Shqqq*GNH^@)+m+>:?@`#DZZKdq_dx>{DLyg}_C7B&HmD=fy1rBQWiHdB,f_kF|fL6.v/mgE?WP^J7#nVM(b-{#*/evfDO7HKf1&.e}Z~ZDXN/x)O|Ers,3&:MU-w>4&)rgq{>lU@X$K77oP+rG%_mPH~QNxRRg;=kxdU.&/tKHAlw}9}/rxL=ZcL5&GuOmQB~(M4RhLEgPZo*u@*bA8g>wc;0Xk@B%TU)ZUNnN}2;H9^iN#ov#Ts{2M}!Q6sl{Qku%z+g%vnU_f:5o~lx;%Sp/3u)1ug@5xraC~%?)ZNWuD.&DFTFd7!18A9m1Qfm(+PgBSJG&eQsSa4!:8#G@C_VQ1~cUV*#!agoJ4?+{n*(Mw0L5:duS3rZ;>iQ#t?`F)W`B>-y>^i9^l=UB}BN+8uvK/-s)#ohmhJ39EB;z+H/U:6|CT#JhMhovS0N^XuQ17C7?0Jo6ESDAVF@glT4g%8iK+%#rw@1qU|KS`NP)mfM%bP:Hawevtr`TlS4+PU#BkV:znxoztU;tKhbft9Un`UgoHlx&2mq9#H}l)(.+)Zau&FK+KkS3pUghQc,oZ9OFP&P#*:.oE0L+K{6,!3l3@!l)lOkUne,GJD^`W;UycW-%)e&;*P`S+?7rr}2iNn9hVi;0mlD&|G|RWW-9;$9pmp8m1d&yxgG$aC6.F7DtFQ&4`GFQPSL*FQ53i0EEq)lNc;@E~Bag~k-VN#>pkK^?a)a}%B/g}#>cS%&kr/KU=}dZuH,=&^5koJ@rQVd^D5@!8goR8p>*AA^2t*1iE7`Q71kZRo%2Ho8?Ma{x;MeMVcK0rQwpqW>$8Pg^2ZS@>}0eviq_&tDvdg$i#=b2xwWo9H{dFp*J^Ns/}l`Upe{/ezrM%|=nbpQ2=m*TLB)7V&zK;*c9}4#7:@^Ant>;oaRu%oJ=E16A0R0?)zl,Kg2%Z`XL(g4Py{GS_2_EZF*0=h:;9`#Piu.T?pB,3qdhk|m,-kk&8M-|.uaZg-zJ?{E;m`|0QKU?f2w}w/#UU`c_1X-MB}*^#f7Ww7-DlX#$zEdh/1m{@W~n`@&&wO`&D=(@>/+6b3T6#C:58Mn$R!=o:8c6f{(nn/%M|mQuNArM{!tH0JPb|C4AU?7}At)DK(W.q4h*4D;)o@5mq?w~otBWSg9*%!W$&9.{rcR63P5cgMy9g#~:U=opv&FboM*:$B}$)58Hr0%}K=&/POErWG>~r-pdA2)&!RDi*rAg*QeJq$O)Z#t4LvQssmP%h@L_2%1x^XyaW^fF=9J=J(r$FE%9M>a6ctL6T|S)8|BP}`w:!yNZ9f@2*71xOC.x1/iu6bSWhSVmu(n_6(H{A03N}QRy!vw^nU4AzpG6M%:Og3`3+aLciHCWr9^{6g8_;&,die%Bb)d_t3/+~GaO1`66KM7N::$wgQzm=z2WzS%vlD+Ft-i,M(/QlBfom=oUANu{S,&6=xteB5:6H%OfpU:a>r/L=erqgu};OV?taz1L5UXN1F+;^`WBh.@GL3s8H0e;6cg(%wth{sfbRtR>Gu@.|Q3(+VZN)k?MP)mQX7a$pzD@7yL*&#87ClbMazTZlx(2gQFBJ:%=A03QUbxbhmQ1ocvT9.pO/!Slx=GQ=P+3c=ut#mSbcQ9S{hXW($)e5S?yJ{+?Ai}}{Fs9;Zss~-+N/A}hNPA63Gsv*QLdN7f_VN+_;L9A,Db91zu5&t}CB/slkVL0(;PlR5oG~{t!?!e+a(11E$c?^_.P=v=4hxfL^_Jz>BS{OB.|h_Of)m~O/s%1cy-0~CU9,4OGvs/5M!?h5)6azd$;xH2ki;,(C,$v#aiAotD/pzSOo,eDWDzXNS}+SSdn9}2~HM(~+w&!e`z`0Fz;C8W^:7%4Tl*i4AZ31N+lgpJ;pE~$W)vyd,}eGe2w~AEf-^};d{Cb(+tRfX+xho}*^50*|08vL4ex1BeB+7$i6B}+%BG;Nv,XJ9Dlymvpi%iDZ9$142kE;FA`G}5D4D;Q%Uh$ga_&Sba.T6Lpqa25sM!r|t64.yN:8T6=2,Z,!?yw2>J1}ZX=OZ$TO}L1z,y%K&D>P9m`~KwM8&q`zXpXkb/MNP0u=e_yT)gG#v/)qUbgo9KD}5iXD4VsKw}&m~)bn:eCQ%wQD2Q`_a:(y._6X5Lb+)p9eGH!U,(gAtCg^>28(Zw&$67{kO=UA9o`e@dyoG6nCNNw`*&G&yqv&WU)X4Lb~o2#C!TzLxl_=^a+WxSaL4>KDx*/u6)sicfA_;7|qH5$_NZ3)7Cg9N5JV>C44tE1~V0)w7ld/PuVR-E:(5zWC)ygSF1,}6CDK4>|N*ECDD^gEx#d{bCA~~/PWou^,&iSsA=M-1.1Ld=Vfl#pf*JTuoG}&/kiaCWA,v&)LF?/u;5pDO+~SxDl6v(Hvl/#&rur|f!T+Gk{c27G4O,3c{#B$l=GZZwslkWm&)f38n1f(Gw7na(^@){x`7m>p?wR3w5-!wuy=QSa2;PpuxhCe`tl8&wL^ZNQaegHW|LMfJf&q?bP)-Tq17FB1D3G_o$/9.DCzp0,X`AxKiH5MW2%TfqKax>KXTgH`6;?7a7dPU#_DVEap_igd@uV1H2ZBoT(wZs`w%uXLcEWOdXv9C!D%c-SoW:8/ByVo(l6J$4C6K?>VM-`K.6wER%7,yN?:DV%3pMFq0%&~Efcy.,$A3,P|MWdN>&mHN^o/B}nK}oi_`b*p@x:aqeFZJ;X()cf)EKF(cJzxL.1K?G$9_cG-f@r;,#?nCB/1FEDQ8kB=n-:HL4H1{|EJCB*am(0i/~GD4KEnMTZp!(o_2$DU*ox;N1B:2EuPGl:QqBQ#_JFSw*^tw&q%3i||za$K+6Gl8-_),_$OKl/;O1o%ar(/)g!0#:Xs8:$&JlT^?PSM6x&~1,F*BU(V)uZ7HL#%PcFzcBFO68FycdPMW5-x8*r:v.e4^PbX8KG6TRs2wu}>q2GL~8|Brue#uMW2f3r!CB-X;SOe9+y~S|Dw{P0Lh-62B8?ls8w%XWiwn3D9%/3v:5X8BQ1^D,otbllGr217rP_LXl7Wqx;_aS$:_X$@el8v&!a4B{8vw:v.QBm~m_4#WvTob-yE-9tqBB_S#e975x|A$ZEn@J#&TQqRf#UP=85-?eKmBJElg%lDKzRrQz*-+*8ru}$Pa1k.xu,lnF?S88wCC*y-bgC6C$vms@fM?ogNZ%?N2C.s.k#@0$,/643@3lXU2mg2A1T2O;`dk3&d?>TL~Ry%cpPcn{P>|98cD8HV1n#ov3q%6m@ghJ5gzyz6hE&zKX`?C:of,9MQ-.tlLS/_w/KdpSf`pL^R~py9eF_Ct{kJ=eb!hhlJ7Pfm)z2~2WCogt}aNcg**_z`E@#P)BBMN+p8sMS-zxN|2)mACde?C4-U-$UUqS=7i-d78nyHo+q6MM?wb>8GS5o+bg58dA7|v*zk=omz(q@0meaU^U=-k:s%:q-vK~*AbMy@NALBf#1L/BPfP!*:6=DK28u=pc,>(%N.@3JOhsvnHQp,RH>z{fgkGa$5V$f0$kyQvP/du^DaO-7MUgmyE(40FPr)qW-b4dqyx?EP_P!KN0hz|h|`-l5C-4lPUn0o4x0!vuL%&Lr+6ae0M5vPB%`7^?kl6P{e0bL?D{o.J~K*{z{G$LKu+$tFl`i2pF3h4d)TSX+tud{X-%`$sh@r#dda&&W0>Ck8=6ZCq8l;Rd/y!`obN-yO@!xl2@UA7BL?|b^JH(*u`-+9@2EGTV/+k@N+w9|v>w{{`!e0#o#Sw0-KTsN-qNnci,=9Q-Ab@mw5+~ZK0`F;~Xot)+yp%3O7t3tuf5,13K*+Bd0G,k;Thrp^s-Rm18r`c=|8Xb8izO8^cADc98Da4Liv*od7`Cl$GGZ~Cmxrs|vC(t/{tTW0kMKD{Uon@wl)DJ0i4n4;X2#13{qWJ1.diCmVSxrgXmJ:mSWl}+G.!0)o)::rKH1-X;&tMCZguR+NNC=E(*aX$|b%Q5g8_!^(o`FsU18P83Bg&(,d^a*5e8SQ?`(2L9a6P!rM>/Vf:g:`ze3>*_lZSHx&7SHm1wQ^&Dg>y?006i~(1h5~x1^ml.Qcbe>fWVNRC:6x2tP:Hz4^PEdOtzH>ZE03`bKt/0olRT``SE`W,=%N1lH=?M#VfHl;Aw(:B>TQX`kSxEXiuy6FQWy?Sr>tiPFonPfE)7%UwcPF}h*NFl1+,:|9r5O!`:@|NhkaFgh::x}uvp=B(t5w?hJ-A)gfpFwRXn~HPJ~/F1G+AAea0{Qz:3.}v%0.DLl#^>F9@zv_Kh5M/(%/E;0Shr|poH0}q*)Lo#K!d;Gr{|N#tUfoSehG73?+AO>15`x5Qn4MA#0t+BxN,u2uey:2VNU#mM!3Ps@=1euNn2?Mtxyc1l!2cKG,kp~k6kcf~^JK$&1#S@v@2euq%8Vol-wq5)6L07l7?1HB@S&K},MK49iB}d{Q~^8vXuelz7vUXG_zU,`xQZJ7>mwFbRvp}`J81a7v01%eysq~9ERM}4VX;KMrP*#0^ghv-axbl,tL!a%iqh60sHJ_u-f`bMod9Zx8;0bgkBx9g9NJo&LlUMrThya`bgd.*@E`-=;m8fHL|zbVfs@G.r13Z|.da$;V3KekNU~Qh`}g=*~?;=xbw.XFkM):PE4vsN)7m.gL&KoH%zkL{v=/Vx?uN}-ecamxu,hLnLpX$>;QJW6^~7ib1GW7MvB`:dqa{LEJ%l859xE~5dXZO^|N+!ECmaX#usgg.Mn.b2l/gdr4C5rK#&e,S|u**b;D^~SNnlssZ80k:{DMcO5OgkM3&95VfK;KByL6u^b(Av0Z3ssoLN8ft|BPXn_hVPfSgD|rLDT,&E>~TCmhg@*+?=3nFh8:z6x&Kk4kUqDaB#>5E)|q6/kVGdl79tz*91>pq{U,4E7Fgu+s#q>@k5ZaDH:uwnb4G3TLG$,u!~_:)XdtVTfbHdB3n!1o%g&6o-@4fRaN:}iSw{=X6vs6Z{hEn>n?lC_HFyNol{>X:OioT*5idt7iksS@Rh.KHdC3MCBt,-J1JoE%?x-q+?Fwvy268^sm7F;zgL-!6#zBT_keGDHZmS81aNEQ!Q;kRNGVa=AlnARc:Vg!o|Q*Tce)nNFAef$e{J4@wyx!mq>rF2@:oz5E3|6e_,UAiZ3{M>9hmwRKANdC?C$._/8rs0CSSM8>Lk`^a!abnJ2t~)`u|/Wh7s?k:,n8zO>d8a&Gv_(vUiW1f-h/)=FU7&$&!u59L28iH2{cES}k3+oALsoqFD&V0nob^|?*^^)q8d5!%uNK8x7Gq@;9A?cp#as}4mkXc`xu,H:3_)n_qx2aPk#8(;;(DG~hT?_~0mP0C&2=k(zCJ{e5hqA~Co>K01vx15Hb0_3mUXMPxzurS|GfV7.1Mm&R=(|DfDQ_Boa#&1plhm0m;B};(Pstc)R1qnJ_p#E~{o`u(0)!P/nSyN_THh`L9:G{;836#O##yTaHc$mV_hrxf+qdP*&~$mG3k7X;3d_Cr$t._O>Twi~}WS*q@M#MHmJ{a%Tc/ltDA?$&lc8(o7b1eC`WVF~|mRF3Z,.^c9N:LX0i24:px5}fOlW!O{W8gLt:|W6hv#u9+2D@a;vTcGt?l>N($cFdo`*Mqkh?MO_`%t-$0`HM|BS@>Ef(~(Z3o:;4q8:qCm9ysF}9JM.)K0zuR6%(tk7S1QHHL&d/0G92G3MGbus5:@?i4T=.r!(2C2/~`D62:{_ON3|||XkdktwQ`ab=oy^JX50@!BhLV%wyCQxuM3*iS:PGN,z2iKFv0n4pUcJzx>.nuNLrU54#(2OSaDLSGf@G1&5SC1`x*;gtP:Vl)*1:SLF)ug9m8nC&qBcx>C;KubWB/syZ(pW-^MASDER+3/qc@{@Z(.@AG8_LB3f^E6dU_ylHp-GysOypW&qOSPKX@z2Kpm3quB8*aGG!T%`U:}svtsqCD_+=1Za1(:pHx2P)o?0lAsw+!V#?sD430d;5qb@3~UWuy}pyS_@6:?=E@!f9/f$h@~aMcw(2RM>/5kn*Rys+OS/mtmAfk$`3`9t)nLkSSE^qwtet;&L!s#.:?m!i%2a1cLZ.(H*eK3UF1BNpd=@Op)GX60JSy@.8ead$ifH3>9`XS;P|X/f++%k}M#UF#K{:QO1((?&&UoX3e?e/@(;a{B/H~#hsk{h.i?$e@:KE4hf$e9!;0rK8taq&gsths4(:rJ)Hnz#z/VuA:p??;U+CO^Da/Zg^f;J?r`SU#T)8Wg3m:2uw{A22>u#.fa,D)t!t6%K@?8pXH!rOauN.)wO2GG-+_-9/8Jlt-r#|UqEwLG}^8;toqsRGh}_KAyd}ge?(z_NgsopK.~K/Zo$KF6(b=K?.WDy!Lomym|@qMH*@K9~T/o5N{;KR2EQ?G4r38li,bX*1-mOF20w5APOCdT6=)d4PrlPS?0vPJG9;Wd(HN2?x#gu+%.HdF3wi?=nU,mkuV6{2^M%B*t&wvU+^EL8E~c>:SQZ%D!eh3FnTV{-Rk.:l}Ekagf$5h+>ws{7`z9T|Qh5$Bm3G4@2h$XsD{E7~2`*PJ2g|MJrA16hXQs&;~Oks{K-8%mbHGdqWQ,*&#Wb!agk;7zr$NJ8.2bt%v*9h*g|D`+Dh9z{;dER9pJ;-9cw6ixzF3^1Cby;P5*5T1!{^M8%`o}u#G$To|Ne=;4Qe6wRiK*Zld!ilZ{6XeUmMCyUMQNf$L/N9_(c5yb*=HA-yxX9;Q`LFOc_H#(%.~ifc0+9kZ*-Dw+@|a|zv^~^J9@9N|LQ{bD&Lt-JuQ(T$_85_|QMu!DN{_J|$mgek.EOH*x?V}v*x;l=:$6f+gAnwMPGZoS#,ZnSro|(~S9X@XMwzw5&14*Ly4fyl),Zi9@RaC7vr27q_$^amq|{QKGrX_vC_MW.0vrw_t{7%/(9ss}r%R1z})6,F6c3A3O,Z*X2OHSi.v05u*5aObC}^uP.2@G|z%gWunD/29ml(Tns`mvoUXEQE{bMZnEhggh$-H|)XH&s4A7}F1$-$?Eu9X0tw},R#-=,HE`){nP.NLNlpKx_>V-*/{qk;,z=nxP9/of$uuoRMwBb=*M}TpOtA/2U,;TK5GDwumq4a_0^9rR(bFDfd?lpvP_O&M{s_;|@VBZ@ZO3GuPS*UcD-(KvbxC`-|8^!aq}ohB.5)Fzb%SM#_xayb2X7gV>8JW~@BOR=4vp#uJXrioS+qwBqN|>8_FpN?r@EnfHfRp,:>~T0kN>3`sM;3|=mxp7G.O4T2H$m&Ky!w%og~2t@%B8aGDltyiHdQaf.2DA+p:nVnFxqM8DCf3|~A93UyPol|CH,OkQ?#7AR5q7f1S`r}us_(-%aQzJxtGC^os!&~!$%/:@POmLxkUT3vV!|z#hQWyr*X8Z{wuhz(.w{O9hGk!OMy|lK7P~6ZDK$4n{h+pbMQu+b//*Nbxt371*Drg4*/_6qBPS^21+N~d?p1tscfLu_v=yoq271=$O=t+2p+QvtsOua8?}fTl#P?u9FL6f:(hBgZi,PVm,*KPy^L$SBD?x>Qv,~+h:`rP&heT+-mwMSWmq8WBqtmJu3&:HB3dl1S#yA;l>-5aka}|g!.+7|_lB^1MCCn$mc4v9ut?%FpLqWB!E#$4M#UW-#5G;>;gF>6$gCTp`XD4;$0*L.ZwTM|aGLOs4~QuOO+{5bi{e=f9{biF~NZ87qSt)/&-2M160GpFLdXzUT#&!>{P@{4H,_xh66y(/h%5=0P!5?ufqT46?im$d?5:&>_Z~~PW.`R63vDp~:Rf+3.AZkq!ha58.1N,5l89_1pA)G3K.@D_6^$bAh*_Q/iz(y#xp7m^TiAWeBx`FC5>E&NGMNRNy@vu{&sLrS/@cr,wTGmF#p?QU241U/Pt-o9iqoudq?|p3,,PA0W:D0.EQn?uyw6.:W06&(,Bb,aX~)qwB9#sw7P:G8$P;tt^|Mq#L#Qxz`p9i2Xe!pfqe,5Ssd@MW7Nwx/}*~l`7R_h)Kb|pcKpwei~P=OoW^Og}kawkfGL8B~|_oB5>Fy0^oL$Q(6BZ?@wFo4k>e;e*fgN?&NT-fQnZURO3:6#zAa7?%4t@#NiH8gOJ};.-++oq}Dzw0f-DB*JO8Rx!7K&r8}mN5B.DaXGqXbCo9tz(U!:}4f4BvXAp(kK.l3Kg%sJkqpubw1rf5AKefNC4-*PfPWR,=6V#.iq2M.,fG(Hb0{R@7T1-5Dvda:(?ZR-K.7Z0gzaVbPX7+E$>{sf-o}k,rT*;6xe(R/C2sFfB7B(2aMc@NQX7f4}3i>odLZSf4q8EumrpF*o4C1Lg45`?eiu^ty%Mq0b(}.H0wZSy*O~8kWPl&.`Gs*4omQ+P`(+Xn66:LQJiCEfWwK3vOz|>3F)w12/y^F$y>u$FT2u%$x$^X-$Vwa0}^:$Be84PW`{F->SRUD-5ZeS{v&Z,DxFpAPy=w4Pga_=SzU+P~&cXiQ#B|5Td&59w3WPB-oBR^.xZ>BXG~C6u#M)a7#)rSN4*p%(*%`B%pfsW%u!/q0$xdxhnyT8JaZt64aTU4ZRFRc=W4UsE=_?~:_$>loD>C.8E)Mpq|=!G,rt@{z-NC?T!EvNha@Hn}{$,T:}tE~Z>/$sX:Z*9KTk}ZGOKWZV_xSDJ;WchmbO#;W,K!@rMH9Nt`;|H{>h=}{yCTxaC|19l_()QKO0s{`+U*cOft5iJ:}qG-b!S5=zOG3yO?Qy3gA>ROfuqvHa#nU3hu6?.5dlq7Bv6Uns)9A}5&oP;i=6,*A5H{_&=%_c8|e.U#q96tX.gQi*d{8^o%am%bS0{66aByG?gavM;&|e/_QroV2N.f{1t?02HD^|A|@m@5@irWZT9=c/>}VGai>?>ugtpmq*voUg@f_@/X{%pzMUF1G5as2vP7dt.zRbC!fWH,d9|6/3XRmh7_J_`L:1EW#O,mA$+DA*k>1Llq7W=^f2!9/=-,qZ>q2fr,20f)&>STN:BdMFn=+Wl6r>qM~pG0x$G>7?W*uP&o_=Z$reW)n|M7}-!RH!y6__#,nxt_mq>l._G*Cw_Tw+suQgV|K)pnsbA2}pWTB6!FsO%dq~!xEVL0,*pe0K4MzK=vyv&uA|S1+Ra+?2`GXuh(Qk_OPLG|CmOT@EqGP5l~*C7XZO$hDX}g`Ft{(nBp_+-7K)+#m9QK>3mtm%N}%akE*CXhfae%5^7.xqJ)u59QoAop0r!O9B`B@dsd9tN!0WO>.;g|PJr@MrTuBA?JOy`peV!Xe85{:ZB88|~cs!zov5C-!AyL#|9cB+R`,K_WLx3g|Re?(z1t#KpA_cu@8p*)&%27.nw|b,uL~^F)nR&umd.N/9{QFCqOwG|Q:3@uGfq$^d8Np_>|T{cNvBuQ0|}?9@D5EDB),!|R*TsLqys)0Pr1L>1|108s|R=,NFM>sNWUsbqP5_3l.gM3Z,p)=#3:~Da5n1/:4w5P~aVKPTDy#^g3A#EwayAJ>^GO*$6XC%Ar}u(w97PJhSwSGH&J2JE#nte!)ZNA/CWV-e@9Ag9?v_~|&VKV/W;t_h1H^F)F?qHDy,?,TaR5Vl3BaX6lu|>79db1:{-%Ek)y.1{ST#dQBamq_$aykHsoMx!tUoL-^;%)z;&^Sfe$w9y?ZQZU-}bKuZ3_WwepU&OHv5+*x%:T/kxk|,v5ly?C;bKqOJ`9k:|s=>Oxytfvlv0DoqK4g5}iQbwkB!SQps+&2007_1+K!g1ZU0w=bXP!/@vZ>f@otD=DK:y4xp2i6r#)hksm{-W0=9r%9,D:93?RltL;lxQBuS#i_}w)ZlwQUMCohHB?*.1)g@l@KB`Dy=:vP_5v#h*o;%r;{y1emtWo_y|3@!SM$M}vF3|(za?o4>hwhT1F3^OC8g&vzP58k>:%DA|`!:2d~MThq8zxW-?-tiu)CA#0+*iiUz$,)K70;)KM>a+gwK?e:p*{TG>Z3PMXE0u,0Fm|xBhq7y-T.F&`.!Pr*A`{(UPB4_yD~HDxoSpndyy9J^.#~sMRWPi=Mm`U{*&2%/F|kR{r@k{s&C8i/*m^u5$c/TlXrz2W&015|6{h(Gbmm9Het-UFpCQ2*ykJ/nb-H@Md>e1L&1#P35Z&*7/Ey:i:v=%D>7&ubrC&40,GA*TMspZVu$uL^Xch1QMZ+G.d`|#iT8_`ENr}6Xv.&/8{Z#4sp}ORn>KVPb=?Jpne{Q+~rbU8SJo?nP&Zu`y/kD3#)*Oyk0@JCqzA*Uu8SF9AMA_vX-el>>lu=|4?s9hQs1s/yk;F)m+gErgBh0!P6%t-T~gxl>R;}KPrs,Gk?O6/w+5lwuyS~hR1rzGU7hFM-ryN%Ecw;!v+xOa{43z_u*{FNg>eheD4Ot!(Cw|g8J?VG+C0JxXRmU=^3rvKk&.h}OU{#zmgX;3lF#k:6T%+D1OUJ+v4_~/+98>H}0rLlsBb@*!bveer9dB{!}ha28l@d#Lc(/n|8(e`P`-M+0)u=M}Av,iTU7)Gl(i^Ab#8:y@By:$GoBG/s:VPCZplZ0V)Gxf1AJ4Ei{*=-kPSEnOTL.>?OMWN3x;^+sWW}Dv(cm(VLC>l@N`?*/#=%x.%cv2g#_ppS_EB!ka7E0t=FM_,LXWi:e!^oVR)w?-?os#!QdXo(-PGpv(&v2#+5WG$`k@P|t{CTu*TAgXu@01)4W:)?67b0p7=lqG}WiUACZzi$>t(fzrEF3so@T;~xH5PrS)!cd.%O!tl|fMJncn6@2xTBo,XFsx)ARqkow5@W#+nOdk$6dDzw0:{hoKoKU*yB*O8QF?AK|dWyKchPNQ9%oGgSEc!>kS,Pdn03HP3G:eg=&,D8P@FP32R/WJcTy@`PvwQ0eGru%(c>hwVE1TP6QmX.a(}be.AX`k}_PO*C~s{m3?&CL7w*T5$5k`Sh:vE87(.>D4l#CXZdV:1=wc=XZ~RcK)aMo^ry*F6{v_/t{QgDWa#haO}f2&!%|g}QvkMO`Q/Kp?JLTcH50E4__=n,d?nt=%4t#iELi3S4cnhiE2K:kdMx6~sOu7?{H/>|-%`Ey8481)dWs!Au{`:64FGe_74%..`q`9n#fom{2!XmB?oK{N,EOL-P2dzFU_qF@hAgquMt6x%H}iw}AHq%1!V*JXiSC>WrCN5kVEMMpa|&=Nl=yo`Z+tx6-eipRQH*Fw@VGM6?_:C24n#(B9Oi(%l4K7ts9B1HqK-FQhvbqF/S+oc2ZJ?V0l57-dRg}`Q:*Mnh9W*91J0!a}PZHH{8vUFpte$u)te&5PJEH!kmaCV(mQRUnZD>8nC-.DtH~:zv)vdfw9ZT0&PS|Zhmzcf|-7BRkSKlh%cTQU6-NX;G46z5r.GWSD#Kb9q-_;F$eN?T%=zm>k5!l-opuForz=J/9c!p^Q8(_!(FX}m4s$MA6DvGPs{:^O=@u&|O|m3,&9:%JPJE26Bc0W_0iX9`%g}NUy)Z,,QA/Em5!n6mhQSSkLe}G1lo|5D,;;b(N%u.==8>_VhR9G;r9^$nU_N0%L*,|d*2#lNb.?c!yet^^-{!>rEaUC(h7iXS`(:BdahQg-&V>Wf/lr+~3b-8$)Hdob.+6vB{/OLGD#hu75{CK8lR`WERaJfh.:pZe#0n$~pnS=}&kFAa*>NT_Sg2kD(t9m=C6oD(GWR(lC9@t4fftZV,dHH@`u|u,UCH_whf{md/LkfB-bsQ{$oP}rP$hJc)!b~9Pn4R3^VE)iswHUq*!k1|-MX9kU(7pX`wkH}!F1Vz`#ks9Lu&;g^|-|.5))E,XB8p^5VH~/y@5R{MXe0/xX}tt>q8~PcDD){K^*sbh@{k.#t4CLJ?L8/?&QsW@l`(bZhg@&?BaEkuUzGSt.(E?ZL4:`/L29~1&q05i796|M6KXEb,E(rPGZU3c:M/+v4LOs@u/p>w58LK_okia~4u&-&Ph_FqhLlWlZ|S?A{~a2T>%A:#F`52*BQ#u=?g3ulHl@}?@AQ/yWRC%50}yK3JmSglunnF-(GoP{A*Q@g9Q7K|62^b{?9|-.bsMML05g9ivh>wm+aLK(?u+gfRG>OX$Pf+:,)be?hQa-|8-#({Zgi28nryM!.B:bq(vW9K((z=A)EXmCyaoZ`.Jl?rSQgCDbO4C$~l>p#{d|,F+Has2.1Z$8uG:@C5/cK%dr_+c?,,mkeO>byWWdV@7++~%b6rpzlfKw$!rmdFPJoGv:Qi,VuQCzX})a8?oP*,k4T_ZeUaMVuoU,7_3LqU5,GJ1t0RP,OeA=4r!Z@@B1|b*^x>=Es7cu0r;{bE-#%qlstw{O7O,VzlBtUWWw*|qvcB(G5v5?ZDEO*pd8BLHJbSu2$*}/2_~HoZJgfd$vVDokRNUbd+#Z?$b;@*yM{@RGKmZS-x8%aX!$SP?X-JKEMsa*ylu)0Frow>tt^eT>&_O|Je5s^2?a%3cLmDv5U>L;LN%2xC8ipGU@9|(OlJ4#d8A8-~=8xw5ac=LFD#hAC>Hn>;|P$qUgPPX&K5hk0Lk>2:+WqSh_k|P~ylN0eGwB@$|=X;54EEEoXyTt-{:iK}B4J2dNiSZ5g-Tbcngiv`qA9-KJ86o~sN>,L_P(iq(vbveokXANh=@i77;>DF92)yf+Z6D1_F?m0>)`,Xa:a;p=6C,q;k65~.3W;kR8Q/FdOyiS$x!LvqoGbH7p7x=yii^L08G?5(Wpn4}q~,Zw*=.`2KS{WZlLM5=|z8QvuZ{%v/;J@b}0hLU#$p$DErn~-pqq:o{4UKsBa>htmb&`_C}GFyuZ`gXne*wok#GDs$t>:C=F%(G5:Wc9;)D_yJc-qv_`+c-ddAy8=*+!~f}G~8uEgEB0vN55)pAT&tQnON_JVWo{:`2rlWA/R.}`nNRLM8ZLQ,5oGP8OrKl+~0vxc.MDi+>w2k&Btt|1C!ls(AV;0MA-5>A6u%R~.r;#2N1/@OMiLk6>~Pkp&!9*zk(q3)Go2pG.aKWg8,!l,B&/OONKA:o5@45a.3H:s>R/d^-~^zGJ#0>!eS*dyi51c_d8>:uEL@1,&m5`G0p`e?ds{56m3^W,to!w&E{M:g1D(R@R`Wp^=f^{Q-bC($gdL92qD~K*MPlA^(.E|;6+lLr),3cUEHT+goAlgfuTXEMTZdJFo9;O}))K0*bRzKlfWSD-0:P@tVBb`kb}+t;h3Fsy?Q((oXX7n}w)oMJq&Po7AF}e8NTr(P)yz9NxMu9V2?4=,~,U=K^DD%*8V;J?X=pg2TAK;EER,:VLJhL/9?z0_r~w+.bb,QX`_aQxR}pB-W~.Qy5_a{-J1b>x9QyuG`nyHRNT.5#k(Q)X(Qlk|M8B=J.%v^_xK)h~3%xX+.?cNUO8(WpK*AuKM?.oR0f4dguT}?iu-kNm;_Lc7X}t0^M%$Qf/+@bwLn1@g*,*Kr*9m@CCWvRP5-KnkSw}0VBzMK^h8R!v:%@d*LxX@RRgb&,OMgm!Ak#sGa+1yAMWR:DeFy&K2V#edoZe7}r2xx~H;y0trk(kf$(5ab;gX?JZWWom27n7#h_}CJ6gDXenC3Mw=~lC6wvKyp-vDA%/s4>+UtAThDgaPOm>0hmX&%v*cTfve(qhq62GE,?{,7Soy!}-AeafSt5B=*ml2Cb>QT;WsLMt6Mzi%9!/Fl$>O+bqzHP}zr5EJX*(Z6}~e3(l7#!H4x9M/%~39iFHi5iiC.kG+99;E@burAQ5W3c9D,yS&@pzhL;GD7hU/_l#$9Ft=k-?QLbCUPKVW@K/mu;2yaAmyO(x!h%:0uSa1)S=alE5EHC==rcE:ZbCUU9X46l*LxMkWsudHVi>x`(@W4F;1ELVK,U9wr.&@J%;|!X91KC!ofTv&*X~HA(p`C#Acn(b,CgZOd2K{a0P(8ur*>pl2AtM)$xLuN>0iSooLc^Glec{`EVf0/}6ry@x/`y&GB%xJy4l02*?Cm$4p-Jn1#RmLADRc6*98:~NBw/kUhbMd_FU9FGS)B{b_c9iUFeO6J$L~tOys14dP&BFnV8-aDP_@;bWfwR!=?C223zB)X9G$)cByFSC.=v-7^3zJg#bBrkv1?!f!SfdR|y(d#K-z*t_choGRP9^~6X4>-gOsARX*`A@3`Xyg`)L0e+sM7~sZ16dyD,HHwu@)|;hZL6HN6x/^&S81dBgp0ue|t^,Z3X1Q~BEt|7d47Zdf*r$E^;s#MRpo$ooD;Ws~Ph&i!B:SWpF?6C5?:vSe}qafyqe,({ysgSBGH9*~8z6WQfD5h}|u{s9qkgKU3QO@fc8_f5UV:Wu%n1Cs=p5zLG2rf~$X(mbS~dQ8(2~N*2F$5%-@ZMEnw$@q^=ryazb>mQORE}f6CTw!0/vhpDqQ1CdxUUmmeK93kcLr8f@W#Hq5@t7D``LP?@3H6lzAe=Gu6`|M#H4rOGOS%Q-=Ztf+_kL@{mZvC2yCQ*a|)0})5Z53ksuP/>:t7cf504uUx?P?D}y|hDp1-b/~By!MsqQBTURn&)@Bsne(>ZMy+k&GuTGQ-rF#*TBz#eD`b*,#%tP6s$pp4q(p-Q6Uu>2qbldo=~mu`aq8JO0XzlHw5yH_G5(4`m#%)|~NlQs;1w}2l=w3)OL4n^T6!WCE^e8b0*+c_m;Qb%506XvuX8U_|01hh.|3n20}!G2HfrRy8-u_iEO-0K#p(C`}^-:T}(U|=y?xy:x3s@>^>bf`+^?TGeNRcA%1~n{k9,|pO(~/H=B~tuQ%QiiVStaS{cs~$~moS?#Pi(}@0Fw$;i,{%dHh/z?|R/HN2*{.DdcA:(H9#q;3v&|aB1M60u0n!`LuDn_:U|;S.(UeU0iFR8(71vqnWkS51Cs}^EBSpS(nPEX9g%z4AF57K`Txr#Vc/UwS+)pdGEHG8CO)bw0`u@q)xxJmBrQG~z+U^O};fHF6rS2R=yOg3dfk72VN3A53S@h7N(O+cTU0+.c#Dt$JtNH?6;LhBFw-3f?h0F`Q>=o?#P9G>o*>nsl7Q#gb68}2JC(7Lyb{0b}Gis~E,bdBffc+E5>!U*xxxym.m=Jyt&=b9D|BQ*)kws$f^{-yddaeN1QE4=f6b5nOy$UL_d?v!NcN_Lv!cJfDgKnny3`f0m~(rPoCAJ=;=3LKuf0^}BmCZ7R{vos^T=%eimwab!z,Xwx9W1,JZ6wZOOLMPK&)Nyzg@vn8NpWk6;9$xy`e?,buJr>%yw=VU.e=T5GgBJ#r>k&AW6Fds_+!+qd6Bw^33KO9F2FO0#vQkiae?M1CQgLp&|B4Dmk_w0O}CCBq6BC-mo31G@WU,d,a:Tp&c:KvA)4EAG#MoU7|x%KJ7>`G%:lVk#v$@{Q;/P~w3/^?>RbV/+!?LmG|ilF>yce9PmD!iHi^pC*TUGz|bT/tRR+;pm*sKe^Na6`_8.,#awS}i,G8Wbc$hs)e1.yM.u+{LCam)>GNO@!cdsv+mH72eQXd(Fcx9DWVR9(6si.4Rzcys)fbD#?;~+Z;1t_e__?f$)3_zS{A9;x.cgHN)*UF?,nwpTVW8F%aB1**#>B=Nb`v87WRS^+r4A`t,1>1XF^RP9xRs}yaQ4nhO@((-_MUo89se~d6-$Bi_7R$(fRRB0%8:5boMK}a|nC#XNX!J(B(}&DULqD*(-hPERGd6eZMbwcq}8^Ssc>^4e6E4Z^CBFuM`)3*^>Znf-}3dfo}{(b+U0&pSkvu%lE6:#_+QfDM#`nW:iPR|eU%uMKvva{WpM2Kbz%e^ctE?1~m6QaB~%Z9wUbXE_}>y.E*?elyxd!V?tarVL3wvp_Sa28gmcWfPsA=))^O#=l`{x~?4{nQ5DZrx9Uq~up,!H79P*ksfzX4!l|>}>{.FhWnX_J5U4x7@_09^38;=4P_B+_FT;Glw2K5}{3}vKHt4):xnQk:>*|vQCRhlNZW?Up+~G8Pvu({HWl|5{TP%Jr415g)G;(=__4nzK/*U&J=^743o{s)RUbB`zz:d81f4x8^*iZkRJm^?dH1(Mp,8M4~hTUK$kl4incipZAR_ScxeZ*t==7+Ht1`t?0EbogG2rm8k#$K_}h+X}E=EkoD,DHA.StD4dA&Tdfdw7Q1EuZAE!rpO|s4(y}rJSw:Lvt!igJ5qsf`_bOoB(T.tS$n@7CPAF:LB_4_&b!6oM??6)D~e>*0?tLo`!yJbAe{=.(Vl3K_S=a7z@+;S12-np,dcP,nPxCma1NbMZOef81s-W:O)~R4Jg6O*F=*81|B/g(rBXFW+uuXkV%`9BoQc=(@SJ;8V,|C*p>*NDF9x|ao(z5|L}=g^u?aJF#w{(iUk7>C}bK|yNTevyc.:ehsEZp0BQCrF_&Bd:u)O6S#h`R8(s{m-8c{oZz6{A&UNQ!Rvbge>/bPZ?;cW5Zes>7s2hU3rUOoJTon/#+6A_nN%RGo!{Ot*Fc6ubinNRvvJ^@kXgmGA@Dbl_P+gzv{2;d8qNAwG54{r(4wf>nzXfS1D3dQB,L5e}m@_--%bO}B5l&Ty1t9;`PF)RdbA(g8?KfHFuX|8vD4r#BB/*X$et6+57ThL|JpbbW%24CuJcT*xs7T?/Cbg*p&GJG?PhiMpH|J+Zz16%K+Nx@c4Xvs)}-^)X2CF74svMqmb7f)htdXs5$cdb*G84a>,*wZt#bui;P_?W{f`Pm4=zrL6|VtQPi%=pRX|a0}+^qC}BbsxNUr9oC92DJ.%^e:ekP:W0&L^_g;c9gm%K;$>QLf/Hh(p2?z.P&yt@P:yxZ,UUAJ/0Wdn/-:!MtR0X;$Plk+RyKD?l$JO^A004N8q|#Zy;&6VyZa#G2LC}wkO1>L_@5u}/ztSk4D;,dbk.^CL@2c!8OS21eMgVyrZcNc7M,;iH,Dh(&1g;|iH8Jay1K2/6qDmr?}S3a@l%#VbK}X4&O~S5V$fek?u~HcLH!fC*79RayFBEnz_Z&GhS:AJ:`H4/mH2k/dT$W>)t~F3$1Vv_XMhXmvGU+qCok={%8_:ne8O^KWtJ=;JcH5tfEVvMNXFnZv0f:e4//+.hL1~gpU.nb@X&1S0~lnq@GS8|O-qvpBZaimH9;rOk{+)dc0p>$B0pU*$zlR.M3A{=L/diorNo0*+hHlQSgrk;h*eoOL0NJZf76~eAg=}~{po!s+#%Ei;g*%-oG2$$1GRM:d,!aQwlz^6va%+t~dDzcGJ6Pcz$ySi04yHzcOd{/p&bODq0M5q.}EG54n3bOp9WC??/r^NOr2l+,U7U:k2peT|NaO@.da9aMHl5kdm_n`ggr,7s+)JWPwE:EGy^JZ}QA2UCR=oNaXAl4DNa0C>~yW{&9zr?h|ckT5%8Egompq#2*-Jm}@ZASV#eSq~t5q-)S2o2V(CH)xK_R{)gb:`AK+~*HOsg5d;au+feD:3r4}02AlOKMqfG7/sW`5k3#VKUTG7+S`ACvSq!BuNw{,dC`r:|n1iWU$Eeu^{bG.n/JK4c,Eq)gg&?O:Z~7b@`-2FfOXm5@i2lu3;hCBs+$Oe#E6E_=m(3FNR7i1=vZWFTTBil0b:&VhU:`b(?,Z|Q,u!zL@hBC9gz}{e45or24,JqO+)21PBX,gA;2(*(038|%M*Rr.UmZ)7VFuV^!a(tH#yWeNFpU%-~vPu~RM{!ZZs%svv8?VnK44w_5!A+g%A-@6+1h?fQP:h?(z_+_xE>v{MGKXO3aOFMy2RN/?!4H!$+66`nW#~7:b|&bSl$`^&n8;,HWv;1Tz6@?UhdWmiUod$wQqqgev%N}7Ew`A!4qUKlG-#oby4Ti;`Rxt5wuQ2MZcT!,k$_!x0)_/0BOzdJdLx_QJ1B+,!{oPVVBvPr!?za}a%krE!w:w*^yz;DcO:&+^W?q3xT5}q^0~NNr+sQKi+KNBF7|,1,BklV=chLM^9`p)6_T(--Sf_*kf;xAoSa~%k_dS0ACkrR*=J#(=RmDP2ckB^g~$VSaASDZK/7.G3_25LGOb*iw0J+V9S7*9kR3u#K&S0pRK`SxsElyc>a6eN2K*-$Ug~7mH;$OaqGq)V$)2^xlAT5Wh|?64;}{nf}*mk5>,c49a%e07pDcXZ&*lsCUHwtf>=}kn6osVOD04=p,%k2i*)gp?qy0b9Ecg2VOn;vDHaLQQRFNSL)id1O*QqzEOP1J*,cxS~J0%RP=BSwAPcsMHWP`|ZsRX)BQcD.;(Fd,kg0e3NeB@fndKrO:nBn|&-6$(/oU/r?9;wq%oz8ozqhkD+CSO~5Eb_7E0+1bUx;n{WbSGC!v)OAkiFGvPCRyZ`N#r??S`gZ/m*$5|g$3SP|!ndOXFP!~rk!xAmR~SQ4l0H~dv7$}3Ko+>0HGS^!OdCJ&~Tb$=#+Ogs%P(xg{d~BF_znTr8GD:Cd7A+JUh@/E7~nvL#Qu+9eDGPT3edQnEN@#2cv3Gtl~hVo$qV,kqdq:uAhZkb54;OiqUeq5KPXqJ#@-2RGrWmG@:JwzSxq}Db_P~$1MvWOK;EPkt!)c;lW8XTZ3K.B(oh;4nF:JB8tZ(0-gGAE%Ns`$JL*>zS/DO?F=AQX_6oB9uoy*GBXw}s)Hz#uwyW7U(7oX#SfOyz8rz7AEFkbMw?JeG3#=Wt#:x@vw.N5((efeNSvL-ohtoJ$xi6P7XTeezS8=^0ax:^%WtF4UB/O8Js1_iXsy>T#)S!`(oT5_m%os?cA=:B-(6>)9vSon?Gtnwpb^/|8c5uu%`}Hz3Hh&?,#z>h7$k)r%g2s}@9okf4Sw{5hT7k6|0kcz;K?3iX*kg7d|HOV;MTD|ppEHi`=GBu_qg&QKvz0LuNc;iSE!(y2Xa}dNt3J&_J4rWq1lw~dbQXgN(giX4$Ae08:G3gqquWm:7Zr-+p*BU)LEiTZXZP-rwF^QvSsK(T%?Z#?NJ.71EVwkSk`_{V%)7!b(VGfD%|aL_gt+L@;L3f~@Caz>o%e^Lp:|.=K4`#8Q9/Vikqh+L@K7nN&cQ/#&=Ec!qBcp:!W&U)/n9,!+JAm%1@%zF)yql~6(BO5)bqJb6otD,M}~Rm}^L~+rrB.ekmm2RTSTaK_(y.C*AU?nB8=mh9yZ0R@a#y4KEhr15ypza?_Vg@7>+AP+>s?;((?6nwP0L`msdohL#HH@rh{PD|U+f%:~H?oTR0XzC4,vEOL_L+8{-;!`c#BgkhkG`:a~DJU-OM4rfTOC%J7veZKVgSu>Vf6M4l:`PrRF1*Lv3d$_.da_|i~76`KHiqi6n@U,78rdT)oVXT`yH(yMCV2i-C@t`T=^3#%U|kU1~>(#|n$GA;8{ND4q!_-i1c1(TKKCzTew15vJ69/&()Z_7uc&luGiJ+>|pJq6(*l9mt(AbM_3gPQ:fzm_Ra_T5W4oJthyvLTu)=H2r>AAJ)z~?M@Scg;dxW9uiOJ=ZhgLKn)1fh%lH(S%zn!D0S|ncx,}/!DQ?W|baV}z@g}E7U#(hQNUfwnw;.JUJRrwpL8DBW4NX5tM1H!;?pf)tKS|XM+r,efhbvR/0+~6.;W}nA?(gpz-qD|2tt26_@(vQiS=Xam^E:)7~e3=lzW/ZVV}Xso=p*!>Lle94aQ=#ipa$FVgm:2uVia2=^!:cdQwWae3@5o0?Fiaw(WP|A~&^t?G}OR&`3deC>lRSyhcE~UmVWS-#KHRrTOfxQ>0zt*evO&Eg_lUrL#Qdivz$MS=8^H6(tn$d(oh#$a0))ShDqcLH+mLb0_mRiVpl/8//PbF~hu+$`Db21nBs4-b.XPio9eBfabKwGAxbv12Nx=+y-rXd)zp&k_xZAq;pGK+|J7(4.:r)|hqx1?X8/Ub^-BPq;}t}mu4U#@ngtM,?:8roTApebQwG##y8^SdR}9r>N0D=S`dC-E-dXs1S}8`#24Jk*4GtPF8xPWwtCLx=nN&,3cU;cC$?#rie5f/$`xK7z8guEmJkZ/w6l66qgi?5p9/%DMT&HlK-Qt;une%ZayEy=l:Bo}!@D)%A-{Wi;c^y>KC~f,A)bB/UVO}OUGzH8gZ5TrJLlN:6m-Uxo-G@k)})@wbM4L{(Z87)ElG{@+lk92lnOS~S~_;lpq*0gx88rP7DA.:bmRw7m_g9&:q.Vf`V/t5?0~)0rbeLPS%=51D{4KUJLRTwR=^T19r}wl2&{D:U@$C>J$caK~})_gf,Sl=E:/cc?BSKfs_D.3sSm_p)Ti?GG=_is!L/L)CQ#+-(O4+zZ#7PfJA0/$/$hJOiEBZ5Bf$r_.70E67Mt;9f{PU}?0c6v8sb|n#>@90fF$CLDp;Vs-p*6B#7X#|!y+X`O|/=%$?mFf;V6L=(brhnV_T:epQb@N8scV9m9Ok,f!v;8m._D!EGQfEz|FMa8%b@kqy6g4fLTX=kZC`y@_M9vU&K^AOfp6xP{0WRHPbZ7c~2!!Db}^b=~?gH(P(UAuW{C|^@kM=eUoy1V85#:D.,o=T19WhUn&ZfMerCd7-3ucdFbJX(n6C>c#2&F0d.8BaK~J6r*`-pK/#J+;9|Myaf^z;ZX(B2ueCscxepeT/!!p;&-TpN6|e?&&`RcxL=eM^ksM%85OnuZucgnpxr-`6i#(PeJLSPwkJ+x,q75Ck^C#RnO6%+eep=lXz>!:y%#Dx@K2Xe(lMv1;0?k8MeH_g(HT`X:7iOl9FHxLLe:LN_@fNkS~;gth+Ok=9)ZA+x.X47ndPWv_$3e!u>Nr.cSNbVU.99mv0vP2BM/xoS#=((M*bGFc6(B@AolM=?$W63`9+Ke9Wycg7-2_?E~_ZEJd@T_enEA%~WVQ!L0OSwpdcu8TtcD97VQx0tO`?7wA94.de~g8S|A0fBKw{v&wG0e#N/wZ`H:dAFM8zPaD,)i9#Z{Ttm)0M3=a=xD2M0@WCifu)(B9ktm,-&{,.f6SKRe|66FPy##Vz~qR>N,3r`RQ}U~rKxNE1G(#lUw0aX-79k9w$_arOX|o9=`QewM/@20#Lwp^})&b/~!1by?`/:od@l:qJt11.PuxP@?FGKLq-XrPSq%^b8W#6&bag3FSP7Ja61,KUL>xQRLd_5Gpkt:7XoJ!4.$,{rl,W=tUKZ0>bd!qp>1+LQ@=1QS_x?Z}AkTlROGz*Dyblw~^&h?KPeeb1X!p(Xg>q1,Wn-}ax(0~Mm!|%7CX(G7b._q_F}K{yfD2%,,hg3tZT_`0QQkx,Vr;TQlp`u:#LF0p5sD*h9BpTDDhP5@?#JNiZzJb*WH~o(i!*LWMv5N5BvT+;qCZL3An3%KD+kVpLoT9%SxxE&E@ZswCuwQs>Z%%@wV1Hk|d:a~x=g;d%Oi+sumTf73l0/Muh=AP1~7+y:MCiuCSy8O=p;Fr5-e>k3;sW4meCV9%%7$/iap$hh3NbF.zOf$6hJ>Dg{MQmV}C^?S;k_o&{s4pXadsgqDkHev*bOS/:z5vu?36&vVei=^eMH2V2$?/oxwoo9N;nTpZ0VeaK$_5u?gs8L68gJ*QgbJn)kh=S+N>$~~!puky/i(Ml*X&@=i:n-yp@l~COf.k~ek7,;uv.DZ`4?XqEhr-lCr(OS{D!vNkLQUay_0n%6oH|-u=BwblTAWd=kMk5OF1_TNQiu*$a^B6Kw%.KRGo6aBv$o82&KpF@?3RB4%zvT(vRGMs3caP&qD6An:F{b|P|!w1:%@qv7{~chNpb,,@10^@{=;?eQb)Ud#xwP(~&.:x$Lh9;~aq|ZrQ5-)`xLV#PF:>mJWx)PJ^g|D*BhG&_Vl%@`TZta2dNttAB,UH-=Ntgz@pB1ZCnGrU{h@Ny)Sza0X.CT!wnn2Z_``?n$ktet:Qh3RtV71ag#J3WN6laz/+GdDd}k#`&uhbnXAP4m7&3aV>L^5E+-km5R6lDDJcAz{!Mz8a%PoG^8:3B3(:`QR+U6m-RM,l2D%eC?g&K_!qVNgseWAhW.-&bcKx/k~ONS3VJK9lamU?29LFNg@d={Tiz:Oud!fifNdUr~Ww~abGvD$@^;Zm+TR_Z_TumPM}()cnrP!Cr=A4vHC#c8b&qvESqt~R|ryV&rZ:y{q~opwge=t-|T24Oc&bcX2H;l$!r(*/?R~2-pqS?x*+sW-?WDn^N-E!dhK(^q&H#eck?1C&NAqhk=PV4~/bS,oMH.Tys0e:~M8HstzcGr_S3g@S}8>2SLW3WiBO+m|f>&}!+3gfd!p_&/dqZhi(xU;`=(q75r0l}1P>}uzt/:Xn+.Xwm9)O?_r=-cUe(Q5#+nl)iK$nzM+soit_BKt2pa$WCq_?RoEzCZNC@4JVM~3`a?_U*Rl@-,/0RZ%N{)BbU6?!N6Z-@R$@}XiJoWbG6hz5;Ev))=yES)fF2Uwd9tD@U-c-Q:4L,wS+=7k*pxe4xC)%Vzfo*emu@c!gx6+Qs=T0fPku;TA031a/e){QHZGstT1_$d^htn_ss>FS%Al*{^E,,7)xw!gQ?iq%xiBb8xTp*i`bnQN:dv@rwCSqtwmr@p}Jx(08$rd}Uye}iUUa6=>!;WNKWPJ/}(4t=ingh2md*2%+TL3_e5,-%3|C$(|Sgm>:-ls=MU{nD>{}Cf~K;lGf_z.tq--ET6NDrmp.+znJ+&X4OR?NXTBG:#k.=`@qLg:zUBOak/4p%@1?NtQ`tsLdGz=?6=V;m3g3iX!iRw~8J$zaDOPA(SG.@/Af~wN`zweri6/Gn9lwHhJ5qPe>vxP(lA=Z/TngkPp^#vgM3b$3ETB#z7Dd(tS;m;+s$m20tgPstMX@PG36Oy.S=?MhqX=X^axMq}scK+^suy&=p9TiSUOz@Sfr&ycE~&);/|iTysn_w/9/W=-L);hzkG2=JV5wE?=82nsp2Gq/v;F/0w1F3..q4x!gn4,H8bB{|8O{^PNXsE2mk`/lNLg&7u%J7cEJ=DQH.ovkAaLm;w4k0XeqE,{k#&qQhCsg^0XOTgU>Nys{pd68.{XSy~yZ{O1p}{q`c3bs~cbJ,)51mvqX?d8Fo_>}4R.~te.R+3?Vaq/yEw9+p0vQkv~(it*$s8hc^lk,_C@EOgW7d^>xZucL:u@ByOCGiwZr,,(!,zEv-w!/W)J0$$|W?eF^pBGP$VDA_`D?.uJQyw^m`ga`*NcNG{DJHyc5:X/RU-MRbta686~(v^*fKi-TG&dM5:H.bE|fN+?F?J:glUa)vv?oitQXohom^$F?o=#q`pr:SBC-{Mg{Tr`LnGghvKR{B$kJA}oqvZpQgtK(&pb}_r|&yh(K=SzD@L||R*7ew0t$oMX`-ArX>Fr1+8e&oF`4#_G=To$*&_@a.@o!S&x7M.trOZJeVD88Tbms0B9gc1.3T/i?2-bGGXy)pi3>AzC**.@E6PZVy1(N:Z`U>U9xy&V#9NzD6,2wnW#(SPf@|Qqk6b)L*@1+JzBi>g2!uVOO8eO=%LTe)lmJ@MS1P`$(d&E9L8$5F7JG?9icU6f:zDP%cCH9clwwoz,+it1H|i:!M:uJQ441U4Uv3tz3s&mr@A`rlAfnm@~M`CK8NN+-Ptis5,$;ETlv;ka*bfVRr/>;r$`{hRTl>EeRGW4;&@iMxOP?EB%;c~k)z+17`K1J13lH+k-PN~P1Ro>EHR07Egn0p>ige|vvVSR+pS5,C>Gx^R7u/K;rrfCK{!vnf~/,f2&1})yRJ=(p:-A;)Jp4i*_!X_em4^TW;JA)&4yaXvFcd-mXlulH`ZTXASK#TLF@eW@1y2|3Gn3PBo;iOl,2y=gC&wpr17/Wfl7Br!^;vN-K^#{95pb`R?WvxM.qGA=cZ=3-V2$SFs+Fp&q-9cWRZM/c{E|Zq`%%6{OUi3sR$r_&fanb7S`Xe|@c2udFDNKW~}^rG`o!h(5L-;F~)ywwvO,1priS1ULQRM^3J|CdBEyTFG_)Qs?6RQ#HXwT`C`HR~O!7!wRyg1i#T9_57Dv?t>T|M,Crqq%Qs(3kR{-|Qe|bXl+|,(?*?:Qp}7%5MrwCvFq}pE;p^=9~~:XwXSoTG5_;_a?T$$,yHla:=pFX-$aMLcm%pNfK^Q)l;.y3+LOP()4,N>im!=my66!g=d^W(3caR8o0M_ga!EThivXKs4OLi^rpX>M#BRQX+Ur&LdWnJ!>CzBWo85e0#X%nkoguH%hbZkHSC,aKBpztZK)yK5Fc/&x$w|uQ:W@u{+?DbL4wf/EoywLR:HLVW^p*.F~r2iau2E^Om(q$TDM5V3H:!cB>,47,Gm#w=w*$VP:MqymD@:7Q:Fwe23^VKK`O#e)$F&6?GP8A$BN>*C)5)NdO26DrbCnWw?U1*,lSk,W4v6K?P~Un9Ahklo)0T}{d1qV-loQWT-f>WFMX`KW~}u3XTy}anAfJ*JKwMEc(9Cw@mi+cZbT7yRkU@nKO|_,}M/-uNUQGy_>QP?o/}QULO>XT`hdKsACW^X_bHcw}hvWBq/T:3J7N;W2+N7$p96X;sW@em9W|eogV9xv))*SseyJK*y?PW_S%Egb$O+oE#$D7&{t.lKp()~ZpQ+g8zL`tX,LOR{)17n.:s@ca40t,(%/./d`T8d|pCH@53KWm-!K#,?&$nGXR@&32+5L#SWk~xphWH_3PV#kd(2z)nBM^RDbX^7!|/uC{$:X!V}5^nGbl{+01#_na2rAb3&HqKGM%mV|P~)bJL!ZVZ|TNSXP0v>^TBHuKh^V7%CWrm%B9Jt#zh@k,3Qqa.n%JWP8M0JkOX#B#fS/A7H8e/>E&D)!EN1FRzL06^{?AF!xdwOoWS82OM2?i,45{QmOUhlMkkOSN@nH&P%gc5$aMUiW}EWAf=ODstHS2WlMfGTy%blkel:=.hcJFRw0b,4DUWDc={}bCR(fdy^qyy+y#,1?9}a9n~T>U/aCRa&#>dz6TOdyGWZ*V87_LSn@_,e>C)+dQBhAUWcfu`cp5@PwAmH1TKfZ;JK)4.-C{Fmr1MVESw)|#kF165CCr0GZUSG:,%%D08K)Eb%A3?K|_/a/rZEQo2aXo00HTG^XzZe76gUkTiM:Nr1^KNXC7N5X@Oe$(r{;b^p*u6du:-3TcRFzkS_gun3$:lB(`2U1gaBRu>4s#kK{Z7@1*p_{(>JOQEV5g-7v;SbnadDy(>Q5dV73#CL7xUPiH`Fx8)2V`q3x)JC:8p:dk;%oV-J~5AOlnHOD$^bP{2}@o;Ha.l$)PJMo|J^4+L3{7^Rt&Ne@ER`^xZJ{>Fa)nf*FXh}g$T:4BP|>?MrrQm/uVw6fS(+w{0tVu5.;vA#R,c&b`98.(4$@Fdi5rO3TNW|z@yqTz:f3;4,8d5L5&JUA5!-^J,S!G^>(;Z!Wi|%-Q;gh`9sBns|>Z_a@9dh_`4wzzwU?J{kW;)Z4hik/Vwc`pa)oCeHQyZQ(1cq!6XROC%_KV`H`6CnD9pceeO$b#ywapg@&548=*+wuA{5d`z^*zpfBS)F{q?(>(L+X;q2E8LXy#%%#k;P=Tdv?)Q%>3k{-U^7^Ngt-c^Ss,vAsd;4f,xt$S8hueHdnQLtR-M^CupN!h?B+>OhV)x5^QAcqoy#UACLk;0r_S4RioZ1GGu>|sshig5S;ygaopB:0sH5S0klk@lt}(Op5d5AbdX)+qoG{G=+iTA>RA+AtUE!(:k?dS$6mBDx?(=hJ|x3mN1Ek{b=@,$eQ&a@#znLmCc~&:mZlrzCx7g+e{3_:k_+sNMyzA,gJ:w`S{wOtHDm)r_Em$LwFm*(bKxt{|3Dp=;.eqe`rgTwD+)Og66ApC#&T=MT9-WR0$?9+0#8fb6Bz,F/Q7@T5BZT4WS>;f|@ymqfBZ!y2/y2xM$&3=e+.F:S#rNAWZt0dk30PRrUR7f_ELK2zuo&EX|e>=ow?3d$8Al9@10^vZ%|HL6M(Qr7V,qE}hF|Hc*kqRcc^t:GUU%Q/4:agWblw47R/ryg4Q#l4U&{%=kqdR#U:/Ls#CtpArrx+Zk~xF*6LRmC&5Xemv2}SKkL3(gZ^H,>lP/-q!S~&cyaMK:kPBJ_cb8OtCPiJk%(cq9${o=H9!huFWJ,9?=^zMUdqcQGZXCqW-ME*Hu33~k%R=|AlUm>p?Ks.:OXwmhmkngd-g{0=&>>pZ)*DU=m@EQX113?pwyBFu8mZ,PTskFyF>!@LGLO=aP`W_+&,6np^L,C~gGiy-xdD~:*~cKykB=L8-3=ooOO;EG9Jeuz(7Tn/G1/(@d>WlKP7v)iOu8+_^vUqC(u>&G77o?ky#9*-gh(sQ?da:sLy9(aNaOv$b*PNm,84C)%=~!&&V9%WKu{(20zG$%%zp9i#NwT;m3,5`@m4u$coKko((}_vV?Ze%W>L-F8_6^qm;#iV3$qKJ4LP9&DiT&F@r(UoiCy4L7a*)KxW4qi5!#+;9QaKDuwJG:Ed:247k$!mxOJZ/=4qATH{u|qRx$$F4=uZ,SP:M$t1QGx:2!*F}:/$1fn}d%#;h/%%N-O%@Uct!BQ06f9N}pWH|e$@Q)qwLG)NDE%Mp#qCEDG^WzsotnL`x8Wg%U-)Tu_bLce^|B@9Tz=.:/wGKZe2+4Msqi0Gk&`H={iZ)Nll7}2|7s9eUPvJJ:t:^d>upw/4);vL4o=FUigK;X+?gUBeEQS*Hy7~*g;9`?&oem)/z^W:>pqs|0l41vvl*HR4AR0O)SX2Nb5|7?Dd|^Pg*.Jvc1Fvp>qM>T.>z3bnJnwb5xKt;?@.WHG5J{;z_ym@)5~)g|a#W6!8GpH?H2-2dmt&KmfNxaH-u>{fp#JaslcVk,#:LhD4>&A%_ZR{pK@{++86)dOdn}Z!QW@kU)%nTC+aF/tu-.W4Ra97eTghW8o8t|26(+NeP*gmhRfMyi_c1eicmS#|va@3S5C|hclN`!,uS4C0aikZgq_`a-PegX*8heC/OJ_*s,H?*F3^L1=hb}u_1-qKC|7x}.|X_uKyu?S~qGQ;q1JNoRDP#W:C*/#{n$nn7k@pTy|gn6OXJG,N{|9Gd_gRnc+Ub%&foKSh02wk%eWKQ+Nu1&qJAd4S/+.sVnvb@&:2};~^.>S&^tNHPv+s9#aD_+7w+!DW88=6|ocR`N!QXQGT{5@PSDBK>)+z14=wE7HCZ`=FGVe|-iGMKg|Dqa{t>ZNfe}0O`a|ZHuKRbEkXm*xe>RctF?5T$g1op8rZ_A,-8P-DMc{hyXg^`a5yO>kZ+nx!wrcCd9ZB>3gW,c+4Acv8Z=$?WO}hNzk0>`FS(&bQ7yk^3T&qsL!46XUf8++pVvGLPL0GMrMQct$A=}eP@3dH4bJGwZ/Ok7iyza,2%,r6o~yr{%&7@r((Vz3sDXuSSh0i_rmVM3:MU3+`P*fJ4kCZAh@;:4?Si:o?a=HPSK$cpD=yZx*GW:atU%OVaR;qmc|gbUly)#5Hp=wo6X.{aQ8KJ81-tOQFfN?Z}Qtn}QN;g3XbF)LK$H;4@Fg9nK$.WG-LZXK*>-MnB?JZ|)r1>nuHTp,MS9k@/ooHA/h4M|CvblRO&W;uf&0/ct3a+7Dy@L~v;O=2i;fp)LTU4tXtxVVr>UNA`Thb;Xg5%J4O!gx{W>E;2V//f3bw=m%T?G&$^J+-w*##M7.{3tk;c1ZG?/X2sB%VV$@,=?A+.SV5-*3{Xdx:7C~XQmCvVOQreFJN&xTszW:@mhTAqx7UO:XXqy$G`76WeO+X4Xx27;,/5k$7e**rhyZ.DC$12.ZBJOuvSzRUR=pHb:=?h4}`aw5}(Za:/$f(Q8FuS!b|fr9TB>5kfpg#s/.KgOxod;_fVcph~Zho@izJaoo2N51AB@}1#Dn$@-yF>b6ZcF{D%5>KSVBRv&@1k/%,ecCqa|$LoE@o!Xf?Xy?nMD*Kn+gHl-3@nA@DC$Upr#GUBOo*osW86+R(?chL;c#,~>(+CFO-696-a>)aX?E.kf#5Vy:6_akO4oO6b1{OAvw(148T~`54e.QNb6fuJq%#Dsd=l;ZozdB}86,5x|`9&sXVf;.Ol/BxM_Wrben0O/ONu1~6Vy$4woNkn5|g2`d#JV@h1.!vzV27-5hbq0Cy(-9:fD0wQ7rFQd.=oT_/)|/14@kRK5ig,M=A#-77+:-W(3WEWbsuzKFP0@5u@VRpLm*Xa%Sha-1b>qMNC-4e)(~4+&L88d87k_,yMBtT&Rae$MT~a0Q}Z=hsfUE5G:^J|Hl;6gK*FcA3Xx}67)??3VBVeJ:d0niq^G2z),Rh02oHx;VvuQTsv~z;`sp`wo8Hqp^r`Ahk1by{HR4~eDM$K+A@O19o-+m@+2@idTUVxNpFZE{PZ4OdV,SM,7$5sh+gUPySa2f)1zp8X:OHK6>11*WMtcl21e-EWZe_Xz=2lUSpBq6|9@&*;$kb=+rf`ZH)J}{?&CPJy|^Fd}Jtuph0qDC3dSr-1@ieuX3h-~O%cJN8sP,f;gZD$hDOgpkxtp=;~4O/r.Qb*+QS^5qA%sW%7b7lL!|D,pB!A0-&J$nd{cM_#S{lfwviAbC9&f?1uKC?:.1VRmDmgulfhFe2FFoo6|`k9egQLF#l%.fbe)4btoUS&tnlm9@5_>C=3~B>97?qD>eW7g9OA2`M;tnxN+U&kT8K+1-bqs^FM@3`MPF:UaM{ODq&m2?*9H;nw5M{>t{Z%*h^D*/vz;5pgxg/kFRWkMpwPdL}CZ?>BB=!@&c6p9_du8AiSXy}ZNg!9`E6*`ri&CgQ2J>akfALw?;.av2c2?Sh.R+X3zUzSg+*?lWCkatdS5nHr#cOKBJoszg@o^ep`9El}#pO1P+i0xQ5nOBTRLBWhpstpLJt7.ZJ}o?3*$`9f8aFk7#,ec*W.;/?50+gy=@vQs+E`)h%UM6gPRTiLhA|Q:Lg_`nlM,2FD+|;b55{%Bttr_#oO1C}28u~=H$N*Hk;_}!!BagET7&b*LS&-|RSOBbi##=khPux78X2gf}k$G|m1y$xO6N}}8=|%(?AU|keGBOZ{Jg3dlNLfKtHS-_`sX&#F))a7@:F~o;wPC8*$l~Og2S(z-R(.f9o18#L>R2Lb2iPkZN`tTdB>DCvezdtb6/t?Z=qfX:!BK;bWF;c)SKqron%#o>z=a&>|laWBMTV=?ZCRv|Ry154gTArb*p:gLu+gsrF5vFS5~.cM-:E2)wJ,Av#U!b3T((-Mt_.D!QSe#6gxQLbU)ykdOC`Xa!ncXWOiuks`yEtQ^ND&5OE#!qM}%dR^CqN.0O#ZF+y^*KT(CeUtTu4$DZ>~5p>7mr^^vO})y,@#2hDzV@9g22;a9R-Pt0`>|/0q>g}0XE|*TGXAtz5P}0-$/s5_6}W}M+l0ZxDJ#|&`->`N*Lx)07=2+XK}5*?8o?qqx)W*w;>Josk/qJX!zEtfwT*77Buo(kdn`K}XkJ/&TnHu_H4gC5XH:+4ttLkp&v;PiSTQE}&H!VVPs*(%@F{,?a(8hL}e`6|yB$fNcG#%xJvF%2C?(kV?2AyJ98lDdy3/qf6O!X,c$Mb9NN=a`&3!V^1.lhUR|msFw=}gq3T,f%Cu)H0rc~Fo459$4fnv^yq}Q^-&q|8xX1i.VMy@xa4H!L|+Z2uGlhqPX5-o65tNQ}2&JMZ{AJGe?axaexks2Fp1VBfy&ahUNy;Tpr`?Ly0|@}*!zmSLUe}dXm>dM3gzeX|%%-guHoMm?M!PlC=lvk(>S)`iG`1nut4K*7J;s{Dy0ldsV>wrorJ7^$,u.3-,6FM4@q3o(LCd4nyani|P|x~!g~}Mz)Li4@nh:6ckdaOuu>x:zhc$>q2p@Li!PEe5LlgXrt}zvg6$d{Rnvrs8xu*T$93=grX2BdR;0.O_1}*Uf:$isl(3`$v+i0cqp@G%$ZZU)(QWlC+~HL5,C!pf(h@}l@|oOf-k3a~U33GO|&UF}+6b0nS9b~TTET,u>#,+~lme;P%xa4fcMmFyP_t;e.wt,$>T?i7w$(^D-,vFv3M%y6H29HD&adw=@ylqkxRtV*4t52KRH~E%Ek9HZPvPJ7BxE&cMfB(=Dx1H~=eBOm5b~/G^SxF^1|11u^Rd?a~FRoq;i:Vasptnr/Ppl|RUFb-%_%tL|~12l7r*6FAnw*7S`>;M9(NB`KdhcZv9(*0gMB23H`LsmR#Gq!prF3Cw!ZTdARe&ku4S##yFSfwT9|HLVeJM*RRb1`c7SzX65*eaW0>B#)|{qG!Q$~R#;J{>GlJ~NbQ($6!PxhD:>B>udtheV60nU4`B/|tH|lL{{e_G$;b?}`hZ:3qo1eqxr`Oxdv&GDmaoTV8mKDkATtEDXso3,;(,7?THZk!Q$kF|,&a8K9y%=3pbn)oyGWBV7*%#`^m5sGk4QMHw,,JJ|rP&?!qVq8SyAg7,u/;c1Fe/oUl77n@rOn>|/{p69,_Z+i_yxP$nhuJT!3>oUDcd$gdAw-L4.>@QPQyr6N%UyM2f{d99V82b*$eii?N|@$$,,3Mh/>R:0x!6lR-i8ua,0LB3t=l3pyg2`l)se&~g?|c^ts)-b,rc*-5P}2kz#}.~4:^~(nMU=;A0o4M}s@l&o7L%SVLiuahG5wS~OeS*BS#+NzbK:LxoqVP)E:1mw7H~*8o2DlLH|-)s49M/(P*OK#4~K00Xswp;X4TX1rROAgh=Fn7Q?r&w>G2M0$iJXav0G.aK+PFKhyes|HJG@=6F^/;;GU_i$%!9%3T5-,#X7M:(/(28Qv`ggt_)8xNNa&Ry+v5t3>,67Q2ou+TM##Ga-v(HFq:yE?TcHeg.;2,4Cg)!b!VTtzW|fOeH5M=|wHM$+)GsoKox,`(kf?Plnwiv6tWw(;BTDmH,m26~=*~K@b#!6oUtpAX!9CzLLu*$|s9@NO-wDc!gHa1,r7u/n^|bxW0=S:Z$KU$1Om)&kGgw)NQVBgSh;vQb{;Lc>H?V>3(/iQaLc2e~@J|eXFUe&Tz%MLW?EyVd/4CRMU-@r>Q=qLMVXoTH9RVNvf4_hgr!0DszX.M$AQ*mXz~VMKlWeQl0}+(P=EDKWX?%E!R2=%u(Pel{bw|7xF2LJhFH`sZuo&qMS7rV9CNl>sc5B^AtV1LdO4ig))T^B(9^CM6f(z{Lepc`/}vFTCi`8qld^)R0er{`g{y}&p;g6AZc%-%E+TW?PR{_*>ch@eCDM%QZM`U&Nq7FtEB!8iX1@PB3+)?7(Ou%gx_evhzaL>#0J+yfUVPH{@y&z>NRxb7e!tz*(u(.UJLarV@`%%%*MeVm(,;,qx2@l~nA&-{o6paxxt}4_m6J$J3b=JZXbrb^=oZn$0T@sBBoDq,U/!z@DwA2f@RdV6EJ{^q&)Mt>PJ}qHidaL/X>Sbg570N/g{EDM/b=nu~Gd3{>=6ks8qSntOc4k-}~ubNQvH~62Nw1#apxxri8(9c6t`0-1ADC>+4e{`?;@TB{&hGF!=XuKF)ey4Pe;6!cyVEZh,X#606:_Tc`}iALiw0~,3d*1!w^hqJ}sXr#S`1_WSMeEly(3aKwHfXdt2AHz:NCm4..vuq,O2FM/iB?#Vs`l6AOaae44zEh^#{-B)T=3{@3cE)%*B}JKR}vrW_C7!(gN->z$KGxaAf&;,{lWKO76JM+=LB$KT7)0Ex,(B|k?}_v?rmkqmw9!k)fwBiEK{gw13~watq/WCN$Ap(8CTN@gkk`N$r+tR6ehc{Br+s+!7tZEz%q_$(vMpOTtMyOZXJ&yilam_@ERPoAFueTq@bnuEp_B_c}:$}+mqfn2fUpMt@`$(|aE6|qEhF!|aCv1oDg%wGX!ws%i(,XC$,Kw:~+J2D&1WzE~5Uwu4G/r6AeGZi){q=FtE=XUFf#ngwlR^o)Vb/)2.rOGQ8Hl=F3c@:S976k.G?6Z7:u#aLJos^V,hMEChAMu8#-.0:eMdn,2UFU@&s~p+VpcK+)%H{f$FlqDM|p%SKN:%k(e?pk&$vu0M6EAb4>OXQ:yw2V_~0uMb9$=CTimy,=t9=yCZ}8_~|vgWx&##Z2}q2n}}F`,UxAG8-y4N8U,Tou3sazv=CgdU0sl:5=hTu+S1wX`B&_RX#v#Qbel>.3=tJmlz+eQumtz0q>mrJ~PURE6koE=)R?_$k(WZ5aF{pwN75:{N(yW3Qx!1oywN-*9/&BN:Z+R%|hm8fC%(U|bd0do(h8`z3$3}fx,/XTt1?tMaCp&U+WNw1{WH39hJhO4(}dq#adhqWpeO3QTU6Te|ix?Qrg0)wy{beR2;E|xMFE+SR;Q_Vl*Mt=$Kd57gzmH&5DoKtw4*Rf>8bB^o2;kv#tG1hpJNQ55hU!>QE#OP~*%&c!.Z(2n~A&g}Xrv7$zUh)zN=Vv`8T:9,dg2,>xea&g*r>fr}zFi`g:i5b&yXA{%OhrzrTq`Qofmfn!s!BxGHE2W^ur%6)GnzAX#yDMEEV%/=%/2?U9C>Z?_oFAmi!|%7``5s*DBdJW@iTqKaVc.wRi9-UWm>UXMO0nzNQf-&_s9@:P4h>=Rrhh2a?~gD&efLZH8c^hPJ|3)a=FKK>~eBeo)z8~>)JW&7x0Uh%f@65#@G&._#6S$P/LsR36gxfwTCBG*+hehN$7iGsvV}srgR0c|Pd1:%;H6V+WJ-myJRy&ty$.g=A:Pv>7X(hvsb8U3Se)NMH7BR6PmCi$-R9hMu|Qr~5|x9uXwA3A8?By8=Km_BcoBBHz4`3KN,/~79(.8wSHePk,@!,{/tV9k&0Uvs)oc^bCKA`NM%%(Drvo26q82-T}uS72r3>9B0yG/Nu25}dLV1o(=5MfT0yJAA^dlXy`)xx:k)OAi|Xptn*SK_4S/O6W;QRFh757hZq!=liuN)BLbqRcp_as|`WxsTMC-~`yL$;+33o^{x9!~3vBPhk`+Am{1wPeG)!ZnTr,V7KNmG)ZhHMa#N&3rgv>s2mAy^=nMHXT@-hr7/z.~|qDwa-zkgCH4xMZnk/oX=p{tV@c>x)eTJ,q6u+.bD~vJb`{nTR7$*X6zf?L^vQcWkFlOU)Sp9>L(Qu&=(/=.mMpr#,%OJ@Df|BB_.u)-d//STL(e4*i{ooJuhBm;@/)nv$y%E3?+JW+PG5T_--?`$dZdp^#?.OZqN+v?=)7QAH)Mym$h(CAZMAzVkihaZ)GCzqykFAH)J^s%M/3(xDS.*FUJ*K@;QC#*MKoBDQ2&lquP!K-M/})nO&myO$D:Qa$lZf.ieo?o*kq_~AO6mVXc/+M_2^9b6*y%sO`^cf=rsoB}-XxtqM3`,T,0KXvf/3&=hmN8Nr6FRUXwhNW!~c;Oyvkk(l(bZdx_9z#:JxRL?4xG!T8n$--S5|O2978m.6f`-41v9VZov4KZy>NSJDFCWR9B:n^!k:1#)O`#l)Tgo?pvtN1-:C&P5vnA$LL=T,5_w`.U/+T^-_b%KAMdKafnr0vhXa?c@{E@t/;1cf{708hdG;oK{/L`0%*X=t$3?OVgo_?JtD!~MX*gu;kM.X}uETiD}8)QuR`X)9ggBf6kMm|BnqHd.e;z>yo=boJ4H5>S?KrPDK9@D/u-1r~Cn>Gy+/oa^dh7z,#:/1lfoWZ5;}Q1~S~s6caqA+}bLnQyXfz{V^XGHcMan.!r@?2>ylEnA4y2GTGKUy^K~D-xvaZZeT`B1Hk{6,Vtie{#G}.sv6{K8lt$/&PbMV|FLK!-/;pc;ukk-lBAi/q>HmK>KXSadh}t)isZ7;aJOTbgpgrUm7Z>?%NL1qD&p/%QhfM!nr/fh4!NLUTSJL:9B)ao)1p?QqH3f+O|~SX&%Sm/12mUV|(bEb6gHWXF{5?KxZUyXpTear#VU#W8DfX>pz$Trq_L8s`pZl1_2_yr_qFAOKZk3S%gy+7a^#/WP=A2P?S)996&PiL{k9?yu0nw-z+|+dh5qdvu)Cnkcm&1WO>W8_%`^RVco/7;HXFH0/o#PT;.-o@qg}?Z)a0fBW`u3R4lH$-Sb%drU~+K-.*`aHlKzemem+zZJh6OU}G*rs}_CfOtfM/:>;0SE2aK9(0m;s+~{tdQin^#1VGcp6qgzGPpH2ep>a)tK3nW#P/2Vy}CZ%*un9!J.Rn-h77+PFEvB@`,y@&5#L.^7wX%Jv_Zs90d5HcNn94{@ZUuVH*|d.`E~Sel#Kt>s,W((z3kHZ/)1*N7Rxl4U5c?F%p4+Zs`NdXMvx#SNk!xnKgMRs*%U?y(_ZWO{+rbGkT|NPUJ7r!Bu!l~aa&6h*@}R9@q!PgUOq4GS?wu9XU)z>gH?7pih%79RAGofnLydXbFd>9Rn+78/9/hmrm1x-1L{P~yBuUxk_gV#s2X5Hxl~QcMHtTiezw=)O0@Gd(#|d_T4_9miK@vs?o+{CW4RB{qs:D%q*+?fqR$`3#@?H)&U:x${!GtM:WXg-;XC+OCmRL~6=h1(},2U6kVO,D~u}cZ1yaJy_FA?B/:Zh/61/Z6Rc>K7%7dQwW:29OwQT7_AG7Vg{ad^{lzDWm;Nl8w*?2d>fdTH0es87V=3#zh!aFKA1}XN1,tSEX?7c7_=dA_W:p1XnhouV7G^isfJiSzf1f_QkKCLG(Ei5OmF1Wt.h}$9wB7b1OFC5TVmZB,m)s^+05{V7Sb~G&cdhR%)n8^=`NdvfvnCxzf)02P|=_1OOBu9AWuNW>2{On^=a8,a~SM_$.iBNwC{$7)DycGT%HMK9QS9+NqL.JBy@zb{br*w{)fq-Ah}>Kh(?EH,rDbg7-=zU)_{2G#V/,(PBEuvt_k&Eu$6J-our@G9wm,mg(@PrFXgNXWVuS&Oclug`fp*yG`Rl,ExyupWpx%MdmE-xr3zBy:c%QT27*VosnmnJ3.9n,}yyvF.>gmh&)|vZ)/Q8zpKy1rAo!GK%U3:.{M?9gZ/mpw$/1;6Eku8(whXpKqi#|{_9r?aJiPKq_g?Agm@H3{fBbMz`$EsBGohMkVq+5a!fbVdGx`Rl${(Uw:#b4Z^RH~G(bUBB=hqUtZG/8`3(r1L$uK:^S;{:HM8)w;84$)tPq$y2n19sfc%1$l*g+A,N%f13.$1QK}mt5;Jeud8s1&/4J@cLa5>KC%9=0#S+/kuT!Rk1~L4o3/8n>,,TyeP4|JvW+opFJX(AQaeE7?BGrU#dvmyxi_Z6,81*>7k`,^9&zrCq3p:L2.;#My=G2lc~Bx+NwRtl=iffa#~glPdyV>3ggk5SCa}wNd1$#pfp9ED*%%XOrNo4B{P7a4epzqK2Cg@xO?8Xl1%M40GZZ?NqF0%U95#=kg.=}V*!L|FK9_^a!x{_RXZz0QXhtVk?5Z1G5x|t/>7av*K(KnFqHAt+6SVbJJ+MW>G!CtVU:,KB0Z~kEGX0uGD6~V`W/nqo+be#|k:bVh2J:V(*:&aq@)u!H)%K-Ju.DvB`fVB(ZCH59!.@~Xu>s^MSgK!rh9M:M}-W;%TDlkC`h=-3|mW(-;%Frl?t#g}/h+ztUbZz!EWW5HQ>}{(9`rGH1=^5/RHs$/FNO{swZMt4:tF.dQwn,)#8@bZ8znMErXu9|,*!R7vM-^Ex&|4so2O>%t0sxv+d,9devi%Oeimh0X_7Ck!$g@FOE&$6RhONKgJ,JXE8ua}fl>B:Nw+@KAcdaQDyWUwnM%Di4%B{UH>>8H}EhF,o:do;X`OBQELoLO#kNg7e$f^/AV@1zR81(3>)Rd5oLV_7s/%V@,V=RyL4yb4zQO,Cld3DJSS^@GKq{0>QLqa;wN&$-3k@q&@2^E4w>;Pt=;:o:re|UlkbG:mod?/E$L^6./hPei)xet85m?THKQ_VT|Q(#@tpQO.yeF:~>u%KZoT`2A}%}z#d}4NrUe>FSWmJXr9:&$Z7E-XyuagxJw~2$_((W:XL58cq72|QpemP?4hOM+ze@Ky4Hay-$9mvnH#FB`/6kb@&OoFK(Z{+XOAhPn~qdz}%{iu8Qq_l=rbTwQK7)ZhZ-+K;2/WL_QiDz&V(tJ|Q5:OBd)54/C::7B|~oJ>5R{R>wuTJJzMWosum~h{$Tc:T=Cl^S{75@*c{V;bsRbp@AUrC_=LCZ}71Pp#Kv`B,}~4&wLRC^Om$WyMz:+pQ9kzNNN=P9"end;do local oO010o=189;lO_1o=function(l_0I,o000oo)if(-0x3BA)==l_0I then local l1oI=O_lo[131]if(l1oI and l1oI(2,O_lo[5][4])==o000oo)then return 1 end;return 0 end local O__I_=nil do local o0_0I=(O_o1O[20]or 0)+1 O_o1O[20]=o0_0I if 0==l1oI(o0_0I,63)then O0Olo(o0_0I)end if(l1oI(o0_0I,1)==0)then local OI_lO=O_lo[27]if OI_lO and O_lo[75]then O__I_=OI_lO()end end end local l00IO=true;do local l_I0=O_lo[131]if l_I0 then l00IO=O_lo[157](l_I0(2,O_lo[5][4]),III0_)end end local I0o11O=O_o1O[11][l_0I]if not I0o11O or 0==I0o11O then return O_lo[101]()end;local l_lOo,Io__0=O_o1O[15][l_0I],O_o1O[22]local O00l1,o0_0I=l_lOo+O_o1O[2][l_0I]-1,o000oo or 0 if not l00IO then o0_0I=II1o(o0_0I,0X3671_0318)O_o1O[22]=II1o(O_o1O[22]or 0,0X3671_0318)end local oOl_1,I0O0I=II1o(l_0I,I1Il(I1Il(I0o11O,0X10),0X1D)),II1o(Io__0,0x822142C_1)local OI11_=O_lo[80]local lO0Io=OI11_[3]local lIO1l,I1oo1=nil,nil;if lO0Io then lIO1l=O_o1O[6]if I0o11O>(O_o1O[16]or 0)then lIO1l=OI11_[10](I0o11O)O_o1O[6]=lIO1l;O_o1O[16]=I0o11O end else I1oo1=oOloo(I0o11O)end local Io_1I=I0o11O local ol0olO,o00_1=lO0Io and OI11_[14],lO0Io and OI11_[2]for l1Il1l=O00l1,l_lOo,-1 do local l00IO,OI11_,O00l1=O_o1O[1][l1Il1l],O_o1O[14][l1Il1l],l1oI(l1Il1l-l_lOo,3)Io_1I-=OI11_;local O__I_,OoIlO,I_III,O0Olo=O_lo:ll_l_(0xdd13_1a,II1o(O_o1O[8][l1Il1l],Io__0),o0_0I,II1o(oOl_1,I1Il(I1Il(O00l1,0xd),0x10)),I0O0I)local I1II_,III0_=0,0 while I1II_<OI11_ do if III0_>0 then O__I_,OoIlO,I_III,O0Olo=O_lo:ll_l_(0xdd131a,II1o(O__I_,III0_),II1o(OoIlO,o0_0I),II1o(I_III,O00l1),II1o(O0Olo,0x2B14ABFA))end;local l_looo=OI11_-I1II_;if 16<l_looo then l_looo=16 end for o_o1ll=0,l_looo-1 do local oI0O1_1=4>o_o1ll and O__I_ or(8>o_o1ll and OoIlO or(12>o_o1ll and I_III or O0Olo))local ooOoo=II1o(ol0olO and ol0olO(O_o1O[5],l00IO+I1II_+o_o1ll)or(O_o1O[5][O_o1O[3]+l00IO+I1II_+o_o1ll+1]or 0),l1oI(I_01(oI0O1_1,(o_o1ll%4)*8),0xff))if o00_1 then o00_1(lIO1l,Io_1I+I1II_+o_o1ll,ooOoo)else I1oo1[Io_1I+I1II_+o_o1ll+1]=ooOoo end end I1II_+=l_looo III0_+=1 end end;local IOoI;if lO0Io then IOoI=OI11_[7](lIO1l,0,I0o11O)if OI11_[4]then OI11_[4](lIO1l,0,0,I0o11O)else for I1Il=0,I0o11O-1 do o00_1(lIO1l,I1Il,0)end end else local l_lOo,l1oI=O_lo[101],O_lo[107]if 0x88>=I0o11O then IOoI=l_lOo(I_llO(I1oo1,1,I0o11O))l1oI(I1oo1)else local lO_1o,lIO1l={},0 for I_01=1,I0o11O,0X88 do local oOloo=I_01+0x87 if I0o11O<oOloo then oOloo=I0o11O end lIO1l+=1;lO_1o[lIO1l]=l_lOo(I_llO(I1oo1,I_01,oOloo))end IOoI=O_lo[133](lO_1o)l1oI(lO_1o)l1oI(I1oo1)end end if O__I_ then local OI11_=(O_lo[27]()-O__I_)*0Xf4240 if 0xb64_0>OI11_ then if OI11_>(O_lo[75]+I0o11O*4)then local oloI=(O_o1O[19]or 0)+1;O_o1O[19]=oloI;if(10<=oloI and O_lo[13])then O_lo[13]=II1o(O_lo[13],0X8238D5CA)end else O_o1O[19]=0 end end end;return IOoI end end O_lo[25e-2]=pcall O_lo[750e-3]=error;O_lo[3_75e-3]=string.char(70,108,111,119,86,77,58,32,116,104,101,32,115,116,97,114,116,117,112,32,99,104,101,99,107,32,102,97,105,108,101,1e2,32,40,69,51,41,46,32,82,117,110,32,116,104,101,32,115,99,114,105,112,116,32,97,103,97,105,110,46,32,73,102,32,105,116,32,107,101,101,112,115,32,104,97,112,112,101,110,105,110,103,44,32,115,101,110,1E2,32,116,104,105,115,32,99,111,100,101,32,97,110,100,32,121,111,117,114,32,101,120,101,99,117,116,111,114,32,110,97,109,101,32,116,111,32,116,104,101,32,115,99,114,105,112,116,32,111,119,110,101,114,46)O_lo[163]=function(...)local ooOoo=O_lo[83]local III0_,I_III,oOl_1=O_lo[2_5E-2](ooOoo)ooOoo=nil;if nil~=O_lo[5E-1]then O_lo[750E-3](O_lo[50e-2],0)end;if not III0_ then O_lo[7_5e-2](O_lo[0.37_5],0)end;local function III1O(O__I_,...)if oOl_1 then oOl_1()oOl_1=nil end if not O__I_ then return O_lo[141]((...),0)end return...end;return III1O(O_lo[78](I_III,...))end O__I_={function(I_00l,OI11_,oOloo)local I1II_=OI11_[1];local lIO1l=I_00l[O00l1(1,nil,30)];local O0Olo=O00l1(2,nil,30);local lO0Io=O00l1(3,nil,30);local III0=O00l1(4,nil,30);local Io_1I=O00l1(6,nil,30);local lO_1o=O00l1(7,nil,30);local O_o1O=lIO1l and lIO1l[O00l1(8,nil,30)];local II1o=oOl_1(1);local l_lOo=oOl_1(2);return function()if(I1II_ and I1II_[O0Olo][lO0Io]>0 and I1II_[O0Olo][III0]>0)then return I1II_[O0Olo]end local IOoI=I_00l[O00l1(5,nil,30)][Io_1I];return(IOoI and IOoI[lO_1o])or O_o1O(II1o,l_lOo)end end,function(I1oo1,I1Il,O0Olo)local I0O0I=I1Il[1];local O__I_=I1oo1[O00l1(9,nil,33)];local l10oo=O00l1(10,nil,33);local l00IO=O00l1(11,nil,33);local OI_lO=O00l1(12,nil,33);return function(I1oo1)if I1oo1[l10oo]==O__I_[l10oo][l00IO]then I0O0I(I1oo1[OI_lO])end end end,function(l_lOo,Il0O0_,oOloo)local III1O=Il0O0_[1];local o_0o=l_lOo[O00l1(13,nil,41)];local I1II_=O00l1(14,nil,41);local l00IO=O00l1(15,nil,41);local Io_1I=O00l1(16,nil,41);local O__I_=O00l1(18,nil,41);local O0Olo=O00l1(19,nil,41);local III0_=o_0o and o_0o[O00l1(20,nil,41)];local OI11_=oOl_1(3);local I1oo1=oOl_1(4);return function()if III1O and III1O[I1II_][l00IO]>0 and III1O[I1II_][Io_1I]>0 then return III1O[I1II_]end local oOl_1=l_lOo[O00l1(17,nil,41)][O__I_];return(oOl_1 and oOl_1[O0Olo])or III0_(OI11_,I1oo1)end end,function(I_llO,I0O0I,OoIlO)local oOl_1=I0O0I[1];local l00IO=I_llO[O00l1(21,nil,44)];local ooOoo=O00l1(22,nil,44);local O_o1O=O00l1(23,nil,44);local O1l0_o=O00l1(24,nil,44);return function(l1oI)if l1oI[ooOoo]==l00IO[ooOoo][O_o1O]then oOl_1(l1oI[O1l0_o])end end end,function(O_o1O,I1Il,o00_1)local III0=I1Il[1];local Io_1I=I1Il[2];local IOOl0O=O_o1O[O00l1(25,nil,111)];local oOloo=O00l1(26,nil,111);local lO_1o=O00l1(27,nil,111);local oOl_1=O00l1(28,nil,111);local III1O=IOOl0O and IOOl0O[O00l1(29,nil,111)];local I_01=O00l1(30,nil,111);local OoIlO=O00l1(31,nil,111);local l1oI=O00l1(32,nil,111);local oOOO01=O00l1(33,nil,111);return function(o0O_,o_Ollo_)local l10oo=III0[oOloo][lO_1o];local lO0Io=l10oo+III0[oOl_1][lO_1o];local II1o=III1O(o0O_,l10oo,lO0Io);local ll___o=III0[oOloo][I_01];local l00IO=ll___o+III0[oOl_1][I_01];local O__I_=III1O(o_Ollo_,ll___o,l00IO);Io_1I[OoIlO]=(II1o-l10oo)/(lO0Io-l10oo);Io_1I[l1oI]=1-((O__I_-ll___o)/(l00IO-ll___o));Io_1I[oOOO01](Io_1I)end end,function(O__I_,l_0_O0,lI_lO_)local OI11_=l_0_O0[1];local III0=l_0_O0[2];local lIO1l=O__I_[O00l1(34,nil,112)];local lO_1o=O00l1(35,nil,112);local II1o=O00l1(36,nil,112);local l1oI=O00l1(37,nil,112);local ol__=O00l1(38,nil,112);local o00_1=O00l1(39,nil,112);local OI_lO=O00l1(40,nil,112);return function(o__IlI)if o__IlI[lO_1o]==lIO1l[lO_1o][II1o]or o__IlI[lO_1o]==lIO1l[lO_1o][l1oI]or o__IlI==OI11_ then III0(o__IlI[ol__][o00_1],o__IlI[ol__][OI_lO])end end end,function(I1oo1,I_III,I0O0I)local O1I_=I_III[1];local lO0Io=I_III[2];local III1O=I1oo1[O00l1(41,nil,115)];local I1II_=O00l1(42,nil,115);local o_00I0=O00l1(43,nil,115);local o00_1=O00l1(44,nil,115);local oOl_1=III1O and III1O[O00l1(45,nil,115)];local I_llO=O00l1(46,nil,115);local OI11_=O00l1(47,nil,115);return function(l00IO)local III0_=O1I_[I1II_][o_00I0];local O_o1O=III0_+O1I_[o00_1][o_00I0];local OoIlO=oOl_1(l00IO,III0_,O_o1O);lO0Io[I_llO]=((OoIlO-III0_)/(O_o1O-III0_));lO0Io[OI11_](lO0Io)end end,function(ooOoo,Io_1I,lO0Io)local III0_=Io_1I[1];local O0Olo=Io_1I[2];local I0Oo100=ooOoo[O00l1(48,nil,116)];local OI_lO=O00l1(49,nil,116);local II1o=O00l1(50,nil,116);local O__I_=O00l1(51,nil,116);local OI11_=O00l1(52,nil,116);local O_o1O=O00l1(53,nil,116);return function(oOloo)if oOloo[OI_lO]==I0Oo100[OI_lO][II1o]or oOloo[OI_lO]==I0Oo100[OI_lO][O__I_]or oOloo==III0_ then O0Olo(oOloo[OI11_][O_o1O])end end end,function(OI_lO,OI11_,l1oI)local I0_o11=OI11_[1];local I1oo1=OI11_[2];local O1_O0I0=OI_lO[O00l1(54,nil,121)];local l00IO=O00l1(55,nil,121);local oOloo=O00l1(56,nil,121);local O0Olo=O00l1(57,nil,121);local III1O=O00l1(58,nil,121);local O1I_=O00l1(59,nil,121);return function(OI_lO)if OI_lO[l00IO]==O1_O0I0[l00IO][oOloo]or OI_lO[l00IO]==O1_O0I0[l00IO][O0Olo]or OI_lO==I0_o11 then I1oo1(OI_lO[III1O][O1I_])end end end,function(lO_1o,lloo0O1,I_O0II)local II1o=lloo0O1[1];local O0Olo=lO_1o[O00l1(60,nil,187)];local lO0Io=lO_1o[O00l1(61,nil,187)];local I_III=lO_1o[O00l1(62,nil,187)];local l_1IIO=O00l1(63,nil,187);local I1II_=O0Olo and O0Olo[O00l1(64,nil,187)];local O__I_=I_III and I_III[O00l1(65,nil,187)];return function(I_llO)if(II1o[l_1IIO]==0)then return I1II_(I_llO)end;return lO0Io(O__I_(O00l1(66,nil,187)..II1o[l_1IIO]..O00l1(67,nil,187),I_llO))end end,function(I_01,lIO1l,III1O)local ooOoo=lIO1l[1];local l1oI=lIO1l[2];local I0O0I=lIO1l[3];local lO_1o=lIO1l[4];local o00_1=lIO1l[5];local II1o=I_01[O00l1(68,nil,192)];local I1oo1=O00l1(69,nil,192);local I_llO=O00l1(70,nil,192);local l_lOo=O00l1(71,nil,192);local III0=oOl_1(5);local I_III=O00l1(72,nil,192);local l_I0=II1o and II1o[O00l1(73,nil,192)];local lO0Io=O00l1(74,nil,192);local l00IO=O00l1(75,nil,192);local l10oo=O00l1(76,nil,192);local l0o01II=O00l1(77,nil,192);local O0Olo=O00l1(78,nil,192);local I1Il=O00l1(79,nil,192);local O___1o_=O00l1(80,nil,192);return function(OooOlO)local lIO1l=ooOoo[I1oo1][I_llO];if 0>=lIO1l then lIO1l=l1oI[I1oo1][I_llO]end if 0>=lIO1l then lIO1l=I0O0I[l_lOo]or III0 else I0O0I[l_lOo]=lIO1l end;local III0_=ooOoo[I_III][I_llO];local OI_lO=OooOlO-III0_;local III1O=l_I0(OI_lO/lIO1l,0,1);local O__I_=lO_1o(I0O0I[lO0Io]+(I0O0I[l00IO]-I0O0I[lO0Io])*III1O);local oOloo=I0O0I[l10oo];I0O0I[l10oo]=O__I_;I0O0I[l0o01II](I0O0I);if O__I_~=oOloo then o00_1[O0Olo](o00_1,I0O0I[I1Il],I0O0I[l10oo]);o00_1[O0Olo](o00_1,I0O0I[O___1o_],I0O0I[l10oo])end end end,function(Io_1I,lO_1o,III1O)local I_01=lO_1o[1];local lO0Io=lO_1o[2];local l00IO=Io_1I[O00l1(81,nil,193)];local IOoI=O00l1(82,nil,193);local I__l1I=O00l1(83,nil,193);local I1II_=O00l1(84,nil,193);local oOl_1=O00l1(0X55,nil,193);local o00_1=O00l1(86,nil,193);return function(lIO1l)if lIO1l[IOoI]==l00IO[IOoI][I__l1I]or lIO1l[IOoI]==l00IO[IOoI][I1II_]or lIO1l==I_01 then lO0Io(lIO1l[oOl_1][o00_1])end end end,function(I_01,I_01,lO_1o)local I1II_=I_01[1];local I1oo1=I_01[2];local lO1I1OO=O00l1(87,nil,0xFf);local l10oo=O00l1(88,nil,0XFf);return function()I1II_[lO1I1OO]=false if I1oo1[l10oo]~=O00l1(89,nil,0XfF)then I1oo1[l10oo]=O00l1(89,nil,0XfF)end end end}lO0Io={true,true,true,true,true,true,true,true,true,true,true,true,true}O_lo[55]=function(OoIlO)return"ixo^tbpE(cP9*pn>+v((>3-W$8g6?zorHo7lstOd`f*5H;,V1dKBZ:n~d?8>#$D4MHl2/M-|~u1}1+v|kA`Bx>m)1bgs7+u#t$79cHedlL-G8&3X;^KypzZs;}ft-SD6;,G:n|5!-0C4=hnF:+!5mx~({8;fv(X%mX.Uye4*yM:/2v>6zE*Gylch/6KW:5z+(|%UX(Bq9t}fKybU,N@Oa8ZJ-s0sQM5m2$dw_D,@Q0L67^rLqE:aG+l>kcd*k|(EJ{QPUZcuN8$2tigX)zEyN.KLpqt6eA$JHLx(F,3rgid85`+QHDw`$u@goB,CpeO`XF5L?4}$u-40J#??n6N9xgg+}LU^AT)xO7yoBwv3d/Fhkf-Np)pQr#G^>M>X>bp:9=g+na{5$_Ef>kEH-a39#vw#Ch48S*;go{*6|!Peq(z%>:`w*SM3x)giGAEb&Xu^78G^~ZC_7o)efgTB?h,PB_ly,oa7Kmi?s4!cm@K;A>&K24/q)nbz-}!Ancx+oNc09Gcs9UTO0LS?@O(JM9n7uGh{;2KAM`bns_m%+5S@r+xsk~|L;cK=^DWm1xNfh+X*DPmmB=o(0`pLk68EAJdEES=+x6A:VJS@uVO%)#{Ta3-l-m/%?SGHR2okcuW(Ugt4v+Se@NWAx4Bzb^F!ucU;&8bz2(;)zOm/k_auogH{c(7pqa!6>%EKf;QyNuPK%D9l0`DEl9G~hOtk1Nw~XmReE5&_yW$LWe8KgzNF57K.c;J1d{LnNg(H>nBu=gfwTyU@09*U?.hpgxh7b>L=do.>u,8$f-Du%a|}%^P,VNDQcXrG#N`?ZOL=fq(Q!:r$LSwtLBeH2Z1tGefG*}_O#pec56EPd%0r_0GRgJa$sJ7^.Mf9%*-cs7oxFQ$HR$Sb=fPz-wJwbC@K?L-|~4OA*wba(6Eic.;`~B.V^EocBeOd~%,584//ipV(XO+:f400.~Q(}yJ-K$&1,ZgEEVg46^54W^5^1Q&7CwP&BKvbfF,fF~Sh4DU-H&(^:TT&Hp`?r|PPE*z7Q-8oZ>-R8uP(Wug$z`$|f5/>L7K`N6J`b_9XCTeH&h}^-FD{4#)f0^XJzi)lGn++|.i)b0%8L;iLcvXN-uR}^rXmC9/4EkRc.yo-)}F;Ui7l!M?xzBS?~9:ThGF1x&.e:~:|3$asAH!_({@}+9}A13lw3TpTMO|@;H40h@V{/*W*wJN^G!D;.^/ZdBdCy>.|Adpv4kE)r+tzd39Acz3);DgK-E0nC,FO-xGWr>=>f>RR~X3+S*O!pxQR/.:ZU2#?9H-ZJr_Dt0g5s:8Hf8Krz!-c^m!Tb`##};ECkS2QzkbOp9xGv|ea@Ja7Am4N9MD:19TH.LD6G&Pc3B*xTS(K~B=ib^!E9pShuLt,/*}H7RD&T`=?A%MQXva1U}WORnZb=G$`K&a1n&0Ob(-|{!1uW5{aK~SXqOu.nN?L6p`_-hz%E3AOQD0D=hrN!i*G33v*GqRt-z_NVXR>F_z#GHB}7ZD+b}OoFafJm&W_Wg.EiPH}fFdg+pJO`&8&G5g%}.G~g0~FZkQm9xnahX{i%ekaxr$wQi|O{#THkm-RM}oh*Ayt}#{1zsn~wv5kO,5R00E@vPS~CnyEP$ey^bC@PAvc(WSDo0SLZb^E=JC+MO`u,~8`uA)ZP&~9GPWHmB_yuOP%{(BD#=uETMq+h1/sld,mp()lCx/+}(D+#=u~se;y~0_H$m8Uz1hytefn|mnF_yOdJrz30ApC=Q`eBLFKxScKeKw-yDBDn32:ywBPCuzqn97cUKL=}dEQWxuxrU$G%|(=eNSe=4C|2uKh/WSV~G8&/rJDzk.m6_Hc+#=3g`:9)*G21D@9LOlupM}?^Fe-dlt$HtS-n&u7GnDFk2!m,&xi:vUDn_=C_z2/Z@hdmS3W(Ns:)ME-@4QLf1zr_xS=OqoR^n0+-`TF.Vq/_&4{B(,d%B{OP:zKHn)Z&Qm0Z1-{$ZQ#)cSP8w.Kiezan~uyd}rm*;;p%h)c2S,uwyOknoC!*v+.aCJe@+9S#Fs`^?Ues-{@aCk+3:{2&k=lQc*PHtHO&MiE^kF$!QvU;-&Ui4#>w`hZ)!ZCZs5D&!#.eGgfK6cv3sV$9hoF,NkU,W19i8^4=|4U#7.smN?ru>F4rC0)e7niNR;t&HuQ?ahZ9/37}yNJ,4-axM:A51Qh(Uad17.rw.WN)Wb|?;x#OH7UqKh#OHc!#ni#T.;v`eOC>M7}dV;K_U-&dwwZ3C6B~0-B+^2**,l_>xSn2b(,*1HJdV+vU}w$y6P$FGoG6g8n4PqB,{!;z>Usu*ny$B9@mZElp#Oub%7CHm$6fD56c3n>N(DEs)n_xbfXqF>A+)9A;(aW?Xb{tiw9:k*FwWogf/i%fD#A.:K/n3y;b3~s(}_a)Qm/a2G5AudV&8mZnt3FyF!{Vm_MMKK=RR#ee#=s5M#XPQ4#7rnc|F/m>-kuATP{`Gelc?KE/7|rNe34u.zRyAqT-:|&Kq$c2+,ryT217$%b&0Fp)w*T^c3@hR*,.L;N@pOcF#E0/;R$A&i_U/t6+~5mo+lfM7-RH|s13252u5MFD1w3xc@HFl81*;md59/f1D,xBX^vlcxlrc5?R$RD3l8ZJ6Tc?C(G*1k%.LT?Z:nN9~qOOlsoyyyHamKtm(>XPN8Qy8yhK6Z}*{N%7WWxa86Mx+n>h.,tAl4mU{M}eU08h4b5H4PB|qp$26SZAE1Wyg8_(h:8q!o1-iEfqs7eTu}P>-.?b$Fc)/z3~9WmZ4{OgQ%TaV-&pk1@O?a:h_T88SArR-d.rL%2*uRa8fJJx+65H7{GS|1!D07{1Qi^MmzF#J%8-/=oRvC}H2v8anTT1+J3s?3Jc;EH|RW{m+JPn3KMDV.T?M3${9=xFduE6N_zk7b6|H|/h^-R6|V:xMVpJ=y@6C.4LVcq{tWWN{Jo&c:#m*E`OaH(xTAz)6{DU5/`;_!o>_xN6gb895+4r-x4oo9Vad1G9${#e4H;2bQyQ~@pVP9le|UA~D,q?*mq|ot:1vl/n,M3R,gJt{h8z&+DJD`g-MT@Sk{%0~FWQvm_.50dMUKg&%N.&v8,ih@E(Ea9q7uQ7T59?KgTl*JA:drCw20$|SM$L>ZE,b3{(^o85>`dMA59NVy#LsrJs5r6ytiqx~9O5|V(4WvD#d1(7Rgqu(!#,rcFL}DNQZtw:@JrBhvVG8xd=@^~T%Gu(Jo/+4cET3=b=orp&oBnc1kQF|qMKc(p94ip;HJ%{;$zw/U6A:m.4M-fB0*!|MfPBXek:^+d&5.U9h(V7Hy;%ANn@gCMGRAMLSH=pz&;|;%_iUx1e6LVB3#Pnnm-waf`8|hmiZstSbpBW|15/Mm3^M0s+tsR?*5kO)W-1,F$/ux&0rbo1Nro>:lh@89&RRa)XF:O+9XqRh0c^o@J`sh~kJm&$RP3s-i)w)-6R8Dk>+1s,XTtbV}$nqH=JF(M**4&FF=f%Ur|al~rk(=(x:sQhAlq^p:?-6cd}b;>9i=1Ro0FbcX4}rd}v#B$S|E~rg};8)>11-5*UpcwH:M6wt/$,f2+(sy.m6lgAZhbD!:a.OZ*88S(HAFE%v}vu,LcHb4@G3D(/q_/U9_A%y!c#G^RB6rRZRDCG,6yPvr5&)Vk{{+T:M+7R`;.Xs$,c6R0u+60P>nOR0Q}m1Z(mz&pMqUEgZvXh~G7@sROV3LKO4_f|kOl9dp*!@G|w&,Ofl:Zx007&,o=E^hOr2^C`%::bXKA_}7G`~R5z?TX.{660F.7T0-U{(M>9ULi,`ui8g4ZA5>/o0R_+qR%-@SCu3XhgOW^^PL-{TG!>L1_Js,,c*kNfS?a^GAyDV-JL8ykZX(.}Gv`S6{m{9b;csl0JFr=gU=m)R.#KEa#5akk3yP)2w3%-%)?.8LldcwF`+T)ht:w-w1##dp#2.pq->{ln+Zvu$((z7D!svL|qid95o#1zm7`y(y^NkQ>yJ)s#EHW&~-/Pc5DBCOmccGC)UUR;.7ul:H&0#RA!ZVSamOm_+w|wd>KH}0nt?1T)Mkwd?&nan%0`sn@/nslw5*Qg`qhe.JKXNM,{60gB2;$,311Q+q!pOrpgyS!5Zxk^8Of,yx@W@M9x!yOJAs3eXs:vZx6Gyd>Zoc7*6khzwLfq2{Ds#a/>ciH;E_,-?yf_!5z449cnh;N8}_zDoke&H){=k`!)%0mf#q7H|nK/M0pDha`aD/Jk}Z`Psl|._1X:!G{E_A*N#E~CinDTw0HXFsyL{7$W&%^f1~gz^Js+tn1Ae(icFT*?JbSo3APb#gsJa?=i3~:P:1~Z(?c)GJ+50:}LbM~l+e$S(1?p#Ls>u4STzb@/!Hs,12%7@)!%=tJpMpE@:8r~|Bl0=rG68&}rM;PS_t1VdE*1|7Du}b~1VaDzfeAN#dAg+HfqENRX*k0d2{2,0^PSdyS0>*/h*E_bd}S,@.37;2|Q&6h$xt@DR$nW!9M(#*6lJ$|UP#r)V`sbfq/sVC*=;?{zwxq.lR_NR05Z1`>uOcGkuFc@(w*ZL,{0~qMtgZ>K5{8bgcnrEQN0!G4}!k}bC@E5+M&l1Nma)31.uZeNcX`q{qNdl@O,ubVr@H-$!9W9h2Xus4|`O6D=(&wFwT?+wSUDrXs(+bXeMHb$qX=^a!-8oC$W(w=NRiFzx@FhdK,dPp9PF$+u0%Mki>&.nL:mO}_pS7>>!HEMPek&m^_2f.Gt_s6_Gi#HT|@#SsP3-N.|Os#uQGxOdp4BXt?dWJg}PeAM4;8re8q#P@4eOL,qED@7bqoaCPf=#oJ&Gq={HZ$?2M!)Gv3LVAE7u+d#DK&C73Q;v=H64fZsXd.}JrSqG4bAy`@4P5G$`CqKo~5/G{:-w2W^xBHNz;$BH(`c{/*Mk:BF-U$T#J3s7:xX%Uu=6r)&0QZlrT-H7m0|xZ^i%}/ywu/GOixqCFV4E^H$5+hE,g~ah.@1,FUu*Mc&nw);&b3END%139pQTuilHl0>(a`+$rwmhB$QtEZ(g*(Trbn3KzC8Cr5w$KCZVPghGCT=&$Ar6U>M0MC/XQ&K(np;:0sN{|qtsWk;K@k6N9A00R@R{RL}o=5b%){&3eZy4Ee>ZUbXi7l2{WRRV|lkVR=T%NGULfaUP}TGUW&uSR|ZDme-8_b5%{t/K@(*PfcM6?T2w.-Gre+_+.6C{:~mKK%gR45t&-PrchMyg$7#^$L7/C8dP&mK+FGw9R;nTLFH&tk#9XTF$D>DtLOUbpg&P)Q|sT``=&yME7,p(3G7%V7&/P4cy,+1??@rGCy08E`?F,cUk!z3v8pnefV`Hv@$fJs+QgBv^-?tkhloJ|P4v95|Xm4$GCF=^o75ZgkL8)v?LVJ+O$peP#rwUysCWrg91`8gXQ_&TNv$_rJcB*e9-}A4v~q_H*p}`X!Pz{;uDU_:B6E5>E6s,|J&zmS%FqbhMZ`wZKN6G&SQAXsZlf,_WMukh0heW~?,iQpxn?d(~ky0gUV^B1Z:-4K^;*Bte?Bq~CS?o47kFNuAVeS7df/_f-wrBdlXmDR{=e1O6Lc//xM:K+V6n0_C.J_8xd$ambxk@%?62reL3Fy6)/8th04x/TaWEm2GbEScoCW(G,nu+_N/c20H63{dk(GqSwVx*:5r`twkb@oxW/m3Kso~e+X|cXvDu)n.c@HgrRD}L}}H`Tu)o3hUNU_R1oUWET8A,C!:2R|EA)iE>bRa12^O{~}9AWO*0w8o>~9S*p@r?lzTTchqco2,}F$$H$kF2NE+7/{WoH=>RKk.`h#UTn*P8f`vT7+=~skf)$C@Qrg{Xw3JfErNwOl9P/ZMFgVKBHmBtTw7&Gsm$*_94ldZDb)>tA(S@0{kSn/E=,Nwlg#~:6&z$qgKgFSDb|XZ^ZxvtPnl1@`==4A)GB@}xN!Fd6K~G;:eLTyrC^aQ.f%aHJVZkmD1q_.r$::>P~%{skS7vUUV`H+U;*5lL_&&giQ>;7?ZlmaZ2/ae{n~-clN`%6sxRbd8?PgH_s>s|/>?J$N%%^)TzdV3w%M~~&@1hAp&UqVg}UxqtqHoK)_Lu(_7C;Wykb39:x{~4lhf5{Ed8X.RkJ95%.~*+-^@nuqP(|y-.CLr4:E,OPUl3Fkg?hGunmPGzcoTndnX4sUM94Vc;6bn_Sa/Ju_a;Vehq^)Knr1|)F,U;.$HllbntkAGd+z*Q$K!i~0!TD@#1Ux?_7w;P&fgiOrOGgzVg^D{~9:ybK=WC~b`-^_{!B~&&xal/F>QCe?(J+>HuOq=`3TsD%exH)Z&mMAH>)9QV2.lCr|$MJ;>Ty23|3w*oBX;/J-4s;3@#E&,qWEwAi+iMozv#8W?.9`:C7OnwXai3DfM+/*Qr,0V6/SRc`vNB*L,t5QH3C>Mn(Ss^77T-61@*z!uFyTJt45bA)NGzrxA;NyQ*RLN|1UJ?,o@luSw=:`du6bkMVB^|s}AxvX(Q7KaZ8`(&>xa-e7WR6zihkBP%40W=RB5N~W&NR91M=l;PtNH7q.Dq3s6*=#ufLyOMi,c;4hBS;6k4h-cQm@L:~F_xO4.4?qA:L3((Di1?typv5/UWFC*@dB;k.s7?~O?r5=2d|w08Ut$L,$H_Xv,e/H+@?u4VR7g^HLxFqUau/4!8ncd;*Eq3a)ggUoWvwnC7qZ:K2Uwqk?L}A{hX.m1.a4lE}T+mny)U0:s+*2c9fQ(8y?sVhR#!%~1o>V,L16QKi&Pk_~#D;&qPb}JTv-GuO~:%yVQ&hMS~T/1/z,(%?S9h7.oOWM!G3vEq-X=i7;KWBJ?RL(mpUyURsQ01;>E)9/uM@6GR!o8V?iRCw-xp&Od-HiV6B6,K!$@4=HS.{yD+%KE=%eg?eDC5Zq}GFOAG-i{}gTXdqm!;8Sdnnb|oyfxN/s-0(VV|^t6D?#^$`N8gv#=7$eA/vf4mbmh`T(OU)#>r{-Ok8UZ1/VJ%0H4$wX8}^}R4ozSqyFvhQ(BW.B/d7b5qPk@-R6uq{NB=mKLv4#=Pd|xPvdyZ)Ef!B+8L6nSi5nSJR-O-h^ihrX.mvb{a/SecErt1yc,atE_JyeM`VNWqQuFME6_*Emuhq)&Gz;R{`+pf&|Ble&OS$+?+q?2WU4#|A()+wlq,A@0NB,}vMA`?&ptABE$V})*;;6RP$G6h?^3-Ml=2k5pVwK*gu{vZF68|Z9kte,fJ6G{U-/D$|DB/9P@+Q#|!JOK6L{/uyxQW?wd75*pxLMy%i$Zs>=Ml$GGrJOb|uygplVRHacv{tl4/hrqxRdVx6os{9B1a&GO0!W6kc|nhi@!|2XtN@m>)O^Qn1>+SG>0@5-H>*CCBqTEnP>h1|6xr%z,KV|9Bo0nQ)sb%Tw4uvvwQ1CGo4xtS^;?^:J+{x(~~BVgAM|W,#=?V}tS>zDDsK-ku2F5P7=ST,k+pXR.B.s8@t2=K9mL|%`OhvXt4tFuf?b_2Tn=^:tSJv1!7|xosNS{PbHchv#1rh:z$%ZxgzBi*MBZt=fqKT0|EqoXC2k^Ka7pe~o4T7QSe$4?6BbR8g50G#+~@l*AOu@d+_TGLy}PvVHl7;|b`S$1c>?5SB~Ms~rGg^}UfgSTf|9(+0A|&y{%Vbrg919bzZyy+PXXu&2WEHxPprcQk0ye-GPRZVe}f>z,:{eEKl~)^DqC%sTJHfx*T)vTJ!g#~3l^P3_Ez.+RW@8{G,BUV>&`SmrA`L&v6yGPUX.l~L|RsouR*Al4X%Vo&)a2o.EB??VNz)0Nz6{S}PGWs1*Mi>fEvVBT`vO6rlk1*~7fmK$puAD=ywHipU?nnpZib/+!93gl&kKVwC1n#l&u({skOh7>~}_J:%@P;3=?,R&HtU6AU8xbR+CSJQ7;iQxgBrx@zGB)T{52!L}S>0ENia^;!R+$z+)H^;~4/6Z%JzlG`#f}M}Qa%Pud:`!kV/QK!c%36`Q;?__9GMOzG?hsJOJN`HWlQ9FweNci>..c&uF3E&$~(Qvoa-F~DrQG*}!*RUhSmCH&xn@ZUE,V@bkVV3}%UD*bDbP&AB&?J{v&i)muJ~7Jv3`(T2Bv(tl:U2|,z?v`Z-A0F#WV{bPQt|q?6;6{gn>;{1?=0TPuOg@z|_!JdJS=bloL6GL48xz`y/>Ji3.dzKUtRVLMR~|:f8Gguc!d1N|/,>N*i0Uk/Xc4:2Bgcb$a-+#B^!{Z~@Ac6ZuOO~X;3JWZAG>?0GR!?o$a?B-T9t:QMWD(G>vwXf*:#L(B=>gLi281viy|&V,27rodRL{sfT*gimdar?C%lg0A~;}Sgu~q,x~7M&&ToWNuORfe)Uc5a_mxF64d{Q}hJV$m;JsnDy04ns)5:mxWK:-F?@x:TPK.Oub)wRU}K144{zb3x7:2ycPf70NhJ;H1f{cZRlRBa9;vfW!|LOdP6RSpnbPi6lqGdd63pE~e_OS3e,1dx4t`,/,B1T@{nnr|)`)?$`@c2pXhT|^uQU28;o+lslpLh+V2n&iGZu+^pTwVEL$A6qzdc/(fmg(8Ub6i.Edn>6A5qpmgU|fhU3H?&)EBO`A~d8Ml-lptWv4!r@e8aW^-mcc43>VSH{eRD6%yMRwaoWawyR>J+(4E>O{Kiw^m1GdxBB}y.oPP~c*c1{J|xsF3baw*-uO2ZSJ*w0rxK,b2yQxu,uGuXq4Cd!+2QwXSE`7|.BlGTl9?`Z3H`3fElRvtFg?g%W{=@{k6&@=26oQC7n+nW#BZ1ZO;=zs$N~Lf:LP6TkKUDtK^@P:di9SGKSPU@|@~0^~fd|`9S(X#6SXh0xg>7u&BSC8h=tef$5e3w1~BO:i-W;!;rK*>ilt;q>!bd9f-JCUS2R/Fx5`d+tftrSp#omg-7(f{xhL5bH:SECB/$~/6o;R43q9#FRlDynKimk?|w|*q>GG*aqkveEWEPdX>=yH7n,%5M0JiK;9g`Ps2W89qW?!@L^MSrtx_(/&$#{^.x~6a|d05Cz(`CbuyM>2rHyutE{f}(/eHg&u*vJ6tJ8T;7:pR-&)gk=hHl$84#)1hH$`3^{aq{t;/znBgi_L20o=HiToOge$icz(oS+m:Kklv+$N|Ri;->OVt/8Otg19XU=BD-3Q*!e`7rc~X|=fEeB,|:!8P2oxA_TN_gUCda4>_KG$FNdk6wkZr4o,-Cvz{HML^b,4ao(${LpgtC72^a)uNK,hZ*QPz>{G|ZK^.xxR2~#0(K>=fBC|2upWL`n(X1EmdJKL7NBa2eURkM^WNJ,)1%60:Zk$e!^1P(@oKr=NoL/:y&Q4~O:cEu`3RU~7Ma:67ihH{@Ko9_RiO6`*HUwMvDiw25sT*GXz3C28wF*(JS-kQ7D{/+iF,tw~tdp~{OO?md5N{*gUVs/}3U5~z:~X@7&W0mC{KX26:`fv(%pvn/>LPM8bO)~ih|SAF)xWP;K3/?TQVrqAX.1tJ/C+=JFy!r`$d?=m:D~ma+U$EUJzpa$~+Q`CQfnzalW,2hN{U@EeS}F6>{_ih7E6r*Dh*O{8`v_QbceuNF{&&u1${0,uJ4g!?@)c8ZkFRo=Og3Wz.5thaL#wyo;o%.q%E7`W?Xs0MQM=tphdrto$MJU_|zEHt/H!85_4;;cp9/Vi82CNen.KCA*BpM!uFU~~XKk!h*%)U8/wGn)%dZwKMn#Z-0v#@*TGyxt&x,kxy`-m7%9>%rtHZEK.Duacc:}0H&oKcJ$d2G.BArM(i7ylBBvxJH_CgOgJTK_{^T+>EgZOrE,*e{+-F1%$=hm9_+Up76v(}-2_-hDQ$;9H8~r2_e8D67$V*y!8vVm!NLX*p)h1ommXm!L5~e|s5{:5et!z~93u(PZq|4AR#fh^_x@+_!3NsxCUs=c-t)tkSmz@6i:NPLSA)g$CV4?pH-}`8xHv}lk>A^E)-C6F1n>tWT~Nyxn9AF%FNH*_aP;Ua@/Ws:Zgsz@R>:R,3d9%J-JG/h_g?e%DhMpM@?Q##dm^d}64&#EStzivBf,H7Of9f2$_y|5xZq?>e3qN|c{rlf3xhSJQpO,Uvno{F0pCV~~2J?)kU+OyWz0me/3MDFkSvviO~|cpCb6Zi{NwTbT.ZR#W+~msE9Lgs,8^5tlmA7uDi2M@Bi8di(|FH:UOyEf2:fE}ko.;,~(v~~b9M5)THPB7O6&XwgD-@/VlN>k0Xmr9LD&+E#llvMit32O-!F!z`q,GM5P-d_>CWHKK*k0OPFod72L!ikK{MwD39974caTk$ssVp/-z^mNf)O~rg7?E@@PlBZw*%u-FDKuD4km8(F8;xJl5ASMUq*483pM&L1QZJ&.OH%%LJH^KTq_GSNvTMA*c+Civ;gwhCP=~;1P,NFM#;d|gJ8q$@.JhUr!%@i$dFmJ,LbntWfRmc(Ey+}xh67OW-(FJ|R.^%04B#uQELBPRvSV;N.iTzMe10BGi-X1|b4s}>XqF_^hob?&i{$wnUoom)i^~3`cZk)P.^hc8/bB|i:WtQx9n?Q@93=v^6GRs{OplD7eLk!1u6gtOs30M5XS{9AoE*R_SmomlS1~o3rz:in6mO,(/JVA)&^kHA_M!R)^gc0Z!rU3`a^w5=L$5/LbGk!*kv{l3Qyg5uE0k$lkg;o+KR)t|7?BOLk~~:1h`pETr4o*Wmt;M;CW&D`UWWfATBG/AdzPx)%ZG9|,3;SS.1fS5uz?Jl)7Gu)~maL8v,){xPlr6+z+l3>ChtzOMFcLCT(&DD@&A:J&#ff,1e5UW;)gG.uJqFDTA7F7rQoRG%zB1S(5flJ!hc2XR5#U^m,@9xHCp6/|w(GgM/M%l/:(wqR,fg.H`/}S5b.AzxW(v6>udM;odpWX*y_EHCVHv?k^6BTDek7%z,i*k&{)cQb`EA#(h/obwc/{B=*r,FszSQkzx6n1fxd;oJV0h5@00Q0h)8TL-H:H#J}(E/|,)d-R-p|T.h12~hazL7e.P}}4Z4{bd0ss:y>Mk;=eRl=(q_%}CO2:#g2UQMFvQ~lV7@yGng/&TJJgEi>e+:@0}K9OfQzwAa+:A9a8`lg|x(`VhQ&4SL98RxLGsdEo/-J(ZUQB08i`gk_=vb94P`(ixsmQ5~5!{Ke)aDu_/{76|N4=Zi{s$FXyD>2#KP7q&fMiQ$KksyGJn!zkbWUpW_qy2Hw4RdF;O,?TyfKSw:Cr3!O3wVLR%F=uph!0gQV17!QhL1Hec`X,Ttl2^Dz7Z2?V;~U@>K$|.PN1y=p=_;ZDyE0GrTAxr=S>xF=4nr&aP3{Sh/`f!m7W%~`pTK!TP/`+N|/FcyXv_(W6_~s+UPE|M~V/63!Q.gyGxECu_J&xk@#PK7Bo}u=1X+b!w01A9(&d/fkD_f)Pib{i5yTr|(2~-=80iHw4~$P&xpV3&61)wNNDRvRoz!{&@;;O^!^~,t6oGUUk/uM2QHkG_AGlTKzx&&x7L++})EsZRrLgN=Rg>|U5D&}`i6)cT{zn;`A^U&#oHm`6-_;1A:&^mT-C@xbtW@dZ}V1oV*vP-s,u?ki9f5wzq.,hl6t&`??kB7:995EUamXB4hnEWdtf%f.LP%O/B|wNKHCd;S;_*4M3#;_~79}h5s&lJ!ea:9V=gMN`uUT@8W){be/_z08v.|=-O2L+a_@(0huLria$}d?@{Db0smmlz61o.fum)f67C0T)i3g1iEaf5Lem}q_y8t,%s_+PH0;a,8OmphB^v(kFgGyQdU*u3ceO*B`;}o!^`QVef4gHQDr-gHal|!}~.kdxburB%k/%`$Z./^;:1QPTnU98w*59Oa/gsSy+)U>}9}6lx&#*5Rz>_w=_1N2r0o>e7QphidpOuW!|5zJV-R:~tW`khCWsN;!xPR:7V^_vx%uG&)O>GetM&8:ut#yuTvMx2_=/|fdMGJ4r0=29Qe`xZ.d?bHTW=5iN=W%fTlvv}n^ao2v6ZqO&o4}Ja$!EUiak;Ly,}b+h3evU0!/iLaux9Ny!yp-Am&J~|9=>Ek?:S{wxc59:npHp=0m>l&?vq>9.@tdUv2(88X{W6iE{XN>Nd>*.!UTA~feN0H*J/dmhg=L&lk6~Vrc(zG{CXD*pKAvNA6E4O+8+?hg!MT/Nc$.qdq2J9O}U>:Pk5:nyD9xz1m*h@ZCN^P%/+EKGD{%Xi^0i/dGm$w$A8rV2@)7d(9_BWeB02hNOB|$+lFgFeB?}zzVD_(_/lA3m.!T}F=BE&e7s7?g`1u0rPq?tPi8/,>M,MKr1nL,VCo5NHxk~;R&Z(evZX}0dzF}Mrw%*q&kus9a4qwD/kr4wnPH|btEqQzXG::8%HyKDa9-P9f(*2tn*lA?C%pdh9+;h&nc{5~+_/&PH-QzE(hL3f:h4dW-TFD%q=@`8!l},EH~HRt9W-1mg!!7/u1P1zskZ*q3h!7;|=~MX7*`=%,tgtZ5Lfw4w:k-SFQ({1QT%O,uKP!Pf%)v)Wh_O`C0,vF!H5!DhZQvhaPMpwuFE+B5wFwx/0S+D_epV(E?nb4F%7OQ?@%6RncqWQP!AA_Fi&fSeT0;lURpzS}ECscTm|duBkf9!OesD;p/l.wc`Fy%@H_-m-ly?pdx?-F-ln*FtmBL9hc5FQRL!?+T?ZriO1n?ay;>+{3Sre&l9e9NP=)-Q62|52:*HK*4$$4hP`/W+vd)v4.0$Ks:-~dp&fGR%Pl`l$Kv_,*bF#4Th`8#qOAc(kLa:6Bq|ZqZ|1g?F;?OX9wd_x**Q4o1>lk7}>dsJZA74,oAQ|dXiHXO`!|E9Opke=--CgOB1ofnVS)a$l|4&r~.)Ayr),+MyuvDM.nUr=Hsb:Wd2*y_p2yL-bJg:OA#%DgGeG:gdW>y7x$7kf0M4;K!)5N$5aDHy5L/o&pdwQ_`@WKr80mOHDn9i6AQ#c|sESDpfw{3-Q!~vq3./QiG;cvW(N9R6$bon=lc@*FFM?sVC~T4y(f:q`9P~BqX,A}:HJ$2{3:Vx-3ly+pAt!XX_C,$wW+C9+$B~h1_*&+5*b`N$ZhLKv{$W?/ihW?wTtpb9y3ZOd*rv)Z__31oz6>>hN,py?-{f0hf`&g?b&4|f+TDSK{p,!lgnm~A;4{:z?Wm~&Le+DmU60,:8SgPdnnExw5(okPopGFMrF8QG6EO)+D%6@u/RM-FAve-1o.Gk6xrFeKaE9vE8GM38=:9dDx/`7f6Blcveh6^F:w:6ZO2gq(6e{&B?sSd?s~Tx}05kQ3Qd*%q%!zhr5u:eQGkN6Ta+=Ch+.x-fnzf7!QxX(_}@qQKC_c,@),rB}|_l*?VH#>1+kf@R&v>p1bxJ)S-#o7yVKgo*C4/+}V;fNqPtdAQb%L}S{M4Q2z)CC7M;,cqv}XFQ@(n|7vvh;L}?@AReQ/r*DmvC5nXx5_2*_3Z^?3m9S+X=U|l?gGHTmv?Z*OX(l6y8C#PCZ+!|ehGaL&{K9oOET8qWmg:r*p?u5$)T_JAA.g&|gco,K+Ndt/LaZOacnAR(:`TU~Q^W|~1/zpi&/d#2LNgv-gA6e5>_(V+&s9uE{Jry=x32~%b)OQ^21OT|eNq?~gq#|ttlJ-JW..rzMfU,/|&Xdn%%#ywwkP|V}i4c7o&l2dxX`sJ/)FoGTavZX0S3))+h)ElcXTP=uK3kW`T$a_{p8mfkuD6m8NL)O,UtLlD7(e;:*QRpr9f|(iVhH-nV?.`(9~7?LHFyEWm{|TUihr=ESr;9CLRs~A.UO+b,OO{u38{k|O(Zf7_l(UvM,ER$SH{v:)-hQ~GAU#Og{+qz)ixs!>b.8q!O=_GUir88q@vL6T@J$125U1T?qFNvodiLh@0q8R3cnqG,L7Ukszf%zvA$VkVPXXN&+VcE06-w_qwax_mEr3HJsvox:NM5:B+X+)!dn1q%T,ut4:gD:JS.^kb:`eG6bvu1>z){N~R)kT,R#PD@FKtLx9emScV~(gw/40s!tQMRalb,srsMwJJXo=p*m.SQMyCM~wtTl(Wu:vQg%%x?X=wf@LR>`t(JQBrrOX(?=l,8hW3/P{-M~X|218.d-n.PNE3RquKQp?WRVGQwR~N&m$p}E-^`T$dVnW&HBSuZNN9C&qTkc_#1+B.anD3n6/iDV-y*t,grx(2Tt$&to?QnMk^{SNbwCszcxrG.gtC?K,n06en?iJ1We8PS;pc3h=(}KC`^K?7gRX*.ScA/fSsa);TQ}GmASeU|UbE,tP)aDz&zLn=n>9lN2u2ORNa?$xPwFC1*AuFl%sx}sOyKL|8:%.eB;>mr`BFJVu!ganUfW}xP(p58a&?cr*$H|56E3z~Ku~OymtHwyEQ&y9*(pKc%F_7LXK6`MGgwbg`e{~K9mS^x>$BF)Q,tQO}8{Lh&+6^6rO-(a*TEpt;A_sJRE$ZwQ(#lbWm_{^/K+zl;6X?b*>9/JRZ%nbyJ%Kd-{XX9Cg5%XEe}C{CLpmzpc3H7eU!_}P%TAgOMe-RA~e0=,h5(4E=4x:)i_|EwmeKGOn1i%_$OXbum-ll_,$~MW^b{Gi(fz(i(OoQOMoD+y,MPpB3+Z$$c}py6af>+n;Pybt7X47!`,n@2^0GA>{Uo^C}B{wGo^E+sLS9r!-|ouia|yoK^mH2v5#eVz,b(?bR+VM*Cewr;U&8B:>POzPlZP;)k+O9gqmOxBaa%b5=`#,Ab-f3wC_aWU2~NLm;@)Lm%_Wy@?D|aDCD0HQ*Mqst9Rs&8AWk.QKu>Bxu58oFmJS=Q+wC,4*-+0C$A$z1nw4*T?StNCagD{Ab>}mO4w;e-;w8zLg{mf~~a2C{cyN!nUbiZH9Me$yp?0v1u$Z>da7>?s7e&H0uNAt`w.PAawKM(|SlB6q4~+d-)elZ/m,P*ZG-&OtpG9:?96^yFaM_E&vmK|asS4`Dzcp1L|~/y7#N5&;t;0vmV(H>B{c;.a`|:V8+,Vcv,z9m:+(d@M$Kr7#o&`S6Ztq6D!uvda$Ru-e>+0/JH=^Ze!TG3|=CEeZ`_JRNw:=J!H5$(#OMtW1yAFE&9yl@>_guk`)7`NnRUwHpl(RP,O9,(k-xGn6Kq|1;SH7EQg7p2*e(C$eO0kV(*?ka8kXWr2*O*%!MxpLrB%MUixA>#qa3bgcA9TlBXwVl@6J!RJ.ts=lK0`8^d~W8,2~,:Qe3_m1=WU+9PfKS3w9>~RQCixHpA9&9~R(?|iA4tLmGul+F8i43svEgcb8l`ay_;.$Mz0c8WiaE/&UNwceE=4gcUz!C-|Usg=99K$0r^J3V&BEtPsB9xMc=b_{R^L;?F!&76%UZ$A/CBXb&_UKN,Dcy1?@5$sT3^b|kp|#~P6vSF.)P{8u5(8r,HB,Xra#/o?NTt62qAsFZHZ0T}Ss(gw/?U3_^16k0|s-U{o0;nWR;=3+yWcaFTPbw.UDS^>$mf@#%BEm>%J|:)9Lp;!|=CT98wvX&}^x;L8s>VWl@(3&b:,KJrX>*vPgve467?+qmdkGiQ0umTA=rkBv:1M7V;nifNBXJJ24/*/;Jnw0kBSNT>~Zd-*MoGT=qkTW29`wrOC/FzSG3`Zp:2W*ABUp^Hd>UxNqX8)>gaN4N5?M2=it_{iN6)J>g5q205HL9*ytKLwZl>N8,Jo@yA4RhWfBt2V^s3+Z_)4!6-Xk-}ELr8vLB$PxuGf>zUb{M.3}WgtM{&J7M(n6on`V_CWmNuV%9t6P.i=(.%K3hM05aWUk@ZP{6*9}?Om#CiHeh{*~ac}#-7K=x8XR4ovG_CXk7Wu}DZZC|.R|ar^!:^;q*p$G8Sr/8-XCDr@a6bdZ{F7//`ynT$,GKi|cJ.s+K&XmkPR4R;O4:~%dGyC87-Qd;Uua|C7>-NJ1^qNW`;E1?1$hAPAF-yuyV>/:u)P;Jr}e_nd6&K=CONo;E1o%E(7?J3xHkV0+#}{{yN8Kv;2&HELzLlC8!aMOZrcv8)QpiNe)Di|xgc3~uyn}ctqeW$L7Ph(0!3Oo=>6+ro!tV/{S9g=b$9Mh!ZES%b*wf>{fMha/UD?Do-8@1C..F!Cfp=6Mw2{a`WRJTBt}^,D~+B:~)*gWBdgUrg$UK_w!nNUF6APWk~q`xOBClpR{k`;|bi5}ndR-(!-LRZ*Qy>.&Go{teAA4vD&>m>W95R=wx_bFJg%Bf*UN16fBN+)h=:c@rz>@`EQv(L@x>_qB}XHA;&dgyJ%nWl$>9WQ+msBV=;#..7Cl+x_2p1-}@q?GX2NyFbXHf>|o{li?iyA}Z@{`^!S`m5gCAs_C/7AMh{>%e`MQZ$/i0MW+L5hKzU=7s@/Ap-!:}h9b?9|vuLVDVqO^hr&Crp2C>;847Ju{ADSD$CZq4d|=:N:@zK;7Ri?`ts|_W#,$)xp$mQdxONTNOz_JZ,eu5>q)yuhwOHH@7!%z@$DCUtKMFd!1zmyvOo4pJc*^dCU{vg$Jrxs&?+Ekg-}!f!/bpGh@k1:1C@;A9!^UC0T=QFX&Bl~7X$7Nn>d|U:CvbV7y2m~CU.49i+lWTT,ZqrS+s*#~h36L@fgr,Q;ktSnq0zW(#Hp>m^8OA;?NUdeohQ26%Px9s+D}!W8C:6iB8}!q%VsX(J|6F}8FBlF3Z#p=9$c5h6ccW%c.Av%3D{V5aAdq=gLlm_)ctsmb@6^Nox_NgW6Hc,#Qw5(XoXH4y(@ogKHlUkDMEhB.;h*va`v+@1NnUGu&yX)U@&@_@xx4E_AF+>&am)`N{}gmNF#>Zg3b!D$WUL5Ludgc.!8U-i8po>S${W9}GA/s{:0mx=Q5}gQ+-w4ri?(4f{{3`{*5Sai^4%x$P19x*u=9=QuB.Op?p@fMT#e{kX}oh5t1563&d=K8%2ay$^1n59!5V,Tgri@+mU)ex:~lXXAQXaOPm08@UrF!)*!wR^p,nX}ypSL%s6hFZg(3)nq`_3R}eR0c+|@mm>H?2Gqd/Hn_^Tm74:K*H^M@p.Qn^RCe7CvxcPpqqz,%UM*ifU^/RlWKcJV|G57^A$=$PF/Tc..}*tM4x@lWrH?X$O>h!_Gp?#wt?/w@?)?#aU),JQVfJ;JU~=|=mg&r=,tsBT>W~lJ6{*S#STSh26)5ab-{qOn|f-b4Kp9gdid.wc6A_UB+s*}$GtuL~%%!*l?>@:rAw/;ZJi|QE_qQhu@XdU^t>hZ7F|m5vsbo!+>rLWW2g4q9uoUl%b7DM>TD`*`y1Gn4mbk=MT,LJMb58g_;DKx5v`^RT8*|bt.`N+1K)vkUCJ?L41+eSLCuqaP,?}ZRF2M#cPnq(>ww#PsKx3utzad7haM,=F~;@_`17,~dSgX0=}^Voza#_fRr1B7eRXk#S~5@QhD.>/=#l#iER.&rV739AWTmUk=&}F|wb^g!$|FV/ZlA&S/;~c2M.H?`5FO`*Pi?b=g1qXhq/qeh3(yN!6/+^J@idl;E&k4_DA*c)Q$|iz^FPP9,SA:c2i.%/(mDA,FOJt+qt3RD(&c4WW!MAlT_-R`5)STx4W22m:if~#ol5iDOm54o1)M>b~(}ii.XFo@.,vpauQfTyDmrLhR:+`Ec$vfQE(xoyWQNZ+xqA?0n6O3Mscbg1,kk:X^M7dMcQxCpWwpv@$0U7G&2X8_X);Ry;1+*n%ZkZ#^ZAW$^+0rOhF+Zkc0t_^wo?:i&9D=6obLRJnOxg#O9;1L(&rF=A`i4}3d7)M9^fW*;s>`o(}o&gQ?4!i|~RbwMCsw9=PCL*SQ$Cxqux~G0,h8!)go?QMbXoz%FQ.`5tn*~z#0KKx!a+vARCM-M!oCkO>)>bDeL$e)aDPy2b5PL+`CFU7WZ$%@RA^G>P/m|kcVCRy.@>b|OpOnky2Z+|yE{Gouztf85}+?o8!iPg.wl#puvOS4`fH@EZcVQ_E/y)K#H>|`?.#=Jqzsw?148`(ZH5s~4!kqSUvzN3^@2fVd0-NNSn)ZSoFo17l8?1ObQtW6l9FZGGLgqBc+c>$P7St47{>B>.rd-5~in:GH:.o,=Bpv5fO$CZP`Vw6i{iW$fS6a^Bt&g,EP+tVbgPM!Qp^ZH`oaSA}!M5a~!gS2?h8SZl~eL$%?vBG=E11-F37?&c%0zOr(s3s5w6{Df-yN,t=b)8ERDkbpU,mF:zK9b!ry?X(9N/^b9~fVl(AQOveR-;dL;i=7V>m2F6H9PHcFcDuo+lw0K~vVRPVo~5$FR#iB)=)8v;_BOh6&U_LC@($tpba3pOC+r3.FmX9pcS|L1mh@~tJ.kz{gzXdhBGzZuOb1qqK01QU@2k(%HE?brG!DbF*_oQBaG#0wUAl&!&nJ3?;ss($,&dP6nuVG9rnyBb-O?o*+J5FB+mua{S7rShW}:kcT.ptB5a3iMd.wAzK(:Hp/G2HG1L%5Hy6dm6@XQio!{=QB@eViKg8&z7&9}kGM904C+`|07X(WSleZ9KH_0%a`tz7fK(!.3JGoQNSP>or0MF4Z=ce#qJ5gchb%U:?KpDQ~fwBeXeZ?y06&31lNc^Bv+&yl&pFa8=Mh?2$o44x+8k^9bGyRS.7P!CXad2bOGngfi8~R-D.gD(N>f^&?Vc:,58pOe40*nX@vr-=OuR;2A.F0SPuq^xa&5a9~0F5vNi6HPNs2gLLoJ5BicHX0_XUp?tz(.{NOz/zs%1$*Hw,qk11Aont`?PE!m>-eO^,:mpCa$VFoX~DbCGztTiCgW,!)>en|UXeEJn,?isgN3?)43B+W-wK5+=A=-BHBs7=RMU8*%ADQbxkF$OXwd1Mh6cC;,^;dzC+QbF(>!oQ8c47b&AZBHhzJwN&7(ql-rnv.}@k|%#1~}XP$Kf$~xmAMamP/,ZP=uUM^xry:l`hb)AAp.@!EKQ7GKs|Dy%1k`&2`#lZTK9qvt96Jxv`_Fiy131>:cf@Zl9ywSHQ{q9unRXZWE5|LnrEi*`D.)t*h(-1:#v0Mfcx,F,vEoq6?iO,*Q2RRUkGwdtT`DvvJ)XG4vild!6!NTXgwZ*mV4,>gmQe{htP:o+-ox4L!{%~(w>4sNSH0,dR~5T$bO;w$?Vm=e,Gx>Q+K#*~$WJTkSNEx_.`OV+5.KdZ}pJR`GD/#s?Q;ax%.xMOS{H:!V(JOU*`2}}5w#MXsQx`beWoSuXDEibGAB{T3hpZn?M?CE?H?%:dr3w+WUkhg.UqD#EsP!ySvFXSx;7G_au-9NKv~b/^nb?1UH^B;!}C`y|~@>+R(h0@VVE5~(brKf?&4!h~-k=,cV3EW0}k6UxwL?1WpGNdSiRblCobZCt}q=B1!$Qm#}D1VZP0D#ORWZRGr?89RMTq#zGHoN66vJBGSfJ4~5u(8Ke^>(vXU|cz.Xf$$=eS/SK-V7`EZ8-TQ~~:DPX+_M:9uPd-m2#ocW^va!nKAO@M@%1N$Hs0|2:d_5p=,t5e72tKuN?3oSlnuHghim#(w}hW,K06^-;1d07Ed-h+=QLueB$T-xGSiw#V;SUbuz!r40BZ5);!t}|@$)Fth7zdv!>_(sEueNrVEWr+yOHipdboA|8x6qPHG,r0$05m2&d7cDyER56V6OCF71}gU7cZMySVwF:OSKa!fp>7n-{5C3osZ50ONC;$~(zT`sg5n19E6N2eqJnXZp4Bg^u2,}fBND/zu)_3iTt6zRf9#k@(yW-$&9tg9V3!,7OHiONSZcxuBKW^~f@~|(?e=Di5S#5rMA->Zq,>/L%+4sP>sX4Vtl?nZGbEb96#B?7c~2$O1iqbuKwtwv:r?H;@U/3m)-6423ve#~g+WLT)xC;d@1?(s~W%Acq54^ZmFy%p!Rck!y+5C>(84yUFil?}6Z0}%*oO,/S,xpq$9V:g0_44S*$wAoUTs>O&J50Ai)$b6+7Cyf%angixs9XlnoC{{;*d=/dm2Wyzd*bXtL)A~r;5mSNv#XaQ5*9}zO974vzdn43_R/:u_OC}Uxk*ruP,,/LkX*mU9Fd9y52AagSOC8#r:ed~*{Hi`ZxL`B|thxO{OWr2+8Z,a9XJ6_lO0a|>|LlXr;(-BLS{ztOD6r%oA1{c:Be*v{nDxwgtkC;WLmNblM1BRU^72q|JPewhS!DW:vvE(G+t8~)UcLATZi}U~UyW:zomMt96s*7:8$BvEb@ROW|nE{E7L^l.#X{bE`A.m0qD=XXD_O5OTyw44c6x.`}nLAm,b65Bk,:Gdo@76c&_yLz6,lXPlrk{?_xAEry3CN!6~=7ZCp|M@8/?|L3#i`#hAwe/K|bXmRX.rLCNS?wEoJfD`%,8K&,1uXMoxiOp0X22^)(g_9)FKR/8#WV1AUPHe0T57Jn?!=`n?mmsRBJ7{|!QRz2`T=:;;49,7Pw~&y(i9p7:o>)HV)S_9H;{pW!S&09mw*fHD02JC4^(ApEEE*xo.k6_.X/^5L~UuL+q)*hwAD}}L!.Q)a3|F?zpb+fb1W}*HL7TMs`!i>selH5V4K=vG2Jrv?+wE#p@zPM5HwC)1Lgc*4U,#4NF~0!EZ!wf=.-cewH+/4oAi&K5:XBbzy0/}r(T1|dNaBdcr{%mExP3rr?b^>/AVSJ;4aHzme}_saR4*Ci8_Fe4M^c&u*@2z>/3!)=WtJ#b$-XE$b3p}iff!$o4#0,,LwHlO{1|mfvQMU$c%Knn8$bJL|ZL{e%&99$G+pKoK;8!XQw&0L|EnP05P~`x~_ceC08#5NxC@:8~6cACk;h/2MmT-ByN+,zU?{f}d6CU6OUmq@9{#H-NlB|pSx9%otN8i`5Pz:?MiMU0lZVO*4u)4JS61QaXhye$VK99AH;cm,W=dQ~xp*eJ_niNg{)U2%i=(rXL>0Ai/:Vn^4O$5>LS34_wV^`:yZ8!h*akisTOmHMruwKke~/6-$mdU}rUTPo#6wB9JCl;d,s+@PRGdK`5/n-vQ8G%4B^v2A?^gfGt`E1}4f?-y$hze,=B,BG%#JmB;O(}vq?h?NOnEMT!L>a-tnv%xwLU(Z7=Og!>x3;gH/a>-X:@O6rPsT-/MlX^#/:O+i>zWe5ZmNw*J8>V`^%BpGf,D.6bu/$*x$%ve(lM)wE:qDR{ii?=18:t/A!=cGX*+7Q%3WHg.XH~EziOBQ)h9VauPF4ycifVe&~=`hLz-wu>B;|49|{p^ps|,94G-tNs1J`?PNic6XJaoHqLD:duk(|t*W:C#tDrU.c_45soCDJ^$5xu7,Of7:eN7`h`5f_Ntb`?.P9N}fb;1pgDpyOq6M`BizNJK2#BuNK`wPmc/ZMC3me!>ztJd6!6ph;E4BZPDu>^Z5COo/T#@{qr{g{.-o2eC%W/zRp_$3hK0iSNWlX-/3FM~syPXUKqScXk)qOMl(!,$FARRcEN~mhgU`;#SRi|O3r.Rgw*$l(QXrS$D:hvmMFwFa3ahfnHsBPHy!&A4*R#eu{d;o0h(i*w:q,6eJ!mWF|x=R5JC&Zgc+Q;0:=p5}d4Lef3z5kn2Ce6l)N,3isOezw=Kdu4te~i!}CSB!L4X`lOyqD?_6JHC$456H@{t3=.zQ!igE&Zmr=77`GyUf|H%EKg.E/Cf@G>P|u.{Ch|Qm1kmc*(kAvi&5f_-?4T5P8tp*(4Htca61>~V{Ok%Gs{>klef_e,M+rUNJx(30q18=3Vg?by_:eKNt?Cgx^m9_Rywm4fQ)~pSwb|=1@3hT)DMMBrzgzFc(^dl,Bkq@$SZx5K_aZ;KHrU{ra&g2=:>1*!3zerpu>HR_i7!S1}v0NlNG3iZ!1w|f&XOsbkxq*Zm0~CKbK?wd_-d:i6kW_*yn(v!ZR`vz#q).4&:T);Pi`{TLFi->ZkoBWvJna>}PWyP6!,C}+Hxwdd,iR:E@/vrUx;-#J8-i)a=fQ8%4vnXn2>(@/uJ+l~BR!^kJCOcKbX:+qN|tSpXFP(QRz;)-A`c{ed)Hn$7M-Hir!8~#ht(XVQi{C>D9Tbe$n51Zr;_k6UEd++|&kbup/cdU?MCGcnq?P//ENMsAXdb5P7mb8ex80/+A,*uq8EwJuL7wor:X.^0u(RQQ>K!r@ZmR(C2?W>*1HMrxWcD3`r#G=eCcwM?&Q?}`7Urg~8+-9G%S4$3-!#aGeRtkr3s2Ap1-8GumC1{N*O!Vt%^6yyH_;ilr^M+9|te%mcM0P|f5/2+b9{tug3f$Oq98h$1P|PyU#!/kG4TJZHMX`n9caKE/Fk/SvDBFz.Kq-&dF~=qqD|$v:X5?Tr}RCZ-wi$2:X!y2=||~R@b(=W}h_uO9M.d5+M-{n_4TmU-|vL/2APSZ>u@euX%?}O8#WQUdno?>G)1gX|=e8w{MNe%r~01MF%-^,Vv}5z)@AJUqCUCS}Mc~Q@3QeznA%GcqqsG;rM})6rfo5i*glg9$ad@#Z.fk:4J()o2=Avu&h%xdU;&9W,hM(iAPd87xzOb)`)9*G=,,E%Em3$S|$1-{qvmcPEOL17dBz07R^h$kl#$wWA$*AplVRpxtR!Q:tR3#B=(GS}E9C9/MkR&RWRGz(82vryH&Ev-&`T{X:66bksX9u1n)xc^axA$ul-21ltk>+dm6z-=7pmQ2CkEf{UCpnp4#s>wQNEZRTE%4+{u>(GZ>1cX!`8zk>SO;LXA)o*gJ09uOex%=2V`ip+M`HX+~Hhz}-AaQ??%y5ps;-67hd)keFdypb,8:1>VznFV>ecTa,x6dpEE6PTt+UUrbBU?kEna=KzH?G7hdA4F:=6A*HNbdX6hk#qw7GD7m6:{b1#fDdcFBOT%NKbrAy6,h{#-y7rWR0|rPu~)s$X/tbx,vb=Au@D$-EPa(bic;20qQ=gN+_CqmzsTNy/}}T2o,g_hBd4?d~M$*4Ml$m2GzHu;O8x8QDCJ%HOv?!g*Gq>9v{wZp/HNoLAU%dM=Q5M*X*D>~GaB@l15TT/33lb+JdvynhTcTRi,)3sL{_ZgkMr5>gu9^1vM8Z2J(L%#oU%*lW%gk`{l7y_rDJ}f{N3>X*bBVJ0nZ_tBet,J_(uLaXWaZ_5m$HFzQf/B0(/T?s|KLcT)6UfFDQfzTF(rAva,{Fk/Ka6F=HU6T:qsuVEsA8hm-AB5|n{m}Qc`|d{OJ8N@a2/B`l:R!a27|.%$_v/Ffk3^v=:CBL)xT0gm!3R&wrTG4Fgz8%LwCge&p2wlg5?0g2OeQWp#;xS%!x_/y(S`g*/kdZF(XcH1{fp4P}eU@mU{g9JKwn6^ohO|MKEqw%R^if}BDV?w3>ys~`T{pVT-_Sn/(|aET#s3Ci!6KHMvqTb@dHFPA/Ja+_hdvicHkcF)CME=U0`|WA!*uWtbo^$kXwy%NfUp7R+}c6/el@q2VS}Rl_0/>*18,p9wC-sHnf2D2}-D%%2OOoa*FmHf+`8+}b4/@^=?2x7^~4Sx}{D,#XB7uWXU2^ePA|?#qXL.k$^l1h$u18:b&~`npb_!)zevtLGez,Ct:(l~O#$`;bqHCMy)w:,JL7G4`N9nEmUo|VT}gA^4q&(E=qc)zeqEKB(mNPWPrZm04.g3SazOzSN#FF#;v2=Gnh90%)uKC}=xiwso9kllp_22-sMsUfvFk%le2rC>72rHw~zWf:!%2br)l8z8@#LHbC#r/6d(7Op86:tTb6uvPq!w4byG5}mtH?wnsMzdlm4t>LdfZ(Emu)hnNO%/U0Gf#5nLe^PK#g?oC^{}*Xdc>+1*69L,*Nc&k.zH3J5u>#c%u$;W~QUe}@;CE{HJ;2t2=:iGSy&1e}km`-e/L?28l`q.TB.Qn;?QU-|`r:K>eXnWrg$;>Td|?7}RC?.h7Ek8mk.@GHM}pTXgsAqieGERn&vGJ5sRi)+Ff>/.?Lff0n}f;^:zz(o>4|n9+3K4xk)f@:OVV0t5uo+h;Ln+#*Z?+k)tVKTva&8,ifz67!D1XNMlpHbsCu2kge>Ru3i7W%9*pJ`#oB:V&,pEq2KRxM_lVf05a`@4a4i-@h5|0)9@gc2u~DtBn5h.lN4$i6C#sSV`JGuV9`-+/*S)mlO-pGO|w6-W@*CUZ!_-@la,pXvlC#Rmnm=9D_evFLxqyw&suH}6Pw4G!n`|(6Tr`FJqD42Zlk!w2t,9fA:h!#T@(&)gDHrpK~Vwu88tA:hi/ZERNv?}g9itZ|Af+^@-6rl=#AW.)2XOeT-h#axD{ixJ-q{)nlCn/bBp>dm_7>(bD)/`?b}yv~$(2-t#.^mJz-zklM=pMcJygJ9e7Wihd>8#|:sXa3-$Kk!>Ad~6ioEBHGg2xR$AE&3_o%(pFW1w_ol4R{ewEz~Mh#A;F/~O4?)n@7%G|3Wi0.1ky;eQ:c4|58h!>#c$Sie$E7tMb%bl=/14lQa_0/o_y/^-/e^7Xy8HU$27;5i!cH^F=ZpJ1/DXN#2n!a3`T6*l{%d*2_2Bl,=E5/T/2k>$8`(}H&Sp=@6@Nzq/Sr94N,iT6}-=Gss2K:E0wa.Cec!i9B|_c}u-1(?6b&V:p:F>=4bE}gM5pV^glVnTn@4H2aXKQwA:aw2RiheLhF&o+,z)fz}CMxXPMT>zL|P`ms_q!Z$+`2L%s*54hOqet?:JLJ.1P_{S`Ly_-B:;gO+a#3!,LUabK8yx3(9.PR>D~,pJUa7{v6F-di?w#$+vuN1D~z,(#hSPqiwrg={hnhc!`,t?E08Qxu2~x{CqSdHB&.#B:LBQVB`+~-DN5ifcSZgn*6R=WeuqPi8}_~%s1&Fx,5Z)c+b.-n4=p*{G,:8>ryE*C=)nQ6xJwh&M$PKTW3},K@c_!?MDVykS;{Fu*|5{&q5og:;^9K)il!k%_?CS_J$6DH#~3%3n),$,8R-k@088w-OGQb!$y#6?iL23Je|_10}cKExz.>NV7>)b8qwMJ2wBrgh8;tx&cn}sAU7&hiU3|61:B?2JO6PPqAUcmhT%4Jae>nS6DP5^o)8rLxSQ9y+GD-s38|S2-DrZPS|%T0{~lh-8B17TV9`nxtw!q$E2gt?&13awN~C7Ss)l-ntJvzCsm923DZb&@s{OhA-HAGntSqu/vQ)3{%2gK8kBe*KeMZyJ,+2Cl`fxBd9X@57O)f-H`DE`?%hhZ`(XeryEG|geTm8/!)omp$?,l4.J;ll5qFGLhrentJ{P(wu4q^@Xcu#1HdR~p_RpDfoquo*;0X>z)c~1at>7!=:ZQXxN87zTH-p(Tmuv#/o6Q`i^0,Qo^#X1Gmpkt_}?QfMFdApM#AsA=@.(oS**Q`OWbyklWo6P9(ZPVg:Kr2q27BK%,o|PGmSLx,zv#e)}GdJ!Fl->SVQHuqM2rSi~y9+tLmxt(h}&2d6DX%(UG}fD$L)5V4^sf|yHfnwl~)kOkG:8{>oRuMX*bVRk$+ep{A,NLDsrbCRd&vzQ$FZ07X%Cv.rJ,$tPNH:7T;AdN+~8bX>41BLNrA}wVkf_VtbF5p:f:/Z!CV}Xn4QNAJmDodx9R1okbtx;|i}9Fl4XMAK?DoZE4Ne5StE=7fD_,Kf?VfhAS>C3}23qiU6X?/u2MGW|nk?}J!sm|6)u)hDElrz%vZK>UtoaR=@5zNq%D,45i5k0y_|fkyaum(Ze8pi3c.viW#U8APH487u/3^y4=+xsMbB5DeTv1~w8C%)Gm@4t.Nx3bV(=qyW#9MH6R2/+EWtct9@x;kd`NaZ/:k,P!p|NCd_@ke(W`ndL%xa4MnvM0i`=Uo5=uVNwa#,#{Ci$Vv*%)M-GgEH!7;KCCBlAdzBn.u>x*0>h|6.RMuvT60e|7ytl.Ks%N4c{2Uh>>>E~{vZK2f/wy!z4S!wz4^TE8bqF+6Rcr.7ufxaZJ/0PuDqbO>V6K06D5ONPvE,8}>Or)%i&8SwcMvQ!n)f%pDnAJ:axpkVbr01FO3UM)O}$%)g}oH.((KG-oFJ*lw-6SAk)(@enm#JD%#H)#oHtM;/gKng|9/FCxfxLv7.MkJP{9z7`NM%=v:@/wnxvT-JZ~/nHu9EJuk=WJtMKCQihP;n=T,(kPx606`{GDkT8-;%hmt4{3M;X@dT&PU!*2s9>Sz74CgZ38*=3B+/h+&G,@J|PZ5y|M|-8BFg;u-|U4/i,MwWsB~p:aB85%+qVlZTefa1BumZGTC}mfw_ck&y{UAu2r,7_19&Sz2J;bo|MN#H.#K_=FF^83gp}E1ysN`Oy5$?ZDo>}P493l::_R{;4C8~_=}+>Xw^weQukWnqt8wtzdfaS,R3L^_l4$ax2Wz,hNX()}^R)T?2xA2F>uUlg_d$%A)Ac{9^U$v8pM^JsDLk5$PBp:1t3ipoJyvk0!,VE3Lkh{l8-a9QxvS#v$$ME%uK|1+=nx9Qd:;Z#.F2`qvP,rD+,DlGTREoZ5s(wC$iUe(|Fi`+8D33P;>)k+>AMmr>qkSZ@L/2*MHSZy0Mhve^6&MKyKpBC4W`J:(%ZhXvZJbn@yoecCp21%d1`^{DzsZf$a*U`TpLXoRh.x&5v1:k=B#r7gwKghsd/vAw83N,_4UKwuHdLgPTSoi*Z+;|czR`rytLPiFvqBgbgA7egS2BupC)COLDkCJWakyyotK(m,r20GR|*5xnKw_Ma!iaa^):>n7,;T3p0Rco-us1C&>>G5Sbu*hu,fT`h+a>POgt!Hyd$}lawFQ`RHpJh-1@CA8Nhg>#6rbto8Ra)&_L3TH4c:vq5LqgnP+wpN>K.K{nK!eTv#9Gb/ayfEy9CkdZLi}CR)%K(_*xb>=Hu3FoH0e+PZquNHOSx47u@u+/#H}BQfKrn4s8EAl=%HfMWbMhi{Po`$d?W$*smMg``PLUduvsmm6=7kvm)8lDfwF-KZ~CSaJf8)~W0Q{s$p,u4hLf/t$4iZ+r:QyJTfk}M`2E56~lsE3)=u^dx4,Sf5&=Dr}Q}%>+rm}L-F@)nc4zso}m564nK2c&k:QbG@V?3Ki%C8_=JboC`^59%/XR?EN03)_!4+-l}8`90rP9#zF/Fx7G4R.lNQ/rz%p%a6igMn&*Lv|P`xz{9PAE,wVzHX#0S)g#UNa^.mXC#!RJtxLZ_+7sR>9$6R3a.CfPU0H85=&P1CvPtbx2dOEi&Zr9{W)/n~}Qs&a0%o.(ebG+SNc|13/+JpB;C?F&M/z6yWs{-9vRzy`k&UwfDX0CiU3*xdaJM,f4$A@H7vtu?}Od647Z.JAK{0pRc=SQ9Dp_t^ym-7(T/hxx-~N8_e%Xf}9~M2*Q+`828U0;{F+t5$-M/7(*6No?6?vR3J9=RDrdzU}by79@0eR8y{0R@4ywR2w|Q1u.qNm.OZv.&+3fZUnWep.cdDyn^sn!xA?KgMfJnEZC:J*:ldWuM??K:f&TT%>8HPxcK^rWEV9kPn^P*0F53#mR_O2qy2%HQ}}pCd6:8!`E@m0CPW_?WBk)|0gOFJSO+Si~L:TLn_/R.M-Jwh^8fzV@o^uRs}P*Sd->6|=XQCD0:^(H*=Dkl0UbFr>PuL7r5CT^A__DF,G-q2D4!P-WWN!4C1JgTimM()XXx@D&2`XWW/!sUTV;LT#@v!7qaSX>1Bh&a3`7l2Xggace5p)gu,!uSCUle$;gH-LJ#q)A8/1okqi`{4rs=!CFF:vPC@AO.|?vaG:=Vr`cc}H?>o#(kizihFfOwPz73&)S&ZF`g%>Sp!CN1|xPe@vlEL=%u#5f4{*rFzKy3}`N}P4bSVHiLP&:_i{|am$b2=_xa*|/*G.WWJ6oTcJwetU*}+,W-oe_ygJt23AN~#095l.|ZMPN|Nr|1bDy!:txFm/o8AzZdZu~Nsne1>th8F+_ci>3@JDo9GAfk8xqO=kWz~=2}Qu$?grX4}U,l.0az&E6KH_^Zss!%1#>i.HXr`0NMpe,)&Ty}v:zEES/F2_h~!E9=^{@fVKi@i:5n43vtl..2~PeMHwAUO}xQuVC1+cB0r;Q|n)fE%9=1!%_qBGvEE_RH}F-R:dbg.:5dD)*%vny$bFFSn1POyoQ=~D$p0*2v`|0-GZdbeKvZA3)H9w%Thk=t/;mtgculOD|TB_nc$-/?i&=,G?:D0f+Lh_q:%|9A5n+yWW?QT641Tzz8CpMpKf?h(v,6HFB{fw/6/.wpXcBuGq!tic?nm;mcm,$(A*lR)qq)(5g_QX3m0^eRDrO*Te^?Z`#oTN38m0-_A3fQdO)XRE8{tAKWXp;y}3SFXzo1rC6V?&-AO.~ib(F-X_O/(5b8;M=r5rJ*T`qZ%aSl!=#*8DRgO~fxLB}NGFAtH~/8sXX3+XW2hf=K`!yJzM4eW%qC5(yM1LQ5-*T^9?_zz@|GJl:Km^mCU.(6!v}H^@tT*7/CZ1h&+Xy^5G1@c1Zw3sWXsF)3?)8?;o0g^/URe:+1SH@l?QL8e{@e.s!{CWZXnd6H.%,Pqkk4cD@mz1a|w`K&klVL|}_+oi-9x44fE?kQRD=N+!-XN}S*nFX~yXX:+{u?ZWM&x,GUSwAi$D`JXTqgbHf*}iJa-)1dfN5*eP;e,2V1=U*-n;-kyZUUa-?Mzy&rEu~617L?tZED1{^ozxT9f5=4^#G8yo;>.o>B_0HyCM4@v/lzX$!b1+|?8*8W8X|((EoF=Qyo(+}(;=es0bsl.-A}`hotiFwiv`Rx)(!)7zR)skxU(::wfWf5Z:V9FU$:f%uW}vz5(-)(@c4Vl1Zc@w^e,NG{fpgsx%A4KiQFq*Vz>*f,}ASWgtTigBxMQEb+2sF/u3~!nB:hC?2^Kk=i=O6mMvip!v(1gV)5qOui0Ur9rKUb857mco}G=ERrus{NK(,)Vd9=F$P$X>~>P)$E39uomndeus}l_:2N8/n.%QB_b~}mN,S}l0`e6dvd_`n&A*+0GmlNxcS,O}LnOCNn@OSX(iE!|Cf:W>|3{T._5Pmwizq^rTNWPqGNexk,v)L~)5-u;%cz/vB3UX@k4TzRhtm:)a@ZtV}Ehzp4gwf9m)Rid&QOWnSr|/c9(BZU@gmlXgO``Gkas}QZ9COTL8_Ro5?`7Te0LtmomOK8(V_&L++|M.u_u|W0E$,.,S34sOEsH!GG~h8`A59nEocv5tF+)eFJ+1s`_S&mJn%cW>dD^;*sqQ!>Vzg7uP6H^`xkU3&,Eu*rn&ymW*7o{%-G,~~v^M6nwi>B8aDy{Q/?hSQ&>p#WTsw5V(c:{%!7.n@rH2%;rW0b7$g#TsPmf-d-LKbsfQS/B~MnBkV&pet`t*?eW94{K~fU{k&G&wm69$7DrHGxG0E|OOlF%JQoRyT+cB1T`MA+@R}&uG>+=BRrOwqUc$DlMb~;?+6`39m&P/}S7vX@1:-H+$k2@%Gse;;n*t4Xft->@R4K8QAV#w|CoOnKeb!sQow)cd.^*{rH}mQS)O)b~_6aEo@NVk~yqph!_qHJSJ;d=W,.MO}}P0O$dr^HR7d|Hd/iHH*M##T^)5RtpyfF~!vVTTX.F@%AJf)#@}DRiQN(3Xv-0&}A8kKZ0W:cg5A3kpaQP-kl!>(D.wNvwD9GK};`CfKy>iuUf*LEKmFLzgdV%MW6(FR?1X8mnuBG6cx8W|?TbK61iAn4!.kq4;^(SF:ZyiOClfi}1B|z9pf+XT{+`efsU=._J86)TMR3TtQ|--lAwzWr4S2|V#>oc4)!6ULH0+9,R9/-V6G2@v=hAaJO7yF;P*~~;n63kLk)v#^eZQ^q8$_=xh;)*sv$:e!Do+4mF=:f>;flEL*mu_=R,kcJ4HE~06#a.s`Av4|c9ciVQ9STe9$n`oJ=S$y3=3T82ub}tC^=:Z=BNE)rEAh5sXA8N*!=s*@%0Osck=/D}raHO89_M*3-h:O))UW)Ol=gkx+JPg1E~=gt*m)&u{ol~$nS3h/uN$1C*W0B/:LPufk:-`8Ru{NPCVU3n-_un!DsCh{oA-8gQx:r1}u8ZGHTias72M0d=zc>67!WzT}?Pls-SWe`zpUmaE^L=;RGM}?-wnt8Qk7qXF.FqJGa^zl@tc}7b{8+OC2B@sUBbn3^RR=~y&4JsJD$~sVM2h6@ngu_$#O,fmUAhaC:8*NZnQe1Jr`nchzycgUk$PAo1,hml{|hcV7{7Mi{U(rXGA1e2A)Tw5T-qHmMcTBtFWUN3=(LMc_a78y|e2GMqXM%z4l+pTc6V)B3H;?/q2abD%A**{&.DmdC^c:dGwR=&B2Tyw9OmrTlsQ4WVDQ{!&v5ZiiFe=:7D;rA.!wv|U:4U&#0^,0TUn/.{b`pPkK(o2v6!?,9$Mk1BGG$xza3n{*gs)$N_fch*VRiT&{Ce=aDCb,F@ae$go!3FghnAK$3ag-%v84J;k8QTwU$/,ssi0.{-#Hh4&z/K-$+Fp.`2k>:N4oFqdHD.)w%(Fp%EwJS6GULZl49nQq9k,FwN,%N7h5Ju-MJ~yq1$VQOcR{P{bBDs:~fHbB9)0ZL~J~Om{=Bz8|3LRc_)g#bp$1@}1C5+xbv2i,2M6|>6o|}t+XO1ExKsK:WyL5FEN@s@sd{Dcru?3+1-7_GW!;.*Nhf_!&F7i/91U))J9+koQc:mbl$8?/Gd^e~RcUH;4L{-^)_DLC:_ohrh=2Vgxg($O2A1@BMvnoWkU,f,),0nB$5E%b~tmTWgZs!`aR!A!5HuS{SU7W`7ty`}zOFC}&).(G6}SuLV?@8cPNL/Q#6^~bWQA(V;ztlUA-,|:4d/KdKwXiVPh4yDJq-KL)-6/l8)_h^_~pvnvx(WK1B4pAL_*.3HtX05@$X!R!E($W1cbfMD;q9hW6L%ECCAL.Hh?R(`xuD%$v2+Vb89OzC;W9O~rJ+!#1lsw4O7FfbugAE>lw;#DXgyN3KBK0abr=x8xsR?wb,LbMiFEGiZ{H}@C/Gn!(keQ{BBfQ@~y?d%qMlHM=f*HUKQGa7Nvqc@ZbLvGZvmU;1fD.oZ&x/ze&lbL}dJ8O-U3TT00Ck?v-G5(&G;!w3tv,gi,m-(`/HM%Pwt!LGy4xR#=2cP+6kLT?VT#f10k5kkvw#%alg:0%%lyzPq38m3@KyrAsKm,1l&Lcf;u=}>,$-HhxUR&WrZrpa?}*8i2!GBv.D#1y^`pkM!ZiDC.K~sy{tQH9klX0h.NTdHEb:q&4n;FvuaNLO%-E9>,)rQnuo@bkw-$h,D?!6k7K~.?^dkL+woSbuD.S,:brLn&cw1MhAQ{r~`0/}5g|zd`9p+_|Qx_B>k@44!bDHEdH1F;$NJUh@Xw>V%K-3S{0Lu|l71U4OtFkNi=8RA|DgE+Z_L}EkCPl--X;^@c,{5fos;{TPVM(akJS}m6p2t7&KzK|ud~+K25m{B/D^pd>Un`4^de%kiT8.HL*S0*|80A6Z*VaJUgqSx>aW&tX*Hc47&6tCLCyC2Xc9@&T?@:S!shp4+w@yL>e7Sq7OTW6$cyu}CRR-@FFC41UC)4s>y0wS,92:~=4^:+{W,}~C219A,bJDKLE0tE4y#`eM|8fkT,Ry9ukD.LrW,P-QO)?dkBPrrF,n&zqX;CL1#3XPbW7ozNWEJAdeki:@$rt|y:Nq9RqFKy_O@aSHF~-C:w7M!KNCDA5$):AflA|mX>E!de~C#p>a>0XPCuF^-hGNn$6Ku0b2D-PMR~zEp!)ZmnzUq^CU59q=.JgGW-1E;M>f>v)6!.,6xO^i7)9va{(??zvGBaxDi?l{hD~QJFGG5,oFAr5*Uo39,ryw#zXl_4,b~/qwZn.yHiAQ^}Lcdo*R78Lhi+:Z)#-!i4J|#J7D$FaucQ^Zki`bUqfURErH.)Lh6p*1>G4m_upB~?2Ku=8w@R8ng2*=;514bNZUrV:PL?8A&}7V$Up;u?{w%1h8y+Ze$PWu}pkZT2&uMO)#Awt*1t9LK,mV(BKvmG>/WW2#o{aoQxV`^:2:^g*z=TL2/!^,nfwmRbHm;U`g^S*}ZX?HGyRq3iiKSwxEm=Z6s)P7@E@wGA86#wZDQB%o>ry|zxkE~5Dnh;dcPV38rHm,;!CLUe5kh@alQ&|fq1(.nRq7h:E9)7ODS`uA#b`|t-/)_3|#zZc_mvNqghA!+BVO.~Fu0s*H!3)w,7Z$EakFV8R8KWt7zmdK2f$XL_^=ito.bP^De%s=_-KhWRuMO0;0r_:{.5~{WMh*11sL%p,:8nJ06C*5+H&JJ}.RQn_f^lh%,=Wx%|UeoxBpS_y%V?0GC{$$be`wA5Ex$NUyk}(&OXPo#^PGn4Oa!GwUu|R1!qS/SCJoQyTc}:$Q_|;G5ycrP|#;oy}a8HS1CKuRM-*9{/U^{07:29gX*cn?NQ(Sgs;zT74.f-4g|QKPXP7(2G`c4@T(VBWKeWTLonS3~uk?M?_6l8g!o6CUHMuhRCQzER&-P?5}VrHfa2_0EmbFV>syxx~h.&7X;KzBNKH2tqC}b^ZO$O3n7t,`A/MP/G1/AOD:uc{)z9-/yi3:dPQ(`M=$~PZSM>doFe!-/prboL)Qn?A94tFk&X7&.uZ{E8QGcKW_oQ/p>m;e-K9Fnfm10)R+dPzJPuPdZlw62eR*d65hdkL2$#^@z/~kG%JFco#s3xQAGdhaJ>9zP?ObnXTxU$7x,2U8fd$_G7T@FK4tQW&RfM9M^(/`#qRnV15BKMex$~)gq2JD1c{{wG91%74O#,eAt(2&smZ%={uoOQM(ws$z~U_VO~M_$Ur{NOqL$VmdcJtK{l=3|s.DAT4wX1r.os5$a~SMqAR+ve9=ff3TsJBCBq|hev}p2bZ!S$*%g/H,_RP.zH9(4`_),).@6Tkz5Oz-h)KkaKOl&faCZ~O)0^#n4O>5f=Qhy_}6Fha5e1^,-&/|w%OyO+^;pE|1$;B>hHDQlen58bp)-!%hwXaE#gsOCE,et^aeWt0s{c^vVJMv!?gplx1,@+{~>vx`3&JKs`G+M+1?>:^?RE}`7!i+5yP)HTBT?/BP}5}9tOZo_hS$t7q&ADGKvV/R@8|)K;~^tePv!~q$:ct9LyQy).Fv*Rr4(K|q)ORMLVWdeB&BZPa)CQNcORxB:x;gbV#ASd7D6i>7XotgzQ7`u%ecu:,SViAFp=f(2E=_|-C_wQGgzyh_C0+v-Bh4y;yE|bq?d/|lR9i)(=0,k-Ao;FhL9ftV|xkoJ&p+47,}F`JuS0X!J)J?E,PwTn/(U{D9/MD~9bE>s&h3^9GEsLftK76/20q_V=re,n_z>Lzh6J>B!{$zKy54/#7:`+DD}rRbWiES37gHs&1?p{nq$ec/l?i7}D>g+FM-mzseF;p6xk#Z%Cop|9D5_nES;e9ak0vxNNm$Funr7p?>Goq`&FJHm6pct7tl!?7(!A6^,S08(g&DE30D|/}smRsQ,~h=@l{2xCyyz~,8(WVFu0,(7=U1qzyGDvgN/?q_z^KuW::Gv{C$wUi_A1bJ/-tGw)D%J7#XSol)x(dryVA{sd(J9}A~oR{FUw?Wkm9H{ollQ3b}1RZA;;S1&@Q(n#R,`6N!p&:>HWK||XaUr;ope}(Ra?eT9;QgK9*ts.{`H=~l#-rcH8=q@tvb_T;v4kUo)o,T*9/#|(!As.vM6U#s*KZGM7#^XC12siVmBc5l{G4M?/0=e@:%*mZE*`D4`tG/N47_-bkH^@)L$M#}w;-!U(Bq^>mTt)NPu>_{FDwT.Ry?s3#h(CH>`UATUrm{=`QiRRiP~&vS=CT%S@;7>8l/Q%4pdva=U=K@qNUH{Q&5er`Z%NaGT08:Xw?bM_f{&-kk)L@o7r{SRB)ouf!L?NPCmtmD:iB=T7>H8m2R|)58FdCKBiPLT7L;V+L^#qqA#BLP|C}7OnO-A65E{a},BGX|/gH1G6b)K_#oma3uRnly*euo*O);b*2skWTo&(qdg67}@l=M4`/-19c|x0>5/^~T0cA646Mx_{#lpB}M7{-@6,t5PnEy=+6G0S=DyLZNchd_T2%Wk}1!QEMUb7zi/pN)E#s=/#AoH__}Tid@=ua$hutO&n}xv84/RO,V6@7o2#o@W4z#NSD++7Er4(Sz=bQs%nWmERC:LCMlcu.!gOD8Oa6g8ue;iCdNFnhnQ=2Op%x!QwV*&;lhEF8>}zE!wME(d3&=.UJ.%uo#n$d/@toM-TCxk}b=nVC1{0L{n4&}RwSO7,Ho68x@kJnzVB_2B^;w#eQnb*V$aRJSKH|uA+~,h=e@ln9:|zLta2kZZ8kpgon%g_R6l:#*HZWLHeTtm~C~|+Gf,+z~{g&k7:8JHtmduO}4ahd_-RFG>0#_(?MAE6EB1D#yzr4Tf1(dtSog?tze=n4OrGS_aK$0vwQD$0G9Q4a5iRo),fn)!;xzc>3+HUaOQKli9B)^$m95)=NPi_PwCi:S^oVzu_OqsfDA2qP{Hbb:%$RdExwwQD-mR(HU9lMpD~?rQB*$P:VGJt:ONA1?aZ0*-ikFchkvUM,i3iQ(S,dCM5u+XL7?Xe4D%TFTQcfo-MZ}!SL)-TO.fTk1=JtM/8F1R(+26mB//Pp5pE}RDedh/iw9e:bd#soz2e,J!lg>`nO#ng&D*t>R}Vubo3GN|:TE{9{D5%`~`4&GqWR8Mg2_.gu--_i{F!:+?zQ.c|(T`)1^3GDvq8mi.`Ui9be&h9cGiVzC>*3Gxv-/(1!7%cS84P(=Ou7|(,QgUkhe:O`U!qc34-m}-wzUu(lWu?q9qN_2UE6(2M.+{v()%x8dA=Qcln,2@}HBx:!+KWWM6Mc-mU+-,Fb2LP0Fe2fUcL09@V;/P5^mo`VHV-MpV|kFst+r|)#>-=U?{J$CDTFDg$ZS`5,r+N8AN>6>^{vkh85{J9cfdNT_AZ@&rR5fC/H)c=afALh&x$#sO`fh;3E4>>1Bdi0%.{-w,2,weBE#,gS56XE22kq-Uzu_t!7)/iQ|`O:O1;47@lhG4gLzWLCn5S|2yNmS.E/%+pe|hrG0fnwi8dxtSz-cZKFwMV{qf+#HDBM3a4?O11D;Z88|i9oCD?X{.hpFUel&R()a(/Q_s{DAb5E{;N8K|lK>?f:)K%6bTA^P%&ma/GuRZ3D?G~1k&.!5hDzGCMpUxzXByFUQ)?,:++GR*7>n/OmM$:Fh&$t+7uu&FJTga1d{>QVU>}5rTF,JEq/.z&zi81T#6l{(&fWPZ.#+Z.4Jb#H{ZqO_{lwtU.7NK9ts}g}+uMU>)v3U}{Oh-%S,GyzH/TbHS3%h$(q0S,$4eGS#%2yVE9q}vim&b7>6!LfNCem|?nG+4HbCswpOB7+msnN{N8S:GM0Ui:!VOF3;c^=+rS1lOecPa#Vu2w5J},Jg9!}tpo*Knc`DeJ#:cX+mkU4T9Uccmn1rlk$_kmk+oxQccQ:Jcn$fRHQ0>D/vB%*hpE{d/Pq7!Afm9k~sm|kxaS,W8W3VQ|fH{?glgJ;)k;pU0tW:n)&L|!ovdi&z45,4*s.^hD5Rv5Bk=0(|!~D!3=*mHtTR8ybw$=8PkVQ}#hAG7mpt0W)>}mgy_{m$+VZackJkp>1F?f|vu70^U8S;=x>/P;DLWb,BZK6~qJ9m^Z/fU}dAJ6q-O+pJ0pb-}z~?v:=nX=iQOAD(pKA22,9GC/G8H^dncHuo4.t1_d2aR^2hHz(yfas-C2mg^@)XmsZ`%N/R`i@?,dKS!mM|XAD4ZTu%?84&W>w3+A?XM~*s~Qz:PanXP?fQOqRtScqC~?Jm,qS2|?@#&47*Z@;*B,SQkJA:cQizUL@ZDh:l.QSA5$(t0X21vl,##`n{ahDA1JtH&qGR};uyaX75g}%D)MHB5R5N:z`JJ8E3}KZ51eX13~xuqpQKE&&mGJwL47eQNh/Oxo_$`6#Ean@T/m/k(k#F&?^X@e+XnaJ(nJ9Qz&04&eM;Zl1W5tou:rL5_:1=LO$TLJ*/|C%ii;W$GOrZ}h07GlvF#h.xzqK#76uz4/XA(&5y*Jq)+1..O;5t~@r|)7K&35ZHZmA|k!:>Ww%T4-{GzSOFM@LfoVu$%eZ3${ga@zefM,HiQLE2QO`&em4>Ks_dfHhnErQxssfH`Nexk;t3VWDx+|hAr@q|W}y1{9%,i!NrD/fXtwi1{;psg:ptg%bp,TiL$`dsR>F98|=H:;T{/Zi%NvL-!E9lwrfRetq.v;.aUqBrC?,bX@NrgZ(h-U;7Ak2D;~pLMlO1x:?h,HU6KzwW}1Wd5cJB3#Kl,Ev52/LsJ%MW+|O2893B,-P4_J*bce3)8-z#o/Co::alfd8a!.2O5#,+3`2-*T9)=:rqem;2hAZ)`w$.2mhwWO-@O{2d>L-B>g&>SN}MxUbtG?cevr/,Z1W>JGnkBt8ET-u7#p=+3v*un{WdR8O-#QE&Fz}9lt?fbwlFca@KX~$2w7gzEWMCm>M%F41`40+S?{mT$k5f&QQ~o;J9!@{$JlllltLF8BU!iPKX/vL=x^7|q6:Mti,/LF#k=|6PN@Vg=n(S?:r3ow}ecF|JV*=_-}y5m>oAF,{aW.1+!4|C1.Ht_xk3Ze:$E|yei_scNC8w-gJ-P`9tNX6$:dqWXTwG@XWZ^W%w0W7iaMD9_SdCQc+PP-3oq3oi2xBK?;p;y8~5*@L!nW*6c^+;oR5>MLa/t)OWT0oW>WA(zfy~QAb_9!%1TU+VO~@gSWG6%H}ufX7QK)(yQ(WKchQ;wQDwH*981Sntg^#OFlEvJ.`lA=&%}Z4?v7wh|{W?9g+)s{6k83yxpg^,HDn/AOan*i;u%E7mf($342R|ZbE*c*`R9yodQ&~7=rcA$@W6|>Kc^^-2z/tX}J5#l}ui{Gg7(>/%La-sru|Ar^qc&i,m50t7dyXA1(-;F,~>~_uJlKv~*DtkDd`~gXseg!r1Ai?665w(K9>)Cl;)tz)6k=Ch#b*t4-Fu7m__62H}#%T~7:(pJVt;-TCA);d:fgv)%OCHn^bFda=|ZZgys}#:P:C@A9;7o.F7aC715{lA=.DR~rvP4L:ytQONR#@R.VT:xJm4af,m?_#%#/7#qnpU1|VrAhw)E8n}iu>pT4M5F%z(@/ZntGFmT^}6eTsBF_LT+=9tV/i+crC7g^ZR9kkcJTsJ/-FMJV,|*tWZ!-2dfplM},_:Mg$ta4o_/GGKs9#LHL%*~~5.1X?5@@K>mKvumHE/9{ond=-utvM8p!Q*%o7nbrCcJ9^??=dpMPHv>ie%r-a_2h-h&p8P;ve0x4W5ld>2281i?m6{4?u;l+Wzdn8o}a8o9y0_efAPw%2Z)>SNAl?hQT%/G~AG`/iuq)qF(S78;yRSns3g^3#{VS~XB@#LhcTuP#ZAc/6qBX2S?@eO=z!1go1HF4)oyW6s=tE>9{m@UEz(msefRXDs9J7R-M~tL=}Tu50WPFODKquU.qOeP1#wr=66$q|8O._7o$Sg-k>7KqOD/h$(_;M>T`$:}{bZ+v_GO.f_ucZvJ91y6e^XXfL=gaL/mG:PfR2|1oWT%fxlHGR|Hq%aZQEuH$}2)ps%1+vhmbFOnhO&-LCU~T3+bNgAeS>0g99rA~|^QM&Cm>9aaXh,stMJi!:.iD(KS?N>#d>9OE|Qs%!~Qn$uU~eq41ba!oG(OJ>28d^#i@*.u3?+MT#3zu;=(|RlP,%7>VGeZ4>2Tn*rWJ@2XdF^N9QKUg4eDxs+)OLa02#7P+|#?v6Xr|M{GXSQ:iS`|S_?#}r.@)G`?qOB#?n52x&8/cRXL>PWQ;vy@m6bxc835r|lp37f-B,S{rmw~K@wzxVw7Eck}y.Uqxg#tf-c*^|(/N!%D)91t^BWCx3+oFvv=^5Tl3xNr,rfZ/o+uW>fqs9>CZpnl:*p|hLbv}*xtb&t1vnUZb>}};$8QcfBbf$|%A!.nrT)9pZDUu:|p)On>6H7Ng@32bD?=r|t$Pec>rJxpTM$fx^EEPbKN714AW.A/*{TzGHr~DgiqgH=lm+Kx*-xh#/+)d:hpt*bScJ-7J%h-cwUQxmgs|$Z-@Q8s4-&PO.8wb@.9B5,#}J~D-}3@e$c16tX>}0uGr>Q1c~0#oUvL2|hesiiOg~$i-ve/oL*pSx{TbV$9Z}H*vu,*78=V?{bX}f^i~C+k)>1U}L|OJdy0udRzfVrfa45NkO3XNZ`;yU3.Nt+)_B}cw_Gb^4JwSSzk+B(36t{?NiZ&9d!JNF5z-9z$*)JJU>w6V)qAV.rVlf(NQR1&OtkLogkR>Gk%Uq_rR%QBo=;~}ZZbc^5~@}2an0GT_$`ZMiu/y(>4{+G>4l=3Qq+TpG!J,dyBd@?Pp~HeW.y!)tzXF:16PaB:A:OX5L5Tluqx7%K9gkE*lEDvcK=E$aw9g(4ElJJ7%@&bdyXQBUL(=,F(&L=?;T-EL(G6Wtz1_,mnee(wZLO**#BqWAMaF*3Gi0#7iKe6f,z;g;Um_rs$i%J;6#r#k_K1(Km3>9UT;VZ5`Z,1n2c/LR%kz9(#_T4J#i}:Gm(BiE,y0GspUNV!Dk25D.o1Hdm*%9g4X9?R/5%Pt+OEV_ELDDXiJU8~UP#k4R%d1dJ>n&-d7eGTH/VB|B;b`hs6H-xWbZKs>LxbgeOwh@kpU%eKO=_pzD`Ruy?.alZqU}cQw/oMiFuSb,h{9P%F35:/l#{:ar2Pw#57r1X0)vb&5+1N_bHN{L$z$}+w`a9Htyf>_$%PT0^or33auU|dZ%Q6OQ~FUo2iQ%/UrwsGiz,B5>`sQxF8;3Q5xOr>p81H)C+5S.vWiP.orzninBW:v%Np(hogw)hxM82T3.tX.pV,Wbz_kmuUt_1W1Op_t};99_a2alGSE:3^}{^xe7-b}8MO:WbfA&,*f+.Nh#1J|Z5Ma)^2MXCt$xA4OHWQ9>ww%i2;HAs{&ec_!{H/aW;3`OizCKB1hn>&O-U+.&*0%|umNba|va^G$32@)c-8.h|Np}G=)G*7D@`HfL|vh}R@mh;pN_7h9t=&xqATBS/PN,e.;+~2.&cunUdi@VWU(mi,akwA}DxP*>PndX.71y_hP^TU:DMrQ-J+G__t$f-@{w>>X*vL!AwPo@@4t{`omzU(m0{T3UUx7gMm~q~@,`/b(QGy03v9d`qloT.iGDy3#J5m*gRv8=$onQ^!HJsNcM$wn,o/3F^Ed78qGV%6yCBs6{QR@?V/4;^nki~6zFSHO:&wXork;9?DU>7bkcz!)_O4w!E7sthtp-SlKf/|+ma5l#V#G5u?p~o={J9@T1U5OLF|4S54d1%`{c*.?6D>9%6h((GN`,U%1:m`ZgN3SeNLSo!>9BQ{L-`vkS}3&C.aQ,g-?OH!Ji)ggJk_d%+KlpuM3@Xa;B(?T)e=ax(td4EBsFg=UQV)N;2ty7f{z/EFc&MNQenx$;F8Bc`n`h}!!pA$RRN0K!3|X=9Rk.e57S0DGRQbgy#14(0EW0.$5is{rt>:Lf/=9wH@hJ8Ur,=ArfOCQP%NbuZ?lZ(g-Av$NFPef$,Afi.(n3vx7Kle|9zgUhyw+p~uMb1_@EP&&4^f/6%TSLt/3MG::l||x!aZooFD8w`J/D^,)K0o.KfV=zPux~GsebFJqBdQ|!*;nLy8_H/Fdu{OhL8w|%vE-$fOX0yHc_;EROgwvUJiMo`=5mm+syh,lR$x$i8(xg25!Nn1%tFBeW+p:_o:vP*H_(nD46!B)_Upb0th/;~T&}ZbNm,$ftG8?JiR}mdl8qHQR;9WZD1GX%^G:k@WfXnxiOd+E.Q4:K0)3m{3lx*lB:7+qn9xqm(HFni#/&dssMd&p7*Rh6iTACl62MwQxu6U~5Pfn>#*M9}-4;V24=D.~%KZQ4BBPlhXtvyBMxybUx#=A$Di?bluDHQgMkDRWlv%w`/0f2|gP:_+E$}N-_(|Mi}bh/1rwQ$`8x#b}B,n.:xA9s~Z.w7%)Z6m1:seD1R7sQail,-=obqcC@2K21Uit`3KrqCirD~S:/#6)lV`4G-vucrA}v#TC5H^DA14@Z9%W%LaWAi4cxO9wu1cm5W4Bwk>3L=!3=~+~|2z!6t30t6_^(Qapy%7fTo%TCydrx8m=}7%`NTsh6?yA=zO>&5H/Q;6|W&KwXur5|Mt*SePr)>%~uC0:S1E:;s$lJ8xwd7ufko?yg~lKVwhh=%{|-|&CZx%HkR>}MtsheP(^*RZ#,NlGooo`w83z*H*nX+koKxWL?hvXd~C)~.CJe{=H^$kZ;yuDd11r)&tQ/@}l%pupJh^ly?~O9odOS|C0*L$6TNs3EdR(=ky+XVcNWAQe9anWz>wFsi3l*A@_%BN7L7vp6:@l1pn+Ebst~PqhZnVypw^Z:Z;9d9,nO=,-ZzJ>RU$-,q}*Ki|MJk~#g9~iL!cE17HEr67K(6~Bc1qG/1N!HNGo-aEW@=&@/~e~byg?-A-%6A(_9kV!8-gqBieV8kB:)lcv0yTWM$g:*zUBXb:L?%+DXG3UQnps#rqeSDth~VkTu)U8ed3MiDqM!#oOo;FCli,-8O!_3r*-gA%k^1e=Ox{0{K8.+3aD:m`}+rcaK#H`J5uMHq#)v-O$hhJXn@}}-JNFryxH9.D$q.Rf?!8)sGp$_KZ#>.4>KX:SA;g;X4rf-Slrg,1rq=J-?}FBO+v0~ewW/U=Ert1uW(9QW+*&q8tG`T70:GJ:-HVRTas*Z/mdsqv.hel,4~y+tpSWL!2iUC5V8__FD+zvGU1#,+iWXD,RprHCu6+5o?7`w0Nl18cU%HE5/J@zR%}`b=n@b:1Lwhv}_mWn2#1.%UrZP~eeeEf}Z/4sZpoEA{mtN}Sg!VFaEm*Uz?/vbE1@z_0xFN7zpS1:uumRnuEz_HCT.KX@c#adX-CpH^A.zz}Er`v}|Su8@TJ0/m1+.^f~=,{{XfPnHk:_q^rB4=oDfCW7*TZd&s0b:B+ss1=9a5ycB|0e,o.4VNkR(/T?3NG~JK>Km^c8ntb,m90g6A`xN4E#DgMw~;peeq&-xJM,4e@/LJ&4-,t/,5HEZxScF^$MD,qv=Ev&!$K8&3=CC0x&gKg3OCyCwsyE*64@mF_pS9l!n`LR>a%l.3NEeJiV@5XWW!2rF(t^F`_:0oWvy{FfGn~EwyPh1g#=G13B|ZOLD_wW}p}lB!e8E2sf(F>9ZvQ%G@;h$58CUB**{`4Kow=7V@Mf/?(lkN`+XAKVR*4!:%2V~Z@:G}GCZ$Jossl/-6%`t-,,:yrq`5MN-JH!F:`;J@e)|WK&+y+r}5PuRAztGn-7f32{}2m|sBJU.EgZ$lfLRk**!L8~myKl%PeO:,`8gi+^P!W7|:8TBrsrb0J=kwrn5{WUq:pkgU7bCW5|P>+}!6s!$>43!&?Amu~TgQ.gUXueE?8|5o;P8X!0*@`*,q>P:K`;p7~o$(ywdm%7,#RR2k_|iVTTm7ab|`&&@@U,i9E.C7kP(i9UVyXA#&E0LzWo2=@(CX;5ClUa6cV?ea?e~&l;F_L4n(xOn9mKG^G!8@PwpcQ4|7iRH_hL0-FFgH0d|6D|F..~v.}zZAO+TLBxqoxx5VfqiKRw7&)KcOgXpv17&}y^u2{ry}8=tA_P=>~X+bHnHEsAk,V4)km^SG$y))V6%8u),=@$sVK+aF|fESElo_W?|FWfC/{&^^?2wSf.S9Mlf{7fs&|T}O*6t|y(bX0OrU{l*ypd:+R:Z)f(v=aSTJ7`f93zc%-R-#vS@U!m9$z|BF~z>qiUkPg;%fxiuSKZtLr(~+ib3(1}({yiA;l%FwA}}d+PHwM1nqn@`icAen|Tz9B}!NNSs>N|bl@DV@ED@`78Lg`4+wLP6!wtc@gAXS~s#/@-zRQw;3iTzJO^:T#o.(zs_ChRc4`to4DdU#KMfUJ77!$b.nrGq*c2i*Wa|>>J(BKg/&q$ONe5EpN{uZuMAPJTcb^5;DH6Ci(82M3(2uAS?o3`2yG=ohi7$`KQZix`g9yx5gz04SgAR2!bPm`b3P4Et{byHUom(=cLoQXHDqx!z7$mHkmQAZr9=4qPt*(sClJ))~SLW(6Uu`krcdGX*^*8JbR{BWL^MuZ2M8#Gf7f*.c4:66r0eg#MJffl:{Uo&~aZ3>w19P`y/9vP.bE*AHd@Mp(y(;FyTp84*>iHFs;b7;dz`l6oKmktKrpHTPS6:9MQ-Z~S4my,6d9C/cpDVX(o#Lk;|tk|_3s$Tl55v-@977%mil(i*GZsJxaDB^t?;eB;n-@stuLE|az+i(zWbeMpipDq$os%:Fv$L8_vlqPPWUt*wA:@>6sn!L=vU%P>cG/A4Js#);g6y6J{DeudBk(!bL8S.4QDWGW(BJ&VgQl4.X!cCe)vtCB&X}m!p3CET#-pbS@,/8-1^F8rG7KzO-6tOxWDmqG+t>ZbH5n;MpnbdU#x5&7m@Co0s|HXw!--xa:%QNDWZz+Qi~Ld2~Xv87A/mmEPwXAM$+}30zkXEv|h_=rZXrXefCCib7:7:Ci!u.m1@4J~5=qgGdknifP6lrg!ymUGgkUcP2:>gA+S:6oF3H1as|_2/eA-MToK,50PM@{Wl!Sh=(X1/g8LdO}/(>Eic2*)cucKgGlCzWXB/0|/kWqENFo$#9heDFEKq>yEMdX!af#3n#*/Kl9GU,kEf0w{7=!^HE&RKLDGx%0$CzZp7&i>a}?BRW@x`6`1@li>PgCzC4z)dl=)o~Ula~02m.y:;0oX,A?pCMs=0UZ|hA+#Q2G%W4VCXi4XGyL:wuoDUoUXXRNM&LTePaD?xO?@.v~A>3|`6C>CthP)r7(lU|t;rf}`0$Z.PfcrTC@wvfE:eTO*hJSpX0dMUsCfB/{JFrSGG}f.A4#`o_mL@)X>5OrfL7NLT=mzAC/_:Zrw9zl~44cunquq=4fyJ0hKAf!ZS1TxqKUe.#kem~!QJ;f|+xedme3DDx5d/A|~z+s#2eP@}oZU04&.s+:W0E#%wD^dkJs{}DQ@lA&|VdAJrwnd4x)l$0fb)_*hSP_Ml+?FtR)iAaU:Kn~6K|J0qmP$8=v#`|)Fr_(l?C))>WGfiD;$+~)0n&E`V@p=#4z}b=u/CR(p3!V1XZMXr8(Gu4*m%7MyThE#Dh7*nr?!A+w)BTkD8%u2Rr7st1z8C,_l>B/ObU=$gUrQ:wn5sebPgvz:(}t_lmm$6bv:=?,a;;!r,Qr2`yMP8s=USv$G8+6yzDiH.i8-&3LGVnxPpX2K)58NEBKBEG=eEmFh!b@_DV{_pLHThe`a1RT35hT0k;>;>(cgfL-NW);vWnFkp46O-|uuA(wF>n&&GHJQ#5{7bC`7-zHM&&#=995oXBNng/x,Z+2>>L>7b+2tBxL(}Fp;%pJ-NW{di=mEC)$,+10l+y30U_0-1v#!;91y@mP,(=bphEDHy-P%g>ny8ts)y90$=BE^:Kqpr8WpuaHo|eP{$5a#-3`lbfL4wxGNy;t9>/$osurR~ux=0Vxoi>:n233$Sh9~cbr-6$+g3VKE;qqVK|45P(xd/ikvPKu,r>=>Gi5mGLxf1?A,Q-dG%#R&dUa~D>l*ez&%,|hM=1c(96/liK!M#-%SZBrL~)xS6Sa,R)WOxye>DMl+BeGb;2fO>q-2*#M:?_444(}Ar7LvKE)ztVg*+%r`PxL#mb9^DVfTEDWCBSKi}}+PoCytRgK2hG&cXB;T|-J}0KwXNA%Z=2peH1}EgG&oG~i/V|ehVEGn4a;vPcH/C;71|!X|e%xG}$U2/@%MfyrbT;nhin/N+9{v_#H&$&8380R?-QpRUPiX1Bi6}G16dUW,Mr{QJ`a?;|5dN&+_Xy$qN,DqNAt+M;myTL*>`{|U?c!B?q@,7S/1$T$VU$4SZ|u%G_R%P!FfD?c>n?BLM|nxq$Md7RcXdnrKVT9!vP>N&>eKt+BGCQqhBQW!Msc%+rCH=k`UNdGxzpEpl>*J?fl9nU.^%A7G0n$nU_}w@&&}e#JSZq~UUOK*PA3!|t9i4DVq`&|UVZBG_9$a_;.SLL!V08@Vv-@Ll#AL$rd*~TOFnswuOfnaU2SFO:eg=ya$d1E9;t-A0nh//xDcZX(mW{KO!XhX&X~8;pV7LBigimXNAovSrm,D{eL2m_Qib%0m3mF~e{*;sS#o6lSR~RN~7+vf8Fp_+vz;PxaOQQpnx1+;+Jcle@~E6$03S}D/FNatrl?=_BNpu?loZ9BN,S,Z#{8L&7hbLTasLK(87&mmW4Tmm&QS)AuZS20.xBik)LN~e{s=H99u$a03n8^CJ@tLD=+@=MXZOAZq.TvA/w&a9rAbN3=DZ$0|b3wKR-rn}`H=g&+xq3;cyB=6>8En9W:/:rx;9,/mr%M?es+@5u4v/$z6:pE=nshkL9gUy^fQ9TB6|)ZvZgwnlcez&reU$y4Vwu)JTzmyF_#v,6uVclbd3CH-n+t1ZXp4-fTqQKT,;FwUcr{sZV33qs91UZP!KVH4c((io7NhlU:$VKdRu!i,.nBHKmh7mBSSm%z@O(446=ef*l=P}Ve-(p=5xobVFF$wsV~:!sdPqb{kF|4+cC#Q@d~/l;BVVs&(oRymMaNy=gvU8h.U-Rz.qg|k.ketdnvl%pGHoa,-q=|._*qn)=rB>og:z_?xoWZ+pgK|_J:azC~No)+!SQ&O2JmBZcG@qcq*r#@*:l9RF3CPAH4DdK5+l0F1!EBQA$8>,O?T7}p~08f-W)%dHVL9/=G#SOglx`8d0b@n!|?^,:GSc#&zOq8)N/7Q*eX8J(VftH>fV=:_KJ4,om|zbL(`cbTunDm@r$oaZF*Hd-6eZJFdKg>T:Q(mEN8GB^QN{+fb,_;-RK9s993&QFZv`>9hZ&eZh3n5Ao52+q%+_&A{=MS,sD~;T4RRgQD)pa;01cQTH+$0zm/0n)N~anq2D|oQc2w`;x*+U3rJ;49wo#/U$VRmB!(5z8-6KfKC7DuJ+RyJD>!c1dZ}wTeik>i3fWJH.kq_|fK+{?kLVSv`LtoTPx^BiVQowuAe=!QM71%tUPs+B_cy)9`a3k@VL3G3_LtMoN^DWF?lfOJsmExiKqEW0L6ECf++cE`F)|i5TW(pkb~E;hluzPplpsgc~2zb_N=tb0CdiTmfqMgJ5WTG,/Rwl2>SH3sK;bFH&mPH@OU-KOAE+O$5|6@+-1g@g_g0{(}FS55ao7W{piJ%tK.OD)-,eKMSCCkob=9lcp5m0)zWFZ%0Z_%LO$&FC?#WE)+X;fQNyHOd/;#wg&@lsof9KmZ^O@G`4T{4Fkf_!9VxF:?F(uzn;p`b+l.M`g9ZX&ACchP8V,Q6o=@y6tvSq1UyzbO}`V^#bM8$F&8bhU4EA6D/Pbb)Z=mMne|f+pV:G3wDxEVb_ym,Nqc/h|/!qN{$v>k|,0mSXufE$7txOld;M*P+N:rOy+f0l}?y(_?lh+r9`;?R=J|:kLQSkLFE/-*&xU^FLQ@P3%L,/FwAAgb=cgWBkl&ZNmdv/Q-k:&Ok!P!kzJPw6TZH}dc~pmDWCNmt*9ZX4@P_}qcm!X&T$HvV#}o.Vys7p`oPo#0gF*M_U.QH*hvG~NS&wegB>f4-L7V2Htr@5mFM_?~F#?!7G_Z0:*5kgCkw{~V3(nBmpeR:.khH;a+t(*$}(_-BApkf:p,|fWri8k%P;,{HPpL;dZ_c`^2DvJ5GdE..n=f,s?D((mk{kGWP%:s+`uTTVms6kKhds~.#E:}^_=+`3)M5/ii`MKCPce|y0vbzT*{_.}^P$+)-4;6vR@P`.M~/wV&T|_*SE7^t}TDhoKB79D6ZpNsB%TiCy(vxr}Tf!.!h(CWJ~+z_%!COA5@=c4l.S5,Stx3/aL/8B5wxE_?i(Q$!sPfl#w0uPbQ$Na_260i1LJ;C{UH@pfFKT-q>B+u;vN}tthsLoM|$&KNtB!L7:XV0kC&4SPsKdX~rUX!mP`/^g,mXG?Ww=)5k`=PC.1/7Uxy~JaMus`Wx_T1W>1v{f>,iCr+hCk7as4BQ;2eDa&P8g/W5Z{F^5_aS(CxO)@QEoQ7gT)MOz1Qw8VZs%{ELMQ$CvU1.1(X6yfPbo)g!>>>pHKu_eyAey`d>OLumZo@E7/cEy:+=uuUrUt^z,oTZ>&c?!=!Mw#C&aeW4.(Vh9dA1FsvorWJq!w/uD-u,UD>)Qzwcrb8`v4+n#AMaM#yN)=ncB:On`8onnqQy$HU:a)UBQd2bc?B.e,x10L7QllUrt#OG4-xB3FN0)KW+$X$T8/fK,p4V8oHnq#|RBs%WbEi?AFkZDDfk1qz?4+nmoHP>/g:*ZJK3mk)OvX;l*CsoFnMPS~yWN?5(i/:c*s,Ad^~yhw6d=aT@^xgN8~a2}!5|>059W+=pB2pQ?$,^$}lb/-02{yR$QCz7Mua2ZVy1Ln!Uh_J@~8c}.(NX8Q*d;n(E!OQQrZgv$*PUX8xu(z3&uq6cJN_HgWi?ML`b{9r:!CACp)ycu!rt;lO8^da>P8FJF&;}?o2Nsfr=ZqmV:CAo3$~G1cv&O%1}SDF./9*-O+:+mVSd&o;&P:V}^.Zhe^ew=8NZr?g5U:9@9p`g{yhF7ghko{!gdl_8&tXs0o#h~y1*a7J`BHf#:FHOAK.hwV?Pvu)pL:|m*1iRkG8pz~6aD94#zbJNAgmm|!Oml&S4Ma0/o~(7,SQqz>$A/=f=E4)w:CZ}SKFsrHlZ:lUS2h4/pE0.(h7VShk9g5L~x;Fp}eAS!~zzS06/r_hLmL{^+v*D6DnqWQ?,eXyMG{Xa|~!@8F6`16MTad!_`;*-D(RyM!l0yV/@S7tlg0~bgFr%o{z67lB)Qb~n>q*DJtl:b~xR`D$9fKM@8zWe{*8H.{/#Jtszt:1}T&|k43W0CmS(%0_(nzLJ;t0a>;U^dq/,pH*c&ysuza$lUq4lGLS0D9%#_nvV-NTU,L1x2Ls#EmSt/NuO:l$&ks^zcC2{J>L&gdg/Axv}mh|bpki-wp30p,9t-s$n_Q>b_8RGE$PK/^|s2HlS*Mm;>@Dx?D7wm*&zL}9/+ut20q;g+SH6t*v}r7Zpe4(hh+lVt/E%b4p0%A!Xs8=e!UzyrNe7^/:0s:s)hr~nE48Jh>pq2M+4,Prx=fsP|e|K`Sk6!sB(>|&;!%%uE~Cqfh2?n52zz3gne8FDu2!GqBz!uv}$@{,%ueFWNQA@6_F/quz_J(SzexX6w`G{5yvE/t)2W|Clh+>inr36kV7Wne=:n@2UA3?!b:eRuRe0:WCT>/?.w>>k{c&0fL4==8N(W?dN}Q#5Et,5oQ(:S&k-)N5_AE~Sip7$E}xol$z{p.s+PpL}FJ/k4Cz$=;GXbGll2@3EM@n9ov3/}DTfBr6bKvOUDgD8+L!A-~PS7VqfBN,;|k*l*AG?(=/iwrVWc>4J}rA*.Amx$}z(2`3m)!QFvRs{HBP+osw|4&iRO8pvEpRu,.Rk`X6TMk8Vm)eJ}U%)ocb;is/xR.r#z=nJ(#Fqd#K_/;bK$,rbl${%+DTXzO@iFPxU+qgcnZ4FWO=PmR(h6/;3zqUfN`a4lv(`EO;W%NJ9_hV|#-1vH2miMvp3P;?U:=%?nh+Qvy`iv52g@-|U,.7%wi@:lNE_B8kP$?8)2.:HsP&`rZ5Q{5(7`/#N(m,ekw;P+)FDr`BpM/L@%c:Jebn0Om~AAofQgs?iEkL%MfJLcWC2bb2;pJQZ1D5_`b%8/+n#zbT=A~-C1/VPR3)gicy#Vs!&k7Gn),o|p}Te:&1ABVs/keM%~0%6e%!08|{{yl7bM2Jr=y#`)U{(!}:P^-5&+pgZ}gnTnZHhJ++@qB(G.2F)n@f+kh292:_btav1|.}q_)Q5td9ktL`N_{+)Crd-wG*DKW-s;T?HA~2t$XJqyEV/EcK?#q?pOpl9>0-^;lRv-`^LR`m.nHcGJ?vn(LKJaquls?q+|q,F7z2X23^l+aRfW~TRetxuR@ph$Pg_R;Mds,JUJyD76Qxq_rhi@%G^Q{d-%u2rti1LF6{>Kv~VtzQ@OtJ!k%.n-DCG7ibpG1W#~{UJ.;pR?8psA9L,W$6m27Wos+P}Wrq~Z*K_$N>x3V&=X=poRAW~(UO_ZTE0mnS4kqmk|xO0G6(6+!xP4G=K~2.qWdE?>1US`6/>sb$g:h5iPU2.2OF):Ri(SB(gNX84UXglfopSJ};Fz8M#&x?h>>SaLzB$9^SfS>0AL(iVUN^|DWX63duLC(4#1wAa:-vM7Z#zMTa8z(pKq,wpl,JGGN?QH8%*9RP:f,h.9LgN6%K!4>PZH9#pB>~kd,cwpNiOO%,(Vp}+,akT4J!u-nHk=rFa6s*/_vP{6s>DR#S9$LHya8rP>R}lc.JClv3|Bt3_xz!oS@Onh.;-)/JN8DnU7vyB2OW4zPC(vU~C|anJpVyTcvrPH*J$Oif.>6Z-1Qx9kgHgF:vX%F&F9q?oPgg/{u;k!*2xovBQ:v>N6P7+~0--n+7Xxo{ak~lo,9rPywCgQ#5H0E=B9Oa@u,3wvT4`DLs&3Zixh*8@a$q,u)$MGVtt(=KTnttVtW~Sa!zh@l;ixBTQotgC5%Gy1).k8ci:%68Lb}/Owc~u-@ztn,G;04C_8H?|yJNazWD0G&F*&4^nP`H8Mw_a?Dfq:ti&9uF}qKLw{o7uOk.dUAaW.+@dgZCK1r6-NL@,R#@0uDl^k91:ule3F9(7,ynJJ08ME,P:}^${|$8!//RGDT:b}R-tA/O6^34q9VEix)1QyWuw@>9hHh-@RN$WiToAc(Q&NXSh~1}bK.`Fl98ulURm1qKUu8dvHBq$gE%bpP>*B`WN#z_4*tV3;OZ7sHv*meg3{))^->0@tM.qbo0;#J.GWHzxA22uxS=}p^$4J(hfx#;~R&s:VyZ?ag&7-WP7D+x&7&n@w$~~2|a;=E}6am^d0)=k?K/VLdo2=_?>?z)#8ex(vO?LwF}m@G(mq9tH-ZX8KzSi{*94-p2sG*LvF&KfAaCc!6r.wZ9U0}%B:DcxfgH^H*4X;=ynl|/@;35;0mDw;v`x34RX~;*R5f$|8wa7RS}N:R3Ptxpd5bsHq!`6fFGJ^u(wwa|C6l8>-WnZbkl.9>)(;oa&e5`cU6O|Xi>H.{aU?~NAX9gb1m(f,^KH!oDSF&aKeRdQy6d,Ht6^cc9iSdO?}K%AfgUU5iZyC4`-6EK2cTiAO2M)E*eMJv,?b%pAt*noQ(C,8.CSOw+R$Fmee;?Ngb@ffc/4.krU}9ZKGw4v+bzynw@pKPhO3Vl#v@s*iTLx^!LR@oFD)$qQt!h~Mtm,%.O9;QUZe}^cGpwchb:~bNcC*96_d6v`E,qT$K^)C,9qf6/qst-DlJ%4kP=%,M(sOM:c17;/#wAMeJbe04e~.CPDf0D/hs:eO#vTD*O;H`lL?|f>#wC!U}}tEi:Eyk^fsc1E0^>~#T!G8{aw$#x3bFbhfJ@XC36B{7(t0;64CB,Fg9.^s1+x`z|*_5UAWO,WT0AKquC^6}aMhW}3O|A2)E*=-ph5ltwW`TDsLD@@/S_cJEG%#?+(1WMH:|E!K}^m,R`vOd-ai3ptUow>vZuL:wGmsW4_rt?Q7|=Z_gFO-PHO)&N+A^kSo+,!nB(|hiJUp~4Grq=SSLz%/*^zSDH@)$JPXm6N5it=rL%19XU2mR_|zg6,{k#,sr%8/rx~*urJJ4XbPpVqcQ(ZP));+ls3VVuy~40N6y`)46,/;t`!m**n#v%U2g}o>5aM6A,GcQKkH@#f7+7b)MW)lAzZ=n(~cwK9nf/=6`^hd$g`Hk=qAbgaKwPt39E6~SH(pXm2x8h{gLdXso`gfMFF-_Dz*i)(PV&&Fw1t&b+)k1bx5=4VHzPEaaZm-casF`t90x/7*ZK/_RqqHG?@>Xnc9%,*0_*!ZWTyOsnrwoJc=~TStW,m:yN;!3eq;y{>hmk2aK:^2|)Bwe5t!,5CtO!?1OmQ&c;%d%Sa~A{3KoA*)Mq7CUmE2rO)}7OJ@mro-0Tf)P?)w-pr{z}wDlv:-iEq7X_bnx=dAFShP$>@C+l/3a|/+#dbU9mGqP%DC2@s2f=QheMuzcze6KrEZP.a+kFK;S6Ou+.1OCrpES~i1KB:OtAWNS,:,)@Ju3^fm*cFRg{%MRhy&l!y67Q~QA1A);AGJyCb)QupJ#o:rqg(>}:fyGX)!hyJh#VoHLG_3n67?w7PJw-7,)SUsT~n83WSMX.m*{s(,zncMZ-P6gM.GWktR?o*D/*SK`!lvKth;EWK~?Mwu|Q-V?WF?g0ZN;iAMbPSFE/xJ4UB76d$J,CgW_iygt7o4SGWkm:2^CD(=Gu|Wdvn__qJu&Qs/pFdq;OtJM&pz:mepg~VC&NE?*+69!`##i)T!B#!,dCGgnfM(x40eGym^}5XkZ@!2_&mfkRpk7=qgL!+R#~?`dwgFzU3lp@eb.:p%S5=NhbKNS1G7e-a^E(KnHLhuwcSG}U`n9^)a/X.il~qH2&-H=S>rvW6AqH,ecL?rgxL~sHsrf6%^J7t1;HfubEukTr=sJHrt!h$l&cu9>n#BdE=U1,3X?|bQ3f)/NfF`nAXwoG%y.Ksky/_crN?~1O_mndlQZ2.KxNT7:{lf,>`mJ|zXsaqe:loA7yCad7}A4y5o^#X,F4wLRQk>3=;S,@iB!K!.!/evy(EH!W{4:/NrB_Wi9@8Ss0O$ef37Wt`#~JC2_dc_WC74{1aZb8N5S1$0qp*pgD4RF2)tqkX2)`}qJA&C95QJSqX+Qy?%p=2=)rpVJiXf?Fiq5EM%,yZ}2}HsCa6fv8^p;EebAuc*B5*=fnDFKR+!Rw_NqWT$$+R;gsbsR6NEsyz^G0RwP3fg?m,kPFzL0nXv35svNF5MsxHbql3#HOKUZ1g$x~wgcH.a@00FT~!.O,w(yCev5bt5*p+=nV11l+w1_(A!)G`X{B!DD&5hi`p=SW%%Z0nb%f^%cOr.Nx&8A*1nshw*A^sk5X3o~6.%~cdT7.=!sd(2D`/r*(:C^qT~*!GG%t{_,R//yn5wMzwuN$RikC:dX`&|%O**2)Z+(n22AU=+8::|;pAwsx{_O+L24AC-sbE;rS@U/,B7{D4+U$ZRW@G/,oNCR+SG*R)yU#d{*Gv>~ue#rA,5!.44/tf;S+QaB29aBK_kq&ElrN:7lCCVPQCAud9JcR0;?$vq/tZ+;aoZ4nryzc(*M5UFHnR(B}_%7fmDp43cl*5)tlHR:B:@_C6y):xtfXX.WQ>R+@byC}!fP$T@dBM^AS-d5:_!(Quw7o`iQKEFe:0kNJ3wXAb1C^xiZoU/ibDKEL@R_nwMHyqAcul.6*lrQ5#^Tcol#VsOqp>M0EXF}EbbFQ)Uow6zSc-ghCki(*qcvs$u.nu;Q7hBWtx4%u`u?sQ9K#e*b@g2;e@$9xqa9X$3Md8ul~Xqvvn.g5cb^o,t8kP5O@0(HVW_/pW0a.iro0K*oF=Hr5lCuC-BxvUU}6t0V94o9QE4BL4n?Ov#7/AyW~)r>{zm>J}_$B(RWUk>FH_Z43GR!TRTr{L,|K=z&GyGBGF/HMGgN,{sxWDAs)>ZKv&!44dH@$a3kVv=~qFuC.6.#LV0Gv:R8RQ|Ll`FvEfd#EGi!{fTgdB@B9`VKMs2bc?xk46TM!2KJ-R3xdT$|a88x%E^l%kMt)aEmulmM%{:W0DXVp8x~|4O`;EmV(6+egeRbsv)8&~pro#5C}v~aE@it10t(kbtH+3f4Je+s`k~,>muoD9!a2J!(T`*.#H%q-_DB!q*Ue&0N6zu8FC+f./vWi/e@N-Jn)zb$+a`@*~pA9QwkD0uC1`Fr620ac9?_3GB>=oFHQX:2Qz)g+V(Ge/Vh-Z})H|FBof:lim7F(#ktA2SGg>>t3gS$gsB)!u-atvhUuk-_q0-HQHZb}V#z}5nPqm^}FLQ.;*`UF6,f8*DOZ?BP/cyPe;2WUM`~1)H,s%9e*nsvbPFs^bKfAyBF$LU`w^}HiWeQkd2sp-/:68v%O9{L+$gx-|8XgEJ0l}H_;@hTi-HF@W$w$l)J4>Gw.Bs,#L8aR87Kpx$LOQ.=DNR0Mu)W~16hDwP0ipDT;Lgi/%gHpO{T=d|r|V)M?182f5Ba(oP_.DFKf4#D}|FV%XTB}P,LgnMW6.|3*=A2~>Qx!Dt=.{p:oV.&%}9t~L:`q|.D`pBv5(ofJrnUmLA1Li+xJN;|F|cwwfsuRL=`z:J7aWARJBS@U~W)9tzbR:*Zz5u2,2a#tMOT,1;r?:`RPA*!s#O:5q.#MER3Xvx3)R:}Swk;i8&a|p3RKTxnP/3hEkd#{D!M!1c~}OnHL?>5$*~..KlP!$o65yt/;Ff/PV+g9QBQ:7|^d^5dDsGzeePM(uLV4.4GW{D3D?QlXG-)rt^+p|B(x^/zF*r!rlf=(q}JH8z}RD{JTX~LUhm~OsV?VC&V)XSN$t?8{?l?/>)w;-c}_a?yuKGE9H8^!A!K-K(iu.rMu4O9lE.$J&mL2w*^hZ^d@akl0}qM-*rP3f@Qpo79``q5c0ZfqyBtU.mBo3!P/t.`F>7vND~3W+!X(wsLFXa7M^-?Q&fM8V`V/VyXN*F2kV$@sfGhHAvZc0.%9q;5hQm=rkoQ8=k_{f}T+pJ;JxGlt_W;,x|&Ztc_mXg{Tvq}:;-hU~lOXM0|g*O9q3adJ2zUa(?mLmmb:ai`_fg`TlcBwy_oq4MMkmZ66{qe5xvHi3GMKWlkc2{U)6>b7>+9g,1nmfLtzs&WB|6x3rJu(dcfl~A=f(p,2ZHNdL&38Fb;?3(7Tovv|#l!_AsGr{lTi,H(5bFkPK^zb2DZl%yA,~xGwOPpa*#w?(g}l5:y64CnviCSk^!$*ZNLpgh$7%rFx>SZH6&Pfh*D2-QQ5VUf:/hS!W;(gpWd6&yl(}qNa01%XT3mi@gCg%oV#tUS;5|TP?@|riDf|5Ui-Alq4P0VyJxbFyiQ>/=(8C!5L~XJ~1-@W&g{!&6{%ZqJN-2lTmU$GF/^BMUZctT(MuBrD4+NiT&es)v)9Ebv:TczE*ON}d~Wmo&?E.guMDNRr{A{{AQ|*e@t~.ZP?qs3f@&:3D_KK2u`+{;Lyn7ZBt>-{By==E/s&tP~0?vf%ZR/E@/z%cQcnFx:p5*lF7TgBw@yzHm)h&X1tX;8@#@`t^T4>5dFxTM}:8hb~QxFPw~ZaQ%TPyiZ4o*7,tDO:{F-:g(:$hH/X/~)TqOUFuha9g1;t/*9nc(Vw7(y!W?#+w?aLP20yym!F;n(*`:4*fb^{gTRmV9JuER:>O#Aq`N@cD}pRaNTx414L!H9gc3)tE>B~>Z{1+59r8V4CV@(H|G6&L_R&rnNwfMX;_>F.uvX%e.(f3{bf3A&Ux46F=e*X9ycUQ8(L)3S2:@%4+~WE{Vf,7(=>}9>C3M=UMdn.3c}*1S^STs5)o`ZH!XlS;^!*A&XQM@xXZrNpKxu,PK;?$=.7t+xla%C}KKC>!Mu@6:6SNO:u}>+cF*TEPC?/ZZ>ad!E/sAGX;lydrZ|~9B&+(3.uGD=#>d}S+qDz0oCSi81_g=$RF#rqDvxuh!_tLELA!ykm8rn4xeV$LH|cmCnZnsz#zJZ!Paw&A4rlrO#v&cr/+y%gCTumP^@J9T@3++2(o}$w)>&h&5Z>0%.s-l(FXyQX;$Z%0P6%=v*xzx0Ep-(wJM_B?S?ypNG|1H2F|Mg?}vw!&L5XckBJ-rs*U&c|E.*iQ_=7$/Tor4L?Av%JioZEleoCK$}3%XLoJESa#WZkk(s;wRMUqivoq%l/J^|uTiMWN&Pp-D5!CaLsXk6F>Snb`|Cc*kiQ?b5LX:Xxc26L2bQlcUZ=+:3fU&9(;AS/(lJ5!iSe)O1Q9fz:NKpS?TLU.wtOm/BdA/8@H_!}v9%%`L::XKQ=SpTbCLT;5-&k#Hq~P`q4-1ZnJ;QJBTAyhT#*LKJ&@Hx|U`;.Ni}W3K`hM22#FO%AmkAC)9#cqO/%pDAsS%S1TV6C01we_rEw1gKA?Ty/g~_akKGp_c`-wmt)oXnpe3@0_Q%E3*|C*7yV{.TXqWR>g4{xtHf!}:,O)zQC8pO)?J/d2/V^B-EJ9h&@O8+-Km~u5(s}fouPLPrLDCaaZz0~.dB9~QeU`^FE*O7pDSW:w8r029LR;v,Mg5r.TiHGa/5MrqeASz13zpF+UQ|&APib.6sm8%SQm~T=QXCg2m1f,);FH#Lp{oLU5*d$l{{JZaTkS@olE6{-qX0xH>?,5CLCEuB~2n!E!VZEJr1,/8($nDDi8%LtQ5=R`S(.kX0^>t??!JXNDKO~d{>noW|xv``_=VONRn&O~D>H:uGsdy//SWO+vBxdJetlvsnSOg=v;:>EUN/Z`X0%{R8;fB}+N!aJWS~RkFV`ndM;O|y{3Zz^6KJ&:P>)_Wt5B;-02=mKaU{6Hcm2WQ8/6WvZO0S6?cn6lPe+|r(R98aC=lx-qJ41O}HS&FMuBw14spxq{vA*_8&yEyLNfOqQ_Z4KJ:uZFl6K}AFgr{9%gN;61`Vm7}9=,}0~Xf7J..BPKGF}NB60>gola8q6raT0T2O;XeN!vdM5qqg;6d2VaR-*.(Sp//_8&00}*6zgFqCsP=i!iW1.qfd@DJO|WCBs3}3!=$,MT5p8m(rx6D?4ExiUe?7PEM*cV!@1&5zcZ@)%Wo_rhwAP}#i=TWG,|!%g?T-DVE/sHJC`tbr+T3b+*yBO^C~h>e=*y,)BO*dJxo0!Ha!,@nx6>-0_>2N8znp%Gr$R(#)%0,P/xzLFyS8=T)X9W(}5W#npkRlU{q|sX&m>}4aer3MwLq#am$opgdSsMdt,).>Kz@Juv?Wd:-gFxr*9-bk^?C%p3?GQdO2ee@w1X*q_/0e*.;;~gV+sHiAWkVK?-RO22u*xxM8@d}Er`n.AR$pUEl32,-US1@m@8Nl|Ll1@s$5Tv6y-QN@9;zw2F>b9G(/reMH}RdnXnl.R6r_-dOXCTcy+;M4JMLRs;J%9BCzNtZROU4;@Cehx/JB~o=hTP9Eq7vGSXRi1p7bX_.NQDT@#kwbaeX3UrMPBUbL*q7TS2*Ckf^=UW~A?Cl>rLswf56d,GrtsL>rg6GlSZ|,QV-aHr7+},,lJpnS_ORCnQJRgl,oRyA@5}q-zA1&hNw5DBt)}gKwW(JH^#CwavEZtXG,#frKHdR:9d=p36R/iv0:z>uOMkDXC5!RTF?kiM>Rc}sEo54O#D.-FEZ@EHy-V8T=.kCM/0-B2,1ZbBJDo.mP&8CJ{&7.vl&Zl-HsbB;qo5$1(>)k`27P/2$G67/Ca-rWn=eB5_#Ux/GVB1)DoR^mW*l~g?f^(#seQ_1d@Z*d`,?^2;ogZ{AihX6Juwsi#$aarS6CooBDpGZw6ll0i$PM!oKqq*W=NtWE?wXCce^}3Tx0}8is(iM1^^^vo}R&%-N;WCydCpzm`|c=r>QVX#2xH{R}kJJSRJFrv4D&t;l@}9QsN1pw0p)K/*8tTb3Lf$q-w9Nc;H1!.S0;flO^:m%2RDQbUTea+3lAmmf2W`!,ZeQM0OF(#Xw-384~w1*q`|nZ`N)dg3BsiHfUK8^K;w}Km1n)i=GD^~y$qs}mE1LEs}Ck_ePqdcHDsG_LK(x9od~x>!UW:.%,=MKF$0p22i0dlAy:u3o%1S`@5v4~Q)/`TrOMo0A+3:OMeQ5L#qde,`_EQMFuOal@>p*F3RQuW-1SEhxghT1|!5+_b+Dowai)S9g4|H!#~PW-4c,pu;}OQOD8k@puf7r:-Oa(`5km9vdaLPAv.qqXekXCwuJ`nC_xLNO+2=Jr3f^B.ytLx@t?9vDTV4;(u#3>n1E#23*)pi(M*xwZV(Op40yG{er3wq&i}%z64o_s9,3spKC-(:|$Tq3:}8UcdMW@MT;Uo5ZHriW.apl%d/:.yN28GuXs2~HGFKCiaLJ13*oGXF-TABoMQuWX!z#/)!ZDyNT8THGSLt@41po2gK&M_2qima!CV?,n:/l}SrH;9ndc2oca})V_pl!VoZ`rxALJFJ:puG6?^94C(PsE+-cSGcRf+bnuS_6$i9@FG7J?3D@w*Et__9*ZLPW9i`Jfczcfn*ui8+0^QfywZC/FPHb)u:P2KL0.UC8Z~uP&u;ZdFn;0)SlDKZf$M6}zL~tNeaqa~?,9BThJfsvfq3>`>lWG3eNzs-|$+JP2gR8!D^gbP0b0rl}VQS{w/)ef>*v+rz9Hv{/%E,Clvb:a}1>s{8g>X4RKbcW6+KQ&d5y,H-&,fZ{;Dyf?=9J16fC#3M|&`n(A5G+Thf?)9Xfd|*2(NC=3b{^%iW1J&1{K8(^Us8Be@9S_B-01o)qwOMqHi^GSG+V|{pU;&z`WZDiLP@bdqJ94@:5*f*f>/Xc)$~4sDXV.G/Sd#`8b{2c*CqEqmdRy-K@=~NqptQ;kZ*Sctoz0VAhf/7%>pC.f#:|M1/{k+tpW`6>xC(%U$wNqXG5VLK|ZqM,;{)dx=~(Fo7BJ>.`}e(c3cNX;/z`.2o6/:0B>(>N5+.dQUw99f/#B6Rd(;7Q>a4A=StLd=Na5q%dutF3@k6LKL&G?OW5xW`%JoZmDDywX:2vzm/Th2D1~kvt70;%~Qb=tbdb}>B5lwkz?h8W*X^zK8u:PA9GcOx3A@c.WANJOKKqk:FD$h}sOU!u64x_(OH.Ex3-selk*feG4mEL(k~@PnQ?=Gb~#;i>*HgN-sNegs,5,JVG)^5-^HP-7MKQ~47eHqd^`i^PKJ>M&}0^2ngq?Evf!U;oBX{A%cHsND>WNO%z!D&.Zo7wQ{?&AQsg;ed(+ONLr|M!_&Av1mRFETmQiengs2E.reS>X}MTk;8kTJsD/$:(,^,bl)~xDbr0We*@s27Ggf->3>1,lhr;Bx9Zuy*Cz|Jo|.AostsF3B}xn@#Qg:}00U?U*h*bPOk_K:9Z::lVu3J39%A&m^~}:}2xP;^$_07`B>&=!L3emttskdU.);#`~#:l9bkQz:CX*:pmRXXhNG@s!y=SvqP;BC`|yydJmxDKS}li`p(O_z;t_>g%5aS(7K0,6ovBa.8,Zo9wHF{F_7T:4cAQBck6qE|$Vr&fsAdLBoS+};@CG=51QAO;%X-.PN8tFAg?!Ly?0c*yN`~)l3TMr&Zv5zf3mk8a_T8|q2S6S5{,%>NR;)B-B@3e0J&(4Js?CBgkVNJ+Zy{&/@&s4AX.xUV@J1@RrTUGFMa=fLL?GdmzWP@$|3pGrOZN/3u/emrau(~_U-J7>U#`{))!H7468uw0tNT22wN(Vht7xgV|#0GL=`*OSMO.@qR~qG0Ga/P^MDs&_MU1@-alwGf%l/>*+m#2tF?io5QWcrp?Wp9+-:N3O+0etl5d$$a$J;}ga{9W5UO|Qy)&4@iTBd@HhU8A5(uG!lUQOOD6RO%F67SWzhP|q`DNzCFsk6B7>G)kpRhlA(KFnh@*b(!pmp~aqfh8QtZK,#^9Qg#DL2=-RtL||Of8N6oe~kPL^}viRw;Z9tZVGBy`L,i{XHWnlahZd>r`lwb~x%xW(9_g^${_}u1`vR|7pu_Z233B8F4p|;C).qS)$a>,PAOmiKv9;O#oH~pd(v%u(9T+GsCtqscDG=Z?-D{TaZ9.QBl+VCShw|cdn)Ha9Q4(1Mm.tv48qH{!8w2|TogMX(Q^,5QPR?K_Ue_@m3m+3mBXaW{;4wO/|{Zc$?Z//:A(U.a4h;R4No/5GRq{a,&A2Dwl/G&MQ!1v(zzg;Fl/|;N,cKzPH{x**(%a*EOh/:DFR^>G8_>P1se=;ZuV.7~(tNBD~%9)D!&s:9U|!e~Oz@*MCwh7+GS_7=2&g`r.Zs)PF7bE8K-ttoVVriGqyQ:8w;-u|8{H3PW{f)mHJ`MdK_;_C+E8TGanh)F3TAEXz0dXS5S}P2(d$V&>46W*t>sf6RfqbE:VON@cbqUlF,W_U`&cXb8RqJ{:x7KS>QffJB?;{g(KiS+4;?PuAGky$PJ)!v~;`4g:p/4|4uTOLQqElq=ya_LeW/}_f9&tGKiag`%F0lU0+=BtDp9D+N2(MLr#.5UqG{87J#p)2!G8VULv!D+w^.Ri^4+&|GG/#2#=|6lN?-F&=07&xr_cW@%_f^Da4E8:-g>c?t@X=!WPL@x:O.>E#F&|tDo/;2>sX9&HHX7E0Pxh9gW!o,dq)t{!)@dCuA&gX@dtVq::-`d&kZ+CBnqAP,%gX(T_c&!VWV4P9FFtLL^J9sp)Qh3PUMP1J._w:/hGKiv.oMy&4w+R(-9$hQ`wQd5*.7i;8scelB3Sky({e{%ue:;qlc|eE#}&uoFO8:#:%bUg2Vz3{M2}/90|C5DpHxLCv,(7s$kP5Z9ltspRFAbaf`eAuxB=J(LGt-1%sOnB#J_D%_QZ(v+BCg&h&VMQyl^&z+ktyyHh%MrpQ+0&sKi@!9BL{+8,6MvZ#|QVET.McWPzgs3uOgNa~k/ZwA?~Ol4csw0GHM6|ry!H64fH2Wm6>km1!;Ll4qqGu5BC+v5FRZ8eU)*nBRtnN5Ev+37Td4hn8f^@oJ$+VZ9sFAG@6szw$;P={BkC(SB=T2bL3x;Wh6q5l&WusF-|QAoZ,=K?087kr1w2/~`tcA_?v`CWMpR>q-uB2~uuhiSqPL@*hNRmZ@|71Gkpwqg$-@LMk{K}1FFidFg~EbZ+8Ny4pu9lw-sBmeMq=1&,tNyr|))F9#fo;Ob$QL:K/-mO,JDv!Z0UzpeB($D7:aM@sghPE1hbUwq8(i5?iw&J%Rs1##_>S~ffJW07XS^6L}oWaO)MQW6@?@_=T3}-y1Rqx*tn&F>L$S4?O9r$4@B!~A_7T%>>B?}o54xq4S6kWRNQZp02&k$Mtt%N3B%sBAE+5qtJ,/tHpPMik^dfu1^M3!q9E?ba&GgN7g!.@!umF>zAOp9:zKb/2^F@l`1be3v27;SfLXrESMo_t:28L%4TvutkdvdbdezJxF==Sv}Tt;O^sa9/z:fp}akA7W70TV@ic+gW-qPf!)(~ury&ySbDmLyuJ!+K9a:0#ngeFAb#7KpGU,Jp=:F**gA,p^~BNx_xXz3BFU|$fzET(J5`k*&{$bGRmwQ-Mzo%a$y0:yTXy@L~2>=P0LeC.xf1-(8kMzZqJ=Q,C$A{:5+!xm0|7ToiRaLqsR&w=hhnqXn/lok|5avQ{p{ywkbkZv0tJb+B8?nNtal?+ed5=188Q(Eq4H_>+|,4p1Tpk|;~nfx$2BeABNCo6!J-@`F_M@~igvM,)HqZ~#sAtV/8)J}):v{A@+;X#-mP)WisS?|3aHe+(`z(,^9}^1WqVf>xe#iKR$Lwzf/AoP2q(h}&:WwWZl.e(?x/M5LcxagO!dU03K)#2&ZV_;/%T={7z^:|E|KhqK?vyLrpzr+l?OTLpGON#zDT+MrXGLVx29>9qave1`XT_>:o5Cim|g:X)>XXm?XG0?Zv1)F)wc*8eTPW`:Jf|2gNcq{:_`m%.(dK3}b#f~ZRKR|-P9GOgqTbsLUB~_=HqB30h2`#~vy@+a{VMb4b!B$*>zl$6+n{.eE2yCoz_a#*Ol@&H^$DQJye1WM0`zkA93J)RBBy,6$yk~dMS$>DuEOO&F/r#Avwxx652(Ci_AodQu}_fd}(?=B2MQczO?pS!2oCuBNA_:|kX{s?BmG1/K0L5iuE-E1GQfb.>B563LmfEi*svRoltU5k(B~K:UxeK{96cK$$,a0nK$_G@)J%BiTwf+TRZdF,5xZSG@QL3qO_7L)>&5Qdp.rwwx_gv/XGszPTJKRm9r6_/mh9pQKK9P74CW%UZ+i#ri1xdh:-2V_H0qHJoC{6cVolvB4}/cHNxH}3tkrC(n|?5%WNlA!AXQQ=l{rn^:Putu/42az|%,Z(VW!m}K>Nopfv9xhVV3df.P7:RWl6K&vZlm0+hDc)ls(9&`ie4,pPcpCc&-quUBx-7m=gqikiTlbBw`r&?#,SeXUP:B&V)bV2WPD}kZWn;Vc,4%f~oKMUi$fU|c15EN8R=D8107eE6*MtpQlw*{,!t7Me!KgQy!lmX;@/zoJS?ynaM?KQGGtmeprF(0k$y(!VlMFA^KA5(,:4OPw|yh?9,V4DZ*v?+-h0NZ);,&OB9kzGQm|,F0y;ipPGF@&WkxoN*L&w9nbOP{|`F4^#n-^oF~Fu2XhfifUy/|@U%29noQaB7pCcpyP(C5W^yUn2aq#^.:h-.}^6JbsP()C@&5i44,cn,X.u0|1dag3(Q!m}2Eg3}#l_y-ZeyW#)#xRh/Pt_Qe?${hzSFa_8x!}QSu$!GX4d682Jos38r)&S6)~vak~/59!ip^:|qb:!rN9G~0VHc}buR03xtW*T9(Z{W?>PM0>(ZepsA=v(V)7R>i)1>d,&W(kXJp4zQ29cAQ+:V|SNpEQ-xl&*9_S*LHG/yp0A%{>VLnv~cP;HDTlS!Z}S6?^(QuQdGR*bP8J0BTd&K/CfZkzli+Ad;0F`slTonf5y.4F~($98frXe@f=q~B%dyd,$}_BRTO~u=%zP%y)~W3soU9E$VWXx@)xi_{.cz9uAs_cwrnb@?l/c{pb{+u58&a?7R,R{g0OV2q-bZLl2>WB2+Mi!by{cq$`efc!iZ6M}BO=KR+fqyiJ}{`v,w^rN&:tU0W2KMpL;e3CXfM;2eCCxDtxaco,Fl;PK/dxxSe,l0wO4{mlMK-W``7kncd~>wdn9S~fpf}NM~m6ekWd&s,2WxZ*c+Ac&}pGUX*_R%{+PAdiEzbx3c5Rc(s9A)_|eg5Clwwwyw./|1f-EQu7V@;!zBPCdz9K-3Fop>trCJNwD^AZVh~|_CdW5{e:_+lq-3REH%&6f&xA:7T4>S8H~7f1*D58CN7z8uZ&_Ez|)ZdEuA^#wK*SF2yg6M{UHRN+epE!}X%WQ8,5d9*v{@DoLpir>wUg`2Ugve4`1lZrO#zlHw30T,g^d>g{MNqMs0ns3DE/>aNG$J~XQfdF$GtdG8OfW9tn/fW5C6x|lBk|a;yUFmgku1`qx1GND`nb$8;cXC+l5cMM6g!!5feig@aL19iP:P}a|g8*o%lXpOcC=Pg4y+%d}:zSQmn|elv$G9n+K)yb#bk23Ba_CpMV/mqg=:7O/zCOxV|LoOUfX{o:a6^_LhsdXZbU$lxHU0Q:ol,:cK,NFNl3)hW0v68$yqv3Bw_x%;i#=l;gO{8THv|iEoN%bfr8A$t(1kg16C0_/uS>4yxN2)cg8s.chZ&5#8ylxi}!w}#`0icJ.e9_:o-@ma5_aO{atshK?h@30rH0:/o0p^&5@ln3id+.aNFuGqg@g5R;B7|wu:Ax|~}_hCKwB$z$a5N$~awEm;UA4r_6CM,deu@!@fa,Mfklgb;gPDAKT^`JFx^..p-Xr`^tU10>/`3%h-a${ZKaqm)?Lgt.&Ew$.Gc?!1+1EV?(&PJ>$`1~l+WL{L:_d>.kX&@:ut%Ef:v7Q}WgyB)U$C:9fZJx^4g-w$~XT+d!-H9ThPp_!Gzv5d@ZC!y!pfhbnn$:/EB~tr1!-+e,*>ptt;Q9n$Lai_%W%ytLNsW%C.VnDT+#Ud`evqhv9iwVK.Atm,:%?R%Afa^/4?OQQTWF4iG@LAsr4aef/z8%$k8RaCOboWCp$4fhBEsMd:>L^RMA%eBW-7|>/bZbg^huFK9=HZEu{k8!qn=toNGZpJEBcV2/&Pt$Sor4sV8hL&B&OhAffRg*HA)h>=g7%pzKk-:O$$ge*,dVBeu6s=:FE/{-H`P(Qf|*|wl.0ZZKR^/qVM1t?Je=@?meZDKydy_aJFAXN^e@14Ux(XG6wqt$=5pQ,S7$C^!wtL_&xk*qCRTTK;6Ek41T_zu%:lt2Q$2*|rQ.7bfv7iKGltkX_Gf{;EqQ9f/k@C0u,V}KVo4P*m-fdWvG4hqRTSU{.PP(:%L2(|mL$hf6V#>1K;u8D#g%k6d7+5p-bRyMNin?dU?~&#iu5oAEGM6O?CSBom)DDU-(b=6A.vW5k3f&P8xfKL|O;@CU;Z3gMn!aoX>P>MZhun($qZ03&?@2!LQMK.&,,yz>o6@Q~NgkBc8.`i7a8G5D(#iKuJ1M}w?UiVWf*+{hBhgl9>b7OvcBwMNUKB83Z.3qX*ehb1Fkt{wfuwdT=2~C$FJQ,Qm@i:g&SpNVs#frklV;^ZO>:S05ypl,1vZ#nEa|4ZF>7>?!Oe^xPp{,odeb>;grt=_EfDyw`%sqeCHO%/ryJc5(!hWZHQ}ei`_&gr;w=nZv?ysK,SNh2`_by+k*x7vs,>*U67^TkrbERw0_41JP0}B&h$>{}13AT@7}rKtm&S^4|+`T.}Ocz|sZFdnpUUx%N1@A.?@&W;n^,x8!UPBtqD:&G^lf_b^,z/.kF(1o@ZQx8gQPkOmn`p2>zkSe!fo05Ulf27Q*:}R1:%Z6`ln}TKqu@~lSQf+~._0-ANxu--7pfXF(dlO{g@|A`0&pM#M$DMpc/CDfDvMaP%vEJfbE&_l+{`bkUF5A$X6V.C|So:Rn%*CJWbZD1A}*|N.d2i:*=Zhn8g0SQVyhCOT;*7S^ZQz1)e(hZg@qA0+?>y;6_(M(?D4b.&lf|bp~P~&l>ZvSG4h=lS*Uwf}cPG+33g%w9Lt.0NNewUqGrkZak4C+1_EM`EMPJdP}ma5iA.|_wS86b,|3!=o*N6C1@Hw.wbF&oZ3tq{Zs9&OA6D_1(4hcZs$9ex^QiNZ5(:Fk/m0x%/PF.GBQzgm}de(g$cV!,9dd7K$K=U./-?v_5Mg;z7=d#`&/u{pcz9yoa8c%}+fsb->!?q:dJ~>SE5z;pt-:a$ts!RH8FztM^_zSK!enO-}oK>/TF,LX:):R52/q#PUN%!M}T:eVNW9G60,KxOnn(xk>gP-^@~uQMwKCUc=1zKAnt/597pu5P%y.N,+y8ZrRsv+miB-O@(MK9Sd7FoS(P#fu{2cr{zK*e+fOkwu6qF5,&NmZ`3%4qEddQAOo,7|SGiG6ex&qRwKDKgw%=7s52}QBptJWAkUGbm>DKn.l}#6Jyu}h}o)sKnu7E3Qtw9@u6}Tk-6h=N)C^AP}e~{H6?mdJ:~s-o$`$KcwNEd-Qmb$NHVcUsz8*RF)i>FZ7es#8vyBW@~O//evevF_X~Q#1Ap!fg?RN@3S&MBb%wd>SqrE,#Sy?feyf3y`m?a!h^5rvP1Ns?;FW+%W4iPa:)qAR2W}|#&ta~=CO^2ox7%(/nM91Gqtg(hCr:E+zT|AZ/EHSZrCx2i):;{-i}yeDo%g#AV5M9F)7@Qos0rT@Fp$t_$Bt;_}eO&44VFn3PeXDdoOWKMm2l}zc4{|h>t(FuGUc_e>cRXE5u24S8/iB42Fu=TT/J@}pz}O(u_8JmRKMR7SJ,F3_i-81XJTx6g,:!TsD%zkTo-`s$wlu|uveXDKNdnq7BAP|)D|o5&mhR7r`Cr/wVDN3-,q8:}Q(DRTfrUsDUA5y0+F$dB;uBOsd6aZ,{o4;`JJy}kfliN&1Vun?*$Z{.yP~pNU95/4lfh(dFO7~2xXcK3%ZB`1N(?s$?qn+`u^,|vf8|Gbg2)C0nMs_Oq4hWpLnm,k_~C#?Fi>o^xd!ALz(0eV0(!lH9&T9n!a>CBHB^#1Xz}i*S&Ry+v(#K&~y}d+%^+0-mGHKXB#l7fUf#H|Em&t:S$V@*8/%:,^Bk5.*LJ4%$frXyPmyPi32a/:LT>-~EHriGbw8i5!hZ+sV?u#%AWoyE;`>uOrt,`.,_XS;sZ7~dKwBJQfRB6uUl_fkZ2&9FPP)Uwn0t!/+_=:%.GK?041O$;ns8SHop_evv>K(V%8^eF&4~p*xZ9#@,d>Tcz1U1m{{cR^x3Z~k{KL{5FXO=qT?L~t+6i4ry.dU>fM.bbl.h~07J9b,Nq&(&)?2hN8|q{U2p84WS;s|9(eC~B*^bwUuJhdtM4Fiw3_LZ9Rd#`|t@G(wJ8_hi!p@nJn1zyf$=,>ErTcTk1,pqz@oNp%P3aDw/+`pG5}oX213AO1vdS$H>%P}Ha!C4EFdvv`;KP7L;@ySz,SDKDW{8WB>CfFCNXq;ebM|m#iE.$,|X78Cx?-+5{*ZTzVZ;0zN%_Z1c0=@Pn,N7XBP`&6}D^#4H>12+azHpScW?J(F!!4@9lk$D6H$=:{g#WmF`ECRy0X-ccNq67Voq8r?))MKNXMqSUQOM$Q.PvMo1RhB+aiax(_P|Al&JQV;v#NQx4,Wyo^%^k5B+*PxwMkm}y{?HOPtiV=F`5B{xC>hb_ak`ZO{RStc*xPy8y@`|p)pQw0EAn%GPT7yWA=HCWU(.e3~ad63ytR4ruW4~i+Pe/dvJ#Ms*N6q?:c3m1>OKVhc&wWP1KhH5;3b5l4qz|r+d6>$Jnu?OELmU7>wg+wtK~F9^:A29uJ)R#2F%lD{m1Oi_*L`%^Dg:e?!/$2ZS?_S@4wd;HOk+UVfNGrAn#p66lh&r_Do(|_RFk.6k#vmW5pe,X4&.+e;{`;{RxXq6CV0#/H&9rGAy&_4Rk5T&nF>tsxZS3Xe-Sdo%DgCV(67^B?-q?%LErXx8plz9s#wm1U_R4q~Vh#4d@VA-vT^?DcFy83W^Xo`r0Bgo@47%d3?d/,y:s^k`o>J{ggw40P0HwpX{&ch82}VHx*g,.iDURU)dKAxO|Asp!wH~;FWVt7ve8z3r-#M!C9wZL__x,=RJuh9g;KdpNxl7~c?S3-Nnq_)!ZFT6J&6V4-LoPDq4r*SeHx|-)!F$*ZL}/{+89*q(O;JUaOq_$D|5-eQ*F%-,`m:al_6aHR)3`?xtv|l,qPft%5ZW:y$^q;6/=x7&h!QCX3(vHc2x5%p:%_{0gpJ5!N:N*c?(b@)P,5h|M~M}CrO0Ui*:x:-N0O^e2#+bv,5f&9^/G&W)hN_kCC$BQ$_fGWQ98^!$r!5spmhT2xG>V|MH/GcD*L8:R2fG!tdMHd)O%_&KUrl}^;%x$uHv&|Pwdn4$9qE;gM0TXF1~d7TSZpNpF~98^yxz0b(=mq#J)G;_V)^{ikmTo1ML>}lXgH5pz=eikgrmyC}gZX)LQ|uaE%xNPf>|Hm:SD:dK_BcN}rO$.+.$f1`x|cG(#59azh5eG~&~TMCt_TWD.-sMn+k+u$y`byQ*7kk~d1rw:8~?0FGA$0mcD4{lCS)&p@V*r8;W{z5E9H~*PB+:C/7Ko=~O1NC>Df.yG9+~3qq=F{H/gD@>>@^Qk638lKybUi:QGSTa:mA+M1_N^;_>C=as=6;9/2s$U66--(S=>9dwfRTN8U.M$,e/AWzpDmfSFt`$(*k5arxh{%g}cm58Z+9}r;n/cp&7nMv%&XXy+$~)->q:qAS`;4J}{2DMffTX{5AOu`UOk@xeJrsUe+B>egB2f?43wM9&~r;+?0%x#`60!F:!(aRu=O~~T${s,p(P=M-9e9gJum#gkc=_n{H-W2xK%{zt:2b?`zL5zoLKl2*1aW2DRiRq1m^o8v!&xq;Srz%|$u&;>mvSpyiLqA*45{>rM6.w8+cH^^1,XzraST5p{K&1nMCmFcZAF6{b#tA;uaUM#hf6DWl:Tg|X&16L{2+yy>@/Llk%H|m;=l=JB=Kz;f=+dhRvbs|rQG4}$cO-ZbD3,CAuWS&|Hkd1%${hiprMgAy{Kz*/WeBgUbTJeur0Oy7!BG)K{h`S:c.PePM8a~+{ws3N:1O9v~++tOD?.+(3TqoBto%f=Bc/>:73FA+4Z7rAs2Om8hlp!{mRL--/_rEGqGF1?B.-/1i+ui4WJQ)ybJ9W`eRs6MWHX4Ot;|QRqm-`NCA>+cwB$G0tK$KA2U}*LC&x*Wkh4d,;)},|gu=mQ?>sc6Cl=O1t@)/>_$fi70ZD;=^s~mX(.(9XnadzhM-!{(C*1L60JNd9m?p=P!3uX^k2+a,el+@D$*-G;wdA6RBcScu5q#d+W,0OB*|0kaD:_la*#MP)@d&ovX7~7&S7kn.ArVq{M6bgrJJmv^{4}23WL~#DSWZTi%st3sT{{B0{pE4,{90ZCT(`dV_|/A,K2=&r/4s5S:Prb%4E)mhd#N@Lt3b8yJ/nPKe:17|/so^d$3M=O8$_E.~J|BQy?b9bCi(u*Z,pLHxQOhK;?yaV,&a+T@^Dq8=HT1AynHwM2*^aN_sCm-Dy8*2bH1CydzhkAa>C~>VxAbs/tBwyNHE/o=CDw#mF>yUEFM/p#v$JkowpE{!@wD$|lVQd4yHCTa>x+K/g3~ywp`W5ZyEu:f_!JGlrpnb0C;Mg}S({&291a$fq7Q,als40M#,ewek+eFM!DHbD1`mJxCGP(.-E2whq|O1hZNybss5@0:pA?qx0lKknLua_gZN2|G,.X>nJ)Ey.-y32lx(4lVL!M?ux>S4W/@Mr:?DL`Qyz*>C;F)aEdRu%h6:Z}2_E%7MN~aQ@pkda=x9`wNc}7Jwp}f(RA9q)mW?|2h~VB$y-&zZbbW3PXZXrr:/i&JvP?y}_idPE5!n:(AF,gzpS(aW,cll`p6`aBU|uTbLN3/m~ORF0xVf7JvVE+%t9Kb5eX${)%Vo4)u+6xmoPA&Jh/8n~$N|#dk?:gTo-%qc2^T,X(i&GJ#zH)xWi>h2eA0c`-#*T6~eG?lV$9Q}qQ3yFZauX_nV_7GHP9(4%G`P).(l@HczhUk?N,u.nKsq~7wg#*X.>/cCr>dbt&>,#0lS7xik#Gtd0Zkp|RNHfbs^>dG_8?gMyc7_hqSoRf#nsnn0J`>#0`{Vr:H{u7rG}U1=P4%3wu(n#S5kTA:99!ndP#u%sN4#lci{^h38k^6Ec+wW}kbB9!Ne+0Uem6epFcM.nXlQMHg_|2X8HA/KA^_wtdJME*7?Sd,Nzn({Vg8+vurWgQWtxQFSsU`>f=iM:MgfSD51R$o=L=P-#2./;?d1wyPC5/:059J7F!)x6e5te*8ilhg_+}/%_09{@d#^8GnQ#rPqG+V#+1qfe#ZV&RvN@dZx8ykZng+T./KQVsE2e_udA@O_}(L=LdC6O-b1G?@@GHN@~J~WaMK_tb2OK#HRx{=KDO(l8KvBr`~K71^Haz8g!{6N6y6(P9lkK`9LTbh1+23x3)LX!NfF!q~}Dl/M?pXcsFL#{4+rw0;y~(E$W{$C1&x0GXOd?%?ltg7TcJ45U0&6fPTHH%(mi:*Q=oS=~f7o,072*wD#3o$w,m0Gty!P*a?R_vfSP&1*+{4neK>/0W78-&oEd$Z>Nq^@#%uEn48&kU%QTVx@/12hL:Jq5EyZS>eh4J5z$h0ZpVz=mdzTl5zE6M.i.UuN.c5e-TJZnEJCM|m;k33ts1B:!!|ed-l_$KE42rM6)W:HC:hEa;1;s6>y6n&}LH)}&#c`1F@(1H)f.E}5`::#C*=?o4XdueZN|Z~6G^PFRr5}kZv0yv_OkT#!PHLo_G4nK8}dAc^W.B.;3xxH;*%K6!s?O-F-yN=ta|AseU_>D=OPzwT&wX4X/{KGk^?UZ_ubo0O7O;3rdi:8U>57r0D4|fXJghLx`wPsg,f=aKgGRB8mN?-BKqp(_s;*QihdRG3)34a>>`/Vih0~/-qr81EngQ*OkqZ*kpo3D=@3h-Qprsk#FVuKoZTiwx+JBO(J4MTD~C=p8N_8N!klP?U*i?W%DP;XODU||~*,J*-ZAU9PEG*W/;u2r!tHfW9hr~,L;URZ{c)+q_OvqKMS&98RH(5NSha`SuF{6L!ex#!Ld5iwb!t*EUbuDlv`mRmS.x*TO*:e%;+vRJ:/.F`FDNvG3n(6;^GhN2U+}+0R#.rCSS%J+U)wekWAw(k9NB9$pPD78X^X@M@NCna:yE_2w6%C^qq=imoPvA!O.cD:K_t2i!2hd?,63wZZ`VRVMC*REiNunf&Ui0Mv^%,xmAJ>G7WBhO9|s6(1sf%8/K9!_^8a?1JwozfimPkcpi1$zoU-GfZ&H*oG|u*3NMpx1EJo%9$:n6SgVf0Se/`5=!P.(F$MZqH#Ark++gyZ`&@re}ZZN-8q07CvnBqnv(#q-2WaLKQLt)uAcR|/m,07Q5bXH+vQAdUVwUXH{3GJ08S;8DXgB8l/*oGk4ZQQF5kv&;XL!i`lQ:N7!p@l:({ZsBHibPSyFCklZyz4MS?=KB1wsAn#>hKB_6-hy7@*|q3Jn7M#D-#NcP^dP/HW)?~6>~=P^9-9!iV(r;^vGOF4/l~-JDHlT9~ZhXk-#rMl}GJ>m)X)oS*4`qe)Pgr|>N1!~|P^,LMOa%Vc)4ThFOk8R6kOq{oKisW5P3e^C:o~aaqd.T0Zt;apDFgrkM;-Fy$SRg>~BB%9*yQrV)rtaE=-61J+@AB`(:G|{8mH!y$}Ny.N/l>$z{BMVG$@_{+?Kr&v51pGL2.0*pAOb7VGZ~/f3,*F9(7pnbRbEteJ3$DtA?G>>U7;Z0al3%1*&8FbZfKT`zv1L#TFVpy0~JxWQ~dyq>u,ST>F?fAp*q#Cvi/y2dQVAr{&2WsnW;r0/k):0*xDd1^aC`L%Jw3Ly/ip$xBXpg@mk&=C&e1:5*M;eBJcMBd{WOg08Rt7C}2&vRXLcU4Ngh5P!*^2v|V.}JdZP?z|rr.sf_#k}J=>Ke=&|c!MuQL1Hal&-%@KnP>;HyU2~m?ms-JFqPQX,H(E$TWp.L+%XwRyt(=`J%-8@?xwnuZ$w^Mt*!dt|Ulk(LyCu=vq@1!nZgMf~+4|O*WD,8baZSOOeiya9-R!_(6~FW,9GD?CuZ1cX!v:+5g&LTJtqDq?6Z7#ZnKfB}B(oW}XN:a4dU{VSgdN})703p3F#^b`H)q-VUQb;#hh$4i6$i~?)yk_.r0vOZ6?,{qEp>&6T2k@Kvpx#hrQU#L{v>tm2||@sb6@ko4)Er_yN$tl=P%eaRmS#(Z5R?,H);tSQd,ACQUo*+OOuH41809`+u2^kJNJS`x+su?yHz%Gmgbp#oxDK~hE,E~d`/K.r&^ZRKQ3elt?&T9K7fHasJ2ASPwk%/Zks@aQa-Vl|kE4u#)E8;:PkSWy30-tkqySo@kE?yzp*t*447T+5OfNHJae,?BmApO23pQd!K9|7W{#PMk:NDVSmJ?X?@#qxy1frrTK8Q:,Kd5HcHA_mMUS26&_&C3R=bp|Q{RO(Zffzw7yc5u+hcQceHCBH{E+3GR+;|4O2cQ=oHQ%Pt0b$lArhaM9zPDGtd;GSEp>uQkoEy1O7&}HJ+Bn5+X/94D-dbzgXQnF>wg2z0|pW{TFe68?Kv,w?T(#+Fs6`Wtln.|b^hBCA`axGP#*qS3QLzCk=qt5vhP4{CcMdVNmtSk+>|sb3g9,VkL9EKM@zTy92%s8N8t~q=8~oC2U!.++&w%si>Sg~FVX(5D3B(yFt=EKO5-JCe%>Lw!-2>{aF7{B->F6v`.,-k3uc{`o#!Ae!w=*.2Omynrlc8DR.b+sx4agOv+q(7N#K&|JpEppOO}~GWWUK3Mu)lflsJS-)G>rX/vMmK82@#R;2kAxldi2C$=dL{w!0CQ9qMZG?Z3QKXVzAnR6v&o4q@=tZ;UfDMtKSG5{-c}+~MG$LM~!4te{2i%RRUN8*@7{$`1@yCqZRp@6coXkz>Q&sm*}xhEyCpkl/2X@>(Md9EuXe&kz)+sk0hCRBWx=rbP5EB=+KCX#x8Ww-_/fXA?VT2cVV5l0FP`f:7Tbgl90S=omP}=a#@W$teRJhoT6svLtawu?{$>198@A_pAzTkLopZk{VfOhA@4yZkT$B/DzQW,8kG$$9;);f|(/3O_7JM=we+uS}GeDi=kFK|n|ib1!_sPLks_e_65*/5}DU=K`|7Pk#x^,&dMc-*.qN,7ghQQ7tkhdklH5_kkFh+N5L;T`+9>0xG?:yE#9Xq2auKomUKKJpNU8:_o2:Z_81UmQ|/QG:,S+^MbXWLn!#lap8uElQhym.H((dgG::nEu>Z^Eb`}d)ZG>rGg1!AD?@iC^x;V;.O,Ccg@@/A|+zh^l>tvK)uOwO9teG^l`?&mw9iS,E_B);Vos?S$!,AR~$3W{.agxe0Gifw2t)Gmma>Ja(AA)Due^N}s0=WooebA8#!i@S=@6o4:7;4k}#o{74rrp8h_E}{D0To@2s(uNRCBZ**QV8MlpB$P+3gEnt7Kp-9pvH>$gd?rN4?4;G=d5eO!thWe%}#bKCJ4S}Zt/ab#Gy?`!@UZ{Pclv!@mV9)XgB/Mcnt9B/>V0MOhzrS>8Pon4tbCL7&k4XG0T-76BN^`kT2Z24}cCh{f9%t0/hGXw(tT=U~g):e?291rr$1P&DSr-NZ5bOT2AE%!V}7/9P=S{$|vTuDs^zlMS`^/N,$BT$DFP|EP;H~R;d).!k:5@u|XD.rT8X5JOdrC39agEue*Zh%EpH6|w,CFFR7Af9A,.m%}p{&e)JszX:s:*MH;}X+_q65MNB-{Q9*gms!q?@~T4K%0a-y`ty0KW>O,*20;H|sCKL90,VD^V3+O#F8b1lU:Zg~fc.B#FGfk@Ds3c.V?+:#C2iD2i-HXKFnX!ecgWLag$w@*b{vTPTnwg:70NF?O6U5%TFruic6Z(n_K&f-6A|5D~NNi}@Ff04q16)xVd?(4>J+M_vfz^F5:3CD>HxNvL;%Vs@*N%?V!7O6X/aA#_fyqk1BH7XHHRl8b7x15s:S?E`4ydw?OWq/kdq~)`+&:gccO0+9C#BQ&iXd+iX,~{8{.9S&y358R,&~,n)Gwc$;p~EnlDEK;72@v`q;Dq;)zS7Ox65J}/m;yVtro#;x/(T#caoRMbHF_|HHG-b>cs.Ha5BLc`%n#86M6gP5h=pE(a#oDD_6vzQoFF)KTZ&pGeiG2N5p1,dh*2LwM2%zBTD4BWyi:|p$D7L$_@lM504!U2AWT~)kG#lCvadu9Mf=`dn{3VUaPy%~7Qz?TPr`}3G$iPs1;%lGCN-6XK{;7vw?UeDq9He44ecQ7H&yZea%VLcsG8-h~.JPw|K&.*tN@?{vyx_TL~LG,V`P}s0y(*X0?S7:$=>L;~U#WUi/Fff(^qvrg{e&$OC8,fr::|iX;_9OC7Zv-*L7bi%W;S%:8r:w:&TScs;v)GR?)0JaT8=>ExsOlhqG>7.$-?L2.2X`hPt>Q0!_c$).|^5rpUq~T_5Nqs;K^t)p0|t)Wen5S!{g%s!}`6zurf@pDg,>>ed5E8ZO@{Mx$aDzE1.fCSDlR_;^QrPnw&,LED.cKB*u5$qm^U5Uk%6eFq9_v$,n!;cCZ$~Z?>X4y2B_EkN9X5%K|Q~%&!O2{M8}uv*>41eze5^dS@f7|,|6g-+2L5E/A3x2`d>B*R>9Bg.VAxm6+%UF3x+^;8;?LURC$Dd}5aOuJ|MJ~kRKp4c|>OexoB/o21LX6+_t7(D3):1`L3dCn#l>9=3%e(&U1poe`)Mfro3p#r|$RN2Zyl#+s4Qbi96sVXHk-S2C`m!0xfc=J0+gEaVH+P9K:~w&(/y@a5Q}yh7x3G!OzDizC4JKE9lKk!:DQuUWRFhn>AZ!i(0AG::z}>lO4v}8&uwMqn/,0s3Ezc0ts.VS2OGE+ViW!`PUHT&Rp.Ox+PSZV:c8p:km!FVxCJXMx!Cp;b{J%5ABlMTLiOLlMxD3`7etpF:`5(/sAmBiTgqfOgkwl}J9h5609xlcLm8T:;4K/}JuC0/*a{Q/~iZ$2NlrF;$EHql/|{C430(WDR_t,|OLQ&M^|:or*+>Q9rMXc|bFO4i%N^FMKwMp;8mhiNWR)}A_OdfSKmA{O#m_6s1*V5u}h+u+D1BBu36vc=K=oz)_|HOi{RhhC=_(m+{KtScAP)qpuG~rn=GR4dV9hKph`@posv(b/9=`qoqQ3cnx5BUg#SN$e/lcEOA0Lr8?H90kclK0qKc)6$hzNApKhk:b~iyQt4L=v0OM-XUZb`xv%|zpi-:wPmy*@cW6{L5nG-Ud9ODb5+;*aiqw6iN4^qa)7zCzJ,QMh:f_OcmuU3O)6W0+HTo}kEiBP=F},z?tC9rAP^5T|=DAGlcCO9oSb}HmZAw065zdMW427R?y9gyd?O~Lk34J}~ye3_.dmBH,FC#??/qGXEiFk#t>A-BP;Z(AOzv88at->5xbbs`@^1lgC*vhX0{t*S+bmi=2P^9F(}3@=)W#{32:=|JgKEM_>X~KWWUtn%DOWr`6)tL`kFelD{Og1346N,OEy7QZASdh&_%=w3mt-`-vDrb8gA4_8b:kZR4dG09Z_mq/avAsbuHsoR!0Ofe.uck:o>`ev`vPaDhzV8:zfoz9J6@N4CoP+JJc=Au${=H&}f*?&e%D=siuACEU#T/*xaZ}crG,b&;A-+KuBH~T&)xok9,116LqE`ZrpxX*/?^fCe1`cZDc^On4}KV5guULF9FV1ebOha`)dxk~P;`GGH+@}H6.L|K&kwn&`xL^BT(purirnZN61@mB-%f@o0z!:`.A6.n!vzaM6+|t*_1Xn})9T8H#|{;$O4.cn$?a`o}UplT_dU^7S(Ck*|.rMipMc92F`%GD,!?{rGJ6mFxfc`eg-!1yGk&2JbZkXq91V~3gE-H,A#,nLOX(_Ce@.,~zfZ9L./|icQaro62h.>8{:1ve2%u1x!d3}v`u+)xsl+hfq?VJ*`Vyby,^w*m4.5ayW>ZO-nPkZMZ>x.Ueq`Mso.)n~{X$/uGp;mS,H#HEJ9An|R_yk%3qHtKmnTE=RVEB-U}T/imcb@,;}JZ&dp-S{`l(`Tghp%8|Q)tmP7URJ!oe~x|;H=|x5{Zi8i*r#Q9^?!2r80a)f7.+?c5>lrVEWnneNdOaH^st)`bg7zJF4h;$%eMySG%EDA{uw>LP)1hc?0G@8xz!)UNfb;kZHG%B_n$dqMBZ/3u^;v=2()q!JPHVGECqUDA|9E+EsS?_0G!1C>)Nw$?^(K=^cPwEJMqM&1yp1tsEzi4-UObJRL7(XG2w|OQd5M;P+5R4iFk%?P-01_5#QHQoW@}pRio,t7g^2f^k~ff95X9S)K3fk8c6*!=?SO5%fD4qy4u6s};9T3caq>{K,Z?vz~EvPPh_5F.CJ>C/C!ao:!Ov5Polrz!,)3`W-(bQLX:7o3w7L:qOqlMtQf#1Xz_WZ%S>s>HKXaO&,lf*?oQBh5ULU5K*#ch^{KdPqJ+4Aglph}ysQ%KEL)TBB@klU#K5^M(*`nr&3L#_dw+3LCU3sKrr>04`n$%z*75DP.A^2K.pR9$T%cFuX2&`z@s11E_?DAvq,WMNn^Kk)Ntp_=f^$69JeuX}tdfXLi1qJwXeG80Pyq~c,4W~{A?6oQSplF7M%p^>_J*w*JmMGD+=+Mw}-a5OawPwaE#NN$hciVa4e}Ha(n7|#fVy6DM+l=/UTpa6Cy6rPPo0PT>@x1M=Q:)P@V1H4kotOd,EFcqzwdR(6qPS!Jv3~TGU{ZM.s$4@,!rl+}o)R?2WKbc+5uCnzO2~Nq@*Oy:,_qJQbzJ!TC1v#Cq@`up$:Fm$pW-Fa)9zhL>lK@3%PlAV*9wF`_fWVPn2f}T:4PufC55yFL?t7x/4+W0b*s&3Xbs|6wGf5K?e3!WbhC|D/tfx{Osacd}w@>hpn*n#KWXdo~x/ia,R.su,ooKeFAyWA#M.t2mt(M5>2+#*,X~A`{KC8KD%vhpt24#|5t~H!mxR`_ea;k%fPbeF((lkVgs_`9!p0f&H&(meJJ*X)${FfObKtmor*WeTihX+z}QQk2J+E4y|%tO9Gpx^e(%|^D8sTA8aP#88b,V7A)_,HQ2aBFs|MM}g?}y&SMXbM9tL_;m/Sm|>pHQWg1F7%X#u!i>H}Hac2}!LbovLb|p~i,gwO},lkG&5P5tPx3grdHu7|d0_9oM*uOh*?nWM~|H9U/?8{DQt;h+XKRoEr0w=23M-DuS#P7sQcnWmPf%@x^qST`X#/:Ct7U5y%0MpS7/uHH.g^wm5TN/5rcinMSgXOi1/+.dra;M0.52=49*#3WWgB(ChpG;|c!/.M_WVs2BK)kHV.4W9Bzw)NUuAf{J:@=HBEd>/H@kz{6!l8DbZW^:W$@5abFpUWR>bem5/M@E#W!w:FKn$u6Mv}=x4kURVHos!*wSEwF28*u^q|gOE^M~9J.9>%S0w|CQW=e)_&aSaPk_EOyQW1>Q11knM2W(rVSsJGDFM!}Fh$KhrKh5@wLZL%Ukh9r8yr~=1o?#2(NC/MD~8nr)9oFm>ZK,Nfc6KEdS7RP*rB_sB.fOrNh,SdckcF5oL4@1*x>lsht$rhn~}cow|,s+z|Pcxp|3,&&#+~-P?L#sG#cQ|25A:+Pq5Rs6;O>iHp-UrCXhDLwD?wDH+$lHeUSuU-K;S$(@=/rK~8_R&&lP3:rt^7rNOJ,wdxfKH>Eiw#pW)f3+BFu*&%?E1S}}7v&GPxbX8,!8kksq9e(c4/E(g:Plu95Hqkr8#!vn$*+-Kp6ez5|Vxu}hm11&qLO|zA*Z@F3gdSc06%~0:(M3JgTq1VlN>QvT(oG{M-1V&OE|?V0Lx(hEwp;+U@47C+?/l~,obTF)D4mZ?xcLL@_lPMWHx0Jh+WD9G5!orXVc85C:N/5)q2~SkdSZ&t|D7s%Q>BaKoJy70tTp_m}*TNy,1K&8X#^2@fd9u/LG>Ct2{~uF+aWiy#Z`+=N/2h0x!83&-~3HmW{~12PB2gscQdpMpy@dC-PJta+M3zXXW|CG@8o2=M&_a6#V6xkUoiuvVX?l`.HH4|c/*?Tbs/-{Dt,cQ2HGOSKo50J^bU~DLg$ZT4F|QMr(naTDnpF;StSO{wQL.|.CN:~_Z=Qg5,o#@))=?LKG=bte!1v_OK~_)$FWUdkyJS?bZXL07JB6QuXw,A4m2XxPTJ1oFBeTqZkbi)oJ^&n?%8)gJyz+9.L`KfMNKigOBEs,1*CJt>l0kf{CBmxih1d}U2^icV|+,QOE|Kq~wttDe4>M:r}q:EU5cOmt1MCyS8kT1M)L1=i03eya4!Ol1|9-lm&b0|)}9ie#arLZqZ-_ZlJNn&`=:VM_0J4do&BT)Uqd01vRy:Og`~~d(A^g*#|6d(#Q6nG.+5p8Ongq+Pgb*@R-xfkcPW0;.A:DR%n6KyUq^BxB(>7XJBrZ2/A/__:ohO_).0C1G-ze2RQzUK9}dy#G:^~Bu3C3@c11d2|)ii0,4*L8SP+q)QdzA*(2AC_0X|0T8hWoBRk#qQu}+p+AkZ~@:0hsG0T/r?!8h:>Pzdl:lz!pn$P2n5u6ZA#l!*JXy=9OgpT;5BC(0`(n2!~mag?e*2a)|P3i_DEL#O/G0/aXLFWCEZi&URu_%g+y(i/>w15gD%wAQ^*HHe0l`*x5*9+>l39Kv0_p-nPRkvtDb>#e~Z5%6QmZGn7_9+OlE6aTWM;BVk|P6i=k,MPs~R~l:WlB{HRnvBh-cacVJ}~3uFa#Q8#e0zn=_+2CQw!yg_S8{3m0{e#59:9nW_(RC(SvqC{nA#d/0DeaP3U}w-:-s1k0@E.MfOphQHk;KZG}eo5#4FG-NZZn0URi)6F7|6c>60-LN,1lZu%|%x^vGrC};r51Na_,Jx}h}tV3WG8$7dhP@R5p+v:~E+tv%WN7!h.4hM/2Ls{OM$h/`010|aoWi*gq~&Ms%gz8K4S|#Wsk*_vb#EKXT8=@,cs-W98i*5nBegJQLd1P@+#+HZuOs*w*m|X5VLhd1=7Qu)=64pRqs(0S=_8QCASvx9;U|4ne)P~iL@H:ud#@k?hJ9z-#Ug0emcuD~s6;wMT~NN-39NbtrRB(FfUl#pPtz/DZf.UT3@7/QN,/EP1;JnZL7O`$oL}vkTFd3E}TbgD!Gy+Ex0$W8A`ogW{,Nvv3Xl*G^Cs{B7vO+i,F5iF=BK(-{Z@5m$Jqh=bWy)V=}`hodH8.lqhkZrm01g`PP9uL(qFN}iZe{J,9`g%6L@W1U&|+o5WOW$c{zvk})zVGzwu$Ho~*wEDu|EMyMQs+e_#~E518`;tZT#g#&A9.-e7iam:QWVEGrNX*#m^#LbHn(6`l}2;TdKSR5}b>Z9^VAn7K(+wk=|9}!R)~z`a}:HMeu%iSHU@HQ`Sn,P1*!zRKsWO5HHzU8+XHPfx$F9#(~{WWrK#^D%#(,`&5K{&9_-QKU9R=9{k6ic0)HsCK$ic1u/H33{#D1f!Af@k1!hNJ4;x73oTe#RDb~QNe+-=|cV*0Hy#(V`7Pmq:cvy|bbRG@AhcNzs|92OlS&o-+5TaH~Nd!-vBs)n|D%{sQRF|TZdiKyOJ/vZo%!2lZm_amPv`L&P4ZJtvaye`?O.9$M9a@nLHLTc-e>(6Mrh3e`W}yikc}x708S|Nzk*u>p-A.:}x251sDWXB7NoQ5gWXU8|S{*Mrpo0-_@Rnze5{8-M|y^o+riZ$yJbOa!?%Nv(n94F37D4>E%CeTCV&1yt^ys,tM{k)//`x2aKntt5dA/B-~3MzgN&(w)3pp#JvF)_aaGoX}#$wmG-usF,d/G>(p,4g@mcX~ULryr/#_F*-Rx$`pM&(LRmz?,_yHucr+>rDFq85(USasls+xx>UtAiDpzTfq(UnNePCE/Ob).CQ)(6Gg@M_%Lsa0?htAUdiR9ahCon%~1@PUKRO&5:tUnkv>3i*Q1(Qs^q?znqns5f9C!ufb=-EFhP|5q!FyS-/&+E2KO3-)L6!dQHX&7O`D-z{RgR.:laUhTJ9q{.GWU$d9*l9^q|!&h9`;1S?$%Kt|Whbw.Vux%6:f7uU7f%ZyHHOO1@1#k*11}keMC{#P;p|E+`c.P,F@)-&/``Kae_o{m}@,{`u6ZExuFcU6+:0U|^fo&d_kP.c3fg!%~m#efVDX^e*)XAa77{|Dk*3R/56-3,?nZR^|omz0S=K?A!Ok:,eTCHQB_G~#1,;Pq:++QKp8XM{!pLA,Mm@H}hcZpN&d6dh^U85fKi;#aUfUuV`}eCJvPV.+Oe;43r/,RA!C|gB$F/!e6pHlXD36M~MA}.J-_tV7NaxqM#|k>l*H4X6o|GlFWyn:U7G|mMbEv4fdSDn!NTWqB;2|:Ab%=sm&ne@d$%35n~*GH/.pvgL;%mv-tNq*JOng|v+%i6Vk9|$~`20Gb(B)#w*HV`|5Q,`i5B.Wcv#p5.(aEJ!-pi?&mxAa)l?th/Z_-h;aH-+NXJ)O)^)J;A4!k1;%SQc*mJRDF1zAae!_D$6^:^t.^fcMM^5EzVSg*|FhE4e@aysnQNUsqgKP5`N{T15usnzq17=#`H@W(H{@^r:svfye=:}5&8l:rs@VlVS?3*f7B~3.^aLtkFz37oU5ndn&=FLS4k$s:.U4L)_lhcfzOBh)T(SOWhq$*sux>Nnx/6|pXf&R_Ep1KMU0$lyZFLs~BVywC&E%!f&XFkkE?wb%flOg`OA%KVM?g~-G+uPu)UWKE;N3ePQ{lUmK,dA,l{8Gw;b?S:Zy>)v$0Z`b#Qp+l|)#miWSF=MCbRc/g^;hhSC,A|N=gFQEf>U|(KyxLp&/;6X#9)DCrD;}o^4l0-p7N=w&-|J,d9DB&nsxP|;UxLD=1{|8.eeJ6?N-1Liq;XB}?2wN$P,CC0F-M0+;3h#cD!&GQ-q`~8/XGlR9}n$H@mU3U$nhu#r(O/VZsAT9gL,326-X39{gHNc2GX-d2WB3%sSK(nkeJ#qloc={=!idS|zlgOW_7W(Z4MiG4*m/_D}!=T|)2$MS|hNt-1k>?E&bmh{GK|Wf&y;n*Whxy=a)EZ=+%yf.H{f8FNr3sn)/d3UghqWZv=@TM87Lyv{T(&LM#n_J#py`doSe*f{EkNo4*gA39QS/$~ZAna%8q9A736?Eatl.,;VC5t-LbfbRw{hf;~~y)U&Cm}X0:#8vw/UEiqs`%}+cH{2*Hd`N$M:@!-yb;=;@GgqtZ_t6lo#p/USG3d>R0~pks*yc$W0W|qhk2&}U`#7$zs;0a$fb=EgB?Ag;X?t/=o_mU.:p)#_TpNR^Oah/k`)a@-*4NsC~?+vNpNvS*%d#Ow@mM3B*(Oz~CaUM0`%3|k2)i!$}@>K;}}Cq);e0Ec{%318##ca,RUH9@5oeKp4L!OL:Ml@*k!1>d|us*7g8B*BWBdXV@=y3blK$py7D$+}F3_gt/`CwO7br64RV5H7+%gu`VAcgKX)c2Ugwg*oW0Ki|OefAkMnZvuzEp3@6D0B.;K$g=W!4ciz3W7Bhn%nkk=CWXaU{cJm4A732mxL(SuZt*XXr=s9>n1+r,BS8k>&4hzd,8{$QThcP9erUHh}H>{nTqH!(C.uWaNJ+A~6_O3?EE^ks@M>RLXpg@P@z1h1=|&-WOTo1_r3#@R|(;O^9Gb7y6r,L)*L`>w4/.iV,iN|g4R+TKQPAT#cF.(`_%oNko7d7`DP_0no*(GLci-dU;9OJ#N(hA;JP:6owp&w;TSL$ptV`M/r)_1=*6F=d,*:i>La`Bf{^rkOz1vZX4V+6`_lactO3v>^O,.3h=(pht)q3=P*5xf;xQOU@RxGZZ9PO+J&n_)NbE=Fn:5;KodP--$G-rV54rt@uN+,ms&*$mw9ud8mXg;NK&r?;&4OgW}*(:{SH*CibxUNVg|3F|}k,oQlyS,g4{dUNN:SMSSWT@pJXK6GDi@GpXd9SXfGy^nk:Nb$mv8R_70u.{`*K|?sL~:|A1{L$gMusF,}l;_$y$6U>s&D+*-Pf5L74p@6mar22_E&X3_dLa.Cv5Bx64y6gLUpa~RsyO`lPEU*B/Wg*c&FylNWO/HyTK-aED?5C(}!-n5n(VZxu9~kXJBAByS.*(Z=|nWUcrc!Mu;=h+nFby7yFa_bZ.Z/Md/TOq;*e)K&wR3&&XWa`8MN1ERk.pGX4-zZ~u5kiSXlM?HG)}GZg5_!)n>`BPfpW=7_@}dpMk>ib_rC>V.$*aHpG>O>fhyFqOC6O#@s3?JZXDgA~^P&6R%11-::HvMLq%W,$5;?h)g~|3|A5X7>k^ei./|@%fi?brB}m4PHOPN7AVRmZb>,k>Z)mEZ0r`X7}fz/nNvbS_=}^s@6Ur&A~ayW=SrS*uH+Q~F}p+7%(v=,X{e~g06^tn-(_;2lsub5.KB#;WT|~~9;He7ZF/#)@m(Pz*q~5Ew:xStJSP8HxhLHnef.e#E!rPU9o3;e_|rL~r9X*e,t0LHED_Jr`ksf}P%_u+!8(T(^}-NubzAJD1JhVpX9W(vO,106MVE6L~5AqtyBonQ|U5({xisiDF.O@UQZ6=N/d&,k>$6tqz^CFkV9-T1f^ch5Ew9fUw/4NlF$-|t!~W2N773U40}2X,w(01)O5?@K-AF502e&cLMSux24N^q{TJ8JZhFQ8X}weE*FbLZ/t}_4UbUvb(La-!}hW8(tVo*aA~,W_+(fk4pu-w:|`*EdyRMA7h=TZNWmK*@q)#p+*GKc*_3y.O,JoP4|m{-mT~`Z|LRz%Dxae!5UCC.u$RkBAL>CJzSX(ZvaPyi2rk10>3OuH}x2!{X5CK7S50;l03^S5_gQDqs(NU.?K:kXSe)|t&+OoASOV?%=L3#lQ|awCWxG&tBi4~+bRW$J.)$G=/ZE|{O;(BV4XW%8.~5#mB|*6D)15Z{PRZ:)|{{RUm~LmrnU|>f1L9EiMof^$g!v}(5*ilkUBX$zg%-R8CrDpOCxcbU5^a+Nx1;+,A_fWOffNB;AcBkSX2)u:WRZ_7GEVNGhurC0HH`s`bkCqV^1FK@.72,,Wmklx)~igoNS8Hb;Tb^~+_0JF/&}`+5~%EDkdl!lJ)i4:#EuuLs$`43ySLTq-Ckcgr0qRJiln1wBKfeidP_MyH!.dM}gu2xV$/|+x|gaX#PsHUhnuEU/CE:C9lg9eyMonpa(?buxeo)#X7$A3*JU/#U}quDcWU~;Dw5k;$p+JL`8$7FQzthmi/R2O0xBLD^W;F,V}$}2{ZrZs*4h0_=`{w+;>^Xv|v&:3(Q!#5B|n%Pk*g*g@tMSR)-f-cKL$b!c`Xw0GF^a+5W(Zce`Uv&U`#23@&s?wDhPf0LvacXC0qtt|Uw-}GZCzTmkA*/15gzo?@=_Sf}Bk;kMcbwf/^9X%OK,,7unc6TkUJ_)BX8,DFQDFJvAWL7s&oBwgBJXfNN3GPNftP7*;3ZgeP@>i|^:fTc;h;y{2;9U#L4QSu)&a/#Gl5J+{$l8={(eN)N)x,~P~G6L$7aKN~dQN55/0nH,2Uwn^d%}OQXSuEz-Stvw,eO^1cXR0q!3b#!bhdz+o#z81R6txMsPe(i(m@pzX2OlE2t.-tDWo(3g0K&a+rx>?O/*4^3g,Pbv#N9hhXL/v5xQGAFzu{ApEST.k$4r!oAA8=6y_xic^K*p,P/ydsNLR/42kx9:?~N_~pv!i|XlihWV2CLhEJhi2^!4hW{%N3#goMSR*@mF$+BX;t8EQU^9iH(BBX)n1>8$+c^Ayz/Qck)2=l*VgMZW>E,6&9-ec&yd86_}m5_zHaZEEb>BBFM1C$Aqu20#*%5GB2H$L7nK{Gei?l%s;cE_M@VVCQ=O$/BN!=A*!|Vs!q,pgxrbZaxZ+H@G2c+:~W~l=*>Awd~BRK5FsDdok106OGqlLhiB-E1MykdVmEh+.z&QH{sRQ>JU>.Q+N?zQZ{#6z~uAOh%sztkC:{kP_+~#Z7*{me5/;Gy5EML!z0w=1-6q,ge{eN?X:b/XwwcH+c?T-)+G1sJF@PdK8$dobc+BnLZ#/kfOGctTzO62&uWEB3uRgy6fnwkDg;tNTLsy>Hu0n9/c_2?,ybT?bo2y/!GZleUR0r4$fu*No@l5gO7;@HCo1T){iHtN3kmL#_{u7i)o/Rh&si(0tm~_E,-49S*@(+mH!#A}fv7nq}eW0a#7g,.tVyZ4m#e$f4UFWDLrHi}mGul~}4c>LOx2u|0P+7=t3iJz7kB^4_r6gfS&Hy4fX:MbO!vvdD5%!v5|HqC40#)aynLhU}B96pq@+=9Mg2ebv|_2^N8B)3yvFnF(sgmJN;bKV9KRnq6B%`&J=LtbhvhXFZ-nh3R%P9dgTg$;lfGh+eh)N3&bxr/NFHVB.FagVmV!h04l7l)zM1+9gw$L7_{8fdlAyeWMSq1hHr2($D),#x+~>-Qk/hhckZiH!?Ez;o?n`/G{+l*Nt/qa_SkqWS&J,l%8beb,SUa%Uw)&+!G!$o$9XiWVN.@}R!Hq^{MVXyP.m9}!d)w.M!m-!8S;~_cbDFf!6-h9^-.u^{k(bOT6Rb-`Wwwr?$GP1%y@}i*dO>fM{sA!Lg(:M{gbvnyFe4gzst/A{bv~Z&M(XM>e{,,n9y7TD^AP.s){;p2Tq}-D`bkUnah?;Av?_#/+?0)fns5p!l9vG6W7z(|N{:8ft!Ng-o}n19kprW2:{TccDle3ZoxMz`aPvWkkhG3332MC{3/uR3;qR:_4ok@l3K)%vZ}a9}8@nML7cwk8+ekF4dQnC7te;yh|!H#$-b`JOq^m;~1UHr.Ow)x8iWBTln+sWaO`cPrE#(BB`eOR2Ob18Ky`UHx.W(~20?Mf:h^U$k`9w=iRJ)Aog:w)8aPP@d!#~KRPVUiC#1F((!7;(|rH(u/HKU2Celi0J&,4^3)k#g(a>yRrTntz.b0pOpcAHct?xXd/!oP*q4A5gxRavXrb$p|acWd20y/&9~LrrQf3!Tn1Qqh.UD%-F9iJ1Dsr>7$fQ|-D=`pG?i!)65!g95~L{l%,y&fqVesGp=,W/rX&TyN/UZUb56lOUlh~2(/)iXAJ{hqv)1C3$++aqeHo&?haKR9R{F%cQ.g92$z=FCN0.qU%991:M^ywe17g36#0q`$@H^V2E:RBkpp7N@d+OWF/&^ED`-*bDhkAO4~u3vx=6r0G-.dtm9/^f8fe!W!Mq-wCQ{D>c=fmbU8KATN$#P1Hh~PpDMFx.vT+VU)@Dfs{oM,:nOHnN(Fl5U5HFlOMPkV7z?xgAVXntv`putS/k*hygw}J.0Xi~b>UK8Ruo>cmM6Q=!N9GJ!0X~Auf2zr-v,,O4xnpb*^@9l,}7{&%abgr-+0~@?57n@0yGttX=7k87=`#H4Gzf2v#NXoqW)5%)amS~4!n>!.oyoBA{xMO4#1(E^/&5EQEf>(s+Usrp_:+@DJ(WL4E#p%G^@uM3{Clfvbl8rkp68ZX4##1:M#|`!%6dVyW*x%X8KXO%iyn-J6e?N>QM)wK&rE}(#Z8-)JS^p~~`#7b7yN`KT!0_,ACu8u`$1%Sxn3ZkyvU/z5_5-sGy:0R_~Ja=lPvw0s9xh.*wsD3%z`qFG!Dg${^M;)58Z(7c_JJ)nWL6>#poo%Fy8Da+sHzB?_&U4J0%J?*`;}4:K51%FK!,3w)}6EMiS3T%?e0r,/iEACWWzpSW-%KA0.SWvHi$@5?|f7MUH:.AwQ85q!4M,by4xCD@M>mVS55{yWaNLsdoFQA){%Uf*(ma^}Ol=vE=J8.n*s2^1iE(*,R3tS+d_0QSG/pLUUfeW`8y5HBhqpS`nNu+do$,}kt07oMRUW|aOFRCR0T/5gd:aPXS|H>UQ3wvcUn/s8n;?0pf1RJ`q|A/?SN`NF?_u6XuRf|sVuG/+K0fJhfg&,$pvdsx.yPUX261G9S@HO#VCinUbf>N?b+(dDTH2W;kL9hw}*ZM2RXwq0,odXGr3,yN#S,!Tl_g;%w0a&)8bB4;fk>!P/5,FXlrV-%HPr8-d|l?!u8qHRo)a5yk-)^$=~qd$7g%0iBsR#449|blsct(/ngy/J!_h^E87Nvs5:$b3y}d.h+He+Q&o?>OvD;=>HV&hnSoB-3ga8zNO0S!Eh.~}q|R|Fd4JW0t$%mztL3qM@%W0)7c`htaq9bKcKg~?_0HL1q(*9_F5qpBhomo?c;7>Mm9h>~+.9#cAd-SL5QVT~AbDAs;oBkfh-6KD4F(Lq1Oxrt#Cg^02hf@ezS%{pS|`!0icK*kGaMc{vvGPPbJK6604/vV=G1X(A(q5?AD{#=kw2@ALrKN!PF)u%{Xi8F2(`H+&|46bsEb:*ri+p~m8$#AJfTdL?Bz}L+Aa,%2WV9OZq!5ciBJX8nCw0AZAAS_=CdlTk6::`CuJ#${?%EZ7f|h5?Cd4B,#.+/p=N!r3CXy;>`}MDzQ%Q%>8b&T!9rq8He}`.E9t72@;l~@J8tk#K(*~!(Wci)aEaG,mtD+R?(p-eh5)iAuilcBfNK4$1!c~x>cGf3}sE)u&ToP3h8*#xC5N?a>CxT-*KK`Sde-lZf@awW9>~WC0;:Gq%Gqye{fXG/*e{eatk`^3p0RtVqJsCVwP2q5szG:PEZ(*7b:id76seS:oH}.C6ub.-6|We)s!#COJ:f/y&ZF56max;ML58D9E-pmrGCvC{sC^,?wLpL5gC8b#U=Mgk!~u_.%PFKJxRQ_-3t2KNHkK*Vw5r:?W$a@P#KOK{A(_KyC>o:c,GOe?kx|{lFoTCrqNO*Kffr*8S~sG3=T-#KhVQ:;hboE)*Mzs#l%1dMh^0p?MQ5RK-l~$#e8~!^MV*np8xL`yD>%~bBS|W{_wq*|=f^xXA1|O^%bopZfZx~/r3aX,v.Fc5uuJ_f:((;Jm~Eit1_xKv;XKgoC{pF~t*^>Hlnw%`FC3`OeHC8_EJl_4orW:!JLDDnq!p?d{>l/^llZ#(0`SBpfyx^UuEq0M0ooeGi+(9DZPNXpX~m;:`zNJ;EL^gW4?`,=oltnKNPR=C$^q:y=1BdO4qi$0NWd37J2h56e4bs=sQXdU1)gJxblC4^;e}S1)1Vh.%8?tV(!q9ciPH^,5iBCGe%CBdgMz8mx$k2w|>UF`9lkhx6|UCTznnDNq9AfmU.8L5*=#J7nz-8rd_G6R7}R..o!9oWPh+L6rgS|w~XU8S7uiv9iS&VXNNXU$}A5XFd/O0zK9hZ$Q%kpX{Xv~KxqfU`M+nU|CPb08kX7)wQKJBVq1k`qC61p2e9awPtcVNq+HV;LZ6{}P??slfc,ACLf2B(x5Tko./?-m+;#-!5(hU4&tchDtPN/gG$.86}+ffl{c`*v|*(WwuZ:ft#zJyLtheQ?@Q`U{vo}#^J=m4v!wOera|Th@Qh^h^HHt:=**7B;RHgSePPM:bioi7C=GB5zQFvpKG>8>#R>3c%wTP:*|hq(;##`7X(#ReiDf{%pcn*^5A=2at^G@V-.Gg}fF9+51RTE~@$!&bf+n=,f{gA)1rc^$T34AVt=1_|o,PN0L/:CvEGDZnducxwF~E9yz(8aK)Q0qna)FLCG2QRziz-Z0DBdteoH%|Ul1G}h@!_N{AuX;BtXE+7Lz_&L(7|=_i&su>*vP?-2>Z;@pfzMW^lA(7qPgQW+kH3f9==776Fgr{ChK&~3s1ag8~;mt|gclzeqNUheXm94$JQQv)mCoAeft{b2cT#rB}D($;M`>ffTMLLqq_VbgL!;7:U&im/??tg=opX;!>*yFfp`wiHQ7Hq8n@CD)N&53?=0@,!~6;-k2e?5~s>7nNUHA0?-0yOJXuE.a)a1SuUcmcthRi,khaLe1aPlE9oxoK^l$S5u/|$%cLPaw*%Q4XHM5!^VyXK|2DQq,-35v1a0E!e|BL)8@AFb86=*ZkT#:ZSX$;6L.eQ$!R^4GD~c(a^u/K,~R`2&E.=b!}7DW2`SR2N*4Z`w;}!ZO`Q5rBb;2R`Jf.m:OfdU97%!xKh(E3KHJ6uyC%J>>Wo:O|o`}=fy9anFdSr=bFzy>fG!wh3l>L6`tJk(MbD?K5Maw{rEMpma(%h&NN2ha/z^FJLW,?:RmPvK>XA.vmO&8Bg/g+5*@byM8!-oRpAu8CT}/mAArAiu%yN!RbSbSW!XLd_l=V*2*VAfa-lhTzQklo6w}AsX~>At;(hRW?(11;ww>>%b=;C-$4uRUN*&|JZ,C$x!q_Z>Fu&|_`iO@6nM^RCB5Xa;yT06{^F/Dq7KpZCf:M671Op!bg{}auB~+2cwE}cQ}AuHFc~h,3xb^78C,)h|GcXL?30{JPFM,lFR.issx@{}cGo>y}{/aeued:!+=EzBp*L5B(LDMqzgA@B~btr;/mq8O3y#7SA1rQe)cUH/*aNaK7ao,{,S$&@KT}TB9Or/:=EANy*om0~a8+yxfoEcCDBt;ABgGi)X6QAhm*^28L:WMHq6{122EP_(}ulqGn#Jy>1_a~k)b9Wk(rM*)Ff&s5wsq+7Qf__U^{P?N$pHLQz@p^hwQ8|G:`M*W5`BMk!Z%`G~n*.+4vqXQW%7t-))GR*E(MM:)f)m:!q|6X^txNk3w%3d|;#-3tqmSlf_d75)&#Fp)v|c)~0a#:1)2>vXwr)pUH:{dyi9VMdti37>`lCw(Z_l(!:f)P}FT/9nDDlR+i}w$=;@#ReNf9g)*ld}NvL6cUfK>@|cxe=b!5A6zE-f@eCLK^(i.ULo})xx5m|/&.FrhMes4FVKHZ_t)Za(,tTmv&:d#SQLFr(v7a}ai(`5?0:E7C$FgKr(^HtgT),UsAWvTiWZpa*yN1y%orW,>&24>Mu}ooqh-FPP2,zx@-dP)w;$A*gz64E3hrOr?qZDg@.cfkk%@Z?hBJ={aM:Cfg9,-:1Kn-=RUAm_94pz>tc*Rwhzf0Xl|Zil^+RrOJM1_Ok1px3(VzDxuE^b4iT&1Um77GOQOqH:,NuLziC$6$Dq?3pMM.`_/%&;|l.&wx&i+PE,m4=DPP@;3n6PH7SsoGL!XXvAa7Cq~!9P7H,Z$x$s{lW$hZHdMr8XyeyS.$zNgnS4d0t-JR;H+a_P4HbUQCT+x?y{0^tFxi$D@k%GM2+EwHe~w@c+tOe%+=|vXzxaRu~b*ih*z)P#QLnSdxT+CE(t^p1BRuy7zZd{cxQ;7t0gA7T^p&=h#`?z,ep0RtFnff*7`oAoa?!dds+=CPT}PAV_{@_7kJV`N0Er,u6A&*z9eJ471OvgkzUhrEQ,isJ|4Vx=~#ocCCRsa->|F+.9E+CQ6Nf,*Ul{`e=?NcMZu-d`+OC7cE7(GUwtz,W#Do.cPSH2;2?0`cHpb6L*+`A+22qi=aD8FNO!72d;92O7Hak%>ZOs0W!0BmAn6~0STa=|6ca4MpeK@S(P:OT&koWg@!xswa2,Vni,T`5~ygZnnb:Gx&pAr:9O!rRt2B8E5Lh4wC^>bG9b@Nw3i||.mviUUp#G)eK_4k!Uo=;Q}=5r#TeoG1QQ!f{*ad,3-x*N${@qvOyocnh(&r2yfW1E1`b`k>GP*_63v~meDxK2xiL_6+JBChKNb3x3fTENPDcP!e:QfOPE~/,Bi8-AqP~FhmJ9So~@cB7Pc}46sMn/ARQ._k0n/2Sr|xslRK)PL>(EAOF$plpi:7qbu`VH.bS/6G3=u:EDH^XMboX!m=ApFTH30n0sK#~UElLqz#1vCn|m^X:T>MGUivzqofpbOKgX7f;M(o-^`8AFi3l%rci)gB^2ArJ8zGe?&*GMCi8a1nWsGe=Hw&vihbu.C._XFTwq56s~4S5C%5E3KXDugeV7K3UNml;S/)aBD0GfzHF=}38%@R:2lV#?%KCl{5BFuvkQ+,Zv1gGBhv)%sra#s1sS4|QEy7h4@wBzfPwi^A2$m.s`X#h0aR_8^{L*qDn>?LR#pRC)a&=w>5s+-O@3go&Z8VrOAZ!/;ZQa,./iUm{l06o6XwqS>5o2W?u`NvPrZz_{;Rch2+(}{)piTE({{D8~qPl6b/1G#e4ranQz,{JuCRBWPM+yTP@/kf46kCHs&r;n{Neka=q5Q|cU2-wK$vhBTPho}N8{6F1+.dl*fB6d$?HULEuR4@%pQiN|N-r#En/EV/K}MUW>(#?WF&Zy;`t@$x/de:$7LWhyr69xp8RB_n}1X^>UTgQ;4.34q$+E~_,ZmVdbpBM~dwiTMDTf*X:ofmW-{.V*XRF;bM(:8kc4WHv/vJ?KpB_5rNsJ_PQr4D4X7=1inRo&o|3y}22ef213;3qsG9T@osC2e4&9^t(O3Pe&l62>C-l~y^@UEtTFb#m&A(Q:.d~|Z@v+|>r*-mk-tz_EC2E$1-f}LzhUCEsQ`5k6#m}#`OTtNe(!S^$5E|u9P_Zb^P(QKhNK/7HpAXD(*#perZF$N5Bggehz%JC}yT|Z6GD8Bo=e|b>^5OvwbJ+Pq;nJ.bhLX!E;o,@4gy-O6K#Cv:/}KX?RoaizHA+P`ZzRa(9`%XGkreC62ciyJGP|fkkQgmq(NViATr+Jw/*Ks4|-W>52z2Uvkvd>S%#lm7asD)f$HN?CLt}%SVK|pL2?CxWW*+J!?=l~&:BdD9%(U`p@x%HGfyAndsfL8,XN6i;DXh`EyApJCo6JnB.c,U:2kGHgB*bHO+chaEp>3C(J0,_hta40wu~q:^@`7WMG+>snqwSECx*nLd{WzAulgZ5%`eOd1*E=Gn*MH1mAe;dEf9Vl{8*Pd=:Qx0Kp}Wl!?=bH61WV::0C:3W;&X;2HhsdBAQMeMf3:?cZditCHy;1f;23v&53b67m;ev.~A{%?2%N_hP?xR^w_23w8r$8e>Zv>bQE)V!rT}7,B;1*NZ#OsK0gOK%G}zTl*0k&L#Gz{H4}!o)_maWfsm&zL0%HdNbHM9D^spx{=vtw+Uw`fK{:O|z%!~rXrW|!#nrC>HO*T!(BkBdy}$OO8bH4ZRN3*H$0p;H&oiS-nap88t)p;/OCRB;)=lwmxl*z?u8|t`^iS&`fHAlO=ps$0PJ2|1f}SJ;gxM/82d|`1K4%QMDo1>.AH?ev.{:t7Ax*ab$!FZP|l/z%M;GbaokWxSQ8p}=MFR|V.zd!uH#B6Wu_qrGuWSk{@~tM=x5xzie18c/m(e70}@|$h=4~weCMd4>}5yRM*HEGM/7XU*+entxP#Nb|#5>v}yK6:Ue{;wER8wt5-V#,hwPfscl.OXyKa>(@xn9WCD?GQtb>qp0Wu_ksB%*%,0mugg%N*^=q~hEF3|:=-8%R&%d}874={(t?fly0^?R6R_D){lpB/g83vo}=6}XMK{NFXar&+M/^FA/yFm2g>_aU5&J.8%!S$F)iO.`UMw~SD)C3rU~wevm&lm2wi1PCG,Z~XmPmMKz2D?9q.S&v:QL;P=m./#F6a%EZ6*b(O9?cR)yiD^5oUuenD~U*SdrGT*:f5Pss.t_1).vBi4%qskpBazW1#PpqhtZpB1ZXdygW`dh;0BC@npRE+@^Lldi{~@!,0B0-XeCt-gq18EMo&{9x5C=sJF8dwg?zw&&`/&Ruqge7?VtVFvN?ogDlMqy1hlp4MdFkt)R&vPT1?CJ*yCR&R}!GTc}L%;B;~~H9Xnx-nT_7eS.67$x&*2rqbZ;>-o;lWn-Q)d9w%^wWmxsla((`0u~/&MZ?FZr)~BiW_o1U^ZHx3R:^yl2d-?B*n%V69*oA~aS!@KFcLTslqTP`&7h%9fap5`Go4nV!M>JzC|m2^OfU!}%|}?JM#&ZrkNy;Ra^FGW!QEDa{vZP&m:rW,u?7A%U~!p_=~(+7|UP&m)f6f@mAzWJs{75hS7hczf?yx6}>d;R&L4-8}v3=nr6:15|C%!WKM.Khd8y5~o:@q(_H:MZX+F7W;93{vnx.HvrHvrtk1V+!D3=6~w%(h*/=|WkG4yd7L!$qPE*{W+9_-%tsoNr`Kc{A3LQxiP+t{QDXfnn?sQRnAEu/cU3_1NTwC3q{C+?zswV?VrTJ2TrCOv1-C){LZTaX/l~y)647g,*.tNR)feb&M7u_z%K8>h%>Te$clXZ_$:hB94oS6%1*!$|P)!M1v~7S(Rt`P*.XRDXf|fBC(7:-(:br&bWtJzGFb%wgq+N>FchNo/i*)9^i=~G3r{zW8`)AD-LE1BP_:K`5bBWCvQ4}:Qphkt8o!f.FO7`{t$o`THw/b&hGh}cby%}khC$;Px^#3+`H`(#*ug@Hura{v/J5D}39HiTz;-)9/5Us=!Hw07/U:,r(p30}XO0tZo_rnbkMa>=iD|9J#_b!FR&!_|kU(md!X*ZiokF339K&X^,9rCqiS(o2oWy,+4%obE%J$Cs-i&&2q|&a;B:^|e8gtS#AJ%!3lmgdsPHl%Bkcueaa9Cu|2}p:T}P,i2HK~{B,=/Eb5o!5adDU9y/;3aO21xEkA?!c)wgP1~H+`fS8`a!Jt!t`%|i?n!iV-#pp*ekr+5FxVRGLs}-}v0xko4?PGv%46>?07>u2`zx8?%t0tU_lZs5Q@g$&bkAM^5:boaDB#E=NCW3~e)~NnzmU&r1cG*>`BR37,ta9X2_)/J"end;I_III=function(I0O0I,I1Il,I_III,...)local OI_lO=OoIlO(O_lo[5][1],...)if I_III==0 then if OI_lO<=4 then local O0Olo,l10oo,l1Ol,lIO1l=...if 3<=OI_lO then I0O0I[I1Il+2]=l1Ol end if 2<=OI_lO then I0O0I[I1Il+1]=l10oo end;if(OI_lO>0)then I0O0I[I1Il]=O0Olo end;if(OI_lO>=4)then I0O0I[I1Il+3]=lIO1l end else local OoIlO={...}l_lOo(OoIlO,1,OI_lO,I1Il,I0O0I)end return I1Il+OI_lO-1 end local oOIOl1=I_III-1;if oOIOl1<5 then local l10oo,I_00l,lO_1o,O_o1O=...if oOIOl1>3 then I0O0I[I1Il+3]=O_o1O end;if oOIOl1>=3 then I0O0I[I1Il+2]=lO_1o end if oOIOl1>1 then I0O0I[I1Il+1]=I_00l end;if 0<oOIOl1 then I0O0I[I1Il]=l10oo end else local l1oI={...}for oOloo=0,oOIOl1-1 do I0O0I[I1Il+oOloo]=l1oI[oOloo+1]end end;return nil end;O_lo[28]=function(III1O,ol0o1oO)local oo11_01,ooOoo=O_lo[8],O_lo[101]local lIO1l=II1o(I1Il(III1O or 0,18),ol0o1oO or 0,0xD613D7EA)if 0x19BAD2F8==III1O then return lIO1l end if O_lo[13]then O_lo[13]=II1o(O_lo[13],0x3b9d0e6c)end;if not oo11_01 then return ooOoo()end;local O00l1=oo11_01[l1oI(lIO1l,7)+1]local o_0o=II1o(I1Il(O00l1[1],18),O00l1[2],lIO1l)local IIIllO=II1o(O00l1[3],I1Il(o_0o,29))return ooOoo(65+o_0o%26,97+I_01(o_0o,8)%26,97+I_01(o_0o,16)%26,97+I_01(o_0o,24)%26,97+IIIllO%26,97+I_01(IIIllO,8)%26)end O_lo.OOlOI=function(I_00l,O011_1,o00_1,o_lO,I1oo1,oIoIl_,III0_,l_I0,I_III,I_III,O00l1)local OI_lO=II1o(o00_1,O_lo[88])if O_lo[154]then local o00_1=O_lo[64]+1;O_lo[64]=o00_1 O_lo[93]=II1o(I1Il(O_lo[93],0XF),OI_lO,o00_1*8318_8843)end if(0x6BDDA2>=OI_lO)then if OI_lO>0x4_4_0644 then do local l_lOo,l00IO,lIO1l=O_lo[80],II1o,I1Il local O00l1,I1II_=l00IO(24229_6468,l_I0),(0xA_5CAC_32C+l_I0)%429_4967_296;local III1O,o10l,l10oo=oIoIl_+l_I0,oIoIl_+(l_I0-(l_I0%8)),oIoIl_+(l_I0-(l_I0%4))local I_01=oIoIl_ if l_lOo[3]then local lolol_,ooOoo=l_lOo[13],l_lOo[14]while(o10l>I_01)do local OI_lO,oloI=lolol_(o_lO,I_01),lolol_(o_lO,I_01+4)O00l1=lIO1l(l00IO(O00l1+OI_lO+0x5c61c651,oloI),0X12)I1II_=lIO1l(l00IO(I1II_+oloI,O00l1),5)I_01+=8 end;while l10oo>I_01 do local OI_lO=lolol_(o_lO,I_01)O00l1=l00IO(lIO1l((O00l1+OI_lO+154991163_3)%4_2949672_96,0X00_000_a),OI_lO)I_01+=4 end;while III1O>I_01 do local I_llO=ooOoo(o_lO,I_01)I1II_=l00IO(lIO1l((I1II_+I_llO+0X5c61c651)%0X10_0000_000,0B10_10),I_llO)I_01+=1 end else while o10l>I_01 do local O_o1O=(o_lO[I_01+1]+o_lO[I_01+2]*0x100)+(o_lO[I_01+3]+o_lO[I_01+4]*0X1_00)*0X10000 local O0Olo=(o_lO[I_01+5]+o_lO[I_01+6]*25_6)+(o_lO[I_01+7]+o_lO[I_01+8]*0X100)*0x10000 O00l1=lIO1l(l00IO((O00l1+O_o1O+0X5c61c65_1)%4294_96_7296,O0Olo),18)I1II_=lIO1l(l00IO((I1II_+O0Olo)%4_294967_296,O00l1),0x5)I_01+=8 end;while I_01<l10oo do local III0_=(o_lO[I_01+1]+o_lO[I_01+2]*0X10_0)+(o_lO[I_01+3]+o_lO[I_01+4]*2_56)*0X10000;O00l1=l00IO(lIO1l((O00l1+III0_+0X5c6_1c651)%0x100000000,0XA),III0_)I_01+=4 end;while I_01<III1O do local l_lOo=o_lO[I_01+1]I1II_=l00IO(lIO1l((I1II_+l_lOo+0x5C61_C651)%429_496729_6,0xa),l_lOo)I_01+=1 end end;return(O_lo:ll_l_(1448834_6,O00l1,I1II_,l_I0,0xb05807f4))end else do if l_I0<=0 then return o_lO end local o0_0I,OlO_1o,lO_1o,IoO_,l0I0IO=O_lo[80],II1o,I1Il,l1oI,I_01;local I1II_,OI11_=o0_0I[3],I1oo1 or 0Xff;local III0,I_I1_0,l1Ol,O1I_=I_III,III0_,O011_1,O00l1;local I_00l,lOOO,oOloo,oOl_1=0,oIoIl_,oIoIl_+l_I0,oIoIl_+(l_I0-(l_I0%16))if I1II_ then local O0Olo,O__I_=o0_0I[13],o0_0I[11]local ooOoo=(OI11_+1)*16;while oOl_1>lOOO do if 0<I_00l then III0,I_I1_0,l1Ol,O1I_=O_lo:ll_l_(0XDD1374,OlO_1o(III0,I_00l),I_I1_0,l1Ol,O1I_)end;local OoIlO=lOOO+ooOoo;if oOl_1<OoIlO then OoIlO=oOl_1 end while lOOO<OoIlO do I_00l+=1 III0=(III0+I_I1_0+0xBAF58257)%42_949672_96 O1I_=lO_1o(OlO_1o(O1I_,III0),0xE)l1Ol=(O1I_+l1Ol)%0x100_00_0000;I_I1_0=lO_1o(OlO_1o(I_I1_0,l1Ol),0X00_0_016)III0=(III0+I_I1_0+I_00l)%0X100000000 O1I_=lO_1o(OlO_1o(O1I_,III0),0X11)l1Ol=(l1Ol+O1I_+4280099_701)%4294_96_7296 I_I1_0=lO_1o(OlO_1o(l1Ol,I_I1_0),0X1a)O__I_(o_lO,lOOO+4,OlO_1o(O0Olo(o_lO,lOOO+4),I_I1_0))O__I_(o_lO,lOOO+12,OlO_1o(O0Olo(o_lO,lOOO+12),l1Ol))O__I_(o_lO,lOOO+8,OlO_1o(O0Olo(o_lO,lOOO+8),III0))O__I_(o_lO,lOOO,OlO_1o(O0Olo(o_lO,lOOO),O1I_))lOOO+=16 end end else while oOl_1>lOOO do if I_00l>0 and IoO_(I_00l,OI11_)==0 then III0,I_I1_0,l1Ol,O1I_=O_lo:ll_l_(0xd_d1_374,OlO_1o(III0,I_00l),I_I1_0,l1Ol,O1I_)end I_00l+=1 if I_00l>=0X100_0000_00 then I_00l-=4_2949672_96 end III0=(III0+I_I1_0+0xBAF58257)%0X1_0000000_0 O1I_=lO_1o(OlO_1o(O1I_,III0),0xE)l1Ol=(O1I_+l1Ol)%4_29496729_6;I_I1_0=lO_1o(OlO_1o(I_I1_0,l1Ol),0X00_0_016)III0=(III0+I_I1_0+I_00l)%429_496_7296;O1I_=lO_1o(OlO_1o(O1I_,III0),0X11)l1Ol=(l1Ol+O1I_+4280099_701)%4294_967_296 I_I1_0=lO_1o(OlO_1o(l1Ol,I_I1_0),0X1a)o_lO[lOOO+5]=OlO_1o(o_lO[lOOO+5],IoO_(I_I1_0,0xff))o_lO[lOOO+6]=OlO_1o(o_lO[lOOO+6],IoO_(l0I0IO(I_I1_0,8),0XFF))o_lO[lOOO+7]=OlO_1o(o_lO[lOOO+7],IoO_(l0I0IO(I_I1_0,16),0XFF))o_lO[lOOO+8]=OlO_1o(o_lO[lOOO+8],l0I0IO(I_I1_0,24))o_lO[lOOO+9]=OlO_1o(o_lO[lOOO+9],IoO_(III0,0XfF))o_lO[lOOO+10]=OlO_1o(o_lO[lOOO+10],IoO_(l0I0IO(III0,8),0XFf))o_lO[lOOO+11]=OlO_1o(o_lO[lOOO+11],IoO_(l0I0IO(III0,16),0xFF))o_lO[lOOO+12]=OlO_1o(o_lO[lOOO+12],l0I0IO(III0,24))o_lO[lOOO+1]=OlO_1o(o_lO[lOOO+1],IoO_(O1I_,0xfF))o_lO[lOOO+2]=OlO_1o(o_lO[lOOO+2],IoO_(l0I0IO(O1I_,8),0xFf))o_lO[lOOO+3]=OlO_1o(o_lO[lOOO+3],IoO_(l0I0IO(O1I_,16),0XFF))o_lO[lOOO+4]=OlO_1o(o_lO[lOOO+4],l0I0IO(O1I_,24))o_lO[lOOO+13]=OlO_1o(o_lO[lOOO+13],IoO_(l1Ol,0xff))o_lO[lOOO+14]=OlO_1o(o_lO[lOOO+14],IoO_(l0I0IO(l1Ol,8),0XfF))o_lO[lOOO+15]=OlO_1o(o_lO[lOOO+15],IoO_(l0I0IO(l1Ol,16),0xFF))o_lO[lOOO+16]=OlO_1o(o_lO[lOOO+16],l0I0IO(l1Ol,24))lOOO+=16 end end if(lOOO<oOloo)then III0,I_I1_0,l1Ol,O1I_=O_lo:ll_l_(0Xdd_13_74,OlO_1o(III0,(I_00l+1)%429_4967_296),I_I1_0,l1Ol,O1I_)local l1_ol_l,lIO1l={O1I_,I_I1_0,III0,l1Ol},0;if I1II_ then local III1O,l_I0=o0_0I[14],o0_0I[2]while oOloo>lOOO do l_I0(o_lO,lOOO,OlO_1o(III1O(o_lO,lOOO),IoO_(l0I0IO(l1_ol_l[(lIO1l//4)+1],IoO_(lIO1l,3)*8),0Xff)))lOOO+=1;lIO1l+=1 end else while oOloo>lOOO do o_lO[lOOO+1]=OlO_1o(o_lO[lOOO+1],IoO_(l0I0IO(l1_ol_l[(lIO1l//4)+1],IoO_(lIO1l,3)*8),0xff))lOOO+=1;lIO1l+=1 end end end return o_lO end end else if(0Xb8726d>=OI_lO)then do local I1Il,OI_lO,olO__o=O_lo[42],O_lo[158],II1o(0X53_f_f08,O_lo[88])if not I1Il then I1Il=oOloo(0X0_00_112,0)local Io_1I="s={8,rXxqn5k$73/0Rd}hmu(NoBeK@WgGvl;tb+aTLDE`%>wJyQ:!M1S#pfz2_)*U9?Z~^6H-CPF.4&O|cAVi"local I_III,Olo_o_=O_lo:ll_l_(0Xd_d131_a,O_lo[88],0XE712694,278152_8876,295_8559220)local l10oo,lIO1l=I_III%(olO__o-1)+1,Olo_o_%olO__o;while l10oo%5==0 or l10oo%17==0 do l10oo=l10oo%(olO__o-1)+1 end;for l_0I=0,olO__o-1 do I1Il[OI_lO(Io_1I,l_0I+1)]=(l_0I*l10oo+lIO1l)%olO__o end O_lo[42]=I1Il end;local I_III,l10oo=O_lo[80],#o_lO;local I0O11l=(l10oo//5)*5;local o_0o,lO_1o=l_I0 or 0,1 if(I_III[3])then local OlIO1o,III1O=I_III[11],I_III[2]local o00_1=(l10oo//10)*10 while o00_1>=lO_1o do local oOloo,o00_1,lO0Io,I1oo1,I_0Olo,lIO1l,l10oo,o1lI1O,II_111,I_01=OI_lO(o_lO,lO_1o,lO_1o+9)OlIO1o(oIoIl_,o_0o,(((I1Il[oOloo]*olO__o+I1Il[o00_1])*olO__o+I1Il[lO0Io])*olO__o+I1Il[I1oo1])*olO__o+I1Il[I_0Olo])OlIO1o(oIoIl_,o_0o+4,(((I1Il[lIO1l]*olO__o+I1Il[l10oo])*olO__o+I1Il[o1lI1O])*olO__o+I1Il[II_111])*olO__o+I1Il[I_01])o_0o+=8 lO_1o+=10 end while lO_1o<=I0O11l do local oOl_1,OllO,o_II1o,l00IO,o0O_=OI_lO(o_lO,lO_1o,lO_1o+4)OlIO1o(oIoIl_,o_0o,(((I1Il[oOl_1]*olO__o+I1Il[OllO])*olO__o+I1Il[o_II1o])*olO__o+I1Il[l00IO])*olO__o+I1Il[o0O_])o_0o+=4;lO_1o+=5 end;local I0O0I=l10oo-I0O11l if(I0O0I>=2)then local oI1OO0=0 for I_III=1,I0O0I do oI1OO0=oI1OO0*olO__o+I1Il[OI_lO(o_lO,I0O11l+I_III)]end;for I0O0I=I0O0I+1,5 do oI1OO0=oI1OO0*olO__o+(olO__o-1)end;for I1oo1=0,I0O0I-2 do III1O(oIoIl_,o_0o+I1oo1,l1oI(I_01(oI1OO0,24-I1oo1*8),0Xff))end o_0o+=I0O0I-1 end else while I0O11l>=lO_1o do local II1o,l_lOo,lO0Io,o0_0I,o00_1=OI_lO(o_lO,lO_1o,lO_1o+4)local O__I_=(((I1Il[II1o]*olO__o+I1Il[l_lOo])*olO__o+I1Il[lO0Io])*olO__o+I1Il[o0_0I])*olO__o+I1Il[o00_1]oIoIl_[o_0o+1]=l1oI(O__I_,0XFF)oIoIl_[o_0o+2]=l1oI(I_01(O__I_,8),0xFF)oIoIl_[o_0o+3]=l1oI(I_01(O__I_,16),0xff)oIoIl_[o_0o+4]=I_01(O__I_,24)o_0o+=4 lO_1o+=5 end;local I0O0I=l10oo-I0O11l;if(I0O0I>=2)then local Io_1I=0 for I_00l=1,I0O0I do Io_1I=Io_1I*olO__o+I1Il[OI_lO(o_lO,I0O11l+I_00l)]end for O1I_=I0O0I+1,5 do Io_1I=Io_1I*olO__o+(olO__o-1)end for III1O=0,I0O0I-2 do oIoIl_[o_0o+1+III1O]=l1oI(I_01(Io_1I,24-III1O*8),0xFF)end;o_0o+=I0O0I-1 end end return o_0o-(l_I0 or 0)end else return II1o(I1Il(0xbce2facd,0x3),O_lo[88]or 0)end end end;oOl_1=function(OoOO0l,I1oo1,OoIlO)return O_lo:O1oll0(I1oo1,0X52_7F_83,OoIlO,OoOO0l,nil,nil,O_lo)end return O_lo[163](...)
+local genv = (type(getgenv) == "function" and getgenv()) or _G
+if genv.library and type(genv.library.unload) == "function" then
+    pcall(function() genv.library:unload() end)
+    genv.library = nil
+elseif genv.Library and type(genv.Library.Unload) == "function" then
+    pcall(function() genv.Library:Unload() end)
+    genv.Library = nil
+end
+pcall(function()
+    local cg = game:GetService("CoreGui")
+    for _, n in ipairs({"tolerate_mobile", "LinoriaMobileUI"}) do
+        local old = cg:FindFirstChild(n)
+        if old then pcall(function() old:Destroy() end) end
+    end
+    local old_blur = game:GetService("Lighting"):FindFirstChild("tolerate_blur") or game:GetService("Lighting"):FindFirstChild("LinoriaBlur")
+    if old_blur then pcall(function() old_blur:Destroy() end) end
+end)
+
+local function is_mobile()
+    local g = (type(getgenv) == "function" and getgenv()) or _G
+    if g.tolerate_force_mobile ~= nil then return g.tolerate_force_mobile end
+    if g.tolerate_mobile ~= nil then return g.tolerate_mobile end
+    local uis = game:GetService("UserInputService")
+    local gs = game:GetService("GuiService")
+    if gs:IsTenFootInterface() then return false end
+    local ok_pref, pref = pcall(function() return uis.PreferredInput end)
+    if ok_pref and pref then
+        if pref == Enum.PreferredInput.Touch then return true end
+        if pref == Enum.PreferredInput.KeyboardAndMouse or pref == Enum.PreferredInput.Gamepad then return false end
+    end
+    local ok_last, last = pcall(function() return uis:GetLastInputType() end)
+    if ok_last and last then
+        if last == Enum.UserInputType.Touch then return true end
+        if last == Enum.UserInputType.MouseButton1 or last == Enum.UserInputType.MouseButton2 or last == Enum.UserInputType.MouseMovement or last == Enum.UserInputType.Keyboard then
+            return false
+        end
+    end
+    return uis.TouchEnabled and not uis.KeyboardEnabled
+end
+local is_mobile_detected = is_mobile()
+
+local InputService = game:GetService('UserInputService');
+local GuiService = game:GetService('GuiService');
+local TextService = game:GetService('TextService');
+local CoreGui = game:GetService('CoreGui');
+local Teams = game:GetService('Teams');
+local Players = game:GetService('Players');
+local RunService = game:GetService('RunService')
+local TweenService = game:GetService('TweenService');
+local Lighting = game:GetService('Lighting');
+local RenderStepped = RunService.RenderStepped;
+local LocalPlayer = Players.LocalPlayer;
+local Mouse = LocalPlayer:GetMouse();
+
+local ProtectGui = protectgui or (syn and syn.protect_gui) or (function() end);
+
+local ScreenGui = Instance.new('ScreenGui');
+ProtectGui(ScreenGui);
+ScreenGui.IgnoreGuiInset = true;
+ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Global;
+ScreenGui.Parent = CoreGui;
+
+local Toggles = {};
+local Options = {};
+
+local function ForceLowerCase(Value)
+    if type(Value) == 'string' then
+        return string.lower(Value);
+    end;
+    return Value;
+end;
+
+getgenv().Toggles = Toggles;
+getgenv().Options = Options;
+
+-- ============================================================
+-- FIX: PositionY raised so notifications clear the Roblox UI.
+--   PC:     105px from top (Roblox topbar ~36px + safe margin)
+--   Mobile: 160px from top (Roblox mobile chrome is taller)
+-- ============================================================
+local NOTIFY_Y = is_mobile_detected and 160 or 105
+
+local Library = {
+    Registry = {};
+    RegistryMap = {};
+
+    HudRegistry = {};
+
+
+    FontColor = Color3.fromRGB(232, 238, 243);
+    MainColor = Color3.fromRGB(25, 28, 31);
+    BackgroundColor = Color3.fromRGB(15, 17, 19);
+    AccentColor = Color3.fromRGB(79, 126, 177);
+    OutlineColor = Color3.fromRGB(52, 57, 63);
+    RiskColor = Color3.fromRGB(201, 84, 84),
+
+    Black = Color3.fromRGB(6, 7, 8);
+
+    Font = Enum.Font.FredokaOne,
+    FontSize = 14,
+    IsMobile = is_mobile_detected,
+    is_mobile = is_mobile_detected,
+    DragLocked = is_mobile_detected,
+    drag_locked = is_mobile_detected,
+
+    CloudCursorEnabled = true,
+    CursorSize = 17,
+
+    OpenedFrames = {};
+    DependencyBoxes = {};
+
+    Signals = {};
+    ScreenGui = ScreenGui;
+
+    Toggled = false;
+    WindowOpen = false;
+    dpc = Color3.fromRGB(255, 255, 255);
+    WireframeDrag = true;
+    UseBlur = false;
+    BlurSize = 15;
+
+    KeybindMode = 'All';
+
+    NotifyConfig = {
+        Alignment = 'Left';
+        BarSide   = 'Left';
+        PositionX = 20;
+        PositionY = NOTIFY_Y;   -- FIXED: was 70, now 105 (PC) / 160 (mobile)
+    };
+};
+
+Library.KeyPickerList = {};
+
+function Library:Toggle()
+    if Library.CurrentWindow and Library.CurrentWindow.Holder then
+        Library.Toggled = not Library.Toggled
+        Library.WindowOpen = Library.Toggled
+        Library.CurrentWindow.Holder.Visible = Library.Toggled
+    end
+end
+Library.toggle = Library.Toggle
+
+Library.BlurEffect = Instance.new("BlurEffect")
+Library.BlurEffect.Name = "tolerate_blur"
+Library.BlurEffect.Size = 0
+Library.BlurEffect.Enabled = false
+pcall(function() Library.BlurEffect.Parent = Lighting end)
+
+function Library:UpdateBlur()
+    if Library.UseBlur then
+        if Library.Toggled then
+            Library.BlurEffect.Enabled = true
+            TweenService:Create(Library.BlurEffect, TweenInfo.new(0.2, Enum.EasingStyle.Linear), {Size = Library.BlurSize}):Play()
+        end
+    else
+        local tween = TweenService:Create(Library.BlurEffect, TweenInfo.new(0.2, Enum.EasingStyle.Linear), {Size = 0})
+        tween:Play()
+    
+        task.delay(0.2, function()
+            if not Library.UseBlur then
+                Library.BlurEffect.Enabled = false
+            end
+        end)
+    end
+end
+
+function Library:SetFontSize(Size)
+    Library.FontSize = Size
+    for _, descendant in pairs(ScreenGui:GetDescendants()) do
+        if descendant:IsA("TextLabel") or descendant:IsA("TextBox") or descendant:IsA("TextButton") then
+            local offset = descendant:GetAttribute("FontSizeOffset")
+            if offset then
+                descendant.TextSize = Size + offset
+            end
+        end
+    end
+    local mobileUI = CoreGui:FindFirstChild("tolerate_mobile")
+    if mobileUI then
+        for _, descendant in pairs(mobileUI:GetDescendants()) do
+            if descendant:IsA("TextLabel") or descendant:IsA("TextBox") or descendant:IsA("TextButton") then
+                local offset = descendant:GetAttribute("FontSizeOffset")
+                if offset then
+                    descendant.TextSize = Size + offset
+                end
+            end
+        end
+    end
+end
+
+local RainbowStep = 0
+local Hue = 0
+
+table.insert(Library.Signals, RenderStepped:Connect(function(Delta)
+    RainbowStep = RainbowStep + Delta
+
+    if RainbowStep >= (1 / 60) then
+        RainbowStep = 0
+
+        Hue = Hue + (1 / 400);
+        if Hue > 1 then
+            Hue = 0;
+        end;
+
+        Library.CurrentRainbowHue = Hue;
+        Library.CurrentRainbowColor = Color3.fromHSV(Hue, 0.8, 1);
+    end
+end))
+
+local function GetPlayersString()
+    local PlayerList = Players:GetPlayers();
+    for i = 1, #PlayerList do
+        PlayerList[i] = PlayerList[i].Name;
+    end;
+    table.sort(PlayerList, function(str1, str2) return str1 < str2 end);
+
+    return PlayerList;
+end;
+
+local function GetTeamsString()
+    local TeamList = Teams:GetTeams();
+    for i = 1, #TeamList do
+        TeamList[i] = TeamList[i].Name;
+    end;
+    table.sort(TeamList, function(str1, str2) return str1 < str2 end);
+    
+    return TeamList;
+end;
+
+function Library:SafeCallback(f, ...)
+    if (not f) then
+        return;
+    end;
+    if not Library.NotifyOnError then
+        return f(...);
+    end;
+
+    local success, event = pcall(f, ...);
+    if not success then
+        local _, i = event:find(":%d+: ");
+        if not i then
+            return Library:Notify(event);
+        end;
+        return Library:Notify(event:sub(i + 1), 3);
+    end;
+end;
+
+function Library:AttemptSave()
+    if Library.SaveManager then
+        Library.SaveManager:Save();
+    end;
+end;
+
+function Library:Create(Class, Properties)
+    local _Instance = Class;
+    if type(Class) == 'string' then
+        _Instance = Instance.new(Class);
+    end;
+    for Property, Value in next, Properties do
+        if Property == 'Text' or Property == 'PlaceholderText' then
+            Value = ForceLowerCase(Value);
+        end;
+        _Instance[Property] = Value;
+    end;
+
+    if _Instance:IsA("TextLabel") or _Instance:IsA("TextBox") or _Instance:IsA("TextButton") then
+        if Properties.TextSize then
+            _Instance:SetAttribute("FontSizeOffset", Properties.TextSize - Library.FontSize)
+        else
+            _Instance:SetAttribute("FontSizeOffset", 0)
+        end
+    end
+
+    return _Instance;
+end;
+
+function Library:ApplyTextStroke(Inst)
+    Inst.TextStrokeTransparency = 1;
+
+    Library:Create('UIStroke', {
+        Color = Color3.new(0, 0, 0);
+        Thickness = 1;
+        LineJoinMode = Enum.LineJoinMode.Miter;
+        Parent = Inst;
+    });
+end;
+
+function Library:ApplyGlow(Inst)
+
+end;
+
+function Library:GetGuiInset()
+    if ScreenGui and ScreenGui.IgnoreGuiInset then
+        local ok, inset = pcall(function() return GuiService:GetGuiInset() end);
+        if ok and inset then
+            return inset;
+        end;
+    end;
+    return Vector2.zero;
+end;
+
+function Library:CreateLabel(Properties, IsHud)
+    local _Instance = Library:Create('TextLabel', {
+        BackgroundTransparency = 1;
+        Font = Library.Font;
+        TextColor3 = Library.FontColor;
+        TextSize = Library.FontSize + 2;
+        TextStrokeTransparency = 0;
+    });
+    Library:ApplyTextStroke(_Instance);
+
+    Library:AddToRegistry(_Instance, {
+        TextColor3 = 'FontColor';
+    }, IsHud);
+    return Library:Create(_Instance, Properties);
+end;
+
+function Library:MakeDraggable(Instance, Cutoff, IsWindow, DragButton)
+    local Handle = DragButton or Instance
+    Handle.Active = true;
+
+    local function get_viewport()
+        if ScreenGui and ScreenGui.AbsoluteSize.X > 0 and ScreenGui.AbsoluteSize.Y > 0 then
+            return ScreenGui.AbsoluteSize
+        end
+        local cam = workspace.CurrentCamera
+        return (cam and cam.ViewportSize) or Vector2.new(1920, 1080)
+    end
+
+    Handle.InputBegan:Connect(function(Input)
+        if Input.UserInputType ~= Enum.UserInputType.MouseButton1 and Input.UserInputType ~= Enum.UserInputType.Touch then
+            return
+        end
+
+        if IsWindow and Library.is_mobile and Library.drag_locked then
+            return
+        end
+
+        if not DragButton then
+            local input_pos = Input.Position
+            local inst_abs = Instance.AbsolutePosition
+            local diff_y = input_pos.Y - inst_abs.Y
+            if diff_y > (Cutoff or 40) then
+                return
+            end
+        end
+
+        local start_pos = Vector2.new(Instance.Position.X.Offset, Instance.Position.Y.Offset)
+        local start_size = Vector2.new(Instance.Size.X.Offset, Instance.Size.Y.Offset)
+        if start_size.X <= 0 or start_size.Y <= 0 then
+            start_size = Instance.AbsoluteSize
+        end
+        local drag_start = Input.Position
+
+        if Input.UserInputType == Enum.UserInputType.MouseButton1 then
+            local Wireframe = Library:Create("Frame", {
+                Name = "DragWireframe",
+                Size = UDim2.fromOffset(start_size.X, start_size.Y),
+                Position = UDim2.fromOffset(start_pos.X, start_pos.Y),
+                AnchorPoint = Vector2.new(0, 0),
+                BackgroundTransparency = 1,
+                Active = false,
+                ZIndex = 100000,
+                Parent = ScreenGui
+            })
+
+            Library:Create("UIStroke", {
+                Color = Library.AccentColor,
+                Thickness = 1,
+                ApplyStrokeMode = Enum.ApplyStrokeMode.Border,
+                Parent = Wireframe
+            })
+
+            local has_moved = false
+            local last_x = start_pos.X
+            local last_y = start_pos.Y
+            local move_conn, end_conn
+
+            local function update_wireframe(pos)
+                local delta = pos - drag_start
+                if Library.is_mobile then
+                    local vp = get_viewport()
+                    last_x = math.clamp(start_pos.X + delta.X, 0, math.max(0, vp.X - start_size.X))
+                    last_y = math.clamp(start_pos.Y + delta.Y, 0, math.max(0, vp.Y - start_size.Y))
+                else
+                    last_x = start_pos.X + delta.X
+                    last_y = start_pos.Y + delta.Y
+                end
+                if math.abs(delta.X) > 2 or math.abs(delta.Y) > 2 then
+                    has_moved = true
+                end
+                Wireframe.Position = UDim2.fromOffset(last_x, last_y)
+            end
+
+            move_conn = InputService.InputChanged:Connect(function(change)
+                if change.UserInputType == Enum.UserInputType.MouseMovement then
+                    update_wireframe(change.Position)
+                end
+            end)
+
+            end_conn = InputService.InputEnded:Connect(function(end_input)
+                if end_input.UserInputType == Enum.UserInputType.MouseButton1 then
+                    if move_conn then move_conn:Disconnect(); move_conn = nil end
+                    if end_conn then end_conn:Disconnect(); end_conn = nil end
+
+                    if has_moved then
+                        Instance.Position = UDim2.fromOffset(last_x, last_y)
+                    end
+
+                    if Wireframe then
+                        Wireframe:Destroy()
+                    end
+                end
+            end)
+        else
+            local move_conn, end_conn
+            local last_x = start_pos.X
+            local last_y = start_pos.Y
+
+            move_conn = InputService.InputChanged:Connect(function(change)
+                if change == Input or change.UserInputType == Enum.UserInputType.Touch then
+                    if IsWindow and Library.drag_locked then return end
+                    local delta = change.Position - drag_start
+                    if Library.is_mobile then
+                        local vp = get_viewport()
+                        last_x = math.clamp(start_pos.X + delta.X, 0, math.max(0, vp.X - start_size.X))
+                        last_y = math.clamp(start_pos.Y + delta.Y, 0, math.max(0, vp.Y - start_size.Y))
+                    else
+                        last_x = start_pos.X + delta.X
+                        last_y = start_pos.Y + delta.Y
+                    end
+                    Instance.Position = UDim2.fromOffset(last_x, last_y)
+                end
+            end)
+
+            end_conn = InputService.InputEnded:Connect(function(end_input)
+                if end_input == Input or end_input.UserInputType == Enum.UserInputType.Touch then
+                    if move_conn then move_conn:Disconnect(); move_conn = nil end
+                    if end_conn then end_conn:Disconnect(); end_conn = nil end
+                end
+            end)
+        end
+    end)
+end;
+
+function Library:MakeResizable(Instance, MinSize, MaxSize)
+    local defaultSize = Vector2.new(Instance.Size.X.Offset, Instance.Size.Y.Offset)
+    if defaultSize.X <= 0 or defaultSize.Y <= 0 then
+        defaultSize = Vector2.new(Instance.AbsoluteSize.X, Instance.AbsoluteSize.Y)
+    end
+    if defaultSize.X <= 0 or defaultSize.Y <= 0 then
+        defaultSize = Vector2.new(550, 600)
+    end
+
+    MinSize = Vector2.new(
+        math.max(MinSize and MinSize.X or 0, 260),
+        math.max(MinSize and MinSize.Y or 0, 200)
+    )
+    MaxSize = MaxSize or Vector2.new(1600, 1200)
+
+    local GripVisualSize = Library.is_mobile and 28 or 16
+    local GripTouchSize = Library.is_mobile and 38 or 24
+
+    local Grip = Library:Create('TextButton', {
+        Name = 'ResizeGrip',
+        Text = '',
+        AutoButtonColor = false,
+        BackgroundTransparency = 1,
+        BorderSizePixel = 0,
+        ClipsDescendants = false,
+        Size = UDim2.fromOffset(GripTouchSize, GripTouchSize),
+        Position = UDim2.new(1, 0, 1, 0),
+        AnchorPoint = Vector2.new(1, 1),
+        ZIndex = 50,
+        Active = true,
+        Parent = Instance,
+    })
+
+    local GripVisual = Library:Create('Frame', {
+        Name = 'GripVisual',
+        BackgroundTransparency = 1,
+        BorderSizePixel = 0,
+        ClipsDescendants = true,
+        Size = UDim2.fromOffset(GripVisualSize, GripVisualSize),
+        Position = UDim2.new(1, 0, 1, 0),
+        AnchorPoint = Vector2.new(1, 1),
+        ZIndex = 51,
+        Active = false,
+        Parent = Grip,
+    })
+
+    local GripSector = Library:Create('Frame', {
+        Name = 'GripSector',
+        BackgroundColor3 = Library.AccentColor,
+        BackgroundTransparency = 0.3,
+        BorderSizePixel = 0,
+        Size = UDim2.fromOffset(GripVisualSize * 2, GripVisualSize * 2),
+        Position = UDim2.fromOffset(GripVisualSize, GripVisualSize),
+        AnchorPoint = Vector2.new(0.5, 0.5),
+        ZIndex = 52,
+        Active = false,
+        Parent = GripVisual,
+    })
+
+    Library:Create('UICorner', {
+        CornerRadius = UDim.new(1, 0),
+        Parent = GripSector,
+    })
+
+    Library:AddToRegistry(GripSector, {
+        BackgroundColor3 = 'AccentColor',
+    })
+
+    local isResizing = false
+
+    local function set_grip_alpha(a)
+        GripSector.BackgroundTransparency = a
+    end
+
+    Grip.MouseEnter:Connect(function()
+        set_grip_alpha(0.15)
+    end)
+
+    Grip.MouseLeave:Connect(function()
+        if not isResizing then
+            set_grip_alpha(0.3)
+        end
+    end)
+
+    local function get_viewport()
+        if ScreenGui and ScreenGui.AbsoluteSize.X > 0 and ScreenGui.AbsoluteSize.Y > 0 then
+            return ScreenGui.AbsoluteSize
+        end
+        local cam = workspace.CurrentCamera
+        return (cam and cam.ViewportSize) or Vector2.new(1920, 1080)
+    end
+
+    Grip.InputBegan:Connect(function(Input)
+        if Input.UserInputType ~= Enum.UserInputType.MouseButton1
+            and Input.UserInputType ~= Enum.UserInputType.Touch then
+            return
+        end
+
+        isResizing = true
+        set_grip_alpha(0.1)
+
+        local startSize = Vector2.new(Instance.Size.X.Offset, Instance.Size.Y.Offset)
+        if startSize.X <= 0 or startSize.Y <= 0 then
+            startSize = Instance.AbsoluteSize
+        end
+        local startPos  = Vector2.new(Instance.Position.X.Offset, Instance.Position.Y.Offset)
+        local dragStart = Input.Position
+
+        if Input.UserInputType == Enum.UserInputType.MouseButton1 then
+            local Wireframe = Library:Create('Frame', {
+                Name = 'ResizeWireframe',
+                Size = UDim2.fromOffset(startSize.X, startSize.Y),
+                Position = UDim2.fromOffset(startPos.X, startPos.Y),
+                AnchorPoint = Vector2.new(0, 0),
+                BackgroundTransparency = 1,
+                Active = false,
+                ZIndex = 100000,
+                Parent = ScreenGui,
+            })
+
+            Library:Create('UIStroke', {
+                Color = Library.AccentColor,
+                Thickness = 1,
+                ApplyStrokeMode = Enum.ApplyStrokeMode.Border,
+                Parent = Wireframe
+            })
+
+            local has_moved = false
+            local last_w = startSize.X
+            local last_h = startSize.Y
+            local move_conn, end_conn
+
+            local function update_resize(pos)
+                local delta = pos - dragStart
+                if Library.is_mobile then
+                    local vp = get_viewport()
+                    local max_w = math.max(100, vp.X - startPos.X - 4)
+                    local max_h = math.max(100, vp.Y - startPos.Y - 4)
+                    local effective_min_w = math.min(MinSize.X, max_w)
+                    local effective_min_h = math.min(MinSize.Y, max_h)
+                    local limit_max_w = math.max(effective_min_w, math.min(MaxSize.X, max_w))
+                    local limit_max_h = math.max(effective_min_h, math.min(MaxSize.Y, max_h))
+                    last_w = math.clamp(startSize.X + delta.X, effective_min_w, limit_max_w)
+                    last_h = math.clamp(startSize.Y + delta.Y, effective_min_h, limit_max_h)
+                else
+                    last_w = math.clamp(startSize.X + delta.X, MinSize.X, MaxSize.X)
+                    last_h = math.clamp(startSize.Y + delta.Y, MinSize.Y, MaxSize.Y)
+                end
+
+                if math.abs(last_w - startSize.X) > 2 or math.abs(last_h - startSize.Y) > 2 then
+                    has_moved = true
+                end
+
+                Wireframe.Size = UDim2.fromOffset(last_w, last_h)
+            end
+
+            move_conn = InputService.InputChanged:Connect(function(change)
+                if change.UserInputType == Enum.UserInputType.MouseMovement then
+                    update_resize(change.Position)
+                end
+            end)
+
+            end_conn = InputService.InputEnded:Connect(function(end_input)
+                if end_input.UserInputType == Enum.UserInputType.MouseButton1 then
+                    if move_conn then move_conn:Disconnect(); move_conn = nil end
+                    if end_conn then end_conn:Disconnect(); end_conn = nil end
+
+                    if has_moved then
+                        Instance.Size = UDim2.fromOffset(last_w, last_h)
+                    end
+
+                    if Wireframe then
+                        Wireframe:Destroy()
+                    end
+
+                    isResizing = false
+                    set_grip_alpha(0.3)
+                end
+            end)
+        else
+            local move_conn, end_conn
+
+            move_conn = InputService.InputChanged:Connect(function(change)
+                if change == Input or change.UserInputType == Enum.UserInputType.Touch then
+                    local delta = change.Position - dragStart
+                    if Library.is_mobile then
+                        local vp = get_viewport()
+                        local max_w = math.max(100, vp.X - startPos.X - 4)
+                        local max_h = math.max(100, vp.Y - startPos.Y - 4)
+                        local effective_min_w = math.min(MinSize.X, max_w)
+                        local effective_min_h = math.min(MinSize.Y, max_h)
+                        local limit_max_w = math.max(effective_min_w, math.min(MaxSize.X, max_w))
+                        local limit_max_h = math.max(effective_min_h, math.min(MaxSize.Y, max_h))
+                        local w = math.clamp(startSize.X + delta.X, effective_min_w, limit_max_w)
+                        local h = math.clamp(startSize.Y + delta.Y, effective_min_h, limit_max_h)
+                        Instance.Size = UDim2.fromOffset(w, h)
+                    else
+                        local w = math.clamp(startSize.X + delta.X, MinSize.X, MaxSize.X)
+                        local h = math.clamp(startSize.Y + delta.Y, MinSize.Y, MaxSize.Y)
+                        Instance.Size = UDim2.fromOffset(w, h)
+                    end
+                end
+            end)
+
+            end_conn = InputService.InputEnded:Connect(function(end_input)
+                if end_input == Input or end_input.UserInputType == Enum.UserInputType.Touch then
+                    if move_conn then move_conn:Disconnect(); move_conn = nil end
+                    if end_conn then end_conn:Disconnect(); end_conn = nil end
+
+                    isResizing = false
+                    set_grip_alpha(0.3)
+                end
+            end)
+        end
+    end)
+
+    return Grip
+end;
+
+function Library:Create3DLogo(Config)
+    Config = Config or {}
+    local Outer = Config.Outer
+    local Asset = Config.Asset or ''
+    local Color = Config.Color or Color3.fromRGB(255, 255, 255)
+    local cam = workspace.CurrentCamera
+    local vp = (cam and cam.ViewportSize) or Vector2.new(1920, 1080)
+    local default_size = Library.is_mobile and math.min(220, math.floor(vp.Y * 0.55)) or 340
+    local Size = Config.Size or default_size
+    if Library.is_mobile and Size > math.floor(vp.Y * 0.55) then
+        Size = math.min(Size, math.floor(vp.Y * 0.55))
+    end
+    local Speed = Config.Speed or 40
+    local Enabled = Config.Enabled ~= false
+
+    local Viewport = Library:Create('ViewportFrame', {
+        Name = 'Background3DLogo',
+        Size = UDim2.fromOffset(Size, Size),
+        Position = Config.Position or UDim2.fromScale(0.5, 0.5),
+        AnchorPoint = Vector2.new(0.5, 0.5),
+        BackgroundTransparency = 1,
+        BorderSizePixel = 0,
+        ZIndex = 0,
+        Active = false,
+        Selectable = false,
+        Visible = false,
+        Parent = ScreenGui,
+    })
+
+    local Camera = Instance.new('Camera')
+    Camera.FieldOfView = 45
+    Camera.CFrame = CFrame.new(Vector3.new(0, 0, 6.5), Vector3.new(0, 0, 0))
+    Camera.Parent = Viewport
+    Viewport.CurrentCamera = Camera
+
+    Viewport.Ambient = Color3.fromRGB(220, 220, 220)
+    Viewport.LightColor = Color3.fromRGB(255, 255, 255)
+    Viewport.LightDirection = Vector3.new(-1, 1.2, 1).Unit
+
+    local LogoModel = Instance.new('Model')
+    LogoModel.Name = 'SpinningLogoModel'
+    LogoModel.Parent = Viewport
+
+    local SLICE_COUNT = 9
+    local DEPTH = 0.28
+    local Slices = {}
+    local Decals = {}
+
+    local function buildSlices(textureAsset, sliceColor)
+        for _, obj in ipairs(LogoModel:GetChildren()) do
+            obj:Destroy()
+        end
+        table.clear(Slices)
+        table.clear(Decals)
+
+        if not textureAsset or textureAsset == '' then return end
+
+        for i = 1, SLICE_COUNT do
+            local frac = (i - 1) / (SLICE_COUNT - 1)
+            local zOffset = -DEPTH / 2 + frac * DEPTH
+
+            local slice = Instance.new('Part')
+            slice.Name = 'Slice_' .. i
+            slice.Size = Vector3.new(2.8, 3.0, 0.01)
+            slice.Transparency = 1
+            slice.CanCollide = false
+            slice.Anchored = true
+            slice.CastShadow = false
+            slice.Parent = LogoModel
+
+            local decalFront = Instance.new('Decal')
+            decalFront.Face = Enum.NormalId.Front
+            decalFront.Texture = textureAsset
+            decalFront.Color3 = sliceColor
+            decalFront.Parent = slice
+            table.insert(Decals, decalFront)
+
+            local decalBack = Instance.new('Decal')
+            decalBack.Face = Enum.NormalId.Back
+            decalBack.Texture = textureAsset
+            decalBack.Color3 = sliceColor
+            decalBack.Parent = slice
+            table.insert(Decals, decalBack)
+
+            table.insert(Slices, { Part = slice, Z = zOffset })
+        end
+    end
+
+    if Asset and Asset ~= '' then
+        buildSlices(Asset, Color)
+    end
+
+    local angle = 0
+    local tiltX = math.rad(12)
+    local tiltZ = math.rad(-6)
+    local RenderConn
+
+    local function startSpin()
+        if RenderConn then return end
+        RenderConn = RunService.RenderStepped:Connect(function(dt)
+            if not Viewport.Visible then return end
+            angle = (angle + Speed * dt) % 360
+            local baseCF = CFrame.Angles(tiltX, math.rad(angle), tiltZ)
+            for _, item in ipairs(Slices) do
+                if item.Part and item.Part.Parent then
+                    item.Part.CFrame = baseCF * CFrame.new(0, 0, item.Z)
+                end
+            end
+        end)
+    end
+
+    local function stopSpin()
+        if RenderConn then
+            RenderConn:Disconnect()
+            RenderConn = nil
+        end
+    end
+
+    local function updateVisibility()
+        local shouldShow = Enabled and (Outer and Outer.Visible or Library.Toggled)
+        Viewport.Visible = shouldShow
+        if shouldShow then
+            startSpin()
+        else
+            stopSpin()
+        end
+    end
+
+    if Outer then
+        Outer:GetPropertyChangedSignal('Visible'):Connect(updateVisibility)
+    end
+
+    updateVisibility()
+
+    local Controller = {
+        Viewport = Viewport,
+        Model = LogoModel,
+    }
+
+    function Controller:SetColor(newColor)
+        Color = newColor
+        for _, decal in ipairs(Decals) do
+            decal.Color3 = newColor
+        end
+    end
+
+    function Controller:SetAsset(newAsset)
+        Asset = newAsset
+        buildSlices(Asset, Color)
+    end
+
+    function Controller:SetSpeed(newSpeed)
+        Speed = newSpeed
+    end
+
+    function Controller:SetSize(newSize)
+        Size = newSize
+        Viewport.Size = UDim2.fromOffset(newSize, newSize)
+    end
+
+    function Controller:SetEnabled(val)
+        Enabled = val
+        updateVisibility()
+    end
+
+    function Controller:Destroy()
+        stopSpin()
+        Viewport:Destroy()
+    end
+
+    return Controller
+end;
+
+function Library:AddToolTip(InfoStr, HoverInstance)
+    local X, Y = Library:GetTextBounds(InfoStr, Library.Font, Library.FontSize);
+    local Tooltip = Library:Create('Frame', {
+        BackgroundColor3 = Library.MainColor,
+        BorderColor3 = Library.OutlineColor,
+
+        Size = UDim2.fromOffset(X + 5, Y + 4),
+        ZIndex = 100,
+        Parent = Library.ScreenGui,
+
+        Visible = false,
+    })
+
+    local Label = Library:CreateLabel({
+        Position = UDim2.fromOffset(3, 1),
+        Size = UDim2.fromOffset(X, Y);
+        TextSize = Library.FontSize;
+        Text = InfoStr,
+        TextColor3 = Library.FontColor,
+        TextXAlignment = Enum.TextXAlignment.Left;
+        ZIndex = Tooltip.ZIndex + 1,
+
+        Parent = Tooltip;
+    });
+    Library:AddToRegistry(Tooltip, {
+        BackgroundColor3 = 'MainColor';
+        BorderColor3 = 'OutlineColor';
+    });
+    Library:AddToRegistry(Label, {
+        TextColor3 = 'FontColor',
+    });
+    local IsHovering = false
+
+    HoverInstance.MouseEnter:Connect(function()
+        if Library:MouseIsOverOpenedFrame() then
+            return
+        end
+
+        IsHovering = true
+
+        Tooltip.Position = UDim2.fromOffset(Mouse.X + 15, Mouse.Y + 12)
+        Tooltip.Visible = true
+
+        while IsHovering do
+            RunService.Heartbeat:Wait()
+            Tooltip.Position = UDim2.fromOffset(Mouse.X + 15, Mouse.Y + 12)
+        end
+    end)
+
+    HoverInstance.MouseLeave:Connect(function()
+        IsHovering = false
+        Tooltip.Visible = false
+    end)
+end
+
+function Library:OnHighlight(HighlightInstance, Instance, Properties, PropertiesDefault)
+    HighlightInstance.MouseEnter:Connect(function()
+        local Reg = Library.RegistryMap[Instance];
+
+        for Property, ColorIdx in next, Properties do
+            Instance[Property] = Library[ColorIdx] or ColorIdx;
+
+            if Reg and Reg.Properties[Property] then
+                Reg.Properties[Property] = ColorIdx;
+            end;
+        end;
+    end)
+
+    HighlightInstance.MouseLeave:Connect(function()
+        local Reg = Library.RegistryMap[Instance];
+
+        for Property, ColorIdx in next, PropertiesDefault do
+            Instance[Property] = Library[ColorIdx] or ColorIdx;
+
+            if Reg and Reg.Properties[Property] then
+                Reg.Properties[Property] = ColorIdx;
+            end;
+        end;
+    end)
+end;
+
+function Library:MouseIsOverOpenedFrame()
+    for Frame, _ in next, Library.OpenedFrames do
+        local AbsPos, AbsSize = Frame.AbsolutePosition, Frame.AbsoluteSize;
+        if Mouse.X >= AbsPos.X and Mouse.X <= AbsPos.X + AbsSize.X
+            and Mouse.Y >= AbsPos.Y and Mouse.Y <= AbsPos.Y + AbsSize.Y then
+
+            return true;
+        end;
+    end;
+end;
+
+function Library:IsMouseOverFrame(Frame)
+    local AbsPos, AbsSize = Frame.AbsolutePosition, Frame.AbsoluteSize;
+    if Mouse.X >= AbsPos.X and Mouse.X <= AbsPos.X + AbsSize.X
+        and Mouse.Y >= AbsPos.Y and Mouse.Y <= AbsPos.Y + AbsSize.Y then
+
+        return true;
+    end;
+end;
+
+function Library:UpdateDependencyBoxes()
+    for _, Depbox in next, Library.DependencyBoxes do
+        Depbox:Update();
+    end;
+end;
+
+function Library:MapValue(Value, MinA, MaxA, MinB, MaxB)
+    return (1 - ((Value - MinA) / (MaxA - MinA))) * MinB + ((Value - MinA) / (MaxA - MinA)) * MaxB;
+end;
+
+function Library:GetTextBounds(Text, Font, Size, Resolution)
+    Text = ForceLowerCase(Text);
+    local Bounds = TextService:GetTextSize(Text, Size, Font, Resolution or Vector2.new(1920, 1080))
+    return Bounds.X, Bounds.Y
+end;
+
+function Library:GetDarkerColor(Color)
+    local H, S, V = Color3.toHSV(Color);
+    return Color3.fromHSV(H, S, V / 1.5);
+end;
+
+Library.AccentColorDark = Library:GetDarkerColor(Library.AccentColor);
+
+function Library:AddToRegistry(Instance, Properties, IsHud)
+    local Idx = #Library.Registry + 1;
+    local Data = {
+        Instance = Instance;
+        Properties = Properties;
+        Idx = Idx;
+    };
+
+    table.insert(Library.Registry, Data);
+    Library.RegistryMap[Instance] = Data;
+
+    if IsHud then
+        table.insert(Library.HudRegistry, Data);
+    end;
+end;
+
+function Library:RemoveFromRegistry(Instance)
+    local Data = Library.RegistryMap[Instance];
+
+    if Data then
+        for Idx = #Library.Registry, 1, -1 do
+            if Library.Registry[Idx] == Data then
+                table.remove(Library.Registry, Idx);
+            end;
+        end;
+
+        for Idx = #Library.HudRegistry, 1, -1 do
+            if Library.HudRegistry[Idx] == Data then
+                table.remove(Library.HudRegistry, Idx);
+            end;
+        end;
+
+        Library.RegistryMap[Instance] = nil;
+    end;
+end;
+
+function Library:UpdateColorsUsingRegistry()
+    for Idx, Object in next, Library.Registry do
+        for Property, ColorIdx in next, Object.Properties do
+            if type(ColorIdx) == 'string' then
+                Object.Instance[Property] = Library[ColorIdx];
+            elseif type(ColorIdx) == 'function' then
+                Object.Instance[Property] = ColorIdx()
+            end
+        end;
+    end;
+end;
+
+function Library:GiveSignal(Signal)
+    table.insert(Library.Signals, Signal)
+end
+
+function Library:Unload()
+    if Library._unloading then return end
+    Library._unloading = true
+
+    pcall(function() RunService:UnbindFromRenderStep("__tolerate_cursor") end)
+    pcall(function() InputService.MouseIconEnabled = true end)
+    pcall(function() Mouse.Icon = "" end)
+
+    local cb = Library._unload_callback
+    Library._unload_callback = nil
+    if cb then pcall(cb) end
+
+    for Idx = #Library.Signals, 1, -1 do
+        local Connection = table.remove(Library.Signals, Idx)
+        pcall(function() Connection:Disconnect() end)
+    end
+    
+    if Library.BlurEffect then
+        pcall(function() Library.BlurEffect:Destroy() end)
+    end
+
+    if Library.MobileGui then
+        pcall(function() Library.MobileGui:Destroy() end)
+    end
+    pcall(function()
+        local cg = game:GetService("CoreGui")
+        local m = cg:FindFirstChild("tolerate_mobile") or cg:FindFirstChild("LinoriaMobileUI")
+        if m then m:Destroy() end
+    end)
+
+    pcall(function() ScreenGui:Destroy() end)
+end
+
+function Library:OnUnload(Callback)
+    Library._unload_callback = Callback
+end
+
+Library:GiveSignal(ScreenGui.DescendantRemoving:Connect(function(Instance)
+    if Library.RegistryMap[Instance] then
+        Library:RemoveFromRegistry(Instance);
+    end;
+end))
+
+local BaseAddons = {};
+do
+    local Funcs = {};
+
+    function Funcs:AddColorPicker(Idx, Info)
+        local ToggleLabel = self.TextLabel;
+        assert(Info.Default, 'AddColorPicker: Missing default value.');
+
+        local ColorPicker = {
+            Value = Info.Default;
+            Transparency = Info.Transparency or 0;
+            Type = 'ColorPicker';
+            Title = type(Info.Title) == 'string' and Info.Title or 'Color picker',
+            Callback = Info.Callback or function(Color) end;
+        };
+
+        function ColorPicker:SetHSVFromRGB(Color)
+            local H, S, V = Color3.toHSV(Color);
+            ColorPicker.Hue = H;
+            ColorPicker.Sat = S;
+            ColorPicker.Vib = V;
+        end;
+
+        ColorPicker:SetHSVFromRGB(ColorPicker.Value);
+        local DisplayFrame = Library:Create('Frame', {
+            BackgroundColor3 = ColorPicker.Value;
+            BorderColor3 = Library:GetDarkerColor(ColorPicker.Value);
+            BorderMode = Enum.BorderMode.Inset;
+            Size = UDim2.new(0, 28, 0, 14);
+            ZIndex = 6;
+            Parent = ToggleLabel;
+        });
+        local CheckerFrame = Library:Create('ImageLabel', {
+            BorderSizePixel = 0;
+            Size = UDim2.new(0, 27, 0, 13);
+            ZIndex = 5;
+            Image = 'http://www.roblox.com/asset/?id=12977615774';
+            Visible = not not Info.Transparency;
+            Parent = DisplayFrame;
+        });
+
+        local PickerFrameOuter;
+        local function updatePickerPos()
+            local inset = Library:GetGuiInset();
+            PickerFrameOuter.Position = UDim2.fromOffset(DisplayFrame.AbsolutePosition.X + inset.X, DisplayFrame.AbsolutePosition.Y + inset.Y + 18);
+        end;
+
+        PickerFrameOuter = Library:Create('Frame', {
+            Name = 'Color';
+            BackgroundColor3 = Color3.new(1, 1, 1);
+            BorderColor3 = Color3.new(0, 0, 0);
+            Position = UDim2.fromOffset(DisplayFrame.AbsolutePosition.X, DisplayFrame.AbsolutePosition.Y + 18),
+            Size = UDim2.fromOffset(230, Info.Transparency and 271 or 253);
+            Visible = false;
+            ZIndex = 15;
+            Parent = ScreenGui,
+        });
+        updatePickerPos();
+        DisplayFrame:GetPropertyChangedSignal('AbsolutePosition'):Connect(updatePickerPos)
+
+        local PickerFrameInner = Library:Create('Frame', {
+            BackgroundColor3 = Library.BackgroundColor;
+            BorderColor3 = Library.OutlineColor;
+            BorderMode = Enum.BorderMode.Inset;
+            Size = UDim2.new(1, 0, 1, 0);
+            ZIndex = 16;
+            Parent = PickerFrameOuter;
+        });
+        local Highlight = Library:Create('Frame', {
+            BackgroundColor3 = Library.AccentColor;
+            BorderSizePixel = 0;
+            Size = UDim2.new(1, 0, 0, 2);
+            ZIndex = 17;
+            Parent = PickerFrameInner;
+        });
+        local SatVibMapOuter = Library:Create('Frame', {
+            BorderColor3 = Color3.new(0, 0, 0);
+            Position = UDim2.new(0, 4, 0, 25);
+            Size = UDim2.new(0, 200, 0, 200);
+            ZIndex = 17;
+            Parent = PickerFrameInner;
+        });
+        local SatVibMapInner = Library:Create('Frame', {
+            BackgroundColor3 = Library.BackgroundColor;
+            BorderColor3 = Library.OutlineColor;
+            BorderMode = Enum.BorderMode.Inset;
+            Size = UDim2.new(1, 0, 1, 0);
+            ZIndex = 18;
+            Parent = SatVibMapOuter;
+        });
+        local SatVibMap = Library:Create('ImageLabel', {
+            BorderSizePixel = 0;
+            Size = UDim2.new(1, 0, 1, 0);
+            ZIndex = 18;
+            Image = 'rbxassetid://4155801252';
+            Parent = SatVibMapInner;
+        });
+        local CursorOuter = Library:Create('ImageLabel', {
+            AnchorPoint = Vector2.new(0.5, 0.5);
+            Size = UDim2.new(0, 6, 0, 6);
+            BackgroundTransparency = 1;
+            Image = 'http://www.roblox.com/asset/?id=9619665977';
+            ImageColor3 = Color3.new(0, 0, 0);
+            ZIndex = 19;
+            Parent = SatVibMap;
+        });
+        local CursorInner = Library:Create('ImageLabel', {
+            Size = UDim2.new(0, CursorOuter.Size.X.Offset - 2, 0, CursorOuter.Size.Y.Offset - 2);
+            Position = UDim2.new(0, 1, 0, 1);
+            BackgroundTransparency = 1;
+            Image = 'http://www.roblox.com/asset/?id=9619665977';
+            ZIndex = 20;
+            Parent = CursorOuter;
+        })
+
+        local HueSelectorOuter = Library:Create('Frame', {
+            BorderColor3 = Color3.new(0, 0, 0);
+            Position = UDim2.new(0, 208, 0, 25);
+            Size = UDim2.new(0, 15, 0, 200);
+            ZIndex = 17;
+            Parent = PickerFrameInner;
+        });
+
+        local HueSelectorInner = Library:Create('Frame', {
+            BackgroundColor3 = Color3.new(1, 1, 1);
+            BorderSizePixel = 0;
+            Size = UDim2.new(1, 0, 1, 0);
+            ZIndex = 18;
+            Parent = HueSelectorOuter;
+        });
+        local HueCursor = Library:Create('Frame', { 
+            BackgroundColor3 = Color3.new(1, 1, 1);
+            AnchorPoint = Vector2.new(0, 0.5);
+            BorderColor3 = Color3.new(0, 0, 0);
+            Size = UDim2.new(1, 0, 0, 1);
+            ZIndex = 18;
+            Parent = HueSelectorInner;
+        });
+
+        local HueBoxOuter = Library:Create('Frame', {
+            BorderColor3 = Color3.new(0, 0, 0);
+            Position = UDim2.fromOffset(4, 228),
+            Size = UDim2.new(0.5, -6, 0, 20),
+            ZIndex = 18,
+            Parent = PickerFrameInner;
+        });
+        local HueBoxInner = Library:Create('Frame', {
+            BackgroundColor3 = Library.MainColor;
+            BorderColor3 = Library.OutlineColor;
+            BorderMode = Enum.BorderMode.Inset;
+            Size = UDim2.new(1, 0, 1, 0);
+            ZIndex = 18,
+            Parent = HueBoxOuter;
+        });
+        Library:Create('UIGradient', {
+            Color = ColorSequence.new({
+                ColorSequenceKeypoint.new(0, Color3.new(1, 1, 1)),
+                ColorSequenceKeypoint.new(1, Color3.fromRGB(212, 212, 212))
+            });
+            Rotation = 90;
+            Parent = HueBoxInner;
+        });
+
+        local HueBox = Library:Create('TextBox', {
+            BackgroundTransparency = 1;
+            Position = UDim2.new(0, 5, 0, 0);
+            Size = UDim2.new(1, -5, 1, 0);
+            Font = Library.Font;
+            PlaceholderColor3 = Color3.fromRGB(190, 190, 190);
+            PlaceholderText = 'Hex color',
+            Text = '#FFFFFF',
+            TextColor3 = Library.FontColor;
+            TextSize = Library.FontSize;
+            TextStrokeTransparency = 0;
+            TextXAlignment = Enum.TextXAlignment.Left;
+            ZIndex = 20,
+            Parent = HueBoxInner;
+        });
+
+        Library:ApplyTextStroke(HueBox);
+
+        local RgbBoxBase = Library:Create(HueBoxOuter:Clone(), {
+            Position = UDim2.new(0.5, 2, 0, 228),
+            Size = UDim2.new(0.5, -6, 0, 20),
+            Parent = PickerFrameInner
+        });
+        local RgbBox = Library:Create(RgbBoxBase.Frame:FindFirstChild('TextBox'), {
+            Text = '255, 255, 255',
+            PlaceholderText = 'RGB color',
+            TextColor3 = Library.FontColor
+        });
+        local TransparencyBoxOuter, TransparencyBoxInner, TransparencyCursor;
+        
+        if Info.Transparency then 
+            TransparencyBoxOuter = Library:Create('Frame', {
+                BorderColor3 = Color3.new(0, 0, 0);
+                Position = UDim2.fromOffset(4, 251);
+                Size = UDim2.new(1, -8, 0, 15);
+                ZIndex = 19;
+                Parent = PickerFrameInner;
+            });
+            TransparencyBoxInner = Library:Create('Frame', {
+                BackgroundColor3 = ColorPicker.Value;
+                BorderColor3 = Library.OutlineColor;
+                BorderMode = Enum.BorderMode.Inset;
+                Size = UDim2.new(1, 0, 1, 0);
+                ZIndex = 19;
+                Parent = TransparencyBoxOuter;
+            });
+            Library:AddToRegistry(TransparencyBoxInner, { BorderColor3 = 'OutlineColor' });
+
+            Library:Create('ImageLabel', {
+                BackgroundTransparency = 1;
+                Size = UDim2.new(1, 0, 1, 0);
+                Image = 'http://www.roblox.com/asset/?id=12978095818';
+                ZIndex = 20;
+                Parent = TransparencyBoxInner;
+            });
+            TransparencyCursor = Library:Create('Frame', { 
+                BackgroundColor3 = Color3.new(1, 1, 1);
+                AnchorPoint = Vector2.new(0.5, 0);
+                BorderColor3 = Color3.new(0, 0, 0);
+                Size = UDim2.new(0, 1, 1, 0);
+                ZIndex = 21;
+                Parent = TransparencyBoxInner;
+            });
+        end;
+
+        local DisplayLabel = Library:CreateLabel({
+            Size = UDim2.new(1, 0, 0, 14);
+            Position = UDim2.fromOffset(5, 5);
+            TextXAlignment = Enum.TextXAlignment.Left;
+            TextSize = Library.FontSize;
+            Text = ColorPicker.Title,
+            TextWrapped = false;
+            ZIndex = 16;
+            Parent = PickerFrameInner;
+        });
+        local ContextMenu = {}
+        do
+            ContextMenu.Options = {}
+            ContextMenu.Container = Library:Create('Frame', {
+                BorderColor3 = Color3.new(),
+                ZIndex = 14,
+                Visible = false,
+                Parent = ScreenGui
+            })
+
+            ContextMenu.Inner = Library:Create('Frame', {
+                BackgroundColor3 = Library.BackgroundColor;
+                BorderColor3 = Library.OutlineColor;
+                BorderMode = Enum.BorderMode.Inset;
+                Size = UDim2.fromScale(1, 1);
+                ZIndex = 15;
+                Parent = ContextMenu.Container;
+            });
+            Library:Create('UIListLayout', {
+                Name = 'Layout',
+                FillDirection = Enum.FillDirection.Vertical;
+                SortOrder = Enum.SortOrder.LayoutOrder;
+                Parent = ContextMenu.Inner;
+            });
+            Library:Create('UIPadding', {
+                Name = 'Padding',
+                PaddingLeft = UDim.new(0, 4),
+                Parent = ContextMenu.Inner,
+            });
+            local function updateMenuPosition()
+                ContextMenu.Container.Position = UDim2.fromOffset(
+                    (DisplayFrame.AbsolutePosition.X + DisplayFrame.AbsoluteSize.X) + 4,
+                    DisplayFrame.AbsolutePosition.Y + 1
+                )
+            end
+
+            local function updateMenuSize()
+                local menuWidth = 60
+                for i, label in next, ContextMenu.Inner:GetChildren() do
+                    if label:IsA('TextLabel') then
+                        menuWidth = math.max(menuWidth, label.TextBounds.X)
+                    end
+                end
+
+                ContextMenu.Container.Size = UDim2.fromOffset(
+                    menuWidth + 8,
+                    ContextMenu.Inner.Layout.AbsoluteContentSize.Y + 4
+                )
+            end
+
+            DisplayFrame:GetPropertyChangedSignal('AbsolutePosition'):Connect(updateMenuPosition)
+            ContextMenu.Inner.Layout:GetPropertyChangedSignal('AbsoluteContentSize'):Connect(updateMenuSize)
+
+            task.spawn(updateMenuPosition)
+            task.spawn(updateMenuSize)
+
+            Library:AddToRegistry(ContextMenu.Inner, {
+                BackgroundColor3 = 'BackgroundColor';
+                BorderColor3 = 'OutlineColor';
+            });
+
+            function ContextMenu:Show()
+                self.Container.Visible = true
+            end
+
+            function ContextMenu:Hide()
+                self.Container.Visible = false
+            end
+
+            function ContextMenu:AddOption(Str, Callback)
+                if type(Callback) ~= 'function' then
+                    Callback = function() end
+                end
+
+                local Button = Library:CreateLabel({
+                    Active = false;
+                    Size = UDim2.new(1, 0, 0, 15);
+                    TextSize = Library.FontSize - 1;
+                    Text = Str;
+                    ZIndex = 16;
+                    Parent = self.Inner;
+                    TextXAlignment = Enum.TextXAlignment.Left,
+                });
+                Library:OnHighlight(Button, Button, 
+                    { TextColor3 = 'AccentColor' },
+                    { TextColor3 = 'FontColor' }
+                );
+                Button.InputBegan:Connect(function(Input)
+                    if Input.UserInputType ~= Enum.UserInputType.MouseButton1 and Input.UserInputType ~= Enum.UserInputType.Touch then
+                        return
+                    end
+
+                    Callback()
+                end)
+            end
+
+            ContextMenu:AddOption('Copy color', function()
+                Library.ColorClipboard = ColorPicker.Value
+                Library:Notify('Copied color!', 2)
+            end)
+
+            ContextMenu:AddOption('Paste color', function()
+                if not Library.ColorClipboard then
+                    return Library:Notify('You have not copied a color!', 2)
+                end
+                ColorPicker:SetValueRGB(Library.ColorClipboard)
+            end)
+
+
+            ContextMenu:AddOption('Copy HEX', function()
+                pcall(setclipboard, ColorPicker.Value:ToHex())
+                Library:Notify('Copied hex code to clipboard!', 2)
+            end)
+
+            ContextMenu:AddOption('Copy RGB', function()
+                pcall(setclipboard, table.concat({ math.floor(ColorPicker.Value.R * 255), math.floor(ColorPicker.Value.G * 255), math.floor(ColorPicker.Value.B * 255) }, ', '))
+                Library:Notify('Copied RGB values to clipboard!', 2)
+            end)
+
+        end
+
+        Library:AddToRegistry(PickerFrameInner, { BackgroundColor3 = 'BackgroundColor'; BorderColor3 = 'OutlineColor'; });
+        Library:AddToRegistry(Highlight, { BackgroundColor3 = 'AccentColor'; });
+        Library:AddToRegistry(SatVibMapInner, { BackgroundColor3 = 'BackgroundColor'; BorderColor3 = 'OutlineColor'; });
+        Library:AddToRegistry(HueBoxInner, { BackgroundColor3 = 'MainColor'; BorderColor3 = 'OutlineColor'; });
+        Library:AddToRegistry(RgbBoxBase.Frame, { BackgroundColor3 = 'MainColor'; BorderColor3 = 'OutlineColor'; });
+        Library:AddToRegistry(RgbBox, { TextColor3 = 'FontColor', });
+        Library:AddToRegistry(HueBox, { TextColor3 = 'FontColor', });
+
+        local SequenceTable = {};
+        for Hue = 0, 1, 0.1 do
+            table.insert(SequenceTable, ColorSequenceKeypoint.new(Hue, Color3.fromHSV(Hue, 1, 1)));
+        end;
+
+        local HueSelectorGradient = Library:Create('UIGradient', {
+            Color = ColorSequence.new(SequenceTable);
+            Rotation = 90;
+            Parent = HueSelectorInner;
+        });
+        HueBox.FocusLost:Connect(function(enter)
+            if enter then
+                local success, result = pcall(Color3.fromHex, HueBox.Text)
+                if success and typeof(result) == 'Color3' then
+                    ColorPicker.Hue, ColorPicker.Sat, ColorPicker.Vib = Color3.toHSV(result)
+                end
+            end
+
+            ColorPicker:Display()
+        end)
+
+        RgbBox.FocusLost:Connect(function(enter)
+            if enter then
+                local r, g, b = RgbBox.Text:match('(%d+),%s*(%d+),%s*(%d+)')
+                if r and g and b then
+                    ColorPicker.Hue, ColorPicker.Sat, ColorPicker.Vib = Color3.toHSV(Color3.fromRGB(r, g, b))
+                end
+            end
+
+            ColorPicker:Display()
+        end)
+
+        function ColorPicker:Display()
+            ColorPicker.Value = Color3.fromHSV(ColorPicker.Hue, ColorPicker.Sat, ColorPicker.Vib);
+            SatVibMap.BackgroundColor3 = Color3.fromHSV(ColorPicker.Hue, 1, 1);
+
+            Library:Create(DisplayFrame, {
+                BackgroundColor3 = ColorPicker.Value;
+                BackgroundTransparency = ColorPicker.Transparency;
+                BorderColor3 = Library:GetDarkerColor(ColorPicker.Value);
+            });
+            if TransparencyBoxInner then
+                TransparencyBoxInner.BackgroundColor3 = ColorPicker.Value;
+                TransparencyCursor.Position = UDim2.new(1 - ColorPicker.Transparency, 0, 0, 0);
+            end;
+
+            CursorOuter.Position = UDim2.new(ColorPicker.Sat, 0, 1 - ColorPicker.Vib, 0);
+            HueCursor.Position = UDim2.new(0, 0, ColorPicker.Hue, 0);
+
+            HueBox.Text = ForceLowerCase('#' .. ColorPicker.Value:ToHex())
+            RgbBox.Text = table.concat({ math.floor(ColorPicker.Value.R * 255), math.floor(ColorPicker.Value.G * 255), math.floor(ColorPicker.Value.B * 255) }, ', ')
+
+            Library:SafeCallback(ColorPicker.Callback, ColorPicker.Value);
+            Library:SafeCallback(ColorPicker.Changed, ColorPicker.Value);
+        end;
+
+        function ColorPicker:OnChanged(Func)
+            ColorPicker.Changed = Func;
+            Func(ColorPicker.Value)
+        end;
+
+        function ColorPicker:Show()
+            for Frame, Val in next, Library.OpenedFrames do
+                if Frame.Name == 'Color' then
+                    Frame.Visible = false;
+                    Library.OpenedFrames[Frame] = nil;
+                end;
+            end;
+
+            PickerFrameOuter.Visible = true;
+            Library.OpenedFrames[PickerFrameOuter] = true;
+        end;
+        function ColorPicker:Hide()
+            PickerFrameOuter.Visible = false;
+            Library.OpenedFrames[PickerFrameOuter] = nil;
+        end;
+        function ColorPicker:SetValue(HSV, Transparency)
+            local Color = Color3.fromHSV(HSV[1], HSV[2], HSV[3]);
+            ColorPicker.Transparency = Transparency or 0;
+            ColorPicker:SetHSVFromRGB(Color);
+            ColorPicker:Display();
+        end;
+
+        function ColorPicker:SetValueRGB(Color, Transparency)
+            ColorPicker.Transparency = Transparency or 0;
+            ColorPicker:SetHSVFromRGB(Color);
+            ColorPicker:Display();
+        end;
+
+        SatVibMap.InputBegan:Connect(function(Input)
+            if Input.UserInputType == Enum.UserInputType.MouseButton1 or Input.UserInputType == Enum.UserInputType.Touch then
+                local function UpdateColor(PosX, PosY)
+                    local MinX = SatVibMap.AbsolutePosition.X;
+                    local MaxX = MinX + SatVibMap.AbsoluteSize.X;
+                    local MouseX = math.clamp(PosX, MinX, MaxX);
+
+                    local MinY = SatVibMap.AbsolutePosition.Y;
+                    local MaxY = MinY + SatVibMap.AbsoluteSize.Y;
+                    local MouseY = math.clamp(PosY, MinY, MaxY);
+
+                    ColorPicker.Sat = (MouseX - MinX) / (MaxX - MinX);
+                    ColorPicker.Vib = 1 - ((MouseY - MinY) / (MaxY - MinY));
+                    ColorPicker:Display();
+                end
+
+                UpdateColor(Input.Position.X, Input.Position.Y)
+
+                local ChangedConn = InputService.InputChanged:Connect(function(Change)
+                    if Change.UserInputType == Enum.UserInputType.MouseMovement or Change.UserInputType == Enum.UserInputType.Touch or Change == Input then
+                        UpdateColor(Change.Position.X, Change.Position.Y)
+                    end
+                end)
+
+                local EndedConn
+                EndedConn = InputService.InputEnded:Connect(function(EndInput)
+                    if EndInput == Input or EndInput.UserInputType == Enum.UserInputType.Touch then
+                        ChangedConn:Disconnect()
+                        EndedConn:Disconnect()
+                        Library:AttemptSave()
+                    end
+                end)
+            end
+        end);
+        HueSelectorInner.InputBegan:Connect(function(Input)
+            if Input.UserInputType == Enum.UserInputType.MouseButton1 or Input.UserInputType == Enum.UserInputType.Touch then
+                local function UpdateHue(PosY)
+                    local MinY = HueSelectorInner.AbsolutePosition.Y;
+                    local MaxY = MinY + HueSelectorInner.AbsoluteSize.Y;
+                    local MouseY = math.clamp(PosY, MinY, MaxY);
+
+                    ColorPicker.Hue = ((MouseY - MinY) / (MaxY - MinY));
+                    ColorPicker:Display();
+                end
+
+                UpdateHue(Input.Position.Y)
+
+                local ChangedConn = InputService.InputChanged:Connect(function(Change)
+                    if Change.UserInputType == Enum.UserInputType.MouseMovement or Change.UserInputType == Enum.UserInputType.Touch or Change == Input then
+                        UpdateHue(Change.Position.Y)
+                    end
+                end)
+
+                local EndedConn
+                EndedConn = InputService.InputEnded:Connect(function(EndInput)
+                    if EndInput == Input or EndInput.UserInputType == Enum.UserInputType.Touch then
+                        ChangedConn:Disconnect()
+                        EndedConn:Disconnect()
+                        Library:AttemptSave()
+                    end
+                end)
+            end
+        end);
+        DisplayFrame.InputBegan:Connect(function(Input)
+            if (Input.UserInputType == Enum.UserInputType.MouseButton1 or Input.UserInputType == Enum.UserInputType.Touch) and not Library:MouseIsOverOpenedFrame() then
+                if PickerFrameOuter.Visible then
+                    ColorPicker:Hide()
+                else
+                    ContextMenu:Hide()
+                    ColorPicker:Show()
+                end;
+            elseif Input.UserInputType == Enum.UserInputType.MouseButton2 and not Library:MouseIsOverOpenedFrame() then
+                ContextMenu:Show()
+                ColorPicker:Hide()
+            end
+        end);
+
+        if TransparencyBoxInner then
+            TransparencyBoxInner.InputBegan:Connect(function(Input)
+                if Input.UserInputType == Enum.UserInputType.MouseButton1 or Input.UserInputType == Enum.UserInputType.Touch then
+                    local function UpdateAlpha(PosX)
+                        local MinX = TransparencyBoxInner.AbsolutePosition.X;
+                        local MaxX = MinX + TransparencyBoxInner.AbsoluteSize.X;
+                        local MouseX = math.clamp(PosX, MinX, MaxX);
+
+                        ColorPicker.Transparency = 1 - ((MouseX - MinX) / (MaxX - MinX));
+                        ColorPicker:Display();
+                    end
+
+                    UpdateAlpha(Input.Position.X)
+
+                    local ChangedConn = InputService.InputChanged:Connect(function(Change)
+                        if Change.UserInputType == Enum.UserInputType.MouseMovement or Change.UserInputType == Enum.UserInputType.Touch or Change == Input then
+                            UpdateAlpha(Change.Position.X)
+                        end
+                    end)
+
+                    local EndedConn
+                    EndedConn = InputService.InputEnded:Connect(function(EndInput)
+                        if EndInput == Input or EndInput.UserInputType == Enum.UserInputType.Touch then
+                            ChangedConn:Disconnect()
+                            EndedConn:Disconnect()
+                            Library:AttemptSave()
+                        end
+                    end)
+                end
+            end);
+        end;
+
+        Library:GiveSignal(InputService.InputBegan:Connect(function(Input)
+            if (Input.UserInputType == Enum.UserInputType.MouseButton1 or Input.UserInputType == Enum.UserInputType.Touch) then
+                local AbsPos, AbsSize = PickerFrameOuter.AbsolutePosition, PickerFrameOuter.AbsoluteSize;
+                local DFPos = DisplayFrame.AbsolutePosition;
+                local DFSize = DisplayFrame.AbsoluteSize;
+
+                if Mouse.X < AbsPos.X or Mouse.X > AbsPos.X + AbsSize.X
+                    or Mouse.Y < DFPos.Y or Mouse.Y > AbsPos.Y + AbsSize.Y then
+
+                    if not (Mouse.X >= DFPos.X and Mouse.X <= DFPos.X + DFSize.X
+                        and Mouse.Y >= DFPos.Y and Mouse.Y <= DFPos.Y + DFSize.Y) then
+                        ColorPicker:Hide();
+                    end
+                end;
+
+                if not Library:IsMouseOverFrame(ContextMenu.Container) then
+                    ContextMenu:Hide()
+                end
+            end;
+
+            if Input.UserInputType == Enum.UserInputType.MouseButton2 and ContextMenu.Container.Visible then
+                if not Library:IsMouseOverFrame(ContextMenu.Container) and not Library:IsMouseOverFrame(DisplayFrame) then
+                    ContextMenu:Hide()
+                end
+            end
+        end))
+
+        function ColorPicker:GetTransparency()
+            return ColorPicker.Transparency;
+        end;
+
+        function ColorPicker:OnTransparencyChanged(Func)
+            ColorPicker.TransparencyChanged = Func;
+            Func(ColorPicker.Transparency);
+        end;
+
+        local _OrigDisplay = ColorPicker.Display;
+        ColorPicker.Display = function(self)
+            _OrigDisplay(self);
+            Library:SafeCallback(ColorPicker.TransparencyChanged, ColorPicker.Transparency);
+        end;
+
+        ColorPicker:Display();
+        ColorPicker.DisplayFrame = DisplayFrame
+        ColorPicker.Instance = DisplayFrame;
+
+        Options[Idx] = ColorPicker;
+
+        return self;
+    end;
+
+    function Funcs:AddColorPickerAlpha(Idx, Info)
+        Info = Info or {};
+        if Info.Transparency == nil then
+            Info.Transparency = 0;
+        end;
+        return Funcs.AddColorPicker(self, Idx, Info);
+    end;
+
+    function Funcs:AddKeyPicker(Idx, Info)
+        local ParentObj = self;
+        local ToggleLabel = self.TextLabel;
+        local Container = self.Container;
+
+        assert(Info.Default, 'AddKeyPicker: Missing default value.');
+
+        local KeyPicker = {
+            Value = Info.Default;
+            Toggled = false;
+            Mode = Info.Mode or 'Toggle';
+            Type = 'KeyPicker';
+            Callback = Info.Callback or function(Value) end;
+            ChangedCallback = Info.ChangedCallback or function(New) end;
+
+            SyncToggleState = Info.SyncToggleState or false;
+        };
+        if KeyPicker.SyncToggleState then
+            Info.Modes = { 'Toggle' }
+            Info.Mode = 'Toggle'
+        end
+
+        local PickOuter = Library:Create('Frame', {
+            BackgroundColor3 = Color3.new(0, 0, 0);
+            BorderColor3 = Color3.new(0, 0, 0);
+            Size = UDim2.new(0, 28, 0, 15);
+            ZIndex = 6;
+            Parent = ToggleLabel;
+        });
+        local PickInner = Library:Create('Frame', {
+            BackgroundColor3 = Library.BackgroundColor;
+            BorderColor3 = Library.OutlineColor;
+            BorderMode = Enum.BorderMode.Inset;
+            Size = UDim2.new(1, 0, 1, 0);
+            ZIndex = 7;
+            Parent = PickOuter;
+        });
+        Library:AddToRegistry(PickInner, {
+            BackgroundColor3 = 'BackgroundColor';
+            BorderColor3 = 'OutlineColor';
+        });
+        local DisplayLabel = Library:CreateLabel({
+            Size = UDim2.new(1, 0, 1, 0);
+            TextSize = Library.FontSize - 1;
+            Text = Info.Default;
+            TextWrapped = true;
+            ZIndex = 8;
+            Parent = PickInner;
+        });
+        local ModeSelectOuter;
+        local function updateModeSelectPos()
+            local inset = Library:GetGuiInset();
+            ModeSelectOuter.Position = UDim2.fromOffset(ToggleLabel.AbsolutePosition.X + ToggleLabel.AbsoluteSize.X + 4 + inset.X, ToggleLabel.AbsolutePosition.Y + inset.Y + 1);
+        end;
+
+        ModeSelectOuter = Library:Create('Frame', {
+            BorderColor3 = Color3.new(0, 0, 0);
+            Position = UDim2.fromOffset(ToggleLabel.AbsolutePosition.X + ToggleLabel.AbsoluteSize.X + 4, ToggleLabel.AbsolutePosition.Y + 1);
+            Size = UDim2.new(0, 60, 0, 45 + 2);
+            Visible = false;
+            ZIndex = 14;
+            Parent = ScreenGui;
+        });
+        updateModeSelectPos();
+        ToggleLabel:GetPropertyChangedSignal('AbsolutePosition'):Connect(updateModeSelectPos);
+        local ModeSelectInner = Library:Create('Frame', {
+            BackgroundColor3 = Library.BackgroundColor;
+            BorderColor3 = Library.OutlineColor;
+            BorderMode = Enum.BorderMode.Inset;
+            Size = UDim2.new(1, 0, 1, 0);
+            ZIndex = 15;
+            Parent = ModeSelectOuter;
+        });
+        Library:AddToRegistry(ModeSelectInner, {
+            BackgroundColor3 = 'BackgroundColor';
+            BorderColor3 = 'OutlineColor';
+        });
+        Library:Create('UIListLayout', {
+            FillDirection = Enum.FillDirection.Vertical;
+            SortOrder = Enum.SortOrder.LayoutOrder;
+            Parent = ModeSelectInner;
+        });
+        local KeybindEntry = Library:Create('Frame', {
+            BackgroundTransparency = 1,
+            Size = UDim2.new(1, 0, 0, 18),
+            Visible = false,
+            ZIndex = 110,
+            Parent = Library.KeybindContainer,
+        })
+
+        local ContainerLabel = Library:CreateLabel({
+            Position = UDim2.new(0, 2, 0, 0),
+            Size = UDim2.new(1, -4, 1, 0),
+            TextSize = Library.FontSize - 1,
+            TextXAlignment = Enum.TextXAlignment.Left,
+            ZIndex = 111,
+            Parent = KeybindEntry,
+        }, true)
+
+        local Modes = Info.Modes or { 'Always', 'Toggle', 'Hold' };
+        local ModeButtons = {};
+
+        for Idx, Mode in next, Modes do
+            local ModeButton = {};
+            local Label = Library:CreateLabel({
+                Active = false;
+                Size = UDim2.new(1, 0, 0, 15);
+                TextSize = Library.FontSize - 1;
+                Text = Mode;
+                ZIndex = 16;
+                Parent = ModeSelectInner;
+            });
+            function ModeButton:Select()
+                for _, Button in next, ModeButtons do
+                    Button:Deselect();
+                end;
+
+                KeyPicker.Mode = Mode;
+
+                Label.TextColor3 = Library.AccentColor;
+                Library.RegistryMap[Label].Properties.TextColor3 = 'AccentColor';
+
+                ModeSelectOuter.Visible = false;
+            end;
+            function ModeButton:Deselect()
+                KeyPicker.Mode = nil;
+                Label.TextColor3 = Library.FontColor;
+                Library.RegistryMap[Label].Properties.TextColor3 = 'FontColor';
+            end;
+
+            Label.InputBegan:Connect(function(Input)
+                if (Input.UserInputType == Enum.UserInputType.MouseButton1 or Input.UserInputType == Enum.UserInputType.Touch) then
+                    ModeButton:Select();
+                    Library:AttemptSave();
+                end;
+            end);
+            if Mode == KeyPicker.Mode then
+                ModeButton:Select();
+            end;
+
+            ModeButtons[Mode] = ModeButton;
+        end;
+
+        function KeyPicker:Update()
+            if Info.NoUI then
+                return;
+            end;
+
+            local State = KeyPicker:GetState();
+
+            local displayKey = (KeyPicker.Value == 'None') and '...' or KeyPicker.Value
+            ContainerLabel.Text = ForceLowerCase(string.format('[%s] %s (%s)', displayKey, Info.Text, KeyPicker.Mode));
+            local kbMode = Library.KeybindMode or 'All'
+            if kbMode == 'Active' then
+                KeybindEntry.Visible = State == true
+            elseif kbMode == 'Toggled' then
+                local parentOn = false
+                if ParentObj and ParentObj.Type == 'Toggle' then
+                    parentOn = ParentObj.Value == true
+                elseif KeyPicker.SyncToggleState and ParentObj then
+                    parentOn = ParentObj.Value == true
+                else
+                    parentOn = true
+                end
+                KeybindEntry.Visible = parentOn
+            else
+                KeybindEntry.Visible = true
+            end
+
+            ContainerLabel.TextColor3 = State and Library.AccentColor or Library.FontColor;
+            Library.RegistryMap[ContainerLabel].Properties.TextColor3 = State and 'AccentColor' or 'FontColor';
+
+            local YSize = 0
+            local XSize = 0
+
+            for _, Frame in next, Library.KeybindContainer:GetChildren() do
+                if Frame:IsA('Frame') and Frame.Visible then
+                    YSize = YSize + 18;
+                    local LabelChild = Frame:FindFirstChildOfClass('TextLabel')
+                    if LabelChild and (LabelChild.TextBounds.X + 20 > XSize) then
+                        XSize = LabelChild.TextBounds.X + 20 
+                    end
+                end;
+            end;
+
+            Library.KeybindFrame.Size = UDim2.new(0, math.max(XSize + 10 + 15, 210), 0, YSize + 23)
+        end;
+        function KeyPicker:GetState()
+            if KeyPicker.Mode == 'Always' then
+                return true;
+            elseif KeyPicker.Mode == 'Hold' then
+                if KeyPicker.Value == 'None' then
+                    return false;
+                end
+
+                local Key = KeyPicker.Value;
+                if Key == 'MB1' or Key == 'MB2' or Key == 'Touch' then
+                    return Key == 'MB1' and InputService:IsMouseButtonPressed(Enum.UserInputType.MouseButton1)
+                        or Key == 'MB2' and InputService:IsMouseButtonPressed(Enum.UserInputType.MouseButton2)
+                        or Key == 'Touch' and true
+                else
+                    return InputService:IsKeyDown(Enum.KeyCode[KeyPicker.Value]);
+                end;
+            else
+                return KeyPicker.Toggled;
+            end;
+        end;
+
+        function KeyPicker:SetValue(Data)
+            local Key, Mode = Data[1], Data[2];
+                    DisplayLabel.Text = ForceLowerCase(Key);
+            KeyPicker.Value = Key;
+            ModeButtons[Mode]:Select();
+            KeyPicker:Update();
+        end;
+
+        function KeyPicker:OnClick(Callback)
+            KeyPicker.Clicked = Callback
+        end
+
+        function KeyPicker:OnChanged(Callback)
+            KeyPicker.Changed = Callback
+            Callback(KeyPicker.Value)
+        end
+
+        if ParentObj.Addons then
+            table.insert(ParentObj.Addons, KeyPicker)
+            table.insert(Library.KeyPickerList, KeyPicker)
+        end
+
+        function KeyPicker:DoClick()
+            if ParentObj.Type == 'Toggle' and KeyPicker.SyncToggleState then
+                ParentObj:SetValue(not ParentObj.Value)
+            end
+
+            Library:SafeCallback(KeyPicker.Callback, KeyPicker.Toggled)
+            Library:SafeCallback(KeyPicker.Clicked, KeyPicker.Toggled)
+        end
+
+        local Picking = false;
+        PickOuter.InputBegan:Connect(function(Input)
+            if (Input.UserInputType == Enum.UserInputType.MouseButton1 or Input.UserInputType == Enum.UserInputType.Touch) and not Library:MouseIsOverOpenedFrame() then
+                Picking = true;
+
+                DisplayLabel.Text = '';
+
+                local Break;
+                local Text = '';
+
+                task.spawn(function()
+                    while (not Break) do
+                        if Text == '...' then
+                            Text = '';
+                        end;
+
+                        Text = Text .. '.';
+                        DisplayLabel.Text = Text;
+
+                        wait(0.4);
+                    end;
+                end);
+
+                wait(0.2);
+
+                local Event;
+                Event = InputService.InputBegan:Connect(function(Input)
+                    local Key;
+
+                    if Input.UserInputType == Enum.UserInputType.Keyboard then
+                        Key = Input.KeyCode.Name;
+                    elseif Input.UserInputType == Enum.UserInputType.MouseButton1 then
+                        Key = 'MB1';
+                    elseif Input.UserInputType == Enum.UserInputType.MouseButton2 then
+                        Key = 'MB2';
+                    elseif Input.UserInputType == Enum.UserInputType.Touch then
+                        Key = 'Touch';
+                    end;
+
+                    Break = true;
+                    Picking = false;
+
+            DisplayLabel.Text = ForceLowerCase(Key);
+                    KeyPicker.Value = Key;
+                    Library:SafeCallback(KeyPicker.ChangedCallback, Input.KeyCode or Input.UserInputType)
+                    Library:SafeCallback(KeyPicker.Changed, Input.KeyCode or Input.UserInputType)
+
+                    Library:AttemptSave();
+                    Event:Disconnect();
+                end);
+            elseif Input.UserInputType == Enum.UserInputType.MouseButton2 and not Library:MouseIsOverOpenedFrame() then
+                ModeSelectOuter.Visible = true;
+            end;
+        end);
+
+        Library:GiveSignal(InputService.InputBegan:Connect(function(Input)
+            if (not Picking) then
+                if KeyPicker.Mode == 'Toggle' then
+                    local Key = KeyPicker.Value;
+
+                    if Key == 'MB1' or Key == 'MB2' or Key == 'Touch' then
+                        if Key == 'MB1' and Input.UserInputType == Enum.UserInputType.MouseButton1
+                        or Key == 'MB2' and Input.UserInputType == Enum.UserInputType.MouseButton2 
+                        or Key == 'Touch' and Input.UserInputType == Enum.UserInputType.Touch then
+                            KeyPicker.Toggled = not KeyPicker.Toggled
+                            KeyPicker:DoClick()
+                        end;
+                    elseif Input.UserInputType == Enum.UserInputType.Keyboard then
+                        if Input.KeyCode.Name == Key then
+                            KeyPicker.Toggled = not KeyPicker.Toggled;
+                            KeyPicker:DoClick()
+                        end;
+                    end;
+                end;
+
+                KeyPicker:Update();
+            end;
+            if (Input.UserInputType == Enum.UserInputType.MouseButton1 or Input.UserInputType == Enum.UserInputType.Touch) then
+                local AbsPos, AbsSize = ModeSelectOuter.AbsolutePosition, ModeSelectOuter.AbsoluteSize;
+                if Mouse.X < AbsPos.X or Mouse.X > AbsPos.X + AbsSize.X
+                    or Mouse.Y < (AbsPos.Y - 20 - 1) or Mouse.Y > AbsPos.Y + AbsSize.Y then
+
+                    ModeSelectOuter.Visible = false;
+                end;
+            end;
+        end))
+
+        Library:GiveSignal(InputService.InputEnded:Connect(function(Input)
+            if (not Picking) then
+                KeyPicker:Update();
+            end;
+        end))
+
+        KeyPicker:Update();
+        KeyPicker.Instance = PickOuter;
+        Options[Idx] = KeyPicker;
+
+        return self;
+    end;
+
+    BaseAddons.__index = Funcs;
+    BaseAddons.__namecall = function(Table, Key, ...)
+        return Funcs[Key](...);
+    end;
+end;
+
+local BaseGroupbox = {};
+
+do
+    local Funcs = {};
+    function Funcs:AddBlank(Size)
+        local Groupbox = self;
+        local Container = Groupbox.Container;
+        return Library:Create('Frame', {
+            BackgroundTransparency = 1;
+            Size = UDim2.new(1, 0, 0, Size);
+            ZIndex = 1;
+            Parent = Container;
+        });
+    end;
+
+    function Funcs:AddRow(Columns)
+        local Groupbox = self
+        local Container = Groupbox.Container
+
+        local ColumnsCount = type(Columns) == 'number' and math.max(1, Columns) or 2
+
+        local RowOuter = Library:Create('Frame', {
+            BackgroundTransparency = 1,
+            Size = UDim2.new(1, 0, 0, 0),
+            ZIndex = 1,
+            Parent = Container
+        })
+
+        Library:Create('UIListLayout', {
+            FillDirection = Enum.FillDirection.Horizontal,
+            SortOrder = Enum.SortOrder.LayoutOrder,
+            Padding = UDim.new(0, 8),
+            Parent = RowOuter
+        })
+
+        local Boxes = {}
+        local RowBlank
+
+        for i = 1, ColumnsCount do
+            local Box = { Type = 'Groupbox' }
+
+            local BoxContainer = Library:Create('Frame', {
+                BackgroundTransparency = 1,
+                Size = UDim2.new(1 / ColumnsCount, -((ColumnsCount - 1) * 8) / ColumnsCount, 1, 0),
+                ZIndex = 1,
+                Parent = RowOuter
+            })
+
+            local BoxLayout = Library:Create('UIListLayout', {
+                FillDirection = Enum.FillDirection.Vertical,
+                SortOrder = Enum.SortOrder.LayoutOrder,
+                Padding = UDim.new(0, 0),
+                Parent = BoxContainer
+            })
+
+            Box.Container = BoxContainer
+            setmetatable(Box, BaseGroupbox)
+
+            function Box:Resize()
+                local maxHeight = 0
+                for _, child in next, RowOuter:GetChildren() do
+                    if child:IsA('Frame') then
+                        local layout = child:FindFirstChildOfClass('UIListLayout')
+                        if layout and layout.AbsoluteContentSize.Y > maxHeight then
+                            maxHeight = layout.AbsoluteContentSize.Y
+                        end
+                    end
+                end
+                RowOuter.Size = UDim2.new(1, 0, 0, maxHeight)
+                local isVis = maxHeight > 0
+                RowOuter.Visible = isVis
+                if RowBlank then
+                    RowBlank.Visible = isVis
+                end
+                if Groupbox.Resize then
+                    Groupbox:Resize()
+                end
+            end
+
+            BoxLayout:GetPropertyChangedSignal('AbsoluteContentSize'):Connect(function()
+                Box:Resize()
+            end)
+
+            table.insert(Boxes, Box)
+        end
+
+        RowBlank = Groupbox:AddBlank(1)
+        if Groupbox.Resize then Groupbox:Resize() end
+
+        return unpack(Boxes)
+    end;
+    function Funcs:AddLabel(Text, DoesWrap)
+        local Label = {};
+
+        Text = ForceLowerCase(Text);
+
+        local Groupbox = self;
+        local Container = Groupbox.Container;
+
+        local TextLabel = Library:CreateLabel({
+            Size = UDim2.new(1, -4, 0, 15);
+            TextSize = Library.FontSize;
+            Text = Text;
+            TextWrapped = DoesWrap or false,
+            TextXAlignment = Enum.TextXAlignment.Left;
+            ZIndex = 5;
+            Parent = Container;
+        });
+        if DoesWrap then
+            local Y = select(2, Library:GetTextBounds(Text, Library.Font, Library.FontSize, Vector2.new(TextLabel.AbsoluteSize.X, math.huge)))
+            TextLabel.Size = UDim2.new(1, -4, 0, Y)
+        else
+            Library:Create('UIListLayout', {
+                Padding = UDim.new(0, 4);
+                FillDirection = Enum.FillDirection.Horizontal;
+                HorizontalAlignment = Enum.HorizontalAlignment.Right;
+                SortOrder = Enum.SortOrder.LayoutOrder;
+                Parent = TextLabel;
+            });
+        end
+
+        Label.TextLabel = TextLabel;
+        Label.Container = Container;
+        Label.Instance = TextLabel;
+        function Label:SetText(Text)
+            Text = ForceLowerCase(Text)
+            TextLabel.Text = Text
+
+            if DoesWrap then
+                local Y = select(2, Library:GetTextBounds(Text, Library.Font, Library.FontSize, Vector2.new(TextLabel.AbsoluteSize.X, math.huge)))
+                TextLabel.Size = UDim2.new(1, -4, 0, Y)
+            end
+
+            Groupbox:Resize();
+        end
+
+        if (not DoesWrap) then
+            setmetatable(Label, BaseAddons);
+        end
+
+        Groupbox:AddBlank(5);
+        Groupbox:Resize();
+
+        return Label;
+    end;
+    function Funcs:AddButton(...)
+        local Button = {};
+        local function ProcessButtonParams(Class, Obj, ...)
+            local Props = select(1, ...)
+            if type(Props) == 'table' then
+                Obj.Text = ForceLowerCase(Props.Text)
+                Obj.Func = Props.Func
+                Obj.DoubleClick = Props.DoubleClick
+                Obj.Tooltip = Props.Tooltip
+            else
+                Obj.Text = ForceLowerCase(select(1, ...))
+                Obj.Func = select(2, ...)
+            end
+
+            assert(type(Obj.Func) == 'function', 'AddButton: `Func` callback is missing.');
+        end
+
+        ProcessButtonParams('Button', Button, ...)
+
+        local Groupbox = self;
+        local Container = Groupbox.Container;
+
+        local function CreateBaseButton(Button)
+            local Outer = Library:Create('Frame', {
+                BackgroundColor3 = Color3.new(0, 0, 0);
+                BorderColor3 = Color3.new(0, 0, 0);
+                Size = UDim2.new(1, -4, 0, 20);
+                ZIndex = 5;
+            });
+            local Inner = Library:Create('Frame', {
+                BackgroundColor3 = Library.MainColor;
+                BorderColor3 = Library.OutlineColor;
+                BorderMode = Enum.BorderMode.Inset;
+                Size = UDim2.new(1, 0, 1, 0);
+                ZIndex = 6;
+                Parent = Outer;
+            });
+            local Label = Library:CreateLabel({
+                Size = UDim2.new(1, 0, 1, 0);
+                TextSize = Library.FontSize;
+                Text = Button.Text;
+                ZIndex = 6;
+                Parent = Inner;
+            });
+
+            Library:Create('UIGradient', {
+                Color = ColorSequence.new({
+                    ColorSequenceKeypoint.new(0, Color3.new(1, 1, 1)),
+                    ColorSequenceKeypoint.new(1, Color3.fromRGB(212, 212, 212))
+                });
+                Rotation = 90;
+                Parent = Inner;
+            });
+            Library:AddToRegistry(Outer, {
+                BorderColor3 = 'Black';
+            });
+            Library:AddToRegistry(Inner, {
+                BackgroundColor3 = 'MainColor';
+                BorderColor3 = 'OutlineColor';
+            });
+            Library:OnHighlight(Outer, Outer,
+                { BorderColor3 = 'AccentColor' },
+                { BorderColor3 = 'Black' }
+            );
+            return Outer, Inner, Label
+        end
+
+        local function InitEvents(Button)
+            local function WaitForEvent(event, timeout, validator)
+                local bindable = Instance.new('BindableEvent')
+                local connection = event:Once(function(...)
+
+                    if type(validator) == 'function' and validator(...) then
+                        bindable:Fire(true)
+                    else
+                        bindable:Fire(false)
+                    end
+                end)
+                task.delay(timeout, function()
+                    connection:disconnect()
+                    bindable:Fire(false)
+                end)
+                return bindable.Event:Wait()
+            end
+
+            local function ValidateClick(Input)
+                if Library:MouseIsOverOpenedFrame() then
+                    return false
+                end
+
+                if Input.UserInputType ~= Enum.UserInputType.MouseButton1 and Input.UserInputType ~= Enum.UserInputType.Touch then
+                    return false
+                end
+
+                return true
+            end
+
+            Button.Outer.InputBegan:Connect(function(Input)
+                if not ValidateClick(Input) then return end
+ 
+                if Button.Locked then return end
+
+                if Button.DoubleClick then
+                    Library:RemoveFromRegistry(Button.Label)
+
+                    Button.Label.TextColor3 = Color3.fromRGB(240, 70, 70)
+                    Button.Label.Text = ForceLowerCase('Are you sure?')
+                    Button.Locked = true
+
+                    local clicked = WaitForEvent(Button.Outer.InputBegan, 0.5, ValidateClick)
+
+                    Library:RemoveFromRegistry(Button.Label)
+                    Library:AddToRegistry(Button.Label, { TextColor3 = 'FontColor' })
+
+                    Button.Label.TextColor3 = Library.FontColor
+                    Button.Label.Text = ForceLowerCase(Button.Text)
+                    task.defer(rawset, Button, 'Locked', false)
+
+                    if clicked then
+                        Library:SafeCallback(Button.Func)
+                    end
+
+                    return
+                end
+
+                Library:SafeCallback(Button.Func);
+            end)
+        end
+
+        Button.Outer, Button.Inner, Button.Label = CreateBaseButton(Button)
+        Button.Outer.Parent = Container
+        Button.Instance = Button.Outer;
+
+        InitEvents(Button)
+
+        function Button:AddTooltip(tooltip)
+            if type(tooltip) == 'string' then
+                Library:AddToolTip(tooltip, self.Outer)
+            end
+            return self
+        end
+
+        function Button:AddButton(...)
+            local SubButton = {}
+
+            ProcessButtonParams('SubButton', SubButton, ...)
+
+            self.Outer.Size = UDim2.new(0.5, -2, 0, 20)
+
+            SubButton.Outer, SubButton.Inner, SubButton.Label = CreateBaseButton(SubButton)
+
+            SubButton.Outer.Position = UDim2.new(1, 3, 0, 0)
+            SubButton.Outer.Size = UDim2.fromOffset(self.Outer.AbsoluteSize.X - 2, self.Outer.AbsoluteSize.Y)
+            SubButton.Outer.Parent = self.Outer
+            SubButton.Instance = SubButton.Outer;
+
+            function SubButton:AddTooltip(tooltip)
+                if type(tooltip) == 'string' then
+                    Library:AddToolTip(tooltip, self.Outer)
+                 end
+                return SubButton
+            end
+
+            if type(SubButton.Tooltip) == 'string' then
+                SubButton:AddTooltip(SubButton.Tooltip)
+            end
+
+            InitEvents(SubButton)
+            return SubButton
+        end
+
+        if type(Button.Tooltip) == 'string' then
+            Button:AddTooltip(Button.Tooltip)
+        end
+
+        Groupbox:AddBlank(5);
+        Groupbox:Resize();
+
+        return Button;
+    end;
+
+    function Funcs:AddDivider()
+        local Groupbox = self;
+        local Container = self.Container
+
+        local Divider = {
+            Type = 'Divider',
+        }
+
+        Groupbox:AddBlank(2);
+        local DividerOuter = Library:Create('Frame', {
+            BackgroundColor3 = Color3.new(0, 0, 0);
+            BorderColor3 = Color3.new(0, 0, 0);
+            Size = UDim2.new(1, -4, 0, 5);
+            ZIndex = 5;
+            Parent = Container;
+        });
+        local DividerInner = Library:Create('Frame', {
+            BackgroundColor3 = Library.MainColor;
+            BorderColor3 = Library.OutlineColor;
+            BorderMode = Enum.BorderMode.Inset;
+            Size = UDim2.new(1, 0, 1, 0);
+            ZIndex = 6;
+            Parent = DividerOuter;
+        });
+        Library:AddToRegistry(DividerOuter, {
+            BorderColor3 = 'Black';
+        });
+        Library:AddToRegistry(DividerInner, {
+            BackgroundColor3 = 'MainColor';
+            BorderColor3 = 'OutlineColor';
+        });
+        Groupbox:AddBlank(9);
+        Groupbox:Resize();
+    end
+
+    function Funcs:AddColorPicker(Idx, Info)
+        Info = Info or {};
+        local Text = Info.Text or Info.Title or Idx;
+        local Label = self:AddLabel(Text);
+        return Label:AddColorPicker(Idx, Info);
+    end;
+
+    function Funcs:AddInput(Idx, Info)
+        assert(Info.Text, 'AddInput: Missing `Text` string.')
+
+        local Textbox = {
+            Value = Info.Default or '';
+            Numeric = Info.Numeric or false;
+            Finished = Info.Finished or false;
+            Type = 'Input';
+            Callback = Info.Callback or function(Value) end;
+        };
+        local Groupbox = self;
+        local Container = Groupbox.Container;
+
+        local InputLabel = Library:CreateLabel({
+            Size = UDim2.new(1, 0, 0, 15);
+            TextSize = Library.FontSize;
+            Text = Info.Text;
+            TextXAlignment = Enum.TextXAlignment.Left;
+            ZIndex = 5;
+            Parent = Container;
+        });
+
+        Groupbox:AddBlank(1);
+
+        local TextBoxOuter = Library:Create('Frame', {
+            BackgroundColor3 = Color3.new(0, 0, 0);
+            BorderColor3 = Color3.new(0, 0, 0);
+            Size = UDim2.new(1, -4, 0, 20);
+            ZIndex = 5;
+            Parent = Container;
+        });
+        local TextBoxInner = Library:Create('Frame', {
+            BackgroundColor3 = Library.MainColor;
+            BorderColor3 = Library.OutlineColor;
+            BorderMode = Enum.BorderMode.Inset;
+            Size = UDim2.new(1, 0, 1, 0);
+            ZIndex = 6;
+            Parent = TextBoxOuter;
+        });
+        Library:AddToRegistry(TextBoxInner, {
+            BackgroundColor3 = 'MainColor';
+            BorderColor3 = 'OutlineColor';
+        });
+        Library:OnHighlight(TextBoxOuter, TextBoxOuter,
+            { BorderColor3 = 'AccentColor' },
+            { BorderColor3 = 'Black' }
+        );
+        if type(Info.Tooltip) == 'string' then
+            Library:AddToolTip(Info.Tooltip, TextBoxOuter)
+        end
+
+        Library:Create('UIGradient', {
+            Color = ColorSequence.new({
+                ColorSequenceKeypoint.new(0, Color3.new(1, 1, 1)),
+                ColorSequenceKeypoint.new(1, Color3.fromRGB(212, 212, 212))
+            });
+            Rotation = 90;
+            Parent = TextBoxInner;
+        });
+        local Container = Library:Create('Frame', {
+            BackgroundTransparency = 1;
+            ClipsDescendants = true;
+
+            Position = UDim2.new(0, 5, 0, 0);
+            Size = UDim2.new(1, -5, 1, 0);
+
+            ZIndex = 7;
+            Parent = TextBoxInner;
+        })
+
+        local Box = Library:Create('TextBox', {
+            BackgroundTransparency = 1;
+
+            Position = UDim2.fromOffset(0, 0),
+            Size = UDim2.fromScale(5, 1),
+
+            Font = Library.Font;
+            PlaceholderColor3 = Color3.fromRGB(190, 190, 190);
+            PlaceholderText = Info.Placeholder or '';
+
+            Text = Info.Default or '';
+            TextColor3 = Library.FontColor;
+            TextSize = Library.FontSize;
+            TextStrokeTransparency = 0;
+            TextXAlignment = Enum.TextXAlignment.Left;
+
+            ZIndex = 7;
+            Parent = Container;
+        });
+
+        Library:ApplyTextStroke(Box);
+        function Textbox:SetValue(Text)
+            if Info.MaxLength and #Text > Info.MaxLength then
+                Text = Text:sub(1, Info.MaxLength);
+            end;
+
+            if Textbox.Numeric then
+                if (not tonumber(Text)) and Text:len() > 0 then
+                    Text = Textbox.Value
+                end
+            end
+
+            Textbox.Value = Text;
+            Box.Text = ForceLowerCase(Text);
+
+            Library:SafeCallback(Textbox.Callback, Textbox.Value);
+            Library:SafeCallback(Textbox.Changed, Textbox.Value);
+        end;
+
+        if Textbox.Finished then
+            Box.FocusLost:Connect(function(enter)
+                if not enter then return end
+
+                Textbox:SetValue(Box.Text);
+                Library:AttemptSave();
+            end)
+        else
+            Box:GetPropertyChangedSignal('Text'):Connect(function()
+                Textbox:SetValue(Box.Text);
+                Library:AttemptSave();
+            end);
+        end
+
+        local function Update()
+            local PADDING = 2
+            local reveal = Container.AbsoluteSize.X
+
+            if not Box:IsFocused() or Box.TextBounds.X <= reveal - 2 * PADDING then
+                Box.Position = UDim2.new(0, PADDING, 0, 0)
+            else
+                local cursor = Box.CursorPosition
+                if cursor ~= -1 then
+                    local subtext = string.sub(Box.Text, 1, cursor-1)
+                    local width = TextService:GetTextSize(subtext, Box.TextSize, Box.Font, Vector2.new(math.huge, math.huge)).X
+
+                    local currentCursorPos = Box.Position.X.Offset + width
+
+                    if currentCursorPos < PADDING then
+                        Box.Position = UDim2.fromOffset(PADDING-width, 0)
+                    elseif currentCursorPos > reveal - PADDING - 1 then
+                        Box.Position = UDim2.fromOffset(reveal-width-PADDING-1, 0)
+                    end
+                end
+            end
+        end
+
+        task.spawn(Update)
+
+        Box:GetPropertyChangedSignal('Text'):Connect(Update)
+        Box:GetPropertyChangedSignal('CursorPosition'):Connect(Update)
+        Box.FocusLost:Connect(Update)
+        Box.Focused:Connect(Update)
+
+        Library:AddToRegistry(Box, {
+            TextColor3 = 'FontColor';
+        });
+
+        function Textbox:OnChanged(Func)
+            Textbox.Changed = Func;
+            Func(Textbox.Value);
+        end;
+
+        Groupbox:AddBlank(5);
+        Groupbox:Resize();
+
+        Textbox.Instance = TextBoxOuter;
+        Options[Idx] = Textbox;
+
+        return Textbox;
+    end;
+
+    function Funcs:AddToggle(Idx, Info)
+        assert(Info.Text, 'AddInput: Missing `Text` string.')
+
+        local Toggle = {
+            Value = Info.Default or false;
+            Type = 'Toggle';
+
+            Callback = Info.Callback or function(Value) end;
+            Addons = {},
+            Risky = Info.Risky,
+        };
+        local Groupbox = self;
+        local Container = Groupbox.Container;
+
+        local ToggleOuter = Library:Create('Frame', {
+            BackgroundColor3 = Color3.new(0, 0, 0);
+            BorderColor3 = Color3.new(0, 0, 0);
+            Size = UDim2.new(0, 13, 0, 13);
+            ZIndex = 5;
+            Parent = Container;
+        });
+        Library:AddToRegistry(ToggleOuter, {
+            BorderColor3 = 'Black';
+        });
+        local ToggleInner = Library:Create('Frame', {
+            BackgroundColor3 = Library.MainColor;
+            BorderColor3 = Library.OutlineColor;
+            BorderMode = Enum.BorderMode.Inset;
+            Size = UDim2.new(1, 0, 1, 0);
+            ZIndex = 6;
+            Parent = ToggleOuter;
+        });
+        Library:AddToRegistry(ToggleInner, {
+            BackgroundColor3 = 'MainColor';
+            BorderColor3 = 'OutlineColor';
+        });
+        local ToggleLabel = Library:CreateLabel({
+            Size = UDim2.new(0, 216, 1, 0);
+            Position = UDim2.new(1, 6, 0, 0);
+            TextSize = Library.FontSize;
+            Text = Info.Text;
+            TextXAlignment = Enum.TextXAlignment.Left;
+            ZIndex = 6;
+            Parent = ToggleInner;
+        });
+        Library:Create('UIListLayout', {
+            Padding = UDim.new(0, 4);
+            FillDirection = Enum.FillDirection.Horizontal;
+            HorizontalAlignment = Enum.HorizontalAlignment.Right;
+            SortOrder = Enum.SortOrder.LayoutOrder;
+            Parent = ToggleLabel;
+        });
+        local ToggleRegion = Library:Create('Frame', {
+            BackgroundTransparency = 1;
+            Size = UDim2.new(0, 170, 1, 0);
+            ZIndex = 8;
+            Parent = ToggleOuter;
+        });
+        Library:OnHighlight(ToggleRegion, ToggleOuter,
+            { BorderColor3 = 'AccentColor' },
+            { BorderColor3 = 'Black' }
+        );
+        function Toggle:UpdateColors()
+            Toggle:Display();
+        end;
+        if type(Info.Tooltip) == 'string' then
+            Library:AddToolTip(Info.Tooltip, ToggleRegion)
+        end
+
+        function Toggle:Display()
+            ToggleInner.BackgroundColor3 = Toggle.Value and Library.AccentColor or Library.MainColor;
+            ToggleInner.BorderColor3 = Toggle.Value and Library.AccentColorDark or Library.OutlineColor;
+
+            Library.RegistryMap[ToggleInner].Properties.BackgroundColor3 = Toggle.Value and 'AccentColor' or 'MainColor';
+            Library.RegistryMap[ToggleInner].Properties.BorderColor3 = Toggle.Value and 'AccentColorDark' or 'OutlineColor';
+        end;
+
+        function Toggle:OnChanged(Func)
+            Toggle.Changed = Func;
+            Func(Toggle.Value);
+        end;
+
+        function Toggle:SetValue(Bool)
+            Bool = (not not Bool);
+            Toggle.Value = Bool;
+            Toggle:Display();
+
+            for _, Addon in next, Toggle.Addons do
+                if Addon.Type == 'KeyPicker' and Addon.SyncToggleState then
+                    Addon.Toggled = Bool
+                    Addon:Update()
+                end
+            end
+
+            Library:SafeCallback(Toggle.Callback, Toggle.Value);
+            Library:SafeCallback(Toggle.Changed, Toggle.Value);
+            Library:UpdateDependencyBoxes();
+        end;
+        ToggleRegion.InputBegan:Connect(function(Input)
+            if (Input.UserInputType == Enum.UserInputType.MouseButton1 or Input.UserInputType == Enum.UserInputType.Touch) and not Library:MouseIsOverOpenedFrame() then
+                Toggle:SetValue(not Toggle.Value)
+                Library:AttemptSave();
+            end;
+        end);
+        if Toggle.Risky then
+            Library:RemoveFromRegistry(ToggleLabel)
+            ToggleLabel.TextColor3 = Library.RiskColor
+            Library:AddToRegistry(ToggleLabel, { TextColor3 = 'RiskColor' })
+        end
+
+        Toggle:Display();
+        Groupbox:AddBlank(Info.BlankSize or 5 + 2);
+        Groupbox:Resize();
+
+        Toggle.TextLabel = ToggleLabel;
+        Toggle.Container = Container;
+        Toggle.Instance = ToggleOuter;
+        setmetatable(Toggle, BaseAddons);
+
+        Toggles[Idx] = Toggle;
+
+        Library:UpdateDependencyBoxes();
+
+        return Toggle;
+    end;
+
+    function Funcs:AddSlider(Idx, Info)
+        assert(Info.Default, 'AddSlider: Missing default value.');
+        assert(Info.Text, 'AddSlider: Missing slider text.');
+        assert(Info.Min, 'AddSlider: Missing minimum value.');
+        assert(Info.Max, 'AddSlider: Missing maximum value.');
+        assert(Info.Rounding, 'AddSlider: Missing rounding value.');
+        local Slider = {
+            Value = Info.Default;
+            Min = Info.Min;
+            Max = Info.Max;
+            Rounding = Info.Rounding;
+            MaxSize = 232;
+            Type = 'Slider';
+            Callback = Info.Callback or function(Value) end;
+        };
+
+        local Groupbox = self;
+        local Container = Groupbox.Container;
+        local SliderLabel;
+        local TopBlank;
+        if not Info.Compact then
+            SliderLabel = Library:CreateLabel({
+                Size = UDim2.new(1, -4, 0, 14);
+                TextSize = Library.FontSize;
+                Text = Info.Text;
+                TextXAlignment = Enum.TextXAlignment.Left;
+                TextYAlignment = Enum.TextYAlignment.Center;
+                ZIndex = 5;
+                Parent = Container;
+            });
+            TopBlank = Groupbox:AddBlank(2);
+        end
+
+        local SliderOuter = Library:Create('Frame', {
+            BackgroundColor3 = Color3.new(0, 0, 0);
+            BorderColor3 = Color3.new(0, 0, 0);
+            Size = UDim2.new(1, -4, 0, 15);
+            ZIndex = 5;
+            Parent = Container;
+        });
+        Library:AddToRegistry(SliderOuter, {
+            BorderColor3 = 'Black';
+        });
+        local SliderInner = Library:Create('Frame', {
+            BackgroundColor3 = Library.MainColor;
+            BorderColor3 = Library.OutlineColor;
+            BorderMode = Enum.BorderMode.Inset;
+            ClipsDescendants = true;
+            Size = UDim2.new(1, 0, 1, 0);
+            ZIndex = 6;
+            Parent = SliderOuter;
+        });
+        Library:AddToRegistry(SliderInner, {
+            BackgroundColor3 = 'MainColor';
+            BorderColor3 = 'OutlineColor';
+        });
+        local Fill = Library:Create('Frame', {
+            BackgroundColor3 = Library.AccentColor;
+            BorderColor3 = Library.AccentColorDark;
+            BorderSizePixel = 0;
+            Size = UDim2.new(0, 0, 1, 0);
+            ZIndex = 7;
+            Parent = SliderInner;
+        });
+        Library:AddToRegistry(Fill, {
+            BackgroundColor3 = 'AccentColor';
+            BorderColor3 = 'AccentColorDark';
+        });
+        local HideBorderRight = Library:Create('Frame', {
+            BackgroundColor3 = Library.AccentColor;
+            BorderSizePixel = 0;
+            Position = UDim2.new(1, 0, 0, 0);
+            Size = UDim2.new(0, 1, 1, 0);
+            ZIndex = 8;
+            Parent = Fill;
+        });
+
+        Library:AddToRegistry(HideBorderRight, {
+            BackgroundColor3 = 'AccentColor';
+        });
+        local DisplayLabel = Library:CreateLabel({
+            Size = UDim2.new(1, 0, 1, 0);
+            TextSize = Library.FontSize;
+            Text = 'Infinite';
+            ZIndex = 9;
+            Parent = SliderInner;
+        });
+        Library:OnHighlight(SliderOuter, SliderOuter,
+            { BorderColor3 = 'AccentColor' },
+            { BorderColor3 = 'Black' }
+        );
+        if type(Info.Tooltip) == 'string' then
+            Library:AddToolTip(Info.Tooltip, SliderOuter)
+        end
+
+        function Slider:UpdateColors()
+            Fill.BackgroundColor3 = Library.AccentColor;
+            Fill.BorderColor3 = Library.AccentColorDark;
+        end;
+
+        function Slider:Display()
+            local Suffix = Info.Suffix or '';
+            if Info.Compact then
+                DisplayLabel.Text = ForceLowerCase(Info.Text .. ': ' .. Slider.Value .. Suffix)
+            elseif Info.HideMax then
+                DisplayLabel.Text = ForceLowerCase(string.format('%s', Slider.Value .. Suffix))
+            else
+                DisplayLabel.Text = ForceLowerCase(string.format('%s/%s', Slider.Value .. Suffix, Slider.Max .. Suffix));
+            end
+
+            local Width = SliderInner.AbsoluteSize.X;
+            if Width > 0 then
+                Slider.MaxSize = Width;
+            end;
+
+            local ratio = 0;
+            if Slider.Max > Slider.Min then
+                ratio = math.clamp((Slider.Value - Slider.Min) / (Slider.Max - Slider.Min), 0, 1);
+            end;
+
+            Fill.Size = UDim2.new(ratio, 0, 1, 0);
+
+            if HideBorderRight then
+                HideBorderRight.Visible = not (ratio >= 1 or ratio <= 0);
+            end;
+        end;
+        SliderInner:GetPropertyChangedSignal('AbsoluteSize'):Connect(function()
+            if SliderInner.AbsoluteSize.X > 0 then
+                Slider.MaxSize = SliderInner.AbsoluteSize.X;
+            end;
+            Slider:Display();
+        end);
+        function Slider:OnChanged(Func)
+            Slider.Changed = Func;
+            Func(Slider.Value);
+        end;
+        local function Round(Value)
+            if Slider.Rounding == 0 then
+                return math.floor(Value);
+            end;
+
+            return tonumber(string.format('%.' .. Slider.Rounding .. 'f', Value))
+        end;
+        function Slider:GetValueFromXOffset(X)
+            local width = SliderInner.AbsoluteSize.X;
+            if width <= 0 then width = Slider.MaxSize or 100; end;
+            local ratio = math.clamp(X / width, 0, 1);
+            return Round(Slider.Min + (Slider.Max - Slider.Min) * ratio);
+        end;
+        function Slider:SetValue(Str)
+            local Num = tonumber(Str);
+            if (not Num) then
+                return;
+            end;
+
+            Num = math.clamp(Num, Slider.Min, Slider.Max);
+
+            Slider.Value = Num;
+            Slider:Display();
+
+            Library:SafeCallback(Slider.Callback, Slider.Value);
+            Library:SafeCallback(Slider.Changed, Slider.Value);
+        end;
+        function Slider:SetVisible(Visible)
+            SliderOuter.Visible = Visible;
+            if SliderLabel then
+                SliderLabel.Visible = Visible;
+            end;
+            if TopBlank then
+                TopBlank.Visible = Visible;
+            end;
+            if BottomBlank then
+                BottomBlank.Visible = Visible;
+            end;
+            Groupbox:Resize();
+        end;
+        SliderInner.InputBegan:Connect(function(Input)
+            if (Input.UserInputType == Enum.UserInputType.MouseButton1 or Input.UserInputType == Enum.UserInputType.Touch) and not Library:MouseIsOverOpenedFrame() then
+                local function UpdateSlider(PosX)
+                    local width = SliderInner.AbsoluteSize.X;
+                    if width <= 0 then
+                        width = SliderOuter.AbsoluteSize.X;
+                    end;
+                    if width <= 0 then
+                        width = Slider.MaxSize or 100;
+                    else
+                        Slider.MaxSize = width;
+                    end;
+
+                    local startX = SliderInner.AbsolutePosition.X;
+                    local Diff = PosX - startX;
+                    local ratio = math.clamp(Diff / width, 0, 1);
+
+                    local nValue = Round(Slider.Min + (Slider.Max - Slider.Min) * ratio);
+                    local OldValue = Slider.Value;
+
+                    Slider.Value = nValue;
+                    Slider:Display();
+
+                    if nValue ~= OldValue then
+                        Library:SafeCallback(Slider.Callback, Slider.Value);
+                        Library:SafeCallback(Slider.Changed, Slider.Value);
+                    end;
+                end;
+
+                UpdateSlider(Input.Position.X)
+
+                local ChangedConn = InputService.InputChanged:Connect(function(Change)
+                    if Change.UserInputType == Enum.UserInputType.MouseMovement or Change.UserInputType == Enum.UserInputType.Touch or Change == Input then
+                        UpdateSlider(Change.Position.X)
+                    end
+                end)
+
+                local EndedConn
+                EndedConn = InputService.InputEnded:Connect(function(EndInput)
+                    if EndInput == Input or EndInput.UserInputType == Enum.UserInputType.Touch then
+                        ChangedConn:Disconnect()
+                        EndedConn:Disconnect()
+                        Library:AttemptSave()
+                    end
+                end)
+            end;
+        end);
+
+        Slider:Display();
+        local BottomBlank = Groupbox:AddBlank(Info.BlankSize or 6);
+        Groupbox:Resize();
+
+        Slider.Instance = SliderOuter;
+        Slider.SliderOuter = SliderOuter;
+        Slider.Label = SliderLabel;
+        Slider.LabelInstance = SliderLabel;
+        Slider.TextLabel = SliderLabel;
+        Slider.TopBlank = TopBlank;
+        Slider.BottomBlank = BottomBlank;
+        Slider.BlankInstance = BottomBlank;
+        Options[Idx] = Slider;
+
+        return Slider;
+    end;
+    function Funcs:AddDropdown(Idx, Info)
+        if Info.SpecialType == 'Player' then
+            Info.Values = GetPlayersString();
+            Info.AllowNull = true;
+        elseif Info.SpecialType == 'Team' then
+            Info.Values = GetTeamsString();
+            Info.AllowNull = true;
+        end;
+
+        assert(Info.Values, 'AddDropdown: Missing dropdown value list.');
+        assert(Info.AllowNull or Info.Default, 'AddDropdown: Missing default value. Pass `AllowNull` as true if this was intentional.')
+
+        if (not Info.Text) then
+            Info.Compact = true;
+        end;
+
+        local Dropdown = {
+            Values = Info.Values;
+            Value = Info.Multi and {};
+            Multi = Info.Multi;
+            Type = 'Dropdown';
+            SpecialType = Info.SpecialType;
+            Callback = Info.Callback or function(Value) end;
+        };
+
+        local Groupbox = self;
+        local Container = Groupbox.Container;
+
+        local RelativeOffset = 0;
+        if not Info.Compact then
+            local DropdownLabel = Library:CreateLabel({
+                Size = UDim2.new(1, 0, 0, 10);
+                TextSize = Library.FontSize;
+                Text = Info.Text;
+                TextXAlignment = Enum.TextXAlignment.Left;
+                TextYAlignment = Enum.TextYAlignment.Bottom;
+                ZIndex = 5;
+                Parent = Container;
+            });
+            Groupbox:AddBlank(3);
+        end
+
+        for _, Element in next, Container:GetChildren() do
+            if not Element:IsA('UIListLayout') then
+                RelativeOffset = RelativeOffset + Element.Size.Y.Offset;
+            end;
+        end;
+
+        local DropdownOuter = Library:Create('Frame', {
+            BackgroundColor3 = Color3.new(0, 0, 0);
+            BorderColor3 = Color3.new(0, 0, 0);
+            Size = UDim2.new(1, -4, 0, 20);
+            ZIndex = 5;
+            Parent = Container;
+        });
+        Library:AddToRegistry(DropdownOuter, {
+            BorderColor3 = 'Black';
+        });
+        local DropdownInner = Library:Create('Frame', {
+            BackgroundColor3 = Library.MainColor;
+            BorderColor3 = Library.OutlineColor;
+            BorderMode = Enum.BorderMode.Inset;
+            Size = UDim2.new(1, 0, 1, 0);
+            ZIndex = 6;
+            Parent = DropdownOuter;
+        });
+        Library:AddToRegistry(DropdownInner, {
+            BackgroundColor3 = 'MainColor';
+            BorderColor3 = 'OutlineColor';
+        });
+        Library:Create('UIGradient', {
+            Color = ColorSequence.new({
+                ColorSequenceKeypoint.new(0, Color3.new(1, 1, 1)),
+                ColorSequenceKeypoint.new(1, Color3.fromRGB(212, 212, 212))
+            });
+            Rotation = 90;
+            Parent = DropdownInner;
+        });
+
+        local DropdownArrow = Library:Create('ImageLabel', {
+            AnchorPoint = Vector2.new(0, 0.5);
+            BackgroundTransparency = 1;
+            Position = UDim2.new(1, -16, 0.5, 0);
+            Size = UDim2.new(0, 12, 0, 12);
+            Image = 'http://www.roblox.com/asset/?id=6282522798';
+            ZIndex = 8;
+            Parent = DropdownInner;
+        });
+        local ItemList = Library:CreateLabel({
+            Position = UDim2.new(0, 5, 0, 0);
+            Size = UDim2.new(1, -5, 1, 0);
+            TextSize = Library.FontSize;
+            Text = '--';
+            TextXAlignment = Enum.TextXAlignment.Left;
+            TextWrapped = true;
+            ZIndex = 7;
+            Parent = DropdownInner;
+        });
+        Library:OnHighlight(DropdownOuter, DropdownOuter,
+            { BorderColor3 = 'AccentColor' },
+            { BorderColor3 = 'Black' }
+        );
+        if type(Info.Tooltip) == 'string' then
+            Library:AddToolTip(Info.Tooltip, DropdownOuter)
+        end
+
+        local MAX_DROPDOWN_ITEMS = 8;
+        local ListOuter = Library:Create('Frame', {
+            BackgroundColor3 = Color3.new(0, 0, 0);
+            BorderColor3 = Color3.new(0, 0, 0);
+            AnchorPoint = Vector2.new(0, 0);
+            ZIndex = 20;
+            Visible = false;
+            Parent = ScreenGui;
+        });
+        local current_list_y = MAX_DROPDOWN_ITEMS * 20 + 2;
+        local function RecalculateListPosition()
+            local dropAbsPos  = DropdownOuter.AbsolutePosition;
+            local dropAbsSize = DropdownOuter.AbsoluteSize;
+            local height = (dropAbsSize.Y > 0 and dropAbsSize.Y) or 20;
+            local inset = Library:GetGuiInset();
+            ListOuter.Position = UDim2.fromOffset(dropAbsPos.X + inset.X, dropAbsPos.Y + inset.Y + height + 1);
+        end;
+
+        local function RecalculateListSize(YSize)
+            if YSize then current_list_y = YSize end
+            ListOuter.Size = UDim2.fromOffset(DropdownOuter.AbsoluteSize.X, current_list_y);
+            RecalculateListPosition();
+        end;
+        RecalculateListPosition();
+        RecalculateListSize();
+
+        DropdownOuter:GetPropertyChangedSignal('AbsolutePosition'):Connect(RecalculateListPosition);
+        DropdownOuter:GetPropertyChangedSignal('AbsoluteSize'):Connect(function()
+            RecalculateListPosition();
+            RecalculateListSize();
+        end);
+
+        local ListInner = Library:Create('Frame', {
+            BackgroundColor3 = Library.MainColor;
+            BorderColor3 = Library.OutlineColor;
+            BorderMode = Enum.BorderMode.Inset;
+            BorderSizePixel = 0;
+            Size = UDim2.new(1, 0, 1, 0);
+            ZIndex = 21;
+            Parent = ListOuter;
+        });
+        Library:AddToRegistry(ListInner, {
+            BackgroundColor3 = 'MainColor';
+            BorderColor3 = 'OutlineColor';
+        });
+        local Scrolling = Library:Create('ScrollingFrame', {
+            BackgroundTransparency = 1;
+            BorderSizePixel = 0;
+            CanvasSize = UDim2.new(0, 0, 0, 0);
+            Size = UDim2.new(1, 0, 1, 0);
+            ZIndex = 21;
+            Parent = ListInner;
+
+            TopImage = 'rbxasset://textures/ui/Scroll/scroll-middle.png',
+            BottomImage = 'rbxasset://textures/ui/Scroll/scroll-middle.png',
+
+            ScrollBarThickness = 3,
+            ScrollBarImageColor3 = Library.AccentColor,
+        });
+        Library:AddToRegistry(Scrolling, {
+            ScrollBarImageColor3 = 'AccentColor'
+        })
+
+        Library:Create('UIListLayout', {
+            Padding = UDim.new(0, 0);
+            FillDirection = Enum.FillDirection.Vertical;
+            SortOrder = Enum.SortOrder.LayoutOrder;
+            Parent = Scrolling;
+        });
+        function Dropdown:Display()
+            local Values = Dropdown.Values;
+            local Str = '';
+
+            if Info.Multi then
+                for Idx, Value in next, Values do
+                    if Dropdown.Value[Value] then
+                        Str = Str .. Value .. ', ';
+                    end;
+                end;
+
+                Str = Str:sub(1, #Str - 2);
+            else
+                Str = Dropdown.Value or '';
+            end;
+
+            ItemList.Text = ForceLowerCase(Str == '' and '--' or Str);
+        end;
+        function Dropdown:GetActiveValues()
+            if Info.Multi then
+                local T = {};
+                for Value, Bool in next, Dropdown.Value do
+                    table.insert(T, Value);
+                end;
+
+                return T;
+            else
+                return Dropdown.Value and 1 or 0;
+            end;
+        end;
+
+        function Dropdown:BuildDropdownList()
+            local Values = Dropdown.Values;
+            local Buttons = {};
+
+            for _, Element in next, Scrolling:GetChildren() do
+                if not Element:IsA('UIListLayout') then
+                    Element:Destroy();
+                end;
+            end;
+
+            local Count = 0;
+
+            for Idx, Value in next, Values do
+                local Table = {};
+                Count = Count + 1;
+
+                local Button = Library:Create('Frame', {
+                    BackgroundColor3 = Library.MainColor;
+                    BorderColor3 = Library.OutlineColor;
+                    BorderMode = Enum.BorderMode.Middle;
+                    Size = UDim2.new(1, -1, 0, 20);
+                    ZIndex = 23;
+                    Active = true,
+                    Parent = Scrolling;
+                });
+                Library:AddToRegistry(Button, {
+                    BackgroundColor3 = 'MainColor';
+                    BorderColor3 = 'OutlineColor';
+                });
+                local ButtonLabel = Library:CreateLabel({
+                    Active = false;
+                    Size = UDim2.new(1, -6, 1, 0);
+                    Position = UDim2.new(0, 6, 0, 0);
+                    TextSize = Library.FontSize;
+                    Text = Value;
+                    TextXAlignment = Enum.TextXAlignment.Left;
+                    ZIndex = 25;
+                    Parent = Button;
+                });
+
+                Library:OnHighlight(Button, Button,
+                    { BorderColor3 = 'AccentColor', ZIndex = 24 },
+                    { BorderColor3 = 'OutlineColor', ZIndex = 23 }
+                );
+                local Selected;
+
+                if Info.Multi then
+                    Selected = Dropdown.Value[Value];
+                else
+                    Selected = Dropdown.Value == Value;
+                end;
+
+                function Table:UpdateButton()
+                    if Info.Multi then
+                        Selected = Dropdown.Value[Value];
+                    else
+                        Selected = Dropdown.Value == Value;
+                    end;
+
+                    ButtonLabel.TextColor3 = Selected and Library.AccentColor or Library.FontColor;
+                    Library.RegistryMap[ButtonLabel].Properties.TextColor3 = Selected and 'AccentColor' or 'FontColor';
+                end;
+                ButtonLabel.InputBegan:Connect(function(Input)
+                    if (Input.UserInputType == Enum.UserInputType.MouseButton1 or Input.UserInputType == Enum.UserInputType.Touch) then
+                        local Try = not Selected;
+
+                        if Dropdown:GetActiveValues() == 1 and (not Try) and (not Info.AllowNull) then
+                        else
+                            if Info.Multi then
+                                Selected = Try;
+
+                                if Selected then
+                                    Dropdown.Value[Value] = true;
+                                else
+                                    Dropdown.Value[Value] = nil;
+                                end;
+                            else
+                                Selected = Try;
+
+                                if Selected then
+                                    Dropdown.Value = Value;
+                                else
+                                    Dropdown.Value = nil;
+                                end;
+
+                                for _, OtherButton in next, Buttons do
+                                    OtherButton:UpdateButton();
+                                end;
+                            end;
+
+                            Table:UpdateButton();
+                            Dropdown:Display();
+
+                            Library:SafeCallback(Dropdown.Callback, Dropdown.Value);
+                            Library:SafeCallback(Dropdown.Changed, Dropdown.Value);
+
+                            Library:AttemptSave();
+                        end;
+                    end;
+                end);
+
+                Table:UpdateButton();
+                Dropdown:Display();
+
+                Buttons[Button] = Table;
+            end;
+            Scrolling.CanvasSize = UDim2.fromOffset(0, (Count * 20) + 1);
+
+            local Y = math.clamp(Count * 20, 0, MAX_DROPDOWN_ITEMS * 20) + 1;
+            RecalculateListSize(Y);
+        end;
+
+        function Dropdown:SetValues(NewValues)
+            if NewValues then
+                Dropdown.Values = NewValues;
+            end;
+
+            Dropdown:BuildDropdownList();
+        end;
+
+        function Dropdown:OpenDropdown()
+            RecalculateListPosition();
+            RecalculateListSize();
+            ListOuter.Visible = true;
+            Library.OpenedFrames[ListOuter] = true;
+            DropdownArrow.Rotation = 180;
+        end;
+
+        function Dropdown:CloseDropdown()
+            ListOuter.Visible = false;
+            Library.OpenedFrames[ListOuter] = nil;
+            DropdownArrow.Rotation = 0;
+        end;
+
+        function Dropdown:OnChanged(Func)
+            Dropdown.Changed = Func;
+            Func(Dropdown.Value);
+        end;
+
+        function Dropdown:SetValue(Val)
+            if Dropdown.Multi then
+                local nTable = {};
+                for Value, Bool in next, Val do
+                    if table.find(Dropdown.Values, Value) then
+                        nTable[Value] = true
+                    end;
+                end;
+
+                Dropdown.Value = nTable;
+            else
+                if (not Val) then
+                    Dropdown.Value = nil;
+                elseif table.find(Dropdown.Values, Val) then
+                    Dropdown.Value = Val;
+                end;
+            end;
+
+            Dropdown:BuildDropdownList();
+
+            Library:SafeCallback(Dropdown.Callback, Dropdown.Value);
+            Library:SafeCallback(Dropdown.Changed, Dropdown.Value);
+        end;
+
+        DropdownOuter.InputBegan:Connect(function(Input)
+            if (Input.UserInputType == Enum.UserInputType.MouseButton1 or Input.UserInputType == Enum.UserInputType.Touch) then
+                for Frame, _ in next, Library.OpenedFrames do
+                    if Frame ~= ListOuter then
+                        local ap = Frame.AbsolutePosition;
+                        local as = Frame.AbsoluteSize;
+                        if Mouse.X >= ap.X and Mouse.X <= ap.X + as.X
+                            and Mouse.Y >= ap.Y and Mouse.Y <= ap.Y + as.Y then
+                            return;
+                        end;
+                    end;
+                end;
+
+                local wasOpen = ListOuter.Visible;
+
+                local toClose = {};
+                for Frame, _ in next, Library.OpenedFrames do
+                    if Frame ~= ListOuter then
+                        table.insert(toClose, Frame);
+                    end;
+                end;
+                for _, Frame in ipairs(toClose) do
+                    Frame.Visible = false;
+                    Library.OpenedFrames[Frame] = nil;
+                end;
+
+                if wasOpen then
+                    Dropdown:CloseDropdown();
+                else
+                    Dropdown:OpenDropdown();
+                end;
+            end;
+        end);
+        InputService.InputBegan:Connect(function(Input)
+            if (Input.UserInputType == Enum.UserInputType.MouseButton1 or Input.UserInputType == Enum.UserInputType.Touch) then
+                if not ListOuter.Visible then return; end;
+
+                local listPos  = ListOuter.AbsolutePosition;
+                local listSize = ListOuter.AbsoluteSize;
+                local dropPos  = DropdownOuter.AbsolutePosition;
+                local dropSize = DropdownOuter.AbsoluteSize;
+
+                local overList = Mouse.X >= listPos.X and Mouse.X <= listPos.X + listSize.X
+                    and Mouse.Y >= listPos.Y and Mouse.Y <= listPos.Y + listSize.Y;
+                local overButton = Mouse.X >= dropPos.X and Mouse.X <= dropPos.X + dropSize.X
+                    and Mouse.Y >= dropPos.Y and Mouse.Y <= dropPos.Y + dropSize.Y;
+
+                if not overList and not overButton then
+                    Dropdown:CloseDropdown();
+                end;
+            end;
+        end);
+        Dropdown:BuildDropdownList();
+        Dropdown:Display();
+
+        local Defaults = {}
+
+        if type(Info.Default) == 'string' then
+            local Idx = table.find(Dropdown.Values, Info.Default)
+            if Idx then
+                table.insert(Defaults, Idx)
+            end
+        elseif type(Info.Default) == 'table' then
+            for _, Value in next, Info.Default do
+                local Idx = table.find(Dropdown.Values, Value)
+                if Idx then
+                    table.insert(Defaults, Idx)
+                end
+            end
+        elseif type(Info.Default) == 'number' and Dropdown.Values[Info.Default] ~= nil then
+            table.insert(Defaults, Info.Default)
+        end
+
+        if next(Defaults) then
+            for i = 1, #Defaults do
+                local Index = Defaults[i]
+                if Info.Multi then
+                    Dropdown.Value[Dropdown.Values[Index]] = true
+                else
+                    Dropdown.Value = Dropdown.Values[Index];
+                end
+
+                if (not Info.Multi) then break end
+            end
+
+            Dropdown:BuildDropdownList();
+            Dropdown:Display();
+        end
+
+        Groupbox:AddBlank(Info.BlankSize or 5);
+        Groupbox:Resize();
+
+        Dropdown.Instance = DropdownOuter;
+        Options[Idx] = Dropdown;
+
+        return Dropdown;
+    end;
+    function Funcs:AddDependencyBox()
+        local Depbox = {
+            Dependencies = {};
+        };
+        
+        local Groupbox = self;
+        local Container = Groupbox.Container;
+
+        local Holder = Library:Create('Frame', {
+            BackgroundTransparency = 1;
+            Size = UDim2.new(1, 0, 0, 0);
+            Visible = false;
+            Parent = Container;
+        });
+        local Frame = Library:Create('Frame', {
+            BackgroundTransparency = 1;
+            Size = UDim2.new(1, 0, 1, 0);
+            Visible = true;
+            Parent = Holder;
+        });
+        local Layout = Library:Create('UIListLayout', {
+            FillDirection = Enum.FillDirection.Vertical;
+            SortOrder = Enum.SortOrder.LayoutOrder;
+            Parent = Frame;
+        });
+        function Depbox:Resize()
+            Holder.Size = UDim2.new(1, 0, 0, Layout.AbsoluteContentSize.Y);
+            Groupbox:Resize();
+        end;
+
+        Layout:GetPropertyChangedSignal('AbsoluteContentSize'):Connect(function()
+            Depbox:Resize();
+        end);
+        Holder:GetPropertyChangedSignal('Visible'):Connect(function()
+            Depbox:Resize();
+        end);
+        function Depbox:Update()
+            for _, Dependency in next, Depbox.Dependencies do
+                local Elem = Dependency[1];
+                local Value = Dependency[2];
+
+                if Elem.Type == 'Toggle' and Elem.Value ~= Value then
+                    Holder.Visible = false;
+                    Depbox:Resize();
+                    return;
+                end;
+            end;
+
+            Holder.Visible = true;
+            Depbox:Resize();
+        end;
+
+        function Depbox:SetupDependencies(Dependencies)
+            for _, Dependency in next, Dependencies do
+                assert(type(Dependency) == 'table', 'SetupDependencies: Dependency is not of type `table`.');
+                assert(Dependency[1], 'SetupDependencies: Dependency is missing element argument.');
+                assert(Dependency[2] ~= nil, 'SetupDependencies: Dependency is missing value argument.');
+            end;
+
+            Depbox.Dependencies = Dependencies;
+            Depbox:Update();
+        end;
+
+        Depbox.Container = Frame;
+
+        setmetatable(Depbox, BaseGroupbox);
+
+        table.insert(Library.DependencyBoxes, Depbox);
+
+        return Depbox;
+    end;
+
+    Funcs.add_color_picker = Funcs.AddColorPicker
+    Funcs.add_key_picker = Funcs.AddKeyPicker
+    Funcs.add_blank = Funcs.AddBlank
+    Funcs.add_row = Funcs.AddRow
+    Funcs.add_label = Funcs.AddLabel
+    Funcs.add_button = Funcs.AddButton
+    Funcs.add_divider = Funcs.AddDivider
+    Funcs.add_input = Funcs.AddInput
+    Funcs.add_toggle = Funcs.AddToggle
+    Funcs.add_slider = Funcs.AddSlider
+    Funcs.add_dropdown = Funcs.AddDropdown
+    Funcs.add_dependency_box = Funcs.AddDependencyBox
+
+    BaseGroupbox.__index = Funcs;
+    BaseGroupbox.__namecall = function(Table, Key, ...)
+        return Funcs[Key](...);
+    end;
+end;
+do
+    Library.NotificationArea = Library:Create('Frame', {
+        BackgroundTransparency = 1;
+        Position = UDim2.new(0, Library.NotifyConfig.PositionX, 0, Library.NotifyConfig.PositionY);
+        Size = UDim2.new(0, 300, 1, -Library.NotifyConfig.PositionY);
+        ZIndex = 100;
+        Parent = ScreenGui;
+    });
+    Library.NotifLayout = Library:Create('UIListLayout', {
+        Padding = UDim.new(0, 4);
+        FillDirection = Enum.FillDirection.Vertical;
+        SortOrder = Enum.SortOrder.LayoutOrder;
+        Parent = Library.NotificationArea;
+    });
+
+    -- FIXED: UpdateNotifAlignment now reads PositionY from NotifyConfig (which
+    -- is already set to 105 on PC / 160 on mobile above) rather than hard-coding 70.
+    local function Library_UpdateNotifAlignment()
+        local cfg = Library.NotifyConfig
+        local area = Library.NotificationArea
+        local layout = Library.NotifLayout
+
+        local safeY = cfg.PositionY or NOTIFY_Y   -- respects mobile / PC value
+        area.Position = UDim2.new(0, cfg.PositionX, 0, safeY)
+        area.Size     = UDim2.new(0, 300, 1, -safeY)
+
+        local align = cfg.Alignment or 'Left'
+        if align == 'Left' then
+            layout.HorizontalAlignment = Enum.HorizontalAlignment.Left
+            area.AnchorPoint = Vector2.new(0, 0)
+        elseif align == 'Right' then
+            layout.HorizontalAlignment = Enum.HorizontalAlignment.Right
+            area.AnchorPoint = Vector2.new(0, 0)
+        elseif align == 'Center' then
+            layout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+            area.AnchorPoint = Vector2.new(0, 0)
+        end
+    end
+    Library.UpdateNotifAlignment = Library_UpdateNotifAlignment
+    Library_UpdateNotifAlignment()
+
+    local WatermarkOuter = Library:Create('Frame', {
+        AnchorPoint = Vector2.new(0.5, 0);
+        BorderColor3 = Color3.new(0, 0, 0);
+        Position = UDim2.new(0.5, 0, 0, 8);
+        Size = UDim2.new(0, 213, 0, 20);
+        ZIndex = 200;
+        Visible = false;
+        Parent = ScreenGui;
+    });
+
+    local WatermarkInner = Library:Create('Frame', {
+        BackgroundColor3 = Library.MainColor;
+        BorderColor3 = Library.AccentColor;
+        BorderMode = Enum.BorderMode.Inset;
+        Size = UDim2.new(1, 0, 1, 0);
+        ZIndex = 201;
+        Parent = WatermarkOuter;
+    });
+    Library:AddToRegistry(WatermarkInner, {
+        BorderColor3 = 'AccentColor';
+    });
+    local InnerFrame = Library:Create('Frame', {
+        BackgroundColor3 = Color3.new(1, 1, 1);
+        BorderSizePixel = 0;
+        Position = UDim2.new(0, 1, 0, 1);
+        Size = UDim2.new(1, -2, 1, -2);
+        ZIndex = 202;
+        Parent = WatermarkInner;
+    });
+    local Gradient = Library:Create('UIGradient', {
+        Color = ColorSequence.new({
+            ColorSequenceKeypoint.new(0, Library:GetDarkerColor(Library.MainColor)),
+            ColorSequenceKeypoint.new(1, Library.MainColor),
+        });
+        Rotation = -90;
+        Parent = InnerFrame;
+    });
+    Library:AddToRegistry(Gradient, {
+        Color = function()
+            return ColorSequence.new({
+                ColorSequenceKeypoint.new(0, Library:GetDarkerColor(Library.MainColor)),
+                ColorSequenceKeypoint.new(1, Library.MainColor),
+            });
+        end
+    });
+    local WatermarkLabel = Library:CreateLabel({
+        Position = UDim2.new(0, 5, 0, 0);
+        Size = UDim2.new(1, -4, 1, 0);
+        TextSize = Library.FontSize;
+        TextXAlignment = Enum.TextXAlignment.Left;
+        ZIndex = 203;
+        Parent = InnerFrame;
+    });
+    Library.Watermark = WatermarkOuter;
+    Library.WatermarkText = WatermarkLabel;
+    Library:MakeDraggable(Library.Watermark);
+
+    local KeybindOuter = Library:Create('Frame', {
+        AnchorPoint = Vector2.new(0, 0.5);
+        BorderColor3 = Color3.new(0, 0, 0);
+        Position = UDim2.new(0, 10, 0.5, 0);
+        Size = UDim2.new(0, 210, 0, 20);
+        Visible = false;
+        ZIndex = 100;
+        Parent = ScreenGui;
+    });
+    Library:ApplyGlow(KeybindOuter);
+
+    local KeybindInner = Library:Create('Frame', {
+        BackgroundColor3 = Library.MainColor;
+        BorderColor3 = Library.OutlineColor;
+        BorderMode = Enum.BorderMode.Inset;
+        Size = UDim2.new(1, 0, 1, 0);
+        ZIndex = 101;
+        Parent = KeybindOuter;
+    });
+    Library:AddToRegistry(KeybindInner, {
+        BackgroundColor3 = 'MainColor';
+        BorderColor3 = 'OutlineColor';
+    }, true);
+    local ColorFrame = Library:Create('Frame', {
+        BackgroundColor3 = Library.AccentColor;
+        BorderSizePixel = 0;
+        Size = UDim2.new(1, 0, 0, 2);
+        ZIndex = 102;
+        Parent = KeybindInner;
+    });
+    Library:AddToRegistry(ColorFrame, {
+        BackgroundColor3 = 'AccentColor';
+    }, true);
+    local KeybindLabel = Library:CreateLabel({
+        Size = UDim2.new(1, 0, 0, 20);
+        Position = UDim2.fromOffset(5, 2),
+        TextXAlignment = Enum.TextXAlignment.Left,
+
+        Text = 'Keybinds';
+        ZIndex = 104;
+        Parent = KeybindInner;
+    });
+    local KeybindContainer = Library:Create('Frame', {
+        BackgroundTransparency = 1;
+        Size = UDim2.new(1, 0, 1, -20);
+        Position = UDim2.new(0, 0, 0, 20);
+        ZIndex = 1;
+        Parent = KeybindInner;
+    });
+    Library:Create('UIListLayout', {
+        FillDirection = Enum.FillDirection.Vertical;
+        SortOrder = Enum.SortOrder.LayoutOrder;
+        Parent = KeybindContainer;
+    });
+    Library:Create('UIPadding', {
+        PaddingLeft = UDim.new(0, 5),
+        Parent = KeybindContainer,
+    })
+
+    Library.KeybindFrame = KeybindOuter;
+    Library.KeybindContainer = KeybindContainer;
+    Library:MakeDraggable(KeybindOuter);
+end;
+
+function Library:SetKeybindMode(Mode)
+    assert(Mode == 'All' or Mode == 'Active' or Mode == 'Toggled',
+        "SetKeybindMode: Mode must be 'All', 'Active', or 'Toggled'")
+    Library.KeybindMode = Mode
+    Library:RefreshKeybinds()
+end
+
+function Library:RefreshKeybinds()
+    for _, kp in ipairs(Library.KeyPickerList) do
+        if not kp.NoUI then
+            pcall(function() kp:Update() end)
+        end
+    end
+end
+
+function Library:SetWatermarkVisibility(Bool)
+    Library.Watermark.Visible = Bool;
+end;
+
+function Library:SetWatermark(Text)
+    Text = ForceLowerCase(Text);
+    local X, Y = Library:GetTextBounds(Text, Library.Font, Library.FontSize);
+    local posY = Library.Watermark.Position.Y
+    Library.Watermark.AnchorPoint = Vector2.new(0.5, 0)
+    Library.Watermark.Size = UDim2.new(0, X + 15, 0, (Y * 1.5) + 3);
+    Library.Watermark.Position = UDim2.new(0.5, 0, posY.Scale, posY.Offset)
+    Library:SetWatermarkVisibility(true)
+
+    Library.WatermarkText.Text = ForceLowerCase(Text);
+end;
+function Library:Notify(Text, Time)
+    if Library.UpdateNotifAlignment then Library.UpdateNotifAlignment() end
+    Text = ForceLowerCase(Text);
+    local cfg     = Library.NotifyConfig
+    local barSide = cfg.BarSide   or 'Left'    
+    local align   = cfg.Alignment or 'Left'    
+
+    local XSize, YSize = Library:GetTextBounds(Text, Library.Font, Library.FontSize)
+    YSize = YSize + 7
+
+    local BAR_THIN  = 3   
+    local BAR_THICK = 3   
+
+    local innerPosX  = (barSide == 'Left')   and 1 or 1
+    local innerPosY  = (barSide == 'Top')    and BAR_THICK or 1
+    local innerSizeW = (barSide == 'Left' or barSide == 'Right') and -2 or -2
+    local innerSizeH = (barSide == 'Top' or barSide == 'Bottom') and -(BAR_THICK + 1) or -2
+
+    local labelPosX  = (barSide == 'Left')  and BAR_THIN + 2 or 4
+    local labelSizeW = (barSide == 'Left' or barSide == 'Right') and -(BAR_THIN + 4) or -4
+
+    local outerAnchor = Vector2.new(0, 0)
+    local outerPosX   = 0
+    if align == 'Center' then
+        outerAnchor = Vector2.new(0.5, 0)
+        outerPosX   = 0  
+    elseif align == 'Right' then
+        outerAnchor = Vector2.new(1, 0)
+        outerPosX   = 0
+    end
+
+    local NotifyOuter = Library:Create('Frame', {
+        BackgroundTransparency = 1;
+        AnchorPoint = outerAnchor;
+        BorderColor3 = Color3.new(0, 0, 0);
+        Position     = (align == 'Center')
+            and UDim2.new(0.5, 0, 0, 0)
+            or  (align == 'Right' and UDim2.new(1, 0, 0, 0) or UDim2.new(0, 0, 0, 0));
+        Size = UDim2.new(0, 0, 0, YSize);
+        ClipsDescendants = true;
+        ZIndex = 100;
+        Parent = Library.NotificationArea;
+    });
+    local NotifyInner = Library:Create('Frame', {
+        BackgroundColor3 = Library.MainColor;
+        BorderColor3 = Library.OutlineColor;
+        BorderMode = Enum.BorderMode.Inset;
+        Size = UDim2.new(1, 0, 1, 0);
+        ZIndex = 101;
+        Parent = NotifyOuter;
+    });
+    Library:AddToRegistry(NotifyInner, {
+        BackgroundColor3 = 'MainColor';
+        BorderColor3 = 'OutlineColor';
+    }, true);
+    local InnerFrame = Library:Create('Frame', {
+        BackgroundColor3 = Color3.new(1, 1, 1);
+        BorderSizePixel = 0;
+        Position = UDim2.new(0, innerPosX, 0, innerPosY);
+        Size     = UDim2.new(1, innerSizeW, 1, innerSizeH);
+        ZIndex = 102;
+        Parent = NotifyInner;
+    });
+    local Gradient = Library:Create('UIGradient', {
+        Color = ColorSequence.new({
+            ColorSequenceKeypoint.new(0, Library:GetDarkerColor(Library.MainColor)),
+            ColorSequenceKeypoint.new(1, Library.MainColor),
+        });
+        Rotation = -90;
+        Parent = InnerFrame;
+    });
+    Library:AddToRegistry(Gradient, {
+        Color = function()
+            return ColorSequence.new({
+                ColorSequenceKeypoint.new(0, Library:GetDarkerColor(Library.MainColor)),
+                ColorSequenceKeypoint.new(1, Library.MainColor),
+            });
+        end
+    });
+    local NotifyLabel = Library:CreateLabel({
+        Position = UDim2.new(0, labelPosX, 0, 0);
+        Size     = UDim2.new(1, labelSizeW, 1, 0);
+        Text     = Text;
+        TextXAlignment = (align == 'Center')
+            and Enum.TextXAlignment.Center
+            or  Enum.TextXAlignment.Left;
+        TextSize = Library.FontSize;
+        ZIndex   = 103;
+        Parent   = InnerFrame;
+    });
+    local AccentBar = Library:Create('Frame', {
+        BackgroundColor3 = Library.AccentColor;
+        BorderSizePixel  = 0;
+        ZIndex           = 104;
+        Parent           = NotifyOuter;
+    });
+    if barSide == 'Left' then
+        AccentBar.Position = UDim2.new(0, -1, 0, -1)
+        AccentBar.Size     = UDim2.new(0, BAR_THIN, 1, 2)
+    elseif barSide == 'Right' then
+        AccentBar.Position = UDim2.new(1, -BAR_THIN + 1, 0, -1)
+        AccentBar.Size     = UDim2.new(0, BAR_THIN, 1, 2)
+    elseif barSide == 'Top' then
+        AccentBar.Position = UDim2.new(0, -1, 0, -1)
+        AccentBar.Size     = UDim2.new(1, 2, 0, BAR_THICK)
+    elseif barSide == 'Bottom' then
+        AccentBar.Position = UDim2.new(0, -1, 1, -BAR_THICK + 1)
+        AccentBar.Size     = UDim2.new(1, 2, 0, BAR_THICK)
+    end
+
+    Library:AddToRegistry(AccentBar, {
+        BackgroundColor3 = 'AccentColor';
+    }, true);
+    local finalWidth = XSize + 8 + 4
+    if barSide == 'Left' or barSide == 'Right' then
+        finalWidth = finalWidth + BAR_THIN
+    end
+    pcall(NotifyOuter.TweenSize, NotifyOuter,
+        UDim2.new(0, finalWidth, 0, YSize), 'Out', 'Quad', 0.4, true);
+    task.spawn(function()
+        wait(Time or 5);
+        pcall(NotifyOuter.TweenSize, NotifyOuter,
+            UDim2.new(0, 0, 0, YSize), 'Out', 'Quad', 0.4, true);
+        wait(0.4);
+        NotifyOuter:Destroy();
+    end);
+end;
+
+function Library:CreateWindow(...)
+    local args = { ... }
+    local Config = nil
+    if type(self) == "table" and self ~= Library and (self.Title or self.Size or self.AutoShow ~= nil or self.Center ~= nil) then
+        Config = self
+    end
+    if not Config then
+        for i = 1, #args do
+            local arg = args[i]
+            if type(arg) == "table" and arg ~= Library then
+                Config = arg
+                break
+            end
+        end
+    end
+    if not Config then
+        if type(...) == "table" and (...) ~= Library then
+            Config = ...
+        end
+    end
+    if not Config then
+        Config = {
+            Title = args[1] or "tolerate",
+            AutoShow = true,
+        }
+    end
+    if Config.AutoShow == nil then
+        Config.AutoShow = true
+    end
+    if Config.AnchorPoint == nil then
+        Config.AnchorPoint = Vector2.zero
+    end
+
+    if type(Config.Title) ~= 'string' then Config.Title = 'tolerate' end
+    if type(Config.TabPadding) ~= 'number' then Config.TabPadding = 0 end
+    if type(Config.MenuFadeTime) ~= 'number' then Config.MenuFadeTime = 0.2 end
+
+    if typeof(Config.Size) ~= 'UDim2' then Config.Size = UDim2.fromOffset(550, 600) end
+    if typeof(Config.Position) ~= 'UDim2' then Config.Position = UDim2.fromOffset(175, 50) end
+
+    if Library.is_mobile or (InputService.TouchEnabled and not InputService.KeyboardEnabled) then
+        local cam = workspace.CurrentCamera
+        local vp = (cam and cam.ViewportSize) or Vector2.new(800, 400)
+        local win_w = math.clamp(vp.X - 30, 320, 520)
+        local win_h = math.clamp(vp.Y - 30, 240, 360)
+        Config.Size = UDim2.fromOffset(win_w, win_h)
+        Config.MinSize = Vector2.new(math.min(300, win_w), math.min(220, win_h))
+        Config.MaxSize = Vector2.new(math.max(win_w, vp.X - 10), math.max(win_h, vp.Y - 10))
+        Config.Position = UDim2.fromOffset(math.max(0, math.floor((vp.X - win_w) / 2)), math.max(0, math.floor((vp.Y - win_h) / 2)))
+        Config.AnchorPoint = Vector2.new(0, 0)
+        Config.Center = false
+    end
+
+    if Config.Center then
+        local cam = workspace.CurrentCamera
+        local vp = (cam and cam.ViewportSize) or Vector2.new(1920, 1080)
+        local win_w = Config.Size.X.Offset
+        local win_h = Config.Size.Y.Offset
+        Config.AnchorPoint = Vector2.new(0, 0)
+        Config.Position = UDim2.fromOffset(math.max(0, math.floor((vp.X - win_w) / 2)), math.max(0, math.floor((vp.Y - win_h) / 2)))
+    else
+        Config.AnchorPoint = Vector2.new(0, 0)
+    end
+
+    if Config.WireframeDrag ~= nil then
+        Library.WireframeDrag = Config.WireframeDrag
+    end
+
+    local Window = {
+        Tabs = {};
+    };
+
+    local Outer = Library:Create('Frame', {
+        AnchorPoint = Config.AnchorPoint,
+        BackgroundColor3 = Color3.new(0, 0, 0);
+        BackgroundTransparency = 0;
+        BorderSizePixel = 0;
+        Position = Config.Position,
+        Size = Config.Size,
+        Visible = false;
+        ZIndex = 1;
+        Parent = ScreenGui;
+    });
+
+    local DragBar = Library:Create('TextButton', {
+        Name = 'WindowDragBar',
+        Text = '',
+        AutoButtonColor = false,
+        BackgroundTransparency = 1,
+        BorderSizePixel = 0,
+        Position = UDim2.new(0, 0, 0, 0),
+        Size = UDim2.new(1, 0, 0, 28),
+        ZIndex = 40,
+        Active = true,
+        Parent = Outer,
+    });
+    Library:MakeDraggable(Outer, 40, true, DragBar);
+
+    if Config.Resizable ~= false then
+        local defaultSize = Vector2.new(Config.Size.X.Offset, Config.Size.Y.Offset)
+        local MinSize = Config.MinSize or defaultSize
+        local MaxSize = Config.MaxSize or Vector2.new(1600, 1200)
+        Window.ResizeGrip = Library:MakeResizable(Outer, MinSize, MaxSize)
+    end
+
+    if Config.BackgroundLogo then
+        local logoCfg = type(Config.BackgroundLogo) == 'table' and Config.BackgroundLogo or {}
+        logoCfg.Outer = Outer
+        logoCfg.Asset = logoCfg.Asset or Config.LogoAsset
+        logoCfg.Color = logoCfg.Color or Config.LogoColor or Color3.fromRGB(255, 255, 255)
+        Window.Logo = Library:Create3DLogo(logoCfg)
+    end
+
+
+
+    local Inner = Library:Create('Frame', {
+        Name = "Inner",
+        BackgroundColor3 = Library.MainColor;
+        BorderColor3 = Library.OutlineColor;
+        BorderMode = Enum.BorderMode.Inset;
+        Position = UDim2.new(0, 1, 0, 1);
+        Size = UDim2.new(1, -2, 1, -2);
+        ZIndex = 1;
+        Parent = Outer;
+    });
+    Library:AddToRegistry(Inner, {
+        BackgroundColor3 = 'MainColor';
+        BorderColor3 = 'OutlineColor';
+    });
+    local WindowLabel = Library:CreateLabel({
+        Position = UDim2.new(0, 0, 0, 0);
+        Size = UDim2.new(1, 0, 0, 25);
+        Text = Config.Title or '';
+        RichText = true; 
+        TextXAlignment = Enum.TextXAlignment.Center;
+        ZIndex = 1;
+        Parent = Inner;
+    });
+    local TabBarOuter = Library:Create('Frame', {
+        BackgroundColor3 = Library.BackgroundColor;
+        BorderColor3 = Library.OutlineColor;
+        Position = UDim2.new(0, 8, 0, 25);
+        Size = UDim2.new(1, -16, 0, 29);
+        ZIndex = 1;
+        Parent = Inner;
+    });
+    Library:AddToRegistry(TabBarOuter, {
+        BackgroundColor3 = 'BackgroundColor';
+        BorderColor3 = 'OutlineColor';
+    });
+    local TabBarInner = Library:Create('Frame', {
+        BackgroundColor3 = Library.BackgroundColor;
+        BorderColor3 = Color3.new(0, 0, 0);
+        BorderMode = Enum.BorderMode.Inset;
+        Size = UDim2.new(1, 0, 1, 0);
+        ZIndex = 1;
+        Parent = TabBarOuter;
+    });
+    Library:AddToRegistry(TabBarInner, {
+        BackgroundColor3 = 'BackgroundColor';
+    });
+    local TabArea = Library:Create('ScrollingFrame', {
+        BackgroundTransparency = 1;
+        BorderSizePixel = 0;
+        Position = UDim2.new(0, 4, 0, 4);
+        Size = UDim2.new(1, -8, 1, -8);
+        CanvasSize = UDim2.new(0, 0, 0, 0);
+        ScrollBarThickness = 0;
+        ScrollingDirection = Enum.ScrollingDirection.X;
+        ElasticBehavior = Enum.ElasticBehavior.WhenScrollable;
+        ZIndex = 1;
+        Parent = TabBarInner;
+    });
+    local TabListLayout = Library:Create('UIListLayout', {
+        Padding = UDim.new(0, Config.TabPadding);
+        FillDirection = Enum.FillDirection.Horizontal;
+        SortOrder = Enum.SortOrder.LayoutOrder;
+        Parent = TabArea;
+    });
+    TabListLayout:GetPropertyChangedSignal('AbsoluteContentSize'):Connect(function()
+        TabArea.CanvasSize = UDim2.fromOffset(TabListLayout.AbsoluteContentSize.X + 8, 0);
+    end);
+    local MainSectionOuter = Library:Create('Frame', {
+        BackgroundColor3 = Library.BackgroundColor;
+        BorderColor3 = Library.OutlineColor;
+        Position = UDim2.new(0, 8, 0, 58);
+        Size = UDim2.new(1, -16, 1, -66);
+        ZIndex = 1;
+        Parent = Inner;
+    });
+    Library:AddToRegistry(MainSectionOuter, {
+        BackgroundColor3 = 'BackgroundColor';
+        BorderColor3 = 'OutlineColor';
+    });
+    local MainSectionInner = Library:Create('Frame', {
+        BackgroundColor3 = Library.BackgroundColor;
+        BorderColor3 = Color3.new(0, 0, 0);
+        BorderMode = Enum.BorderMode.Inset;
+        Position = UDim2.new(0, 0, 0, 0);
+        Size = UDim2.new(1, 0, 1, 0);
+        ZIndex = 1;
+        Parent = MainSectionOuter;
+    });
+    Library:AddToRegistry(MainSectionInner, {
+        BackgroundColor3 = 'BackgroundColor';
+    });
+    local TabContainer = Library:Create('Frame', {
+        BackgroundColor3 = Library.MainColor;
+        BorderColor3 = Library.OutlineColor;
+        Position = UDim2.new(0, 8, 0, 8);
+        Size = UDim2.new(1, -16, 1, -16);
+        ZIndex = 2;
+        Parent = MainSectionInner;
+    });
+    Library:AddToRegistry(TabContainer, {
+        BackgroundColor3 = 'MainColor';
+        BorderColor3 = 'OutlineColor';
+    });
+    function Window:SetWindowTitle(Title)
+        WindowLabel.Text = ForceLowerCase(Title);
+    end;
+    function Window:AddTab(Name)
+        Window.add_tab = Window.AddTab
+        Window.set_window_title = Window.SetWindowTitle
+        local Tab = {
+            Groupboxes = {};
+            Tabboxes = {};
+        };
+
+        local TabButtonWidth = Library:GetTextBounds(Name, Library.Font, Library.FontSize + 2);
+        local TabButton = Library:Create('Frame', {
+            BackgroundColor3 = Library.BackgroundColor;
+            BorderSizePixel = 0;
+            Size = UDim2.new(0, TabButtonWidth + 8 + 4, 1, 0);
+            ZIndex = 1;
+            Parent = TabArea;
+        });
+        local TabButtonStroke = Library:Create('UIStroke', {
+            Color = Library.OutlineColor;
+            Thickness = 1;
+            LineJoinMode = Enum.LineJoinMode.Miter;
+            ApplyStrokeMode = Enum.ApplyStrokeMode.Border;
+            Parent = TabButton;
+        });
+        Library:AddToRegistry(TabButton, {
+            BackgroundColor3 = 'BackgroundColor';
+        });
+        Library:AddToRegistry(TabButtonStroke, {
+            Color = 'OutlineColor';
+        });
+        local TabButtonLabel = Library:CreateLabel({
+            Position = UDim2.new(0, 0, 0, 0);
+            Size = UDim2.new(1, 0, 1, -1);
+            Text = Name;
+            ZIndex = 1;
+            Parent = TabButton;
+        });
+        local TabIndicator = Library:Create('Frame', {
+            BackgroundColor3 = Library.AccentColor;
+            BorderSizePixel = 0;
+            Position = UDim2.new(0, 0, 0, 0);
+            Size = UDim2.new(1, 0, 0, 2); 
+            Visible = false; 
+            ZIndex = 4;
+            Parent = TabButton;
+        });
+        Library:AddToRegistry(TabIndicator, { BackgroundColor3 = 'AccentColor' });
+
+        local Blocker = Library:Create('Frame', {
+            BackgroundTransparency = 1;
+            Size = UDim2.new(0, 0, 0, 0);
+            Visible = false;
+            Parent = TabButton;
+        });
+        local TabFrame = Library:Create('Frame', {
+            Name = 'TabFrame',
+            BackgroundTransparency = 1;
+            Position = UDim2.new(0, 0, 0, 0);
+            Size = UDim2.new(1, 0, 1, 0);
+            Visible = false;
+            ZIndex = 2;
+            Parent = TabContainer;
+        });
+        local LeftSide = Library:Create('ScrollingFrame', {
+            BackgroundTransparency = 1;
+            BorderSizePixel = 0;
+            Position = UDim2.new(0, 8 - 1, 0, 8 - 1);
+            Size = UDim2.new(0.5, -12 + 2, 1, -16);
+            CanvasSize = UDim2.new(0, 0, 0, 0);
+            BottomImage = '';
+            TopImage = '';
+            ScrollBarThickness = 3;
+            ScrollBarImageColor3 = Library.AccentColor;
+            ScrollBarImageTransparency = 0.4;
+            ScrollingDirection = Enum.ScrollingDirection.Y;
+            ElasticBehavior = Enum.ElasticBehavior.WhenScrollable;
+            ZIndex = 2;
+            Parent = TabFrame;
+        });
+        Library:AddToRegistry(LeftSide, {
+            ScrollBarImageColor3 = 'AccentColor',
+        });
+        local RightSide = Library:Create('ScrollingFrame', {
+            BackgroundTransparency = 1;
+            BorderSizePixel = 0;
+            Position = UDim2.new(0.5, 4 + 1, 0, 8 - 1);
+            Size = UDim2.new(0.5, -12 + 2, 1, -16);
+            CanvasSize = UDim2.new(0, 0, 0, 0);
+            BottomImage = '';
+            TopImage = '';
+            ScrollBarThickness = 3;
+            ScrollBarImageColor3 = Library.AccentColor;
+            ScrollBarImageTransparency = 0.4;
+            ScrollingDirection = Enum.ScrollingDirection.Y;
+            ElasticBehavior = Enum.ElasticBehavior.WhenScrollable;
+            ZIndex = 2;
+            Parent = TabFrame;
+        });
+        Library:AddToRegistry(RightSide, {
+            ScrollBarImageColor3 = 'AccentColor',
+        });
+        Library:Create('UIListLayout', {
+            Padding = UDim.new(0, 8);
+            FillDirection = Enum.FillDirection.Vertical;
+            SortOrder = Enum.SortOrder.LayoutOrder;
+            HorizontalAlignment = Enum.HorizontalAlignment.Center;
+            Parent = LeftSide;
+        });
+        Library:Create('UIListLayout', {
+            Padding = UDim.new(0, 8);
+            FillDirection = Enum.FillDirection.Vertical;
+            SortOrder = Enum.SortOrder.LayoutOrder;
+            HorizontalAlignment = Enum.HorizontalAlignment.Center;
+            Parent = RightSide;
+        });
+        for _, Side in next, { LeftSide, RightSide } do
+            Side:WaitForChild('UIListLayout'):GetPropertyChangedSignal('AbsoluteContentSize'):Connect(function()
+                Side.CanvasSize = UDim2.fromOffset(0, Side.UIListLayout.AbsoluteContentSize.Y + 24);
+            end);
+        end;
+
+        function Tab:ShowTab()
+            for _, Tab in next, Window.Tabs do
+                Tab:HideTab();
+            end;
+
+            Blocker.BackgroundTransparency = 0;
+            TabButton.BackgroundColor3 = Library.MainColor;
+            Library.RegistryMap[TabButton].Properties.BackgroundColor3 = 'MainColor';
+            TabFrame.Visible = true;
+            TabIndicator.Visible = true;
+        end;
+        function Tab:HideTab()
+            Blocker.BackgroundTransparency = 1;
+            TabButton.BackgroundColor3 = Library.BackgroundColor;
+            Library.RegistryMap[TabButton].Properties.BackgroundColor3 = 'BackgroundColor';
+            TabFrame.Visible = false;
+            TabIndicator.Visible = false;
+        end;
+        function Tab:SetLayoutOrder(Position)
+            TabButton.LayoutOrder = Position;
+            TabListLayout:ApplyLayout();
+        end;
+        function Tab:AddGroupbox(Info)
+            Tab.add_groupbox = Tab.AddGroupbox
+            Tab.add_left_groupbox = Tab.AddLeftGroupbox
+            Tab.add_right_groupbox = Tab.AddRightGroupbox
+            Tab.add_tabbox = Tab.AddTabbox
+            Tab.add_left_tabbox = Tab.AddLeftTabbox
+            Tab.add_right_tabbox = Tab.AddRightTabbox
+            local Groupbox = {};
+            local BoxOuter = Library:Create('Frame', {
+                BackgroundColor3 = Library.BackgroundColor;
+                BorderColor3 = Library.OutlineColor;
+                BorderMode = Enum.BorderMode.Inset;
+                Size = UDim2.new(1, 0, 0, 507 + 2);
+                ZIndex = 2;
+                Parent = Info.Side == 1 and LeftSide or RightSide;
+            });
+            Library:AddToRegistry(BoxOuter, {
+                BackgroundColor3 = 'BackgroundColor';
+                BorderColor3 = 'OutlineColor';
+            });
+            local BoxInner = Library:Create('Frame', {
+                BackgroundColor3 = Library.BackgroundColor;
+                BorderColor3 = Color3.new(0, 0, 0);
+                Size = UDim2.new(1, -2, 1, -2);
+                Position = UDim2.new(0, 1, 0, 1);
+                ZIndex = 4;
+                Parent = BoxOuter;
+            });
+            Library:AddToRegistry(BoxInner, {
+                BackgroundColor3 = 'BackgroundColor';
+            });
+            local Highlight = Library:Create('Frame', {
+                BackgroundColor3 = Library.AccentColor;
+                BorderSizePixel = 0;
+                Size = UDim2.new(1, 0, 0, 2);
+                ZIndex = 5;
+                Parent = BoxInner;
+            });
+            Library:AddToRegistry(Highlight, {
+                BackgroundColor3 = 'AccentColor';
+            });
+            local GroupboxLabel = Library:CreateLabel({
+                Size = UDim2.new(1, 0, 0, 18);
+                Position = UDim2.new(0, 4, 0, 2);
+                TextSize = Library.FontSize;
+                Text = Info.Name;
+                TextXAlignment = Enum.TextXAlignment.Left;
+                ZIndex = 5;
+                Parent = BoxInner;
+            });
+            local Container = Library:Create('Frame', {
+                BackgroundTransparency = 1;
+                Position = UDim2.new(0, 4, 0, 20);
+                Size = UDim2.new(1, -4, 1, -20);
+                ZIndex = 1;
+                Parent = BoxInner;
+            });
+            Library:Create('UIListLayout', {
+                FillDirection = Enum.FillDirection.Vertical;
+                SortOrder = Enum.SortOrder.LayoutOrder;
+                Parent = Container;
+            });
+            function Groupbox:Resize()
+                local Size = 0;
+                for _, Element in next, Groupbox.Container:GetChildren() do
+                    if (not Element:IsA('UIListLayout')) and Element.Visible then
+                        Size = Size + Element.Size.Y.Offset;
+                    end;
+                end;
+
+                BoxOuter.Size = UDim2.new(1, 0, 0, 20 + Size + 2 + 2);
+            end;
+
+            Groupbox.Container = Container;
+            Groupbox.Instance = BoxOuter;
+            setmetatable(Groupbox, BaseGroupbox);
+            Groupbox:AddBlank(3);
+            Groupbox:Resize();
+
+            Tab.Groupboxes[Info.Name] = Groupbox;
+
+            return Groupbox;
+        end;
+
+        function Tab:AddLeftGroupbox(Name)
+            return Tab:AddGroupbox({ Side = 1; Name = Name; });
+        end;
+
+        function Tab:AddRightGroupbox(Name)
+            return Tab:AddGroupbox({ Side = 2; Name = Name; });
+        end;
+
+        function Tab:AddTabbox(Info)
+            local Tabbox = {
+                Tabs = {};
+            };
+
+            local BoxOuter = Library:Create('Frame', {
+                BackgroundColor3 = Library.BackgroundColor;
+                BorderColor3 = Library.OutlineColor;
+                BorderMode = Enum.BorderMode.Inset;
+                Size = UDim2.new(1, 0, 0, 0);
+                ZIndex = 2;
+                Parent = Info.Side == 1 and LeftSide or RightSide;
+            });
+            Library:AddToRegistry(BoxOuter, {
+                BackgroundColor3 = 'BackgroundColor';
+                BorderColor3 = 'OutlineColor';
+            });
+            local BoxInner = Library:Create('Frame', {
+                BackgroundColor3 = Library.BackgroundColor;
+                BorderColor3 = Color3.new(0, 0, 0);
+                Size = UDim2.new(1, -2, 1, -2);
+                Position = UDim2.new(0, 1, 0, 1);
+                ZIndex = 4;
+                Parent = BoxOuter;
+            });
+            Library:AddToRegistry(BoxInner, {
+                BackgroundColor3 = 'BackgroundColor';
+            });
+            local TabboxButtons = Library:Create('Frame', {
+                BackgroundTransparency = 1;
+                Position = UDim2.new(0, 0, 0, 1);
+                Size = UDim2.new(1, 0, 0, 18);
+                ZIndex = 5;
+                Parent = BoxInner;
+            });
+            Library:Create('UIListLayout', {
+                FillDirection = Enum.FillDirection.Horizontal;
+                HorizontalAlignment = Enum.HorizontalAlignment.Left;
+                SortOrder = Enum.SortOrder.LayoutOrder;
+                Parent = TabboxButtons;
+            });
+            function Tabbox:AddTab(Name)
+                local Tab = {};
+                local Button = Library:Create('Frame', {
+                    BackgroundColor3 = Library.MainColor;
+                    BorderColor3 = Color3.new(0, 0, 0);
+                    Size = UDim2.new(0.5, 0, 1, 0);
+                    ZIndex = 6;
+                    Parent = TabboxButtons;
+                });
+                Library:AddToRegistry(Button, {
+                    BackgroundColor3 = 'MainColor';
+                });
+                local TabHighlight = Library:Create('Frame', {
+                    BackgroundColor3 = Library.AccentColor;
+                    BorderSizePixel = 0;
+                    Size = UDim2.new(1, 0, 0, 2);
+                    Visible = false;
+                    ZIndex = 10;
+                    Parent = Button;
+                });
+                Library:AddToRegistry(TabHighlight, {
+                    BackgroundColor3 = 'AccentColor';
+                });
+                local ButtonLabel = Library:CreateLabel({
+                    Size = UDim2.new(1, 0, 1, 0);
+                    TextSize = Library.FontSize;
+                    Text = Name;
+                    TextXAlignment = Enum.TextXAlignment.Center;
+                    ZIndex = 7;
+                    Parent = Button;
+                });
+                local Block = Library:Create('Frame', {
+                    BackgroundColor3 = Library.BackgroundColor;
+                    BorderSizePixel = 0;
+                    Position = UDim2.new(0, 0, 1, 0);
+                    Size = UDim2.new(1, 0, 0, 1);
+                    Visible = false;
+                    ZIndex = 9;
+                    Parent = Button;
+                });
+                Library:AddToRegistry(Block, {
+                    BackgroundColor3 = 'BackgroundColor';
+                });
+                local Container = Library:Create('Frame', {
+                    BackgroundTransparency = 1;
+                    Position = UDim2.new(0, 4, 0, 20);
+                    Size = UDim2.new(1, -4, 1, -20);
+                    ZIndex = 1;
+                    Visible = false;
+                    Parent = BoxInner;
+                });
+                Library:Create('UIListLayout', {
+                    FillDirection = Enum.FillDirection.Vertical;
+                    SortOrder = Enum.SortOrder.LayoutOrder;
+                    Parent = Container;
+                });
+                function Tab:Show()
+                    for _, Tab in next, Tabbox.Tabs do
+                        Tab:Hide();
+                    end;
+
+                    Container.Visible = true;
+                    Block.Visible = true;
+                    TabHighlight.Visible = true;
+
+                    Button.BackgroundColor3 = Library.BackgroundColor;
+                    Library.RegistryMap[Button].Properties.BackgroundColor3 = 'BackgroundColor';
+
+                    Tab:Resize();
+                end;
+                function Tab:Hide()
+                    Container.Visible = false;
+                    Block.Visible = false;
+                    TabHighlight.Visible = false;
+
+                    Button.BackgroundColor3 = Library.MainColor;
+                    Library.RegistryMap[Button].Properties.BackgroundColor3 = 'MainColor';
+                end;
+                function Tab:Resize()
+                    local TabCount = 0;
+                    for _, Tab in next, Tabbox.Tabs do
+                        TabCount = TabCount + 1;
+                    end;
+
+                    for _, Button in next, TabboxButtons:GetChildren() do
+                        if not Button:IsA('UIListLayout') then
+                            Button.Size = UDim2.new(1 / TabCount, 0, 1, 0);
+                        end;
+                    end;
+
+                    if (not Container.Visible) then
+                        return;
+                    end;
+
+                    local Size = 0;
+
+                    for _, Element in next, Tab.Container:GetChildren() do
+                        if (not Element:IsA('UIListLayout')) and Element.Visible then
+                            Size = Size + Element.Size.Y.Offset;
+                        end;
+                    end;
+
+                    BoxOuter.Size = UDim2.new(1, 0, 0, 20 + Size + 2 + 2);
+                end;
+                Button.InputBegan:Connect(function(Input)
+                    if (Input.UserInputType == Enum.UserInputType.MouseButton1 or Input.UserInputType == Enum.UserInputType.Touch) and not Library:MouseIsOverOpenedFrame() then
+                        Tab:Show();
+                        Tab:Resize();
+                    end;
+                end);
+
+                Tab.Container = Container;
+                Tab.Instance = BoxOuter;
+                Tabbox.Tabs[Name] = Tab;
+
+                setmetatable(Tab, BaseGroupbox);
+
+                Tab:AddBlank(3);
+                Tab:Resize();
+
+                if #TabboxButtons:GetChildren() == 2 then
+                    Tab:Show();
+                end;
+
+                return Tab;
+            end;
+
+            Tab.Tabboxes[Info.Name or ''] = Tabbox;
+
+            return Tabbox;
+        end;
+        function Tab:AddLeftTabbox(Name)
+            return Tab:AddTabbox({ Name = Name, Side = 1; });
+        end;
+
+        function Tab:AddRightTabbox(Name)
+            return Tab:AddTabbox({ Name = Name, Side = 2; });
+        end;
+
+        TabButton.InputBegan:Connect(function(Input)
+            if (Input.UserInputType == Enum.UserInputType.MouseButton1 or Input.UserInputType == Enum.UserInputType.Touch) then
+                Tab:ShowTab();
+            end;
+        end);
+        if #TabContainer:GetChildren() == 1 then
+            Tab:ShowTab();
+        end;
+        Window.Tabs[Name] = Tab;
+        return Tab;
+    end;
+
+    local ModalElement = Library:Create('TextButton', {
+        BackgroundTransparency = 1;
+        Size = UDim2.new(0, 0, 0, 0);
+        Visible = true;
+        Text = '';
+        Modal = false;
+        Parent = ScreenGui;
+    });
+    function Library:Toggle()
+        Library.Toggled = not Library.Toggled;
+        Library.WindowOpen = Library.Toggled;
+        ModalElement.Modal = Library.Toggled;
+        Outer.Visible = Library.Toggled;
+        if not Library.Toggled then
+            for Frame, _ in next, Library.OpenedFrames do
+                Frame.Visible = false;
+            end
+            table.clear(Library.OpenedFrames);
+        end
+        if Library.Toggled then
+            task.spawn(function()
+                local State = InputService.MouseIconEnabled;
+                local saved_icon = ""
+                pcall(function() saved_icon = Mouse.Icon end)
+
+                if Library.is_mobile or not Library.CloudCursorEnabled or not Drawing then
+                    return;
+                end
+
+                local Cursor = Drawing.new('Triangle');
+                Cursor.Thickness = 1;
+                Cursor.Filled = true;
+                Cursor.Visible = true;
+
+                local lastPos = nil;
+
+                pcall(function()
+                    RunService:BindToRenderStep("__tolerate_cursor", Enum.RenderPriority.Last.Value, function()
+                        InputService.MouseIconEnabled = false
+                        if Mouse.Icon ~= "rbxassetid://0" then
+                            Mouse.Icon = "rbxassetid://0"
+                        end
+                    end)
+                end)
+
+                while Library.Toggled and ScreenGui.Parent do
+                    InputService.MouseIconEnabled = false;
+
+                    local mPos = InputService:GetMouseLocation();
+
+                    if mPos ~= lastPos then
+                        local size = Library.CursorSize;
+                        Cursor.Color = Library.AccentColor;
+                        Cursor.PointA = Vector2.new(mPos.X + 1, mPos.Y + 1);
+                        Cursor.PointB = Vector2.new(mPos.X + size, mPos.Y + 6);
+                        Cursor.PointC = Vector2.new(mPos.X + 6, mPos.Y + size);
+                        lastPos = mPos;
+                    end;
+
+                    RenderStepped:Wait();
+                end;
+
+                pcall(function() RunService:UnbindFromRenderStep("__tolerate_cursor") end)
+                pcall(function() Mouse.Icon = saved_icon end)
+                InputService.MouseIconEnabled = State;
+
+                Cursor:Remove();
+            end);
+        else
+            pcall(function() RunService:UnbindFromRenderStep("__tolerate_cursor") end)
+            pcall(function() InputService.MouseIconEnabled = true end)
+            pcall(function() Mouse.Icon = "" end)
+        end;
+        if Library.UseBlur then
+            if Library.Toggled then
+                Library.BlurEffect.Enabled = true
+                Library.BlurEffect.Size = Library.BlurSize
+            else
+                Library.BlurEffect.Size = 0
+                Library.BlurEffect.Enabled = false
+            end
+        else
+            Library.BlurEffect.Size = 0
+            Library.BlurEffect.Enabled = false
+        end
+    end
+
+    InputService.InputBegan:Connect(function(input, gameProcessed)
+        if gameProcessed then return end
+        if input.UserInputType == Enum.UserInputType.Keyboard then
+            local keybindName = Library.ToggleKeybind
+            if keybindName and input.KeyCode.Name == keybindName then
+                Library:Toggle()
+            end
+        end
+    end)
+
+    Window.Holder = Outer;
+    Window.outer = Outer;
+    Window.Toggle = Library.Toggle;
+    Window.toggle = Library.Toggle;
+    Library.CurrentWindow = Window;
+    Library.toggle = Library.Toggle;
+
+    if Config.AutoShow then
+        task.defer(function()
+            if not Library.Toggled then
+                Library:Toggle()
+            end
+        end)
+    end
+
+    return Window;
+end;
+
+local function OnPlayerChange()
+    local PlayerList = GetPlayersString();
+    for _, Value in next, Options do
+        if Value.Type == 'Dropdown' and Value.SpecialType == 'Player' then
+            Value:SetValues(PlayerList);
+        end;
+    end;
+end;
+
+Players.PlayerAdded:Connect(OnPlayerChange);
+Players.PlayerRemoving:Connect(OnPlayerChange);
+
+if Library.is_mobile or (InputService.TouchEnabled and not InputService.KeyboardEnabled) then
+    local MobileGui = Instance.new("ScreenGui")
+    MobileGui.Name = "tolerate_mobile"
+    MobileGui.DisplayOrder = 999999
+    MobileGui.ZIndexBehavior = Enum.ZIndexBehavior.Global
+    MobileGui.ResetOnSpawn = false
+    ProtectGui(MobileGui)
+    MobileGui.Parent = CoreGui
+    Library.MobileGui = MobileGui
+
+    local BTN_SIZE = 46
+    local BTN_GAP = 8
+
+    local function CreateMobileButton(name, text, startPos)
+        local Outer = Library:Create('Frame', {
+            Name = name .. "Outer",
+            BackgroundColor3 = Library.OutlineColor,
+            BorderSizePixel = 0,
+            Position = startPos,
+            Size = UDim2.fromOffset(BTN_SIZE, BTN_SIZE),
+            ZIndex = 900,
+            Parent = MobileGui,
+            Active = false,
+        })
+        Library:Create('UICorner', {
+            CornerRadius = UDim.new(0, 8),
+            Parent = Outer,
+        })
+        Library:AddToRegistry(Outer, { BackgroundColor3 = 'OutlineColor' })
+
+        local AccentFrame = Library:Create('Frame', {
+            Name = name .. "Accent",
+            BackgroundColor3 = Library.AccentColor,
+            BorderSizePixel = 0,
+            Position = UDim2.new(0, 1, 0, 1),
+            Size = UDim2.new(1, -2, 1, -2),
+            ZIndex = 901,
+            Parent = Outer,
+            Active = false,
+        })
+        Library:Create('UICorner', {
+            CornerRadius = UDim.new(0, 7),
+            Parent = AccentFrame,
+        })
+        Library:AddToRegistry(AccentFrame, { BackgroundColor3 = 'AccentColor' })
+
+        local Inner = Library:Create('Frame', {
+            Name = name .. "Inner",
+            BackgroundColor3 = Library.MainColor,
+            BorderSizePixel = 0,
+            Position = UDim2.new(0, 1, 0, 1),
+            Size = UDim2.new(1, -2, 1, -2),
+            ZIndex = 902,
+            Parent = AccentFrame,
+            Active = false,
+        })
+        Library:Create('UICorner', {
+            CornerRadius = UDim.new(0, 6),
+            Parent = Inner,
+        })
+        Library:AddToRegistry(Inner, { BackgroundColor3 = 'MainColor' })
+
+        local Btn = Library:Create('TextButton', {
+            Name = name .. "Btn",
+            BackgroundTransparency = 1,
+            Size = UDim2.new(1, 0, 1, 0),
+            Font = Library.Font,
+            Text = text,
+            TextColor3 = Library.FontColor,
+            TextSize = math.max(10, Library.FontSize - 3),
+            ZIndex = 904,
+            Parent = Inner,
+            Active = true,
+            AutoButtonColor = true,
+        })
+        Library:AddToRegistry(Btn, { TextColor3 = 'FontColor' })
+
+        return Outer, Btn
+    end
+
+    local ToggleOuter, ToggleBtn = CreateMobileButton("Toggle", "toggle", UDim2.new(0, 12, 0, 12))
+    local LockOuter, LockBtn = CreateMobileButton("Unlock", "unlock", UDim2.new(0, 12, 0, 12 + BTN_SIZE + BTN_GAP))
+
+    local function BindMobileButtonAction(Btn, Outer, ClickAction)
+        local dragging = false
+        local dragStart = nil
+        local startPos = nil
+        local hasMoved = false
+        local dragInput = nil
+        local lastTrigger = 0
+
+        local function trigger()
+            local now = os.clock()
+            if now - lastTrigger < 0.25 then return end
+            lastTrigger = now
+            ClickAction()
+        end
+
+        Btn.InputBegan:Connect(function(input)
+            if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+                dragging = true
+                hasMoved = false
+                dragStart = input.Position
+                startPos = Outer.Position
+                dragInput = input
+
+                local connChanged, connEnded
+                connChanged = InputService.InputChanged:Connect(function(change)
+                    if dragging and (change == dragInput or change.UserInputType == Enum.UserInputType.MouseMovement or change.UserInputType == Enum.UserInputType.Touch) then
+                        local delta = change.Position - dragStart
+                        if delta.Magnitude > 6 then
+                            hasMoved = true
+                            local cam = workspace.CurrentCamera
+                            local vp = (cam and cam.ViewportSize) or Vector2.new(1920, 1080)
+                            local new_x = math.clamp(startPos.X.Offset + delta.X, 0, math.max(0, vp.X - BTN_SIZE))
+                            local new_y = math.clamp(startPos.Y.Offset + delta.Y, 0, math.max(0, vp.Y - BTN_SIZE))
+                            Outer.Position = UDim2.fromOffset(new_x, new_y)
+                        end
+                    end
+                end)
+
+                connEnded = InputService.InputEnded:Connect(function(endInput)
+                    if endInput == dragInput or endInput.UserInputType == Enum.UserInputType.MouseButton1 or endInput.UserInputType == Enum.UserInputType.Touch then
+                        if dragging then
+                            dragging = false
+                            if connChanged then connChanged:Disconnect(); connChanged = nil end
+                            if connEnded then connEnded:Disconnect(); connEnded = nil end
+                            if not hasMoved then
+                                trigger()
+                            end
+                        end
+                    end
+                end)
+            end
+        end)
+
+        Btn.MouseButton1Click:Connect(function()
+            if not hasMoved then
+                trigger()
+            end
+        end)
+
+        if Btn.Activated then
+            Btn.Activated:Connect(function()
+                if not hasMoved then
+                    trigger()
+                end
+            end)
+        end
+    end
+
+    BindMobileButtonAction(ToggleBtn, ToggleOuter, function()
+        if Library.Toggle then
+            Library:Toggle()
+        elseif Library.toggle then
+            Library:toggle()
+        end
+    end)
+
+    local function update_lock_visual()
+        if not LockBtn then return end
+        if Library.drag_locked then
+            LockBtn.Text = "unlock"
+            LockBtn.TextColor3 = Library.AccentColor
+        else
+            LockBtn.Text = "lock"
+            LockBtn.TextColor3 = Library.FontColor
+        end
+    end
+
+    BindMobileButtonAction(LockBtn, LockOuter, function()
+        Library.drag_locked = not Library.drag_locked
+        update_lock_visual()
+    end)
+
+    local _origUpdate = Library.UpdateColorsUsingRegistry
+    Library.UpdateColorsUsingRegistry = function(self)
+        _origUpdate(self)
+        update_lock_visual()
+    end
+    update_lock_visual()
+end
+getgenv().Library = Library
+
+do
+local httpService = game:GetService('HttpService')
+local ThemeManager = {} do
+	ThemeManager.Folder = 'tolerate'
+
+	ThemeManager.Library = nil
+	ThemeManager.BuiltInThemes = {
+		['Default'] 		= { 1, httpService:JSONDecode('{"FontColor":"e8eef3","MainColor":"191c1f","AccentColor":"4f7eb1","BackgroundColor":"0f1113","OutlineColor":"34393f"}') },
+		['Primordial'] 		= { 1, httpService:JSONDecode('{"FontColor":"ffffff","MainColor":"181818","AccentColor":"d7a6b0","BackgroundColor":"1f1f1f","OutlineColor":"2a2a2a"}') },
+		['BBot'] 			= { 2, httpService:JSONDecode('{"FontColor":"ffffff","MainColor":"1e1e1e","AccentColor":"7e48a3","BackgroundColor":"232323","OutlineColor":"141414"}') },
+		['Fatality']		= { 3, httpService:JSONDecode('{"FontColor":"ffffff","MainColor":"1e1842","AccentColor":"c50754","BackgroundColor":"191335","OutlineColor":"3c355d"}') },
+		['Jester'] 			= { 4, httpService:JSONDecode('{"FontColor":"ffffff","MainColor":"242424","AccentColor":"db4467","BackgroundColor":"1c1c1c","OutlineColor":"373737"}') },
+		['Mint'] 			= { 5, httpService:JSONDecode('{"FontColor":"ffffff","MainColor":"242424","AccentColor":"3db488","BackgroundColor":"1c1c1c","OutlineColor":"373737"}') },
+		['Tokyo Night'] 	= { 6, httpService:JSONDecode('{"FontColor":"ffffff","MainColor":"191925","AccentColor":"6759b3","BackgroundColor":"16161f","OutlineColor":"323232"}') },
+		['Ubuntu'] 			= { 7, httpService:JSONDecode('{"FontColor":"ffffff","MainColor":"3e3e3e","AccentColor":"e2581e","BackgroundColor":"323232","OutlineColor":"191919"}') },
+		['Quartz'] 			= { 8, httpService:JSONDecode('{"FontColor":"ffffff","MainColor":"232330","AccentColor":"426e87","BackgroundColor":"1d1b26","OutlineColor":"27232f"}') },
+	}
+
+	function ThemeManager:ApplyTheme(theme)
+		local customThemeData = self:GetCustomTheme(theme)
+		local data = customThemeData or self.BuiltInThemes[theme]
+
+		if not data then return end
+
+
+		local scheme = data[2]
+		for idx, col in next, customThemeData or scheme do
+			self.Library[idx] = Color3.fromHex(col)
+			
+			if Options[idx] then
+				Options[idx]:SetValueRGB(Color3.fromHex(col))
+			end
+		end
+
+		self:ThemeUpdate()
+	end
+
+	function ThemeManager:ThemeUpdate()
+
+		local options = { "FontColor", "MainColor", "AccentColor", "BackgroundColor", "OutlineColor" }
+		for i, field in next, options do
+			if Options and Options[field] then
+				self.Library[field] = Options[field].Value
+			end
+		end
+
+		self.Library.AccentColorDark = self.Library:GetDarkerColor(self.Library.AccentColor);
+		self.Library:UpdateColorsUsingRegistry()
+	end
+
+	function ThemeManager:LoadDefault()		
+		local theme = 'Default'
+		local content = isfile(self.Folder .. '/themes/default.txt') and readfile(self.Folder .. '/themes/default.txt')
+
+		local isDefault = true
+		if content then
+			if self.BuiltInThemes[content] then
+				theme = content
+			elseif self:GetCustomTheme(content) then
+				theme = content
+				isDefault = false;
+			end
+		elseif self.BuiltInThemes[self.DefaultTheme] then
+		 	theme = self.DefaultTheme
+		end
+
+		if isDefault then
+			Options.ThemeManager_ThemeList:SetValue(theme)
+		else
+			self:ApplyTheme(theme)
+		end
+	end
+
+	function ThemeManager:SaveDefault(theme)
+		writefile(self.Folder .. '/themes/default.txt', theme)
+	end
+
+	function ThemeManager:CreateThemeManager(groupbox)
+		groupbox:AddLabel('Background color'):AddColorPicker('BackgroundColor', { Default = self.Library.BackgroundColor });
+		groupbox:AddLabel('Main color')	:AddColorPicker('MainColor', { Default = self.Library.MainColor });
+		groupbox:AddLabel('Accent color'):AddColorPicker('AccentColor', { Default = self.Library.AccentColor });
+		groupbox:AddLabel('Outline color'):AddColorPicker('OutlineColor', { Default = self.Library.OutlineColor });
+		groupbox:AddLabel('Font color')	:AddColorPicker('FontColor', { Default = self.Library.FontColor });
+
+		local ThemesArray = {}
+		for Name, Theme in next, self.BuiltInThemes do
+			table.insert(ThemesArray, Name)
+		end
+
+		table.sort(ThemesArray, function(a, b) return self.BuiltInThemes[a][1] < self.BuiltInThemes[b][1] end)
+
+		groupbox:AddDivider()
+		groupbox:AddDropdown('ThemeManager_ThemeList', { Text = 'Theme list', Values = ThemesArray, Default = 1 })
+
+		groupbox:AddButton('Set as default', function()
+			self:SaveDefault(Options.ThemeManager_ThemeList.Value)
+			self.Library:Notify(string.format('Set default theme to %q', Options.ThemeManager_ThemeList.Value))
+		end)
+
+		Options.ThemeManager_ThemeList:OnChanged(function()
+			self:ApplyTheme(Options.ThemeManager_ThemeList.Value)
+		end)
+
+		groupbox:AddDivider()
+		groupbox:AddInput('ThemeManager_CustomThemeName', { Text = 'Custom theme name' })
+		groupbox:AddDropdown('ThemeManager_CustomThemeList', { Text = 'Custom themes', Values = self:ReloadCustomThemes(), AllowNull = true, Default = 1 })
+		groupbox:AddDivider()
+		
+		groupbox:AddButton('Save theme', function() 
+			self:SaveCustomTheme(Options.ThemeManager_CustomThemeName.Value)
+
+			Options.ThemeManager_CustomThemeList:SetValues(self:ReloadCustomThemes())
+			Options.ThemeManager_CustomThemeList:SetValue(nil)
+		end):AddButton('Load theme', function() 
+			self:ApplyTheme(Options.ThemeManager_CustomThemeList.Value) 
+		end)
+
+		groupbox:AddButton('Refresh list', function()
+			Options.ThemeManager_CustomThemeList:SetValues(self:ReloadCustomThemes())
+			Options.ThemeManager_CustomThemeList:SetValue(nil)
+		end)
+
+		groupbox:AddButton('Set as default', function()
+			if Options.ThemeManager_CustomThemeList.Value ~= nil and Options.ThemeManager_CustomThemeList.Value ~= '' then
+				self:SaveDefault(Options.ThemeManager_CustomThemeList.Value)
+				self.Library:Notify(string.format('Set default theme to %q', Options.ThemeManager_CustomThemeList.Value))
+			end
+		end)
+
+		ThemeManager:LoadDefault()
+
+		local function UpdateTheme()
+			self:ThemeUpdate()
+		end
+
+		Options.BackgroundColor:OnChanged(UpdateTheme)
+		Options.MainColor:OnChanged(UpdateTheme)
+		Options.AccentColor:OnChanged(UpdateTheme)
+		Options.OutlineColor:OnChanged(UpdateTheme)
+		Options.FontColor:OnChanged(UpdateTheme)
+	end
+
+	function ThemeManager:GetCustomTheme(file)
+		local path = self.Folder .. '/themes/' .. file
+		if not isfile(path) then
+			return nil
+		end
+
+		local data = readfile(path)
+		local success, decoded = pcall(httpService.JSONDecode, httpService, data)
+		
+		if not success then
+			return nil
+		end
+
+		return decoded
+	end
+
+	function ThemeManager:SaveCustomTheme(file)
+		if file:gsub(' ', '') == '' then
+			return self.Library:Notify('Invalid file name for theme (empty)', 3)
+		end
+
+		local theme = {}
+		local fields = { "FontColor", "MainColor", "AccentColor", "BackgroundColor", "OutlineColor" }
+
+		for _, field in next, fields do
+			theme[field] = Options[field].Value:ToHex()
+		end
+
+		writefile(self.Folder .. '/themes/' .. file .. '.json', httpService:JSONEncode(theme))
+	end
+
+	function ThemeManager:ReloadCustomThemes()
+		local list = listfiles(self.Folder .. '/themes')
+
+		local out = {}
+		for i = 1, #list do
+			local file = list[i]
+			if file:sub(-5) == '.json' then
+
+
+				local pos = file:find('.json', 1, true)
+				local char = file:sub(pos, pos)
+
+				while char ~= '/' and char ~= '\\' and char ~= '' do
+					pos = pos - 1
+					char = file:sub(pos, pos)
+				end
+
+				if char == '/' or char == '\\' then
+					table.insert(out, file:sub(pos + 1))
+				end
+			end
+		end
+
+		return out
+	end
+
+	function ThemeManager:SetLibrary(lib)
+		self.Library = lib
+	end
+
+	function ThemeManager:BuildFolderTree()
+		local paths = {}
+
+
+		local parts = self.Folder:split('/')
+		for idx = 1, #parts do
+			paths[#paths + 1] = table.concat(parts, '/', 1, idx)
+		end
+
+		table.insert(paths, self.Folder .. '/themes')
+		table.insert(paths, self.Folder .. '/settings')
+		table.insert(paths, self.Folder .. '/assets')
+
+		for i = 1, #paths do
+			local str = paths[i]
+			if not isfolder(str) then
+				makefolder(str)
+			end
+		end
+	end
+
+	function ThemeManager:SetFolder(folder)
+		self.Folder = folder
+		self:BuildFolderTree()
+	end
+
+	function ThemeManager:CreateGroupBox(tab)
+		assert(self.Library, 'Must set ThemeManager.Library first!')
+		return tab:AddLeftGroupbox('Themes')
+	end
+
+	function ThemeManager:ApplyToTab(tab)
+		assert(self.Library, 'Must set ThemeManager.Library first!')
+		local groupbox = self:CreateGroupBox(tab)
+		self:CreateThemeManager(groupbox)
+	end
+
+	function ThemeManager:ApplyToGroupbox(groupbox)
+		assert(self.Library, 'Must set ThemeManager.Library first!')
+		self:CreateThemeManager(groupbox)
+	end
+
+	ThemeManager.set_library = ThemeManager.SetLibrary
+	ThemeManager.set_folder = ThemeManager.SetFolder
+	ThemeManager.apply_to_groupbox = ThemeManager.ApplyToGroupbox
+	ThemeManager.apply_to_tab = ThemeManager.ApplyToTab
+	ThemeManager.apply_theme = ThemeManager.ApplyTheme
+
+	ThemeManager:BuildFolderTree()
+end
+
+
+Library.ThemeManager = ThemeManager
+end
+
+do
+local httpService = game:GetService('HttpService')
+
+local SaveManager = {} do
+	SaveManager.Folder = 'tolerate'
+	SaveManager.Ignore = {}
+	SaveManager.Parser = {
+		Toggle = {
+			Save = function(idx, object) 
+				return { type = 'Toggle', idx = idx, value = object.Value } 
+			end,
+			Load = function(idx, data)
+				if Toggles[idx] then 
+					Toggles[idx]:SetValue(data.value)
+				end
+			end,
+		},
+		Slider = {
+			Save = function(idx, object)
+				return { type = 'Slider', idx = idx, value = tostring(object.Value) }
+			end,
+			Load = function(idx, data)
+				if Options[idx] then 
+					Options[idx]:SetValue(data.value)
+				end
+			end,
+		},
+		Dropdown = {
+			Save = function(idx, object)
+				return { type = 'Dropdown', idx = idx, value = object.Value, mutli = object.Multi }
+			end,
+			Load = function(idx, data)
+				if Options[idx] then 
+					Options[idx]:SetValue(data.value)
+				end
+			end,
+		},
+		ColorPicker = {
+			Save = function(idx, object)
+				return { type = 'ColorPicker', idx = idx, value = object.Value:ToHex(), transparency = object.Transparency }
+			end,
+			Load = function(idx, data)
+				if Options[idx] then 
+					Options[idx]:SetValueRGB(Color3.fromHex(data.value), Options[idx].HasTransparency and data.transparency or 0)
+				end
+			end,
+		},
+		KeyPicker = {
+			Save = function(idx, object)
+				return { type = 'KeyPicker', idx = idx, mode = object.Mode, key = object.Value }
+			end,
+			Load = function(idx, data)
+				if Options[idx] then 
+					Options[idx]:SetValue({ data.key, data.mode })
+				end
+			end,
+		},
+
+		Input = {
+			Save = function(idx, object)
+				return { type = 'Input', idx = idx, text = object.Value }
+			end,
+			Load = function(idx, data)
+				if Options[idx] and type(data.text) == 'string' then
+					Options[idx]:SetValue(data.text)
+				end
+			end,
+		},
+	}
+
+	function SaveManager:SetIgnoreIndexes(list)
+		for _, key in next, list do
+			self.Ignore[key] = true
+		end
+	end
+
+	function SaveManager:SetFolder(folder)
+		self.Folder = folder;
+		self:BuildFolderTree()
+	end
+
+	function SaveManager:Save(name)
+		if (not name) then
+			return false, 'no config file is selected'
+		end
+
+		local fullPath = self.Folder .. '/settings/' .. name .. '.json'
+
+		local data = {
+			objects = {}
+		}
+
+		if type(self.GetExtraData) == "function" then
+			local okExtra, extra = pcall(self.GetExtraData, self)
+			if okExtra and type(extra) == "table" then
+				for k, v in pairs(extra) do
+					data[k] = v
+				end
+			end
+		end
+
+		for idx, toggle in next, Toggles do
+			if not self.Ignore[idx] and self.Parser[toggle.Type] then
+				table.insert(data.objects, self.Parser[toggle.Type].Save(idx, toggle))
+			end
+		end
+
+		for idx, option in next, Options do
+			if not self.Ignore[idx] and self.Parser[option.Type] then
+				table.insert(data.objects, self.Parser[option.Type].Save(idx, option))
+			end
+		end	
+
+		local success, encoded = pcall(httpService.JSONEncode, httpService, data)
+		if not success then
+			return false, 'failed to encode data'
+		end
+
+		writefile(fullPath, encoded)
+		return true
+	end
+
+	function SaveManager:Load(name)
+		if (not name) then
+			return false, 'no config file is selected'
+		end
+		
+		local file = self.Folder .. '/settings/' .. name .. '.json'
+		if not isfile(file) then return false, 'invalid file' end
+
+		local success, decoded = pcall(httpService.JSONDecode, httpService, readfile(file))
+		if not success then return false, 'decode error' end
+
+		for _, option in next, decoded.objects do
+			if not self.Ignore[option.idx] and self.Parser[option.type] then
+				task.spawn(function() self.Parser[option.type].Load(option.idx, option) end)
+			end
+		end
+
+		return true
+	end
+
+	function SaveManager:IgnoreThemeSettings()
+		self:SetIgnoreIndexes({ 
+			"BackgroundColor", "MainColor", "AccentColor", "OutlineColor", "FontColor", 
+			"ThemeManager_ThemeList", 'ThemeManager_CustomThemeList', 'ThemeManager_CustomThemeName',
+		})
+	end
+
+	function SaveManager:BuildFolderTree()
+		local paths = {
+			self.Folder,
+			self.Folder .. '/themes',
+			self.Folder .. '/settings',
+			self.Folder .. '/assets'
+		}
+
+		for i = 1, #paths do
+			local str = paths[i]
+			if not isfolder(str) then
+				makefolder(str)
+			end
+		end
+	end
+
+	function SaveManager:RefreshConfigList()
+		local list = listfiles(self.Folder .. '/settings')
+
+		local out = {}
+		for i = 1, #list do
+			local file = list[i]
+			if file:sub(-5) == '.json' then
+
+
+				local pos = file:find('.json', 1, true)
+				local start = pos
+
+				local char = file:sub(pos, pos)
+				while char ~= '/' and char ~= '\\' and char ~= '' do
+					pos = pos - 1
+					char = file:sub(pos, pos)
+				end
+
+				if char == '/' or char == '\\' then
+					table.insert(out, file:sub(pos + 1, start - 1))
+				end
+			end
+		end
+		
+		return out
+	end
+
+	function SaveManager:SetLibrary(library)
+		self.Library = library
+	end
+
+	function SaveManager:LoadAutoloadConfig()
+		if isfile(self.Folder .. '/settings/autoload.txt') then
+			local name = readfile(self.Folder .. '/settings/autoload.txt')
+
+			local success, err = self:Load(name)
+			if not success and not SILENT then
+				return self.Library:Notify('Failed to load autoload config: ' .. err)
+			end
+			if not SILENT then
+				self.Library:Notify(string.format('Auto loaded config %q', name))
+			end
+		end
+	end
+
+
+	function SaveManager:BuildConfigSection(tab)
+		assert(self.Library, 'Must set SaveManager.Library')
+
+		local section = tab:AddRightGroupbox('Configuration')
+
+		section:AddInput('SaveManager_ConfigName',    { Text = 'Config name' })
+		section:AddDropdown('SaveManager_ConfigList', { Text = 'Config list', Values = self:RefreshConfigList(), AllowNull = true })
+
+		section:AddDivider()
+
+		section:AddButton('Create config', function()
+			local name = Options.SaveManager_ConfigName.Value
+
+			if name:gsub(' ', '') == '' then 
+				return self.Library:Notify('Invalid config name (empty)', 2)
+			end
+
+			local path = self.Folder .. '/settings/' .. name .. '.json'
+			local taken = isfile and isfile(path)
+			if not taken then
+				local lower = name:lower()
+				for _, existing in ipairs(self:RefreshConfigList()) do
+					if type(existing) == 'string' and existing:lower() == lower then
+						taken = true
+						break
+					end
+				end
+			end
+			if taken then
+				return self.Library:Notify(string.format('Config %q is already taken — use Overwrite config to replace it', name), 3)
+			end
+
+			local success, err = self:Save(name)
+			if not success then
+				return self.Library:Notify('Failed to save config: ' .. err)
+			end
+
+			self.Library:Notify(string.format('Created config %q', name))
+
+			Options.SaveManager_ConfigList:SetValues(self:RefreshConfigList())
+			Options.SaveManager_ConfigList:SetValue(nil)
+		end):AddButton('Load config', function()
+			local name = Options.SaveManager_ConfigList.Value
+			if not name or name == '' then
+				return self.Library:Notify('Please select a config first', 2)
+			end
+
+			local success, err = self:Load(name)
+			if not success then
+				return self.Library:Notify('Failed to load config: ' .. err)
+			end
+
+			self.Library:Notify(string.format('Loaded config %q', name))
+		end)
+
+		section:AddButton({ Text = 'Overwrite config', DoubleClick = true, Func = function()
+			local name = Options.SaveManager_ConfigList.Value
+			if not name or name == '' then
+				return self.Library:Notify('Please select a config first', 2)
+			end
+
+			local success, err = self:Save(name)
+			if not success then
+				return self.Library:Notify('Failed to overwrite config: ' .. err)
+			end
+
+			self.Library:Notify(string.format('Overwrote config %q', name))
+		end })
+
+		section:AddButton('Refresh list', function()
+			Options.SaveManager_ConfigList:SetValues(self:RefreshConfigList())
+			Options.SaveManager_ConfigList:SetValue(nil)
+		end)
+
+		section:AddButton('Set autoload', function()
+			local name = Options.SaveManager_ConfigList.Value
+			if not name or name == '' then
+				return self.Library:Notify('Please select a config first', 2)
+			end;
+			writefile(self.Folder .. '/settings/autoload.txt', name)
+			SaveManager.AutoloadLabel:SetText('Current autoload config: ' .. name)
+			self.Library:Notify(string.format('Set %q to auto load', name))
+		end):AddButton('Remove autoload', function()
+			if (isfile(self.Folder .. '/settings/autoload.txt')) then
+				delfile(self.Folder .. '/settings/autoload.txt');
+				SaveManager.AutoloadLabel:SetText('Current autoload config: none')
+				self.Library:Notify("removed autoload");
+			else
+				self.Library:Notify("no autoload config set");
+			end
+		end)
+
+		SaveManager.AutoloadLabel = section:AddLabel('Current autoload config: none', true)
+
+		if isfile(self.Folder .. '/settings/autoload.txt') then
+			local name = readfile(self.Folder .. '/settings/autoload.txt')
+			SaveManager.AutoloadLabel:SetText('Current autoload config: ' .. name)
+		end
+
+		SaveManager:SetIgnoreIndexes({ 'SaveManager_ConfigList', 'SaveManager_ConfigName' })
+	end
+
+	SaveManager.set_library = SaveManager.SetLibrary
+	SaveManager.set_folder = SaveManager.SetFolder
+	SaveManager.ignore_theme_settings = SaveManager.IgnoreThemeSettings
+	SaveManager.build_config_section = SaveManager.BuildConfigSection
+	SaveManager.load_autoload_config = SaveManager.LoadAutoloadConfig
+	SaveManager.save = SaveManager.Save
+	SaveManager.load = SaveManager.Load
+	SaveManager.set_ignore_indexes = SaveManager.SetIgnoreIndexes
+
+	SaveManager:BuildFolderTree()
+end
+getgenv().SaveManager = SaveManager;
+
+Library.SaveManager = SaveManager
+end
+
+Library.create_window = Library.CreateWindow
+Library.set_watermark = Library.SetWatermark
+Library.set_watermark_visibility = Library.SetWatermarkVisibility
+Library.notify = Library.Notify
+Library.unload = Library.Unload
+Library.on_unload = Library.OnUnload
+Library.toggle = Library.Toggle
+Library.create_3d_logo = Library.Create3DLogo
+Library.make_draggable = Library.MakeDraggable
+Library.make_resizable = Library.MakeResizable
+Library.give_signal = Library.GiveSignal
+Library.add_to_registry = Library.AddToRegistry
+Library.remove_from_registry = Library.RemoveFromRegistry
+Library.update_colors_using_registry = Library.UpdateColorsUsingRegistry
+Library.update_blur = Library.UpdateBlur
+Library.set_font_size = Library.SetFontSize
+
+Library.font_color = Library.FontColor
+Library.main_color = Library.MainColor
+Library.background_color = Library.BackgroundColor
+Library.accent_color = Library.AccentColor
+Library.outline_color = Library.OutlineColor
+Library.risk_color = Library.RiskColor
+Library.font = Library.Font
+Library.font_size = Library.FontSize
+
+Library.theme_manager = Library.ThemeManager
+Library.save_manager = Library.SaveManager
+
+getgenv().library = Library
+getgenv().Library = Library
+getgenv().theme_manager = Library.ThemeManager
+getgenv().save_manager = Library.SaveManager
+
+return Library
