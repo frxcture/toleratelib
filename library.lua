@@ -5259,7 +5259,7 @@ local SaveManager = {} do
 				end
 			end
 			if taken then
-				return self.Library:Notify(string.format('Config %q is already taken — use Overwrite config to replace it', name), 3)
+				return self.Library:Notify(string.format('config name %q is already used', name), 3)
 			end
 
 			local success, err = self:Save(name)
